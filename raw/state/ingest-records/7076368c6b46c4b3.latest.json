@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:53:24.101Z",
+  "url": "https://x.com/dotey/status/2126886554870120927",
+  "slug": "7076368c6b46c4b3",
+  "content_hash": "91291e7d4cd5b90720bdb042f344cd320db32ca50066203a8303cc72195d6a39",
+  "source": {
+    "path": "sources/articles/numberphile-interview-with-james-maynard-ai-proves-the-riemann-h.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/llm-formal-verification.md",
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/intelligence-as-anthropocentric-benchmark.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "讨论 AI 在前沿数学研究中的角色、形式化证明作为审稿与验证的新范式，与科研实践适配相关。"
+    },
+    {
+      "path": "topics/intelligence-as-anthropocentric-benchmark.md",
+      "action": "unchanged",
+      "reason": "文中反复探讨 AI 是否具备真正创造力与数学品味，属于智能的人类中心主义基准讨论。"
+    },
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "文章核心涉及 Lean 形式化验证代码作为数学证明的形式，与该主题直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/llm-formal-verification.md": "文章核心涉及 Lean 形式化验证代码作为数学证明的形式，与该主题直接相关。",
+    "topics/ai-peer-review-science-adaptation.md": "讨论 AI 在前沿数学研究中的角色、形式化证明作为审稿与验证的新范式，与科研实践适配相关。",
+    "topics/intelligence-as-anthropocentric-benchmark.md": "文中反复探讨 AI 是否具备真正创造力与数学品味，属于智能的人类中心主义基准讨论。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/numberphile-interview-with-james-maynard-ai-proves-the-riemann-h.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/llm-formal-verification.md",
+      "topics/ai-peer-review-science-adaptation.md",
+      "topics/intelligence-as-anthropocentric-benchmark.md"
+    ],
+    "selection_reasons": {
+      "topics/llm-formal-verification.md": "文章核心涉及 Lean 形式化验证代码作为数学证明的形式，与该主题直接相关。",
+      "topics/ai-peer-review-science-adaptation.md": "讨论 AI 在前沿数学研究中的角色、形式化证明作为审稿与验证的新范式，与科研实践适配相关。",
+      "topics/intelligence-as-anthropocentric-benchmark.md": "文中反复探讨 AI 是否具备真正创造力与数学品味，属于智能的人类中心主义基准讨论。"
+    },
+    "notes": "未核实主张已用「帖文称」标注；Lean 代码篇幅与 Levent 身份均源自帖文转述，非独立核实事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/numberphile-interview-with-james-maynard-ai-proves-the-riemann-h.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

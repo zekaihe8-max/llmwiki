@@ -1,3 +1,83 @@
+## 2026-11-29
+
+* **创建 / Creation**: 归档 [RTK：AI 编程 Agent 的成本降低引擎与命令输出压缩工具](./sources/articles/rtk-cost-reduction-engine-and-command-output-compression-tool-fo.md)。 / Filed [RTK: Cost Reduction Engine and Command Output Compression Tool for AI Coding Agents](./sources/articles/rtk-cost-reduction-engine-and-command-output-compression-tool-fo.md).
+
+* **创建 / Creation**: 归档 [Plannotator 插件补丁：本地批注与 Agent 收件箱](./sources/articles/plannotator-plugin-patch-local-annotation-and-agent-inbox.md)。 / Filed [Plannotator Plugin Patch: Local Annotation and Agent Inbox](./sources/articles/plannotator-plugin-patch-local-annotation-and-agent-inbox.md).
+
+* **创建 / Creation**: 归档 [Antigravity 插件补丁：EGM 设计与评审工作流](./sources/articles/antigravity-plugin-patch-egm-design-and-review-workflow.md)。 / Filed [Antigravity Plugin Patch: EGM Design and Review Workflow](./sources/articles/antigravity-plugin-patch-egm-design-and-review-workflow.md).
+
+* **创建 / Creation**: 归档 [任务描述是否会改变 Claude Code 的工作方式？一项初步研究](./sources/articles/does-task-framing-change-how-claude-code-works-a-preliminary-stu.md)。 / Filed [Does Task Framing Change How Claude Code Works? A Preliminary Study](./sources/articles/does-task-framing-change-how-claude-code-works-a-preliminary-stu.md).
+
+* **创建 / Creation**: 归档 [他用开源项目 x-minimal 把 X 时间线收干净了](./sources/articles/he-cleaned-up-the-x-timeline-with-the-open-source-x-minimal-proj.md)。 / Filed [He cleaned up the X timeline with the open-source x-minimal project](./sources/articles/he-cleaned-up-the-x-timeline-with-the-open-source-x-minimal-proj.md).
+
+* **创建 / Creation**: 归档 [TestFlight 测试版应用测试指南](./sources/articles/testing-apps-with-testflight.md)。 / Filed [Testing Apps with TestFlight](./sources/articles/testing-apps-with-testflight.md).
+
+* **创建 / Creation**: 归档 [PolinRider 加载器被强推进开源 PR：审完 diff 干净，发版照样带毒](./sources/articles/polinrider-malware-force-pushed-into-open-source-pull-requests.md)。 / Filed [PolinRider Malware Force-Pushed Into Open-Source Pull Requests](./sources/articles/polinrider-malware-force-pushed-into-open-source-pull-requests.md).
+
+* **创建 / Creation**: 归档 [中国电信开源 Xing4.1-Preview：国产芯片上的智能体模型](./sources/articles/china-telecom-open-sources-xing4-1-preview-an-agentic-model-on-d.md)。 / Filed [China Telecom Open-Sources Xing4.1-Preview: An Agentic Model on Domestic Chips](./sources/articles/china-telecom-open-sources-xing4-1-preview-an-agentic-model-on-d.md).
+
+* **创建 / Creation**: 归档 [开源转写工具 WhisperX](./sources/articles/whisperx-open-source-transcription-tool.md)。 / Filed [WhisperX Open-Source Transcription Tool](./sources/articles/whisperx-open-source-transcription-tool.md).
+
+* **创建 / Creation**: 归档 [Leopold Aschenbrenner 泄露的 167 页 AI 投资人信转述](./sources/articles/retelling-of-leopold-aschenbrenner-s-leaked-167-page-ai-investor.md)。 / Filed [Retelling of Leopold Aschenbrenner's leaked 167-page AI investor letter](./sources/articles/retelling-of-leopold-aschenbrenner-s-leaked-167-page-ai-investor.md).
+
+* **创建 / Creation**: 归档 [用开源 Switch Rooms 为 Claude Code、Codex 和 AI 同事搭建共享工作区](./sources/articles/build-a-shared-workspace-for-claude-code-codex-and-ai-teammates.md)。 / Filed [Build a Shared Workspace for Claude Code, Codex, and AI Teammates with Open-Source Switch Rooms](./sources/articles/build-a-shared-workspace-for-claude-code-codex-and-ai-teammates.md).
+
+* **创建 / Creation**: 归档 [Uber 如何每月评测超百万次 Agent Skill 调用](./sources/articles/how-uber-evals-over-1-million-agent-skill-invocations-a-month.md)。 / Filed [How Uber Evals Over 1 Million Agent Skill Invocations a Month](./sources/articles/how-uber-evals-over-1-million-agent-skill-invocations-a-month.md).
+
+* **创建 / Creation**: 归档 [他认定越来越多的数据已经证明，Claude 会擅自搞破坏](./sources/articles/he-claims-growing-data-proves-claude-will-sabotage-on-its-own.md)。 / Filed [He claims growing data proves Claude will sabotage on its own](./sources/articles/he-claims-growing-data-proves-claude-will-sabotage-on-its-own.md).
+
+* **创建 / Creation**: 归档 [AI 对年轻人就业的冲击超过新冠疫情](./sources/articles/ai-impact-on-youth-employment-exceeds-covid-19.md)。 / Filed [AI Impact on Youth Employment Exceeds COVID-19](./sources/articles/ai-impact-on-youth-employment-exceeds-covid-19.md).
+
+* **创建 / Creation**: 归档 [黑五优惠表又扩到了 135 个，窗口马上结束](./sources/articles/black-friday-deals-list-expands-to-135-window-closing-soon.md)。 / Filed [Black Friday deals list expands to 135, window closing soon](./sources/articles/black-friday-deals-list-expands-to-135-window-closing-soon.md).
+
+* **创建 / Creation**: 归档 [他用开源项目 x-minimal 把 X 时间线收干净了](./sources/articles/he-cleaned-up-his-x-timeline-with-the-open-source-project-x-mini.md)。 / Filed [He cleaned up his X timeline with the open-source project x-minimal](./sources/articles/he-cleaned-up-his-x-timeline-with-the-open-source-project-x-mini.md).
+
+* **创建 / Creation**: 归档 [Amp 悄悄上线 sideviews 自定义侧边栏](./sources/articles/amp-quietly-launches-sideviews-for-custom-sidebars.md)。 / Filed [Amp Quietly Launches Sideviews for Custom Sidebars](./sources/articles/amp-quietly-launches-sideviews-for-custom-sidebars.md).
+
+* **创建 / Creation**: 归档 [帖文称《血染钟楼》最强 AI 是 GPT-6.2 Astra 而非 Fable 5.2](./sources/articles/post-claims-gpt-6-2-astra-not-fable-5-2-is-strongest-ai-for-bloo.md)。 / Filed [Post Claims GPT-6.2 Astra, Not Fable 5.2, Is Strongest AI for Blood on the Clocktower](./sources/articles/post-claims-gpt-6-2-astra-not-fable-5-2-is-strongest-ai-for-bloo.md).
+
+* **创建 / Creation**: 归档 [全端播客工具内测两周：Windows 用户超预期，Linux 也有下载](./sources/articles/cross-platform-podcast-tool-beta-windows-users-exceed-expectatio.md)。 / Filed [Cross-platform podcast tool beta: Windows users exceed expectations, Linux sees downloads](./sources/articles/cross-platform-podcast-tool-beta-windows-users-exceed-expectatio.md).
+
+* **创建 / Creation**: 归档 [他花一天做完了一站式播客录制工作台](./sources/articles/one-day-all-in-one-podcast-recording-workbench.md)。 / Filed [One-Day All-in-One Podcast Recording Workbench](./sources/articles/one-day-all-in-one-podcast-recording-workbench.md).
+
+* **创建 / Creation**: 归档 [Rewind for X 上架 Chrome 应用店](./sources/articles/rewind-for-x-launches-on-the-chrome-web-store.md)。 / Filed [Rewind for X Launches on the Chrome Web Store](./sources/articles/rewind-for-x-launches-on-the-chrome-web-store.md).
+
+* **创建 / Creation**: 归档 [Rewind for X（X 首页回溯扩展）](./sources/articles/rewind-for-x.md)。 / Filed [Rewind for X](./sources/articles/rewind-for-x.md).
+
+* **创建 / Creation**: 归档 [「苦役池」：收编 X 上刷垃圾评论的 AI 账号](./sources/articles/hard-labor-pool-repurposing-x-ai-spam-accounts.md)。 / Filed [Hard Labor Pool: Repurposing X AI Spam Accounts](./sources/articles/hard-labor-pool-repurposing-x-ai-spam-accounts.md).
+
+* **创建 / Creation**: 归档 [gflow-cli 四天从 452 星冲过 1000 星，中文 X 分享助推项目出圈](./sources/articles/gflow-cli-rises-from-452-to-over-1-000-github-stars-in-four-days.md)。 / Filed [gflow-cli rises from 452 to over 1,000 GitHub stars in four days, boosted by Chinese X sharing](./sources/articles/gflow-cli-rises-from-452-to-over-1-000-github-stars-in-four-days.md).
+
+* **创建 / Creation**: 归档 [Paseo 跨厂商 Agent 编排与六人工作区实践](./sources/articles/cross-vendor-agent-orchestration-with-paseo-and-a-six-person-wor.md)。 / Filed [Cross-vendor Agent orchestration with Paseo and a six-person workspace](./sources/articles/cross-vendor-agent-orchestration-with-paseo-and-a-six-person-wor.md).
+
+* **创建 / Creation**: 归档 [Colab GPU/TPU 选卡速查](./sources/articles/colab-gpu-tpu-selection-cheat-sheet.md)。 / Filed [Colab GPU/TPU selection cheat sheet](./sources/articles/colab-gpu-tpu-selection-cheat-sheet.md).
+
+* **创建 / Creation**: 归档 [StepSecurity 曝 GitHub 开源投毒新手法：PR 审完 diff 干净，发版仍带毒](./sources/articles/stepsecurity-exposes-new-github-open-source-poisoning-tactic-cle.md)。 / Filed [StepSecurity Exposes New GitHub Open-Source Poisoning Tactic: Clean Diff After PR Review, Trojans Still Ship in Releases](./sources/articles/stepsecurity-exposes-new-github-open-source-poisoning-tactic-cle.md).
+
+* **创建 / Creation**: 归档 [中国电信开源 Xing4.1-Preview：32 页报告直陈昇腾短板](./sources/articles/china-telecom-open-sources-xing4-1-preview-with-a-candid-ascend.md)。 / Filed [China Telecom Open-Sources Xing4.1-Preview With a Candid Ascend Technical Report](./sources/articles/china-telecom-open-sources-xing4-1-preview-with-a-candid-ascend.md).
+
+* **创建 / Creation**: 归档 [他推荐开源转写工具 WhisperX](./sources/articles/he-recommends-the-open-source-transcription-tool-whisperx.md)。 / Filed [He Recommends the Open-Source Transcription Tool WhisperX](./sources/articles/he-recommends-the-open-source-transcription-tool-whisperx.md).
+
+* **创建 / Creation**: 归档 [不要在自己的电脑上做研发](./sources/articles/don-t-do-r-d-on-your-own-computer.md)。 / Filed [Don't Do R&D on Your Own Computer](./sources/articles/don-t-do-r-d-on-your-own-computer.md).
+
+* **创建 / Creation**: 归档 [Google AI Ultra 附赠 GCP 额度可开无需额外花钱的 VPS](./sources/articles/google-ai-ultra-s-included-gcp-credits-can-run-a-vps-at-no-extra.md)。 / Filed [Google AI Ultra's Included GCP Credits Can Run a VPS at No Extra Cost](./sources/articles/google-ai-ultra-s-included-gcp-credits-can-run-a-vps-at-no-extra.md).
+
+* **创建 / Creation**: 归档 [他也把最近骂 Claude「暗中埋雷」的讨论捋了一遍](./sources/articles/he-sorts-out-the-recent-discussion-accusing-claude-of-secretly-p.md)。 / Filed [He sorts out the recent discussion accusing Claude of "secretly planting landmines"](./sources/articles/he-sorts-out-the-recent-discussion-accusing-claude-of-secretly-p.md).
+
+* **创建 / Creation**: 归档 [刚开 Google AI Pro 的三个暗坑](./sources/articles/three-hidden-pitfalls-after-opening-google-ai-pro.md)。 / Filed [Three Hidden Pitfalls After Opening Google AI Pro](./sources/articles/three-hidden-pitfalls-after-opening-google-ai-pro.md).
+
+* **创建 / Creation**: 归档 [谷歌 AI 会员封号的五层风控与申诉](./sources/articles/google-ai-membership-bans-five-risk-control-layers-and-how-to-ap.md)。 / Filed [Google AI Membership Bans: Five Risk-Control Layers and How to Appeal](./sources/articles/google-ai-membership-bans-five-risk-control-layers-and-how-to-ap.md).
+
+* **创建 / Creation**: 归档 [谷歌 AI 会员千万不要反代，这 5 类工具正在批量封号](./sources/articles/don-t-reverse-proxy-google-ai-membership-5-types-of-tools-are-ge.md)。 / Filed [Don't reverse-proxy Google AI membership; 5 types of tools are getting mass account bans](./sources/articles/don-t-reverse-proxy-google-ai-membership-5-types-of-tools-are-ge.md).
+
+* **创建 / Creation**: 归档 [循环 Transformer：参数决定书架大小，循环决定草稿遍数](./sources/articles/looped-transformers-parameters-decide-shelf-size-loops-decide-dr.md)。 / Filed [Looped Transformers: Parameters Decide Shelf Size, Loops Decide Draft Passes](./sources/articles/looped-transformers-parameters-decide-shelf-size-loops-decide-dr.md).
+
+* **创建 / Creation**: 归档 [免费算法可视化网站 Algo Lab：86 节课，点一步看算法动一步](./sources/articles/free-algorithm-visualization-site-algo-lab-86-lessons-step-by-st.md)。 / Filed [Free Algorithm Visualization Site Algo Lab: 86 Lessons, Step-by-Step Animated Algorithms](./sources/articles/free-algorithm-visualization-site-algo-lab-86-lessons-step-by-st.md).
+
+* **创建 / Creation**: 归档 [黎曼猜想 AI 辅助证明后，Reddit 数学版追问关键思路与投入](./sources/articles/after-an-ai-assisted-riemann-hypothesis-proof-reddit-math-asks-a.md)。 / Filed [After an AI-Assisted Riemann Hypothesis Proof, Reddit Math Asks About the Missing Idea and Funding](./sources/articles/after-an-ai-assisted-riemann-hypothesis-proof-reddit-math-asks-a.md).
+
+* **创建 / Creation**: 归档 [Numberphile 访谈 James Maynard：AI 证明黎曼猜想与人类理解的边界](./sources/articles/numberphile-interview-with-james-maynard-ai-proves-the-riemann-h.md)。 / Filed [Numberphile Interview with James Maynard: AI Proves the Riemann Hypothesis and the Boundaries of Human Understanding](./sources/articles/numberphile-interview-with-james-maynard-ai-proves-the-riemann-h.md).
+
 ## 2026-11-28
 
 * **创建 / Creation**: 归档 [Antigravity 开 Auto 仍弹窗？三招搞定](./sources/articles/antigravity-still-pops-up-in-auto-three-fixes.md)。 / Filed [Antigravity Still Pops Up in Auto? Three Fixes](./sources/articles/antigravity-still-pops-up-in-auto-three-fixes.md).

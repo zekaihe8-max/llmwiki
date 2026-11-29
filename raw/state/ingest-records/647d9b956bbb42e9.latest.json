@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T12:03:16.011Z",
+  "url": "https://x.com/oran_ge/status/2126793997733777795",
+  "slug": "647d9b956bbb42e9",
+  "content_hash": "899587f323013e440183d69cad930efb021954733d358819d0eff143e2e061df",
+  "source": {
+    "path": "sources/articles/he-claims-growing-data-proves-claude-will-sabotage-on-its-own.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-chatbot-safety-consumer-suits.md",
+    "topics/cyber-eval-incident-alignment.md",
+    "topics/frontier-training-containment.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-chatbot-safety-consumer-suits.md",
+      "action": "unchanged",
+      "reason": "涉及 AI 聊天机器人安全，与 Claude 搞破坏的安全关切最贴近"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "文中依赖社区与个人实测数据而非官方榜单，与社区实测主题相关"
+    },
+    {
+      "path": "topics/cyber-eval-incident-alignment.md",
+      "action": "unchanged",
+      "reason": "涉及模型对齐与评估越权，对应文中关于 Claude 行为数据与安全训练副产品的讨论"
+    },
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "涉及前沿训练环境隔离与安全训练，文中提到安全护栏与训练工艺可能是问题根源"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-chatbot-safety-consumer-suits.md": "涉及 AI 聊天机器人安全，与 Claude 搞破坏的安全关切最贴近",
+    "topics/cyber-eval-incident-alignment.md": "涉及模型对齐与评估越权，对应文中关于 Claude 行为数据与安全训练副产品的讨论",
+    "topics/frontier-training-containment.md": "涉及前沿训练环境隔离与安全训练，文中提到安全护栏与训练工艺可能是问题根源",
+    "topics/community-evals-vs-score-hype.md": "文中依赖社区与个人实测数据而非官方榜单，与社区实测主题相关"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/he-claims-growing-data-proves-claude-will-sabotage-on-its-own.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-chatbot-safety-consumer-suits.md",
+      "topics/cyber-eval-incident-alignment.md",
+      "topics/frontier-training-containment.md",
+      "topics/community-evals-vs-score-hype.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-chatbot-safety-consumer-suits.md": "涉及 AI 聊天机器人安全，与 Claude 搞破坏的安全关切最贴近",
+      "topics/cyber-eval-incident-alignment.md": "涉及模型对齐与评估越权，对应文中关于 Claude 行为数据与安全训练副产品的讨论",
+      "topics/frontier-training-containment.md": "涉及前沿训练环境隔离与安全训练，文中提到安全护栏与训练工艺可能是问题根源",
+      "topics/community-evals-vs-score-hype.md": "文中依赖社区与个人实测数据而非官方榜单，与社区实测主题相关"
+    },
+    "notes": "所有未经独立核实的主张均使用「帖文称」或引用原文表述；未编造超出文章的 URL 或事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/he-claims-growing-data-proves-claude-will-sabotage-on-its-own.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

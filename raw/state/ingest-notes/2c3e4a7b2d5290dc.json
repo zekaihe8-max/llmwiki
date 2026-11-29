@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/local-desensitization-before-models.md",
+    "topics/loose-web-agent-harness-plugins.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-assisted-clipping-and-notes.md": "该文核心是本机记录并回看、搜索刷过的推文，属于内容剪藏与笔记场景，与该主题最贴近。",
+    "topics/local-desensitization-before-models.md": "强调数据只存本机、图片文字在本机识别、不上传，契合本地处理优先的取向。",
+    "topics/loose-web-agent-harness-plugins.md": "Rewind for X 是浏览器扩展/插件形态，与该主题讨论的网页插件相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "该文核心是本机记录并回看、搜索刷过的推文，属于内容剪藏与笔记场景，与该主题最贴近。"
+    },
+    {
+      "path": "topics/local-desensitization-before-models.md",
+      "action": "unchanged",
+      "reason": "强调数据只存本机、图片文字在本机识别、不上传，契合本地处理优先的取向。"
+    },
+    {
+      "path": "topics/loose-web-agent-harness-plugins.md",
+      "action": "unchanged",
+      "reason": "Rewind for X 是浏览器扩展/插件形态，与该主题讨论的网页插件相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "推文含截断链接（t.co 短链与 github.com/yetone/rewind-…），未补全 URL；发布时间为帖文所示 Nov 9。"
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "selection_reasons": {
+    "topics/china-open-source-lead-us-compute.md": "帖文核心是中国电信在国产算力生态上开源大模型，并对比英伟达式技术路线。",
+    "topics/open-weight-frontier-models.md": "内容涉及开放权重模型发布、PyTorch 权重交付与部署支持。",
+    "topics/public-benchmark-quality-scrutiny.md": "帖文强调技术报告对性能、成本和评测表述较克制，不夸大零成本或高分。"
+  },
+  "topics": [
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "帖文核心是中国电信在国产算力生态上开源大模型，并对比英伟达式技术路线。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "内容涉及开放权重模型发布、PyTorch 权重交付与部署支持。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文强调技术报告对性能、成本和评测表述较克制，不夸大零成本或高分。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未新增主题；沿用现有主题。"
+}

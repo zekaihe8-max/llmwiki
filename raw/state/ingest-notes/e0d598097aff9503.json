@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/html-image-fun-knowledge-learning.md",
+    "topics/landing-page-site-clone-over-skill.md",
+    "topics/code-over-spec.md"
+  ],
+  "selection_reasons": {
+    "topics/html-image-fun-knowledge-learning.md": "最接近的主题，涉及趣味知识学习产品与交互式学习网站。",
+    "topics/landing-page-site-clone-over-skill.md": "涉及网站与学习产品形态，虽不完全匹配但属最近邻。",
+    "topics/code-over-spec.md": "与算法、代码展示相关，属于较近的技术学习类主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/html-image-fun-knowledge-learning.md",
+      "action": "unchanged",
+      "reason": "最接近的主题，涉及趣味知识学习产品与交互式学习网站。"
+    },
+    {
+      "path": "topics/landing-page-site-clone-over-skill.md",
+      "action": "unchanged",
+      "reason": "涉及网站与学习产品形态，虽不完全匹配但属最近邻。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "与算法、代码展示相关，属于较近的技术学习类主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未创建新话题，全部复用现有目录条目。"
+}

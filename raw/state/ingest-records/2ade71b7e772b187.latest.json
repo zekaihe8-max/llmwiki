@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T12:05:55.815Z",
+  "url": "https://github.com/os6/x-minimal",
+  "slug": "2ade71b7e772b187",
+  "content_hash": "687f1a8ac8c3d1484fe09db00785e0382b68ee91b03057a4ad72682ef80f7ccf",
+  "source": {
+    "path": "sources/articles/he-cleaned-up-the-x-timeline-with-the-open-source-x-minimal-proj.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/minimal-core-community-extensions.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/minimal-core-community-extensions.md",
+      "action": "unchanged",
+      "reason": "该主题关注精简核心与扩展生态，最接近 x-minimal 作为精简、可分支的 X 扩展项目。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "文章同时涉及界面重排、开发构建与测试体验，可归入 UX、DX 与 AX 主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/minimal-core-community-extensions.md": "该主题关注精简核心与扩展生态，最接近 x-minimal 作为精简、可分支的 X 扩展项目。",
+    "topics/ux-dx-and-ax.md": "文章同时涉及界面重排、开发构建与测试体验，可归入 UX、DX 与 AX 主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/he-cleaned-up-the-x-timeline-with-the-open-source-x-minimal-proj.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/minimal-core-community-extensions.md",
+      "topics/ux-dx-and-ax.md"
+    ],
+    "selection_reasons": {
+      "topics/minimal-core-community-extensions.md": "该主题关注精简核心与扩展生态，最接近 x-minimal 作为精简、可分支的 X 扩展项目。",
+      "topics/ux-dx-and-ax.md": "文章同时涉及界面重排、开发构建与测试体验，可归入 UX、DX 与 AX 主题。"
+    },
+    "notes": "已按原文保留项目自述、隐私与性能说明；未补充文章外事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/he-cleaned-up-the-x-timeline-with-the-open-source-x-minimal-proj.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

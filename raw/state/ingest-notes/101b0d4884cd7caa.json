@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/agent-model-channel-tradeoffs.md"
+  ],
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文围绕 Google AI Pro 订阅开通后的权益、额度与暗坑，契合高端 AI 订阅价值主题。",
+    "topics/coding-agent-ux-vs-quota.md": "agy 与 Antigravity 的额度异常直接影响编程 Agent 的使用体验。",
+    "topics/agent-model-channel-tradeoffs.md": "Jio 渠道与官方直付之间的限流差异体现了模型渠道取舍。"
+  },
+  "topics": [
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文围绕 Google AI Pro 订阅开通后的权益、额度与暗坑，契合高端 AI 订阅价值主题。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "agy 与 Antigravity 的额度异常直接影响编程 Agent 的使用体验。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "Jio 渠道与官方直付之间的限流差异体现了模型渠道取舍。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文内容整理，未补充外部事实。"
+}

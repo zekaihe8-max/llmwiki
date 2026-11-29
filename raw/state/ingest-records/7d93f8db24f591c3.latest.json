@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:59:58.281Z",
+  "url": "https://x.com/yetone/status/2126916411025137941",
+  "slug": "7d93f8db24f591c3",
+  "content_hash": "fef47abeaba818c554d335e13d3321786b204dd357d4a08b2d75e72b60112e33",
+  "source": {
+    "path": "sources/articles/hard-labor-pool-repurposing-x-ai-spam-accounts.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文涉及把大量 AI Spam 账号的 token 算力收编并设置审核机制，贴近智能体算力与治理。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文提供可安装的苦役 skill，让任意 coding agent 调用，贴近 Agent Skill 编写与分发。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "帖文核心是用池子与 skill 自动派遣账号给 coding agent 干活，和包工头式调度编程 Agent 最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/personal-agent-foreman-over-coding-agents.md": "帖文核心是用池子与 skill 自动派遣账号给 coding agent 干活，和包工头式调度编程 Agent 最接近。",
+    "topics/agent-compute-and-governance.md": "帖文涉及把大量 AI Spam 账号的 token 算力收编并设置审核机制，贴近智能体算力与治理。",
+    "topics/agent-skill-authoring.md": "帖文提供可安装的苦役 skill，让任意 coding agent 调用，贴近 Agent Skill 编写与分发。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/hard-labor-pool-repurposing-x-ai-spam-accounts.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/personal-agent-foreman-over-coding-agents.md",
+      "topics/agent-compute-and-governance.md",
+      "topics/agent-skill-authoring.md"
+    ],
+    "selection_reasons": {
+      "topics/personal-agent-foreman-over-coding-agents.md": "帖文核心是用池子与 skill 自动派遣账号给 coding agent 干活，和包工头式调度编程 Agent 最接近。",
+      "topics/agent-compute-and-governance.md": "帖文涉及把大量 AI Spam 账号的 token 算力收编并设置审核机制，贴近智能体算力与治理。",
+      "topics/agent-skill-authoring.md": "帖文提供可安装的苦役 skill，让任意 coding agent 调用，贴近 Agent Skill 编写与分发。"
+    },
+    "notes": "Raw slug: 7d93f8db24f591c3；未核实主张均以「帖文称」表述。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/hard-labor-pool-repurposing-x-ai-spam-accounts.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

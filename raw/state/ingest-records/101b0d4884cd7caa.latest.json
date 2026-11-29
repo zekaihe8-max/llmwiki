@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:55:48.896Z",
+  "url": "https://x.com/xiaomovps/status/2126651227887006122",
+  "slug": "101b0d4884cd7caa",
+  "content_hash": "9ca86f6dd452ef60d890afb4834cea8bbd562f4adaeb28d54a5e769c163908d3",
+  "source": {
+    "path": "sources/articles/three-hidden-pitfalls-after-opening-google-ai-pro.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/agent-model-channel-tradeoffs.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "Jio 渠道与官方直付之间的限流差异体现了模型渠道取舍。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "agy 与 Antigravity 的额度异常直接影响编程 Agent 的使用体验。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文围绕 Google AI Pro 订阅开通后的权益、额度与暗坑，契合高端 AI 订阅价值主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文围绕 Google AI Pro 订阅开通后的权益、额度与暗坑，契合高端 AI 订阅价值主题。",
+    "topics/coding-agent-ux-vs-quota.md": "agy 与 Antigravity 的额度异常直接影响编程 Agent 的使用体验。",
+    "topics/agent-model-channel-tradeoffs.md": "Jio 渠道与官方直付之间的限流差异体现了模型渠道取舍。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/three-hidden-pitfalls-after-opening-google-ai-pro.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/premium-ai-subscription-value.md",
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/agent-model-channel-tradeoffs.md"
+    ],
+    "selection_reasons": {
+      "topics/premium-ai-subscription-value.md": "帖文围绕 Google AI Pro 订阅开通后的权益、额度与暗坑，契合高端 AI 订阅价值主题。",
+      "topics/coding-agent-ux-vs-quota.md": "agy 与 Antigravity 的额度异常直接影响编程 Agent 的使用体验。",
+      "topics/agent-model-channel-tradeoffs.md": "Jio 渠道与官方直付之间的限流差异体现了模型渠道取舍。"
+    },
+    "notes": "仅依据帖文内容整理，未补充外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/three-hidden-pitfalls-after-opening-google-ai-pro.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

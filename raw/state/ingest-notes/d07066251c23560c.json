@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/long-conversation-default-compression.md"
+  ],
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "文章聚焦编程 Agent 的 Token 节省工具与命令输出压缩，主题高度相关。",
+    "topics/context-engineering-for-agents.md": "RTK 的流水线与上下文压缩属于 Agent 上下文工程范畴。",
+    "topics/long-conversation-default-compression.md": "RTK 对命令输出与 API 流量进行压缩，与长对话默认压缩主题相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "文章聚焦编程 Agent 的 Token 节省工具与命令输出压缩，主题高度相关。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "RTK 的流水线与上下文压缩属于 Agent 上下文工程范畴。"
+    },
+    {
+      "path": "topics/long-conversation-default-compression.md",
+      "action": "unchanged",
+      "reason": "RTK 对命令输出与 API 流量进行压缩，与长对话默认压缩主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source: https://github.com/rtk-ai/rtk"
+}

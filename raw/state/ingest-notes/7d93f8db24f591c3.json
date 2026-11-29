@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "selection_reasons": {
+    "topics/personal-agent-foreman-over-coding-agents.md": "帖文核心是用池子与 skill 自动派遣账号给 coding agent 干活，和包工头式调度编程 Agent 最接近。",
+    "topics/agent-compute-and-governance.md": "帖文涉及把大量 AI Spam 账号的 token 算力收编并设置审核机制，贴近智能体算力与治理。",
+    "topics/agent-skill-authoring.md": "帖文提供可安装的苦役 skill，让任意 coding agent 调用，贴近 Agent Skill 编写与分发。"
+  },
+  "topics": [
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "帖文核心是用池子与 skill 自动派遣账号给 coding agent 干活，和包工头式调度编程 Agent 最接近。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文涉及把大量 AI Spam 账号的 token 算力收编并设置审核机制，贴近智能体算力与治理。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文提供可安装的苦役 skill，让任意 coding agent 调用，贴近 Agent Skill 编写与分发。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Raw slug: 7d93f8db24f591c3；未核实主张均以「帖文称」表述。"
+}

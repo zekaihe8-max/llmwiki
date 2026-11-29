@@ -1,0 +1,74 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T12:12:24.002Z",
+  "url": "https://x.com/0xlangeai/status/2126954453181833478",
+  "slug": "14872ebda8376a2a",
+  "content_hash": "40eeab8296bdcdc1f5c7662bd8679ab9c873da03b94d0c5a740a1b3aae748bc7",
+  "source": {
+    "path": "sources/articles/cross-vendor-agent-orchestration-with-paseo-and-a-six-person-wor.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/multiagent-infra-four-problems.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/cloud-auto-model-routing.md",
+    "topics/multi-harness-router-vs-personal-dispatch.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文中六人跨厂商工作区属于智能体规模化工程场景。"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "按运行时能力混用各家模型，涉及跨模型编排与取舍。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "Paseo 作为个人调度层，与多 Harness 路由基建 ≠ 个人助手派活的区分相关。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "帖文讨论多智能体编排基建，与多智能体四道基建题最贴近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/multiagent-infra-four-problems.md": "帖文讨论多智能体编排基建，与多智能体四道基建题最贴近。",
+    "topics/agent-scaled-engineering.md": "文中六人跨厂商工作区属于智能体规模化工程场景。",
+    "topics/cloud-auto-model-routing.md": "按运行时能力混用各家模型，涉及跨模型编排与取舍。",
+    "topics/multi-harness-router-vs-personal-dispatch.md": "Paseo 作为个人调度层，与多 Harness 路由基建 ≠ 个人助手派活的区分相关。"
+  },
+  "files_changed": [
+    "sources/articles/cross-vendor-agent-orchestration-with-paseo-and-a-six-person-wor.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/multiagent-infra-four-problems.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/cloud-auto-model-routing.md",
+      "topics/multi-harness-router-vs-personal-dispatch.md"
+    ],
+    "selection_reasons": {
+      "topics/multiagent-infra-four-problems.md": "帖文讨论多智能体编排基建，与多智能体四道基建题最贴近。",
+      "topics/agent-scaled-engineering.md": "文中六人跨厂商工作区属于智能体规模化工程场景。",
+      "topics/cloud-auto-model-routing.md": "按运行时能力混用各家模型，涉及跨模型编排与取舍。",
+      "topics/multi-harness-router-vs-personal-dispatch.md": "Paseo 作为个人调度层，与多 Harness 路由基建 ≠ 个人助手派活的区分相关。"
+    },
+    "notes": "所有主张均基于 fetched article，未引入外部事实；日期与浏览数等元数据未计入正文摘要。",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/cross-vendor-agent-orchestration-with-paseo-and-a-six-person-wor.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

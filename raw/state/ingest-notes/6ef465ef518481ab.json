@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "selection_reasons": {
+    "topics/vibe-gaming-model-inflection.md": "文章核心是游戏场景中的模型表现拐点与选型。",
+    "topics/community-evals-vs-score-hype.md": "帖文依赖社区反馈与评测网站，而非单一分数。",
+    "topics/public-benchmark-quality-scrutiny.md": "帖文提到评测网站，需要审视公开评测质量。"
+  },
+  "topics": [
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "文章核心是游戏场景中的模型表现拐点与选型。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文依赖社区反馈与评测网站，而非单一分数。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文提到评测网站，需要审视公开评测质量。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未核实模型版本与评测链接，仅按帖文记录。"
+}

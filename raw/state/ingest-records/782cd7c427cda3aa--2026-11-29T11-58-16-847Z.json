@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:58:16.847Z",
+  "url": "https://x.com/lxfater/status/2126926666609864971",
+  "slug": "782cd7c427cda3aa",
+  "content_hash": "1832333133dacccecedff502e309b88eb2aa59c5652e23bb43a167fba1f03af9",
+  "source": {
+    "path": "sources/articles/stepsecurity-exposes-new-github-open-source-poisoning-tactic-cle.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/adversarial-review-external-evidence.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文中涉及开发者 Token 被窃、账号被滥用及“老熟人”免审机制，属账号与凭据安全卫生范畴。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "文中描述通过 force-push 操纵 diff、绕过代码审查的对抗性投毒手法，与对抗评审和外部证据核查直接相关。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "攻击核心在于劫持 CI/CD 构建流水线并篡改 package.json 构建命令，属软件供应链/工厂环境安全问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文中涉及开发者 Token 被窃、账号被滥用及“老熟人”免审机制，属账号与凭据安全卫生范畴。",
+    "topics/adversarial-review-external-evidence.md": "文中描述通过 force-push 操纵 diff、绕过代码审查的对抗性投毒手法，与对抗评审和外部证据核查直接相关。",
+    "topics/software-factory.md": "攻击核心在于劫持 CI/CD 构建流水线并篡改 package.json 构建命令，属软件供应链/工厂环境安全问题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/stepsecurity-exposes-new-github-open-source-poisoning-tactic-cle.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/adversarial-review-external-evidence.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/account-and-asset-security-hygiene.md": "文中涉及开发者 Token 被窃、账号被滥用及“老熟人”免审机制，属账号与凭据安全卫生范畴。",
+      "topics/adversarial-review-external-evidence.md": "文中描述通过 force-push 操纵 diff、绕过代码审查的对抗性投毒手法，与对抗评审和外部证据核查直接相关。",
+      "topics/software-factory.md": "攻击核心在于劫持 CI/CD 构建流水线并篡改 package.json 构建命令，属软件供应链/工厂环境安全问题。"
+    },
+    "notes": "条目中的第二条关于 MopMonk 的推文属独立话题，未计入本条目的主体摘要与事实要点。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/stepsecurity-exposes-new-github-open-source-poisoning-tactic-cle.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

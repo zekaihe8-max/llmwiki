@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:58:46.844Z",
+  "url": "https://x.com/0xlangeai/status/2126805585278439440",
+  "slug": "9faec50e4a2e8e09",
+  "content_hash": "fd95c2f46533bd443ae39cf4493db611dde880203ad262718c64c5e25fd2ee11",
+  "source": {
+    "path": "sources/articles/colab-gpu-tpu-selection-cheat-sheet.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 Colab 上 GPU/TPU 的显存、CU 消耗和任务匹配，直接对应 AI 算力选择与解锁。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "帖文强调云运行时挂机烧钱、自动释放、分阶段切换和订阅避坑，与个人云环境使用中的风险与检查相近。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文比较免费、Pay-As-You-Go 与 Pro/Pro+，并提到订阅自带 Colab 额度，涉及高端 AI 订阅的价值判断。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "帖文核心是 Colab 上 GPU/TPU 的显存、CU 消耗和任务匹配，直接对应 AI 算力选择与解锁。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "帖文强调云运行时挂机烧钱、自动释放、分阶段切换和订阅避坑，与个人云环境使用中的风险与检查相近。",
+    "topics/premium-ai-subscription-value.md": "帖文比较免费、Pay-As-You-Go 与 Pro/Pro+，并提到订阅自带 Colab 额度，涉及高端 AI 订阅的价值判断。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/colab-gpu-tpu-selection-cheat-sheet.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/personal-agent-cloud-env-pitfalls.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/gpu-ai-compute-unlock.md": "帖文核心是 Colab 上 GPU/TPU 的显存、CU 消耗和任务匹配，直接对应 AI 算力选择与解锁。",
+      "topics/personal-agent-cloud-env-pitfalls.md": "帖文强调云运行时挂机烧钱、自动释放、分阶段切换和订阅避坑，与个人云环境使用中的风险与检查相近。",
+      "topics/premium-ai-subscription-value.md": "帖文比较免费、Pay-As-You-Go 与 Pro/Pro+，并提到订阅自带 Colab 额度，涉及高端 AI 订阅的价值判断。"
+    },
+    "notes": "仅依据帖文内容整理；未额外核实 Colab 规格、价格或可用性。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/colab-gpu-tpu-selection-cheat-sheet.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

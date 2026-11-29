@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/minimal-core-community-extensions.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "selection_reasons": {
+    "topics/minimal-core-community-extensions.md": "该主题关注精简核心与扩展生态，最接近 x-minimal 作为精简、可分支的 X 扩展项目。",
+    "topics/ux-dx-and-ax.md": "文章同时涉及界面重排、开发构建与测试体验，可归入 UX、DX 与 AX 主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/minimal-core-community-extensions.md",
+      "action": "unchanged",
+      "reason": "该主题关注精简核心与扩展生态，最接近 x-minimal 作为精简、可分支的 X 扩展项目。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "文章同时涉及界面重排、开发构建与测试体验，可归入 UX、DX 与 AX 主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "已按原文保留项目自述、隐私与性能说明；未补充文章外事实。"
+}

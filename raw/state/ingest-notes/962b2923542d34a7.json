@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/managed-over-selfhosted-proxy-nodes.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "selection_reasons": {
+    "topics/managed-over-selfhosted-proxy-nodes.md": "帖文涉及 VPS 与线路选择，与自建或托管代理节点话题最接近。",
+    "topics/premium-ai-subscription-value.md": "帖文讨论优惠是否值得、好货是否抢光，可参照订阅与服务价值判断。",
+    "topics/community-evals-vs-score-hype.md": "作者对经常被推荐的线路持保留态度，与社区推荐需谨慎对待的主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/managed-over-selfhosted-proxy-nodes.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 VPS 与线路选择，与自建或托管代理节点话题最接近。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文讨论优惠是否值得、好货是否抢光，可参照订阅与服务价值判断。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "作者对经常被推荐的线路持保留态度，与社区推荐需谨慎对待的主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "原文页面还嵌入一条关于 PixVerse 与 Codex 插件的引用帖文，但本条摘要聚焦黑五优惠与 VPS 入口。"
+}

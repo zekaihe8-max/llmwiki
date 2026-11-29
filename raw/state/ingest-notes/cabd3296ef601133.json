@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/millenarian-apocalypse-discourse.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "文章重点讨论 Anthropic 作为 AI 原生公司的营收与盈利预测，与该主题高度相关。",
+    "topics/millenarian-apocalypse-discourse.md": "帖文引用“2027 年可能是最后一个还算正常的年份”等末日式论述，属于千禧年末日话语范畴。",
+    "topics/agent-compute-and-governance.md": "文中提到 AI 智能体每工作 1 小时对应人类研究员 19 小时，涉及智能体算力与研发治理。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "文章重点讨论 Anthropic 作为 AI 原生公司的营收与盈利预测，与该主题高度相关。"
+    },
+    {
+      "path": "topics/millenarian-apocalypse-discourse.md",
+      "action": "unchanged",
+      "reason": "帖文引用“2027 年可能是最后一个还算正常的年份”等末日式论述，属于千禧年末日话语范畴。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中提到 AI 智能体每工作 1 小时对应人类研究员 19 小时，涉及智能体算力与研发治理。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于 X 帖文转述，未独立核实；未引用图片内容，因未提供图片具体文本。"
+}

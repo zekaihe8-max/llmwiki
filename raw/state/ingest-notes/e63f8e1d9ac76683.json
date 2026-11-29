@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/minimal-core-community-extensions.md",
+    "topics/ux-dx-and-ax.md",
+    "topics/grok-bot-x-api-substitute.md"
+  ],
+  "selection_reasons": {
+    "topics/minimal-core-community-extensions.md": "x-minimal 体现精简核心与社区扩展的理念，与该主题关联紧密",
+    "topics/ux-dx-and-ax.md": "清理时间线属于用户体验（UX）改善，与主题相关",
+    "topics/grok-bot-x-api-substitute.md": "涉及 X 平台界面/客户端体验的第三方工具，与主题相邻"
+  },
+  "topics": [
+    {
+      "path": "topics/minimal-core-community-extensions.md",
+      "action": "unchanged",
+      "reason": "x-minimal 体现精简核心与社区扩展的理念，与该主题关联紧密"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "清理时间线属于用户体验（UX）改善，与主题相关"
+    },
+    {
+      "path": "topics/grok-bot-x-api-substitute.md",
+      "action": "unchanged",
+      "reason": "涉及 X 平台界面/客户端体验的第三方工具，与主题相邻"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有事实仅来源于所提供的 X 帖文截图文本，未引用外部信息。"
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:54:22.996Z",
+  "url": "https://x.com/dotey/status/2126782185541689809",
+  "slug": "e0d598097aff9503",
+  "content_hash": "3acc16f6681f949145bdc462d723c13eef4982e0bba38a13038868332fb2981c",
+  "source": {
+    "path": "sources/articles/free-algorithm-visualization-site-algo-lab-86-lessons-step-by-st.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/html-image-fun-knowledge-learning.md",
+    "topics/landing-page-site-clone-over-skill.md",
+    "topics/code-over-spec.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "与算法、代码展示相关，属于较近的技术学习类主题。"
+    },
+    {
+      "path": "topics/html-image-fun-knowledge-learning.md",
+      "action": "unchanged",
+      "reason": "最接近的主题，涉及趣味知识学习产品与交互式学习网站。"
+    },
+    {
+      "path": "topics/landing-page-site-clone-over-skill.md",
+      "action": "unchanged",
+      "reason": "涉及网站与学习产品形态，虽不完全匹配但属最近邻。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/html-image-fun-knowledge-learning.md": "最接近的主题，涉及趣味知识学习产品与交互式学习网站。",
+    "topics/landing-page-site-clone-over-skill.md": "涉及网站与学习产品形态，虽不完全匹配但属最近邻。",
+    "topics/code-over-spec.md": "与算法、代码展示相关，属于较近的技术学习类主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/free-algorithm-visualization-site-algo-lab-86-lessons-step-by-st.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/html-image-fun-knowledge-learning.md",
+      "topics/landing-page-site-clone-over-skill.md",
+      "topics/code-over-spec.md"
+    ],
+    "selection_reasons": {
+      "topics/html-image-fun-knowledge-learning.md": "最接近的主题，涉及趣味知识学习产品与交互式学习网站。",
+      "topics/landing-page-site-clone-over-skill.md": "涉及网站与学习产品形态，虽不完全匹配但属最近邻。",
+      "topics/code-over-spec.md": "与算法、代码展示相关，属于较近的技术学习类主题。"
+    },
+    "notes": "未创建新话题，全部复用现有目录条目。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/free-algorithm-visualization-site-algo-lab-86-lessons-step-by-st.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

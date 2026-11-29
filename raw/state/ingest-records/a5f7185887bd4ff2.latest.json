@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:57:22.027Z",
+  "url": "https://x.com/turingou/status/2126929581181657495",
+  "slug": "a5f7185887bd4ff2",
+  "content_hash": "442329288f52dba8fed67531127f034e69af033ae1da1c834a9caac4866c16b1",
+  "source": {
+    "path": "sources/articles/don-t-do-r-d-on-your-own-computer.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/laptop-light-battery-remote-ai-coding.md",
+    "topics/lighter-phone-macs-for-agents.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/ai-native-companies.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "帖文把独立产品工程师比作低成本公司，强调 Token、SaaS 与设备成本，与该主题关于 AI 原生公司的讨论相关。"
+    },
+    {
+      "path": "topics/laptop-light-battery-remote-ai-coding.md",
+      "action": "unchanged",
+      "reason": "文章讨论远程 AI Coding 场景下本地电脑只用于构建，与该主题关于远程 AI Coding 时本地设备定位的内容最接近。"
+    },
+    {
+      "path": "topics/lighter-phone-macs-for-agents.md",
+      "action": "unchanged",
+      "reason": "文章提到 Mac mini 作为 Agent 运行设备以及并行运行 Agent 时的资源压力，契合该主题关于 Mac 专供 Agent 的讨论。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "文章涉及云服务器、云项目、本地与云环境分工，以及本地资源爆掉和清理问题，与该主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/laptop-light-battery-remote-ai-coding.md": "文章讨论远程 AI Coding 场景下本地电脑只用于构建，与该主题关于远程 AI Coding 时本地设备定位的内容最接近。",
+    "topics/lighter-phone-macs-for-agents.md": "文章提到 Mac mini 作为 Agent 运行设备以及并行运行 Agent 时的资源压力，契合该主题关于 Mac 专供 Agent 的讨论。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "文章涉及云服务器、云项目、本地与云环境分工，以及本地资源爆掉和清理问题，与该主题相关。",
+    "topics/ai-native-companies.md": "帖文把独立产品工程师比作低成本公司，强调 Token、SaaS 与设备成本，与该主题关于 AI 原生公司的讨论相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/don-t-do-r-d-on-your-own-computer.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/laptop-light-battery-remote-ai-coding.md",
+      "topics/lighter-phone-macs-for-agents.md",
+      "topics/personal-agent-cloud-env-pitfalls.md",
+      "topics/ai-native-companies.md"
+    ],
+    "selection_reasons": {
+      "topics/laptop-light-battery-remote-ai-coding.md": "文章讨论远程 AI Coding 场景下本地电脑只用于构建，与该主题关于远程 AI Coding 时本地设备定位的内容最接近。",
+      "topics/lighter-phone-macs-for-agents.md": "文章提到 Mac mini 作为 Agent 运行设备以及并行运行 Agent 时的资源压力，契合该主题关于 Mac 专供 Agent 的讨论。",
+      "topics/personal-agent-cloud-env-pitfalls.md": "文章涉及云服务器、云项目、本地与云环境分工，以及本地资源爆掉和清理问题，与该主题相关。",
+      "topics/ai-native-companies.md": "帖文把独立产品工程师比作低成本公司，强调 Token、SaaS 与设备成本，与该主题关于 AI 原生公司的讨论相关。"
+    },
+    "notes": "Raw slug: a5f7185887bd4ff2",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/don-t-do-r-d-on-your-own-computer.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

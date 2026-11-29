@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/ai-app-iphone-duo-adaptation.md",
+    "topics/reading-app-iphone-duo-adaptation.md",
+    "topics/iphone-duo-user-vs-developer-reception.md",
+    "topics/skills-stack-native-app-recreation.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-app-iphone-duo-adaptation.md": "涉及 Apple 平台应用适配，与 TestFlight 跨设备 Beta 测试的主题最为接近",
+    "topics/reading-app-iphone-duo-adaptation.md": "同样关注特定 Apple 设备上的应用体验与适配，可作参考",
+    "topics/iphone-duo-user-vs-developer-reception.md": "涵盖普通用户与开发者对 Apple 新设备/应用的反馈视角，与测试员反馈流程相关",
+    "topics/skills-stack-native-app-recreation.md": "讨论复刻原生感 App，与 Beta 测试原生 Apple 平台应用的场景相关"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-app-iphone-duo-adaptation.md",
+      "action": "unchanged",
+      "reason": "涉及 Apple 平台应用适配，与 TestFlight 跨设备 Beta 测试的主题最为接近"
+    },
+    {
+      "path": "topics/reading-app-iphone-duo-adaptation.md",
+      "action": "unchanged",
+      "reason": "同样关注特定 Apple 设备上的应用体验与适配，可作参考"
+    },
+    {
+      "path": "topics/iphone-duo-user-vs-developer-reception.md",
+      "action": "unchanged",
+      "reason": "涵盖普通用户与开发者对 Apple 新设备/应用的反馈视角，与测试员反馈流程相关"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "讨论复刻原生感 App，与 Beta 测试原生 Apple 平台应用的场景相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "摘要标题提示中的 Windows/Linux 内测数据未出现在苹果官方 TestFlight 使用文档中，以上内容严格基于抓取的支持页面。"
+}

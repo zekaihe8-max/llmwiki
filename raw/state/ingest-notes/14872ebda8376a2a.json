@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/multiagent-infra-four-problems.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/cloud-auto-model-routing.md",
+    "topics/multi-harness-router-vs-personal-dispatch.md"
+  ],
+  "selection_reasons": {
+    "topics/multiagent-infra-four-problems.md": "帖文讨论多智能体编排基建，与多智能体四道基建题最贴近。",
+    "topics/agent-scaled-engineering.md": "文中六人跨厂商工作区属于智能体规模化工程场景。",
+    "topics/cloud-auto-model-routing.md": "按运行时能力混用各家模型，涉及跨模型编排与取舍。",
+    "topics/multi-harness-router-vs-personal-dispatch.md": "Paseo 作为个人调度层，与多 Harness 路由基建 ≠ 个人助手派活的区分相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "帖文讨论多智能体编排基建，与多智能体四道基建题最贴近。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文中六人跨厂商工作区属于智能体规模化工程场景。"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "按运行时能力混用各家模型，涉及跨模型编排与取舍。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "Paseo 作为个人调度层，与多 Harness 路由基建 ≠ 个人助手派活的区分相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于 fetched article，未引入外部事实；日期与浏览数等元数据未计入正文摘要。"
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T12:00:28.695Z",
+  "url": "https://chromewebstore.google.com/detail/rewind-for-x/ejigodeghgpnkcicikcfmhiedgdecdal",
+  "slug": "b6c904f2027f4f3e",
+  "content_hash": "2c220e84629716d5b06d4895269203f2913722dc950d3a1cb304d60e5a541fb0",
+  "source": {
+    "path": "sources/articles/rewind-for-x.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/minimal-core-community-extensions.md",
+    "topics/ux-dx-and-ax.md",
+    "topics/grok-bot-x-api-substitute.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/grok-bot-x-api-substitute.md",
+      "action": "unchanged",
+      "reason": "产品围绕 X 平台展开，与 X 生态工具主题相近。"
+    },
+    {
+      "path": "topics/minimal-core-community-extensions.md",
+      "action": "unchanged",
+      "reason": "文章主体是 Chrome 社区扩展，与“社区扩展”主题直接相关。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "扩展强调抽屉操作、主题适配和广告跳过等用户体验设计。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/minimal-core-community-extensions.md": "文章主体是 Chrome 社区扩展，与“社区扩展”主题直接相关。",
+    "topics/ux-dx-and-ax.md": "扩展强调抽屉操作、主题适配和广告跳过等用户体验设计。",
+    "topics/grok-bot-x-api-substitute.md": "产品围绕 X 平台展开，与 X 生态工具主题相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/rewind-for-x.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/minimal-core-community-extensions.md",
+      "topics/ux-dx-and-ax.md",
+      "topics/grok-bot-x-api-substitute.md"
+    ],
+    "selection_reasons": {
+      "topics/minimal-core-community-extensions.md": "文章主体是 Chrome 社区扩展，与“社区扩展”主题直接相关。",
+      "topics/ux-dx-and-ax.md": "扩展强调抽屉操作、主题适配和广告跳过等用户体验设计。",
+      "topics/grok-bot-x-api-substitute.md": "产品围绕 X 平台展开，与 X 生态工具主题相近。"
+    },
+    "notes": "来源为 Chrome 应用店详情页，版本 0.2.0，更新于 2026-11-10，评分 5.0（1 条评分），用户数 605，开发者为 yetone。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/rewind-for-x.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

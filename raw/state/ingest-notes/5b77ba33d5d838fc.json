@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/adversarial-review-external-evidence.md",
+    "topics/divergent-tasks-human-design-gate.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章核心是 EGM 通过多个技能（brainstorm、draft、review 等）组织 AI 助手工作流，与既有 Agent Skill 编写主题一致。",
+    "topics/adversarial-review-external-evidence.md": "金鱼评审以无先前对话的新上下文审查草稿和引用材料，体现对抗式评审与外部证据检查。",
+    "topics/divergent-tasks-human-design-gate.md": "EGM 强调由人做架构取舍并批准规格后再实施，符合发散任务先人审设计的主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章核心是 EGM 通过多个技能（brainstorm、draft、review 等）组织 AI 助手工作流，与既有 Agent Skill 编写主题一致。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "金鱼评审以无先前对话的新上下文审查草稿和引用材料，体现对抗式评审与外部证据检查。"
+    },
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "EGM 强调由人做架构取舍并批准规格后再实施，符合发散任务先人审设计的主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://github.com/google/elephant-goldfish-model; Raw slug: 5b77ba33d5d838fc"
+}
