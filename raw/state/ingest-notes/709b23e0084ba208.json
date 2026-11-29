@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/claude-subscription-risk-control-weights.md",
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "selection_reasons": {
+    "topics/claude-subscription-risk-control-weights.md": "同为 AI 订阅风控主题，本文的谷歌会员封号与风控分层可复用该主题的风控视角。",
+    "topics/account-and-asset-security-hygiene.md": "涉及账号被封、第三方授权、设备指纹与云盘超容等账号安全卫生内容，与该主题高度相关。",
+    "topics/premium-ai-subscription-value.md": "围绕谷歌 AI Pro 付费会员展开，契合高端 AI 订阅价值主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "同为 AI 订阅风控主题，本文的谷歌会员封号与风控分层可复用该主题的风控视角。"
+    },
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "涉及账号被封、第三方授权、设备指纹与云盘超容等账号安全卫生内容，与该主题高度相关。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "围绕谷歌 AI Pro 付费会员展开，契合高端 AI 订阅价值主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "原始 slug: 709b23e0084ba208。文中风控分层与申诉步骤均为帖文主张，未经独立核实；同串还含一条更早帖文，列举 5 类正在批量封号的三方 Agent 工具，可作背景。"
+}

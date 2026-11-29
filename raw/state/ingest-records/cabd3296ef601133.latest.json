@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T12:04:07.397Z",
+  "url": "https://x.com/0xLogicrw/status/2126856694345179309",
+  "slug": "cabd3296ef601133",
+  "content_hash": "72c0845901bb2cb8a41bb9ea29bb8146047850c5abeca852efe79d3b43c58852",
+  "source": {
+    "path": "sources/articles/retelling-of-leopold-aschenbrenner-s-leaked-167-page-ai-investor.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/millenarian-apocalypse-discourse.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中提到 AI 智能体每工作 1 小时对应人类研究员 19 小时，涉及智能体算力与研发治理。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "文章重点讨论 Anthropic 作为 AI 原生公司的营收与盈利预测，与该主题高度相关。"
+    },
+    {
+      "path": "topics/millenarian-apocalypse-discourse.md",
+      "action": "unchanged",
+      "reason": "帖文引用“2027 年可能是最后一个还算正常的年份”等末日式论述，属于千禧年末日话语范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "文章重点讨论 Anthropic 作为 AI 原生公司的营收与盈利预测，与该主题高度相关。",
+    "topics/millenarian-apocalypse-discourse.md": "帖文引用“2027 年可能是最后一个还算正常的年份”等末日式论述，属于千禧年末日话语范畴。",
+    "topics/agent-compute-and-governance.md": "文中提到 AI 智能体每工作 1 小时对应人类研究员 19 小时，涉及智能体算力与研发治理。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/retelling-of-leopold-aschenbrenner-s-leaked-167-page-ai-investor.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-native-companies.md",
+      "topics/millenarian-apocalypse-discourse.md",
+      "topics/agent-compute-and-governance.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-native-companies.md": "文章重点讨论 Anthropic 作为 AI 原生公司的营收与盈利预测，与该主题高度相关。",
+      "topics/millenarian-apocalypse-discourse.md": "帖文引用“2027 年可能是最后一个还算正常的年份”等末日式论述，属于千禧年末日话语范畴。",
+      "topics/agent-compute-and-governance.md": "文中提到 AI 智能体每工作 1 小时对应人类研究员 19 小时，涉及智能体算力与研发治理。"
+    },
+    "notes": "所有主张均基于 X 帖文转述，未独立核实；未引用图片内容，因未提供图片具体文本。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/retelling-of-leopold-aschenbrenner-s-leaked-167-page-ai-investor.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

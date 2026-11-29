@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:53:57.747Z",
+  "url": "https://x.com/dotey/status/2126808576291193182",
+  "slug": "4f79f56148ca4d96",
+  "content_hash": "45ab83e17aa63463adcde6c01fc41da6a2f564416f77dc9c0cacf04f3088e482",
+  "source": {
+    "path": "sources/articles/after-an-ai-assisted-riemann-hypothesis-proof-reddit-math-asks-a.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/llm-formal-verification.md",
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文比较纯数学经费与 Anthropic 单次运行成本，涉及 AI 运行资源与投入治理语境。"
+    },
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "Reddit 数学版块对 AI 辅助证明的讨论属于科研社区评价与科研实践适配。"
+    },
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "文章核心是 AI 辅助数学证明与人能读的证明，和 LLM 形式化验证主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/llm-formal-verification.md": "文章核心是 AI 辅助数学证明与人能读的证明，和 LLM 形式化验证主题最接近。",
+    "topics/ai-peer-review-science-adaptation.md": "Reddit 数学版块对 AI 辅助证明的讨论属于科研社区评价与科研实践适配。",
+    "topics/agent-compute-and-governance.md": "帖文比较纯数学经费与 Anthropic 单次运行成本，涉及 AI 运行资源与投入治理语境。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/after-an-ai-assisted-riemann-hypothesis-proof-reddit-math-asks-a.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/llm-formal-verification.md",
+      "topics/ai-peer-review-science-adaptation.md",
+      "topics/agent-compute-and-governance.md"
+    ],
+    "selection_reasons": {
+      "topics/llm-formal-verification.md": "文章核心是 AI 辅助数学证明与人能读的证明，和 LLM 形式化验证主题最接近。",
+      "topics/ai-peer-review-science-adaptation.md": "Reddit 数学版块对 AI 辅助证明的讨论属于科研社区评价与科研实践适配。",
+      "topics/agent-compute-and-governance.md": "帖文比较纯数学经费与 Anthropic 单次运行成本，涉及 AI 运行资源与投入治理语境。"
+    },
+    "notes": "仅依据给定文章与现有主题目录生成；未新增主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/after-an-ai-assisted-riemann-hypothesis-proof-reddit-math-asks-a.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

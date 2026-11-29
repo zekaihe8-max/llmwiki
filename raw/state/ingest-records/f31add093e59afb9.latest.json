@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:59:42.835Z",
+  "url": "https://x.com/0xlangeai/status/2126877070307598619",
+  "slug": "f31add093e59afb9",
+  "content_hash": "12f6dcc3ac261c886df31c286d197a84042ab6e5c4ae9cfe285f708a958bf3bc",
+  "source": {
+    "path": "sources/articles/gflow-cli-rises-from-452-to-over-1-000-github-stars-in-four-days.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-product-self-rec-amplify.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-product-self-rec-amplify.md",
+      "action": "unchanged",
+      "reason": "文章核心是开源项目通过中文博主在 X 上分享获得曝光与星标增长，贴近产品自荐与传播加热。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "GitHub 星标是社区热度与外部评价信号，文章涉及社区传播带来的指标增长。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-product-self-rec-amplify.md": "文章核心是开源项目通过中文博主在 X 上分享获得曝光与星标增长，贴近产品自荐与传播加热。",
+    "topics/community-evals-vs-score-hype.md": "GitHub 星标是社区热度与外部评价信号，文章涉及社区传播带来的指标增长。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/gflow-cli-rises-from-452-to-over-1-000-github-stars-in-four-days.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-product-self-rec-amplify.md",
+      "topics/community-evals-vs-score-hype.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-product-self-rec-amplify.md": "文章核心是开源项目通过中文博主在 X 上分享获得曝光与星标增长，贴近产品自荐与传播加热。",
+      "topics/community-evals-vs-score-hype.md": "GitHub 星标是社区热度与外部评价信号，文章涉及社区传播带来的指标增长。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/gflow-cli-rises-from-452-to-over-1-000-github-stars-in-four-days.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

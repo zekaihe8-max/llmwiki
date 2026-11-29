@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "selection_reasons": {
+    "topics/china-open-source-lead-us-compute.md": "文章核心是中国电信开源模型、使用国产 Ascend 芯片与 MindSpore，直接对应中国开源与算力优势议题。",
+    "topics/open-weight-frontier-models.md": "Xing4.1-Preview 以开放权重形式发布在 Hugging Face、ModelScope 等平台，属于开放权重模型动态。",
+    "topics/agent-scaled-engineering.md": "文章强调智能体编码、长时程任务、TeleGym 智能体后训练以及大规模训练工程优化。"
+  },
+  "topics": [
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "文章核心是中国电信开源模型、使用国产 Ascend 芯片与 MindSpore，直接对应中国开源与算力优势议题。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "Xing4.1-Preview 以开放权重形式发布在 Hugging Face、ModelScope 等平台，属于开放权重模型动态。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章强调智能体编码、长时程任务、TeleGym 智能体后训练以及大规模训练工程优化。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据抓取文章内容生成，未引入文章外事实。"
+}

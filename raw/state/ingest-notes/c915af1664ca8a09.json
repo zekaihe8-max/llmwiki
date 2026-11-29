@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ux-dx-and-ax.md",
+    "topics/design-to-code-byo-subscriptions.md",
+    "topics/skills-stack-native-app-recreation.md"
+  ],
+  "selection_reasons": {
+    "topics/ux-dx-and-ax.md": "侧边栏自定义与 agent 辅助设计涉及界面体验、开发者体验与 agent 体验。",
+    "topics/design-to-code-byo-subscriptions.md": "帖文强调让 agent 帮助设计侧边栏，接近设计到实现的工作流。",
+    "topics/skills-stack-native-app-recreation.md": "自定义侧边栏与 agent 协助搭建界面，和用技能组合复刻原生应用体验相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "侧边栏自定义与 agent 辅助设计涉及界面体验、开发者体验与 agent 体验。"
+    },
+    {
+      "path": "topics/design-to-code-byo-subscriptions.md",
+      "action": "unchanged",
+      "reason": "帖文强调让 agent 帮助设计侧边栏，接近设计到实现的工作流。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "自定义侧边栏与 agent 协助搭建界面，和用技能组合复刻原生应用体验相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据提供的帖文内容整理，未核实 Amp 或 sideviews 的外部产品细节。"
+}

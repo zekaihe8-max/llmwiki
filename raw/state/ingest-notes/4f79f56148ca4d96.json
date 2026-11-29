@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/llm-formal-verification.md",
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "selection_reasons": {
+    "topics/llm-formal-verification.md": "文章核心是 AI 辅助数学证明与人能读的证明，和 LLM 形式化验证主题最接近。",
+    "topics/ai-peer-review-science-adaptation.md": "Reddit 数学版块对 AI 辅助证明的讨论属于科研社区评价与科研实践适配。",
+    "topics/agent-compute-and-governance.md": "帖文比较纯数学经费与 Anthropic 单次运行成本，涉及 AI 运行资源与投入治理语境。"
+  },
+  "topics": [
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "文章核心是 AI 辅助数学证明与人能读的证明，和 LLM 形式化验证主题最接近。"
+    },
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "Reddit 数学版块对 AI 辅助证明的讨论属于科研社区评价与科研实践适配。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文比较纯数学经费与 Anthropic 单次运行成本，涉及 AI 运行资源与投入治理语境。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据给定文章与现有主题目录生成；未新增主题。"
+}

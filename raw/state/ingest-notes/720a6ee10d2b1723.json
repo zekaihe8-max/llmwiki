@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/unified-agent-resource-library.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/multiagent-infra-four-problems.md"
+  ],
+  "selection_reasons": {
+    "topics/unified-agent-resource-library.md": "文章强调房间指令、历史记录和相关资源集中在共享工作区，贴近跨 Agent 统一资源库。",
+    "topics/context-engineering-for-agents.md": "文章核心痛点是上下文在单独会话中堆积、需要搬运，贴近 Agent 上下文工程。",
+    "topics/multiagent-infra-four-problems.md": "演示涉及多个 Codex、人和 Mattermost 桥接在同一房间协调，贴近多智能体基建问题。"
+  },
+  "topics": [
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "文章强调房间指令、历史记录和相关资源集中在共享工作区，贴近跨 Agent 统一资源库。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文章核心痛点是上下文在单独会话中堆积、需要搬运，贴近 Agent 上下文工程。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "演示涉及多个 Codex、人和 Mattermost 桥接在同一房间协调，贴近多智能体基建问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文与嵌入文章摘要，未扩展未给出的事实。"
+}

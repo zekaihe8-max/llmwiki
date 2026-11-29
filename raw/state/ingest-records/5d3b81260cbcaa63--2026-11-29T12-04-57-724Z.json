@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T12:04:57.724Z",
+  "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+  "slug": "5d3b81260cbcaa63",
+  "content_hash": "b657cd9daecd5e162c6feab7fe9325a612709f93f442d445a58b4e82e3d6aa27",
+  "source": {
+    "path": "sources/articles/polinrider-malware-force-pushed-into-open-source-pull-requests.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/tech-misuse-concern-continuity.md",
+    "topics/adversarial-review-external-evidence.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章核心是窃取 GitHub token、浏览器与 macOS 钥匙串凭据并横向投毒，正对应账号与资产安全卫生主题。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "自动 AI 审查四分钟内标记空行 diff，且分析依赖以太坊链上交易、审计日志等外部证据，契合对抗评审与外部证据主题。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文把本次投毒与 AccuraSoftHire/HuntRole 假招聘活动归为同一操作者，体现技术滥用关切的连续性。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文章核心是窃取 GitHub token、浏览器与 macOS 钥匙串凭据并横向投毒，正对应账号与资产安全卫生主题。",
+    "topics/tech-misuse-concern-continuity.md": "帖文把本次投毒与 AccuraSoftHire/HuntRole 假招聘活动归为同一操作者，体现技术滥用关切的连续性。",
+    "topics/adversarial-review-external-evidence.md": "自动 AI 审查四分钟内标记空行 diff，且分析依赖以太坊链上交易、审计日志等外部证据，契合对抗评审与外部证据主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/polinrider-malware-force-pushed-into-open-source-pull-requests.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/tech-misuse-concern-continuity.md",
+      "topics/adversarial-review-external-evidence.md"
+    ],
+    "selection_reasons": {
+      "topics/account-and-asset-security-hygiene.md": "文章核心是窃取 GitHub token、浏览器与 macOS 钥匙串凭据并横向投毒，正对应账号与资产安全卫生主题。",
+      "topics/tech-misuse-concern-continuity.md": "帖文把本次投毒与 AccuraSoftHire/HuntRole 假招聘活动归为同一操作者，体现技术滥用关切的连续性。",
+      "topics/adversarial-review-external-evidence.md": "自动 AI 审查四分钟内标记空行 diff，且分析依赖以太坊链上交易、审计日志等外部证据，契合对抗评审与外部证据主题。"
+    },
+    "notes": "原文在文末被截断；规模数字、'同一操作者' 关联及受害者对后续阶段的行为描述均来自帖文与 OpenSourceMalware 追踪者报告，属未独立核实的指控，正文已用「帖文称」标注。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/polinrider-malware-force-pushed-into-open-source-pull-requests.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

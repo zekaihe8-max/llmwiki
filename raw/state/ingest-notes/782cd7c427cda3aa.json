@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/adversarial-review-external-evidence.md",
+    "topics/software-factory.md"
+  ],
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文中涉及开发者 Token 被窃、账号被滥用及“老熟人”免审机制，属账号与凭据安全卫生范畴。",
+    "topics/adversarial-review-external-evidence.md": "文中描述通过 force-push 操纵 diff、绕过代码审查的对抗性投毒手法，与对抗评审和外部证据核查直接相关。",
+    "topics/software-factory.md": "攻击核心在于劫持 CI/CD 构建流水线并篡改 package.json 构建命令，属软件供应链/工厂环境安全问题。"
+  },
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文中涉及开发者 Token 被窃、账号被滥用及“老熟人”免审机制，属账号与凭据安全卫生范畴。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "文中描述通过 force-push 操纵 diff、绕过代码审查的对抗性投毒手法，与对抗评审和外部证据核查直接相关。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "攻击核心在于劫持 CI/CD 构建流水线并篡改 package.json 构建命令，属软件供应链/工厂环境安全问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "条目中的第二条关于 MopMonk 的推文属独立话题，未计入本条目的主体摘要与事实要点。"
+}

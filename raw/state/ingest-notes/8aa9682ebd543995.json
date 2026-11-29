@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/llm-maintained-wiki.md"
+  ],
+  "selection_reasons": {
+    "topics/podcast-ai-fine-transcription-close-reads.md": "访谈类音视频需要先转写再精读，本条缺正文，最接近该主题的处理前提。",
+    "topics/ai-assisted-clipping-and-notes.md": "本条属于媒体剪藏笔记流程中的一环，正文缺失即剪藏失败。",
+    "topics/llm-maintained-wiki.md": "本条是 LLM 维护 wiki 的 Source 登记，内容缺失时应如实标注而非编造。"
+  },
+  "topics": [
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "访谈类音视频需要先转写再精读，本条缺正文，最接近该主题的处理前提。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "本条属于媒体剪藏笔记流程中的一环，正文缺失即剪藏失败。"
+    },
+    {
+      "path": "topics/llm-maintained-wiki.md",
+      "action": "unchanged",
+      "reason": "本条是 LLM 维护 wiki 的 Source 登记，内容缺失时应如实标注而非编造。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "抓取到的 markdown 仅含 YouTube 页脚（About/Press/Copyright/Contact us/Creators/Advertise/Developers/Terms/Privacy/Policy & Safety/How YouTube works/Test new features/NFL Sunday Ticket 及 © 2026 Google LLC），无视频标题、简介或字幕。为避免编造，未生成任何访谈内容；建议重新抓取正文或字幕后再更新本条。"
+}

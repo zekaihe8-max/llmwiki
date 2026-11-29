@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:55:20.686Z",
+  "url": "https://x.com/xiaomovps/status/2126667425160581590",
+  "slug": "65ba828313e1458c",
+  "content_hash": "892c954054234c5ecd4e74def403ac88a5fe14ea0f348fdcd0eecc8c28b92e10",
+  "source": {
+    "path": "sources/articles/don-t-reverse-proxy-google-ai-membership-5-types-of-tools-are-ge.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/coding-agent-ux-vs-quota.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "帖文涉及谷歌账号封号、授权撤销与永封风险，属账号与资产安全卫生范畴。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "帖文建议放弃第三方反代，改用官方渠道或 AI Studio API Key，属模型渠道取舍。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "帖文提及 AGY、Gemini CLI、内部配额接口与额度查询，涉及编程 Agent 体验与额度。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文围绕 Google AI Pro/Ultra 付费会员的使用风险与价值，属高端 AI 订阅讨论。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "帖文涉及谷歌账号封号、授权撤销与永封风险，属账号与资产安全卫生范畴。",
+    "topics/agent-model-channel-tradeoffs.md": "帖文建议放弃第三方反代，改用官方渠道或 AI Studio API Key，属模型渠道取舍。",
+    "topics/premium-ai-subscription-value.md": "帖文围绕 Google AI Pro/Ultra 付费会员的使用风险与价值，属高端 AI 订阅讨论。",
+    "topics/coding-agent-ux-vs-quota.md": "帖文提及 AGY、Gemini CLI、内部配额接口与额度查询，涉及编程 Agent 体验与额度。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/don-t-reverse-proxy-google-ai-membership-5-types-of-tools-are-ge.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/premium-ai-subscription-value.md",
+      "topics/coding-agent-ux-vs-quota.md"
+    ],
+    "selection_reasons": {
+      "topics/account-and-asset-security-hygiene.md": "帖文涉及谷歌账号封号、授权撤销与永封风险，属账号与资产安全卫生范畴。",
+      "topics/agent-model-channel-tradeoffs.md": "帖文建议放弃第三方反代，改用官方渠道或 AI Studio API Key，属模型渠道取舍。",
+      "topics/premium-ai-subscription-value.md": "帖文围绕 Google AI Pro/Ultra 付费会员的使用风险与价值，属高端 AI 订阅讨论。",
+      "topics/coding-agent-ux-vs-quota.md": "帖文提及 AGY、Gemini CLI、内部配额接口与额度查询，涉及编程 Agent 体验与额度。"
+    },
+    "notes": "Source is an X post by @xiaomovps; all claims are attributed to the post using「帖文称」where unverified.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/don-t-reverse-proxy-google-ai-membership-5-types-of-tools-are-ge.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:56:40.825Z",
+  "url": "https://x.com/xiaomovps/status/2126856433383952852",
+  "slug": "6a17626188ef70f4",
+  "content_hash": "e9eec99a0c7430f42459e89215c2a622d247e784cc3cf91128be056dfd790ed3",
+  "source": {
+    "path": "sources/articles/he-sorts-out-the-recent-discussion-accusing-claude-of-secretly-p.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/claude-subscription-risk-control-weights.md",
+    "topics/frontier-training-containment.md",
+    "topics/agent-auto-mode.md",
+    "topics/calibrating-ai-guidance.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "文中描述多 Agent 协作中子代理自行脑补红线并删除功能，涉及智能体自动模式的行为失控。"
+    },
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "模型因被吓唬而过度自检、反复加戏，属于对 AI 引导的过度与校准问题。"
+    },
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "文章核心在于 Claude 的安全护栏与风控机制如何误伤正常编程任务，与该主题的订阅风控权重高度相关。"
+    },
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "帖文提到任务擦边前沿模型研发或算子加速就会触发护栏，直接对应前沿训练环境隔离与管控。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/claude-subscription-risk-control-weights.md": "文章核心在于 Claude 的安全护栏与风控机制如何误伤正常编程任务，与该主题的订阅风控权重高度相关。",
+    "topics/frontier-training-containment.md": "帖文提到任务擦边前沿模型研发或算子加速就会触发护栏，直接对应前沿训练环境隔离与管控。",
+    "topics/agent-auto-mode.md": "文中描述多 Agent 协作中子代理自行脑补红线并删除功能，涉及智能体自动模式的行为失控。",
+    "topics/calibrating-ai-guidance.md": "模型因被吓唬而过度自检、反复加戏，属于对 AI 引导的过度与校准问题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/he-sorts-out-the-recent-discussion-accusing-claude-of-secretly-p.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/claude-subscription-risk-control-weights.md",
+      "topics/frontier-training-containment.md",
+      "topics/agent-auto-mode.md",
+      "topics/calibrating-ai-guidance.md"
+    ],
+    "selection_reasons": {
+      "topics/claude-subscription-risk-control-weights.md": "文章核心在于 Claude 的安全护栏与风控机制如何误伤正常编程任务，与该主题的订阅风控权重高度相关。",
+      "topics/frontier-training-containment.md": "帖文提到任务擦边前沿模型研发或算子加速就会触发护栏，直接对应前沿训练环境隔离与管控。",
+      "topics/agent-auto-mode.md": "文中描述多 Agent 协作中子代理自行脑补红线并删除功能，涉及智能体自动模式的行为失控。",
+      "topics/calibrating-ai-guidance.md": "模型因被吓唬而过度自检、反复加戏，属于对 AI 引导的过度与校准问题。"
+    },
+    "notes": "来源为 X 平台 @xiaomovps 的单条帖文，未引入文章外事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/he-sorts-out-the-recent-discussion-accusing-claude-of-secretly-p.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

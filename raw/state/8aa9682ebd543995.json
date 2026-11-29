@@ -1,0 +1,29 @@
+{
+  "slug": "8aa9682ebd543995",
+  "url": "https://www.youtube.com/watch?v=FMJrEzK1wz4",
+  "title": "访谈",
+  "digest": "2026-11-29-cn-x.md",
+  "status": "failed",
+  "hash": "8aa9682ebd543995a054dc885471a409ab8a9552170ca6624ee6855cc83fd3b2",
+  "first_seen": "2026-11-29T11:52:28.974Z",
+  "last_seen": "2026-11-29T11:52:28.974Z",
+  "fetched_at": "2026-11-29T11:52:30.042Z",
+  "content_hash": "d6fc97c265fdc12967e96dcefb6ed597da7835e74fabbc64eb0a0cc83bd5380a",
+  "article_path": "articles/8aa9682ebd543995.md",
+  "fetched_url": "https://www.youtube.com/watch?v=FMJrEzK1wz4",
+  "source_path": null,
+  "error": "YouTube watch page is a JS/footer shell with no article body; official GET title is present but visible text is nav/footer only; Source unfiled, not invented",
+  "compile_error": null,
+  "compile_agent": "cursor",
+  "attempts": [
+    {
+      "at": "2026-11-29T12:12:50.871Z",
+      "stage": "unfile",
+      "error": "YouTube watch page is a JS/footer shell with no article body; official GET title is present but visible text is nav/footer only; Source unfiled, not invented"
+    }
+  ],
+  "filed_at": null,
+  "skipped_at": null,
+  "last_fetch_error": "JS/footer shell with no article body",
+  "last_fetch_failed_at": "2026-11-29T12:12:50.871Z"
+}

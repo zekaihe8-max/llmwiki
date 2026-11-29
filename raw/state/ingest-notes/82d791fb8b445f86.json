@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/context-engineering-for-agents.md",
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "selection_reasons": {
+    "topics/context-engineering-for-agents.md": "文章核心变量是任务提示语/上下文（task framing），属于 Agent 上下文工程范畴。",
+    "topics/ai-eval-work-record-gateway.md": "文中是对 Agent 工作量（轮次、耗时、超时）与交付质量的初步评测记录。",
+    "topics/agent-compute-and-governance.md": "实验测量了模型轮次、代码量、命令调用和时钟时间等算力/资源使用指标。",
+    "topics/community-evals-vs-score-hype.md": "研究动机源于社交媒体社区的实测声称，并试图用受控实验区分真实效应与炒作。"
+  },
+  "topics": [
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文章核心变量是任务提示语/上下文（task framing），属于 Agent 上下文工程范畴。"
+    },
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "文中是对 Agent 工作量（轮次、耗时、超时）与交付质量的初步评测记录。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "实验测量了模型轮次、代码量、命令调用和时钟时间等算力/资源使用指标。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "研究动机源于社交媒体社区的实测声称，并试图用受控实验区分真实效应与炒作。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

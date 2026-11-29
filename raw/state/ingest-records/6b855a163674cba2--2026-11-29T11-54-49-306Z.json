@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:54:49.306Z",
+  "url": "https://x.com/dotey/status/2126711724359233963",
+  "slug": "6b855a163674cba2",
+  "content_hash": "a450af2426dd426ea289b5d7d98b8b96e91e8cc39b830ba958b8f7ac58514c03",
+  "source": {
+    "path": "sources/articles/looped-transformers-parameters-decide-shelf-size-loops-decide-dr.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/ai-task-horizon-growth.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "文中“考试时临时加轮”涉及推理阶段增加计算，和任务时界、持续计算主题较接近，仅作相近主题复用。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章提到 Inkling 2 Mini 与 GLM-5.4 等新模型，属于前沿模型动态，可复用该主题而不新建。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章提到 Inkling 2 Mini 与 GLM-5.4 等新模型，属于前沿模型动态，可复用该主题而不新建。",
+    "topics/ai-task-horizon-growth.md": "文中“考试时临时加轮”涉及推理阶段增加计算，和任务时界、持续计算主题较接近，仅作相近主题复用。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/looped-transformers-parameters-decide-shelf-size-loops-decide-dr.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/ai-task-horizon-growth.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "文章提到 Inkling 2 Mini 与 GLM-5.4 等新模型，属于前沿模型动态，可复用该主题而不新建。",
+      "topics/ai-task-horizon-growth.md": "文中“考试时临时加轮”涉及推理阶段增加计算，和任务时界、持续计算主题较接近，仅作相近主题复用。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/looped-transformers-parameters-decide-shelf-size-loops-decide-dr.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

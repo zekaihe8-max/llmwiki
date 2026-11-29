@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T11:57:06.394Z",
+  "url": "https://x.com/turingou/status/2126923237485613140",
+  "slug": "3f08007ffbaa4904",
+  "content_hash": "3603f097d34804c521a7bf050911c01a48c5cb42e1b86756a414195bab5f50ae",
+  "source": {
+    "path": "sources/articles/google-ai-ultra-s-included-gcp-credits-can-run-a-vps-at-no-extra.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/managed-over-selfhosted-proxy-nodes.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/managed-over-selfhosted-proxy-nodes.md",
+      "action": "unchanged",
+      "reason": "帖文提到用云 VPS 搭建梯子，涉及代理节点自建场景。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文核心是高端 AI 订阅附赠云额度与 VPS 的价值。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文核心是高端 AI 订阅附赠云额度与 VPS 的价值。",
+    "topics/managed-over-selfhosted-proxy-nodes.md": "帖文提到用云 VPS 搭建梯子，涉及代理节点自建场景。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-ai-ultra-s-included-gcp-credits-can-run-a-vps-at-no-extra.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/premium-ai-subscription-value.md",
+      "topics/managed-over-selfhosted-proxy-nodes.md"
+    ],
+    "selection_reasons": {
+      "topics/premium-ai-subscription-value.md": "帖文核心是高端 AI 订阅附赠云额度与 VPS 的价值。",
+      "topics/managed-over-selfhosted-proxy-nodes.md": "帖文提到用云 VPS 搭建梯子，涉及代理节点自建场景。"
+    },
+    "notes": "仅依据帖文，未核实 Google AI Ultra 条款或 GCP 额度细节。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-ai-ultra-s-included-gcp-credits-can-run-a-vps-at-no-extra.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T12:08:41.298Z",
+  "url": "https://github.com/rtk-ai/rtk",
+  "slug": "d07066251c23560c",
+  "content_hash": "80c01a5fd5df4ab9c74a1448ab03810c6a45b3bc61454b188bcc0dcc34667b87",
+  "source": {
+    "path": "sources/articles/rtk-cost-reduction-engine-and-command-output-compression-tool-fo.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/long-conversation-default-compression.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "文章聚焦编程 Agent 的 Token 节省工具与命令输出压缩，主题高度相关。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "RTK 的流水线与上下文压缩属于 Agent 上下文工程范畴。"
+    },
+    {
+      "path": "topics/long-conversation-default-compression.md",
+      "action": "unchanged",
+      "reason": "RTK 对命令输出与 API 流量进行压缩，与长对话默认压缩主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "文章聚焦编程 Agent 的 Token 节省工具与命令输出压缩，主题高度相关。",
+    "topics/context-engineering-for-agents.md": "RTK 的流水线与上下文压缩属于 Agent 上下文工程范畴。",
+    "topics/long-conversation-default-compression.md": "RTK 对命令输出与 API 流量进行压缩，与长对话默认压缩主题相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/rtk-cost-reduction-engine-and-command-output-compression-tool-fo.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/long-conversation-default-compression.md"
+    ],
+    "selection_reasons": {
+      "topics/coding-agent-token-saving-tooling.md": "文章聚焦编程 Agent 的 Token 节省工具与命令输出压缩，主题高度相关。",
+      "topics/context-engineering-for-agents.md": "RTK 的流水线与上下文压缩属于 Agent 上下文工程范畴。",
+      "topics/long-conversation-default-compression.md": "RTK 对命令输出与 API 流量进行压缩，与长对话默认压缩主题相近。"
+    },
+    "notes": "Source: https://github.com/rtk-ai/rtk",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/rtk-cost-reduction-engine-and-command-output-compression-tool-fo.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

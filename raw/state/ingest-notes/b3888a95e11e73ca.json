@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章主体是 Skills 的编写规范、spec.md、42 项检查器与评测集，直接对应 Skill 编写主题。",
+    "topics/agent-skills-open-standard.md": "文中引用 Agent Skills 开放规范（agentskills.io）与 SKILL.md 目录格式，契合开放标准主题。",
+    "topics/agent-scaled-engineering.md": "全公司铺开 Agent、单月百万次调用与治理，属于智能体规模化工程。",
+    "topics/software-factory.md": "作者明确把 Skills 称为 Uber「软件工厂」的一块积木，直接呼应软件工厂主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章主体是 Skills 的编写规范、spec.md、42 项检查器与评测集，直接对应 Skill 编写主题。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "文中引用 Agent Skills 开放规范（agentskills.io）与 SKILL.md 目录格式，契合开放标准主题。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "全公司铺开 Agent、单月百万次调用与治理，属于智能体规模化工程。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "作者明确把 Skills 称为 Uber「软件工厂」的一块积木，直接呼应软件工厂主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章为对 Uber 工程博客的解读，未核实主张均以「帖文称/据文中」标注；未引入文章之外的 URL 或事实。"
+}

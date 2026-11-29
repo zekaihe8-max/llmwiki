@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/managed-over-selfhosted-proxy-nodes.md"
+  ],
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文核心是高端 AI 订阅附赠云额度与 VPS 的价值。",
+    "topics/managed-over-selfhosted-proxy-nodes.md": "帖文提到用云 VPS 搭建梯子，涉及代理节点自建场景。"
+  },
+  "topics": [
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文核心是高端 AI 订阅附赠云额度与 VPS 的价值。"
+    },
+    {
+      "path": "topics/managed-over-selfhosted-proxy-nodes.md",
+      "action": "unchanged",
+      "reason": "帖文提到用云 VPS 搭建梯子，涉及代理节点自建场景。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文，未核实 Google AI Ultra 条款或 GCP 额度细节。"
+}

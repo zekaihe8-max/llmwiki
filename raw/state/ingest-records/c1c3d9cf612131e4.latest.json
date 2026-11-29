@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-29T12:01:00.118Z",
+  "url": "https://x.com/vista8/status/2126680881981215071",
+  "slug": "c1c3d9cf612131e4",
+  "content_hash": "848e41f7c0bff2cd7164d3279c9dd1586d0a49b75e740a099799eb19197eec8e",
+  "source": {
+    "path": "sources/articles/one-day-all-in-one-podcast-recording-workbench.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "自动生成 Shownotes 与播客介绍与 AI 辅助媒体笔记、剪藏和整理相近。"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "同属播客 AI 工作流，但本文重点是录制与制作工作台，不是精细转写精读，因此复用现有主题。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "一天内完成一个工具化产品，体现 AI 辅助快速软件生产，但无需新建主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/podcast-ai-fine-transcription-close-reads.md": "同属播客 AI 工作流，但本文重点是录制与制作工作台，不是精细转写精读，因此复用现有主题。",
+    "topics/ai-assisted-clipping-and-notes.md": "自动生成 Shownotes 与播客介绍与 AI 辅助媒体笔记、剪藏和整理相近。",
+    "topics/software-factory.md": "一天内完成一个工具化产品，体现 AI 辅助快速软件生产，但无需新建主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/one-day-all-in-one-podcast-recording-workbench.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/podcast-ai-fine-transcription-close-reads.md",
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/podcast-ai-fine-transcription-close-reads.md": "同属播客 AI 工作流，但本文重点是录制与制作工作台，不是精细转写精读，因此复用现有主题。",
+      "topics/ai-assisted-clipping-and-notes.md": "自动生成 Shownotes 与播客介绍与 AI 辅助媒体笔记、剪藏和整理相近。",
+      "topics/software-factory.md": "一天内完成一个工具化产品，体现 AI 辅助快速软件生产，但无需新建主题。"
+    },
+    "notes": "仅依据帖文与引用前帖内容，未补充外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/one-day-all-in-one-podcast-recording-workbench.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
