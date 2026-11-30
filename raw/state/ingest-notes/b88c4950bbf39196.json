@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/usage-limit-ab-tests.md"
+  ],
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "文章比较免费、付费与企业层价值，和高端订阅价值主题最接近。",
+    "topics/pro-vs-flash-model-strategy.md": "文章按模型层级与价格说明 Gemini 4 Carbon/Argon 的取舍，可复用模型策略主题。",
+    "topics/lab-inference-serving-cost-efficiency.md": "文章给出 token、缓存、批处理与优先级价格，涉及推理成本效率。",
+    "topics/usage-limit-ab-tests.md": "免费层、速率限制、每日搜索上限与用量约束相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章比较免费、付费与企业层价值，和高端订阅价值主题最接近。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "文章按模型层级与价格说明 Gemini 4 Carbon/Argon 的取舍，可复用模型策略主题。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "文章给出 token、缓存、批处理与优先级价格，涉及推理成本效率。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "免费层、速率限制、每日搜索上限与用量约束相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "原文抓取内容在 Gemini 4 Neon 小节处截断，本摘要仅基于已提供片段。"
+}

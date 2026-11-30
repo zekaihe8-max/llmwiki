@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "selection_reasons": {
+    "topics/china-open-source-lead-us-compute.md": "帖文直接比较中国开放模型与美国闭源模型的进展和差距，与该主题最接近。",
+    "topics/open-weight-frontier-models.md": "帖文讨论中国开放权重模型是否受防蒸馏影响并持续进步，适合复用该主题。",
+    "topics/tech-misuse-concern-continuity.md": "防蒸馏属于技术滥用关切下的限制措施，可作为既有主题承接。"
+  },
+  "topics": [
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "帖文直接比较中国开放模型与美国闭源模型的进展和差距，与该主题最接近。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文讨论中国开放权重模型是否受防蒸馏影响并持续进步，适合复用该主题。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "防蒸馏属于技术滥用关切下的限制措施，可作为既有主题承接。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Reused existing topics; no new topic created."
+}

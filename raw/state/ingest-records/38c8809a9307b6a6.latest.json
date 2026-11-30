@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T00:36:23.156Z",
+  "url": "https://x.com/dexhorthy/status/2127130475567391070",
+  "slug": "38c8809a9307b6a6",
+  "content_hash": "40d81d3a67c3968fa86a342d72b45275aa1bcb6507dc599a993ef9d452714786",
+  "source": {
+    "path": "sources/articles/librarybench-agents-prefer-reinventing-functionality-over-instal.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/reuse-before-write.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "涉及智能体在软件工程任务中的行为模式。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "直接对应智能体不安装库而重写功能的发现。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "与软件生产和实现方式相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/reuse-before-write.md": "直接对应智能体不安装库而重写功能的发现。",
+    "topics/agent-scaled-engineering.md": "涉及智能体在软件工程任务中的行为模式。",
+    "topics/software-factory.md": "与软件生产和实现方式相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/librarybench-agents-prefer-reinventing-functionality-over-instal.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/reuse-before-write.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/reuse-before-write.md": "直接对应智能体不安装库而重写功能的发现。",
+      "topics/agent-scaled-engineering.md": "涉及智能体在软件工程任务中的行为模式。",
+      "topics/software-factory.md": "与软件生产和实现方式相关。"
+    },
+    "notes": "仅依据帖文内容，未补充外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/librarybench-agents-prefer-reinventing-functionality-over-instal.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

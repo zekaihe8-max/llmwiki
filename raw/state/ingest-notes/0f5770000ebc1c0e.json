@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/agent-in-inbox.md"
+  ],
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "帖文涉及黑五会员封号、第三方壳子风险，以及不要把个人会员绑进非官方工具，属于账号与资产安全卫生。",
+    "topics/agent-model-channel-tradeoffs.md": "帖文比较 API 涨价、模型强切与官方会员额度成本，属于面向 Agent 的模型渠道取舍。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "帖文讨论个人 Agent 在谷歌云生态中的接口、价格、记忆与本地备份风险，贴近个人 Agent 云环境陷阱。",
+    "topics/agent-in-inbox.md": "帖文重点提到邮箱搜索额度、MCP 收编和发邮件权限被砍，与 Agent 进收件箱主题直接相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "帖文涉及黑五会员封号、第三方壳子风险，以及不要把个人会员绑进非官方工具，属于账号与资产安全卫生。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "帖文比较 API 涨价、模型强切与官方会员额度成本，属于面向 Agent 的模型渠道取舍。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "帖文讨论个人 Agent 在谷歌云生态中的接口、价格、记忆与本地备份风险，贴近个人 Agent 云环境陷阱。"
+    },
+    {
+      "path": "topics/agent-in-inbox.md",
+      "action": "unchanged",
+      "reason": "帖文重点提到邮箱搜索额度、MCP 收编和发邮件权限被砍，与 Agent 进收件箱主题直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/xiaomovps/status/2127029057632227685"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "4c3d6825ccf76aa4",
+  "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+  "title": "CoinDesk",
+  "digest": "2026-11-30-frontier-ai.md",
+  "status": "failed",
+  "hash": "4c3d6825ccf76aa437d51d567c59eb4fd82532bf68645b8c57e10402c26bb8ce",
+  "first_seen": "2026-11-30T00:28:46.143Z",
+  "last_seen": "2026-11-30T00:28:46.143Z",
+  "fetched_at": null,
+  "content_hash": null,
+  "article_path": null,
+  "fetched_url": null,
+  "source_path": null,
+  "error": "HTTP 429 Too Many Requests",
+  "compile_error": null,
+  "compile_agent": null,
+  "attempts": [
+    {
+      "at": "2026-11-30T00:28:48.804Z",
+      "stage": "fetch",
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "at": "2026-11-30T00:37:25.577Z",
+      "stage": "fetch",
+      "error": "HTTP 429 Too Many Requests"
+    }
+  ],
+  "filed_at": null,
+  "skipped_at": null,
+  "last_fetch_error": "HTTP 429 Too Many Requests",
+  "last_fetch_failed_at": "2026-11-30T00:37:25.577Z"
+}

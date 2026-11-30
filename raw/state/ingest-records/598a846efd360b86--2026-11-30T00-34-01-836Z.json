@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T00:34:01.836Z",
+  "url": "https://x.com/lennysan/status/2127179231037956572",
+  "slug": "598a846efd360b86",
+  "content_hash": "4864b964d2625f2998a079b3cbcfb623614fd79f0a309f93ed78b4f1e76e0c10",
+  "source": {
+    "path": "sources/articles/ai-coding-agents-make-engineering-more-like-management.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "内容涉及 AI 编程智能体对软件工程角色、产出和工程师体验的影响。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "帖文把 AI 编程智能体带来的工作变化描述为管理化，前管理者更适应，贴近包工头式调度编程 Agent。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "帖文提到 Simon Willison 过去 6 个月 98% 的代码由 AI 编写，贴近哪些任务已放心交给 AI。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/tasks-confidently-handed-to-ai.md": "帖文提到 Simon Willison 过去 6 个月 98% 的代码由 AI 编写，贴近哪些任务已放心交给 AI。",
+    "topics/personal-agent-foreman-over-coding-agents.md": "帖文把 AI 编程智能体带来的工作变化描述为管理化，前管理者更适应，贴近包工头式调度编程 Agent。",
+    "topics/agent-scaled-engineering.md": "内容涉及 AI 编程智能体对软件工程角色、产出和工程师体验的影响。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/ai-coding-agents-make-engineering-more-like-management.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/tasks-confidently-handed-to-ai.md",
+      "topics/personal-agent-foreman-over-coding-agents.md",
+      "topics/agent-scaled-engineering.md"
+    ],
+    "selection_reasons": {
+      "topics/tasks-confidently-handed-to-ai.md": "帖文提到 Simon Willison 过去 6 个月 98% 的代码由 AI 编写，贴近哪些任务已放心交给 AI。",
+      "topics/personal-agent-foreman-over-coding-agents.md": "帖文把 AI 编程智能体带来的工作变化描述为管理化，前管理者更适应，贴近包工头式调度编程 Agent。",
+      "topics/agent-scaled-engineering.md": "内容涉及 AI 编程智能体对软件工程角色、产出和工程师体验的影响。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/ai-coding-agents-make-engineering-more-like-management.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

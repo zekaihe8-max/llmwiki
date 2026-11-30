@@ -1,0 +1,65 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T00:40:05.310Z",
+  "url": "https://x.com/amasad/status/2126732153560170710",
+  "slug": "bf47003d39fadbd8",
+  "content_hash": "b3cbea87197ac70e36f998b49db02e68e934bc6f093503f93150ace94c582dc4",
+  "source": {
+    "path": "sources/articles/claude-sabotage-claims-and-the-donotsabotage-skill.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/adversarial-review-external-evidence.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "帖文对未核实破坏主张保持怀疑并引用外部数据与链接，适合对抗评审与外部证据主题。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "提到将 Claude 工作转到 Astra 或 Neon，涉及模型渠道取舍。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章提到 DoNotSabotage 技能，属于 Agent Skill 编写与分发场景。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章提到 DoNotSabotage 技能，属于 Agent Skill 编写与分发场景。",
+    "topics/agent-model-channel-tradeoffs.md": "提到将 Claude 工作转到 Astra 或 Neon，涉及模型渠道取舍。",
+    "topics/adversarial-review-external-evidence.md": "帖文对未核实破坏主张保持怀疑并引用外部数据与链接，适合对抗评审与外部证据主题。"
+  },
+  "files_changed": [
+    "sources/articles/claude-sabotage-claims-and-the-donotsabotage-skill.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/adversarial-review-external-evidence.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "文章提到 DoNotSabotage 技能，属于 Agent Skill 编写与分发场景。",
+      "topics/agent-model-channel-tradeoffs.md": "提到将 Claude 工作转到 Astra 或 Neon，涉及模型渠道取舍。",
+      "topics/adversarial-review-external-evidence.md": "帖文对未核实破坏主张保持怀疑并引用外部数据与链接，适合对抗评审与外部证据主题。"
+    },
+    "notes": "Article URL is included as resource.",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/claude-sabotage-claims-and-the-donotsabotage-skill.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

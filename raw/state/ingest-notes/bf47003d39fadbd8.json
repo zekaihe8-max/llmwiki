@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/adversarial-review-external-evidence.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章提到 DoNotSabotage 技能，属于 Agent Skill 编写与分发场景。",
+    "topics/agent-model-channel-tradeoffs.md": "提到将 Claude 工作转到 Astra 或 Neon，涉及模型渠道取舍。",
+    "topics/adversarial-review-external-evidence.md": "帖文对未核实破坏主张保持怀疑并引用外部数据与链接，适合对抗评审与外部证据主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章提到 DoNotSabotage 技能，属于 Agent Skill 编写与分发场景。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "提到将 Claude 工作转到 Astra 或 Neon，涉及模型渠道取舍。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "帖文对未核实破坏主张保持怀疑并引用外部数据与链接，适合对抗评审与外部证据主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Article URL is included as resource."
+}

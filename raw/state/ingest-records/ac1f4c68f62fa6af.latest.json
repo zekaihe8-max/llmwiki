@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T00:34:20.479Z",
+  "url": "https://x.com/rauchg/status/2127185069630713936",
+  "slug": "ac1f4c68f62fa6af",
+  "content_hash": "011579ad1b36719b5e59e556ac733bc25a4c0b358674b14e397bb03d5aeb4d2e",
+  "source": {
+    "path": "sources/articles/rauch-acknowledge-and-maximize-agentic-superintelligence.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/intelligence-as-anthropocentric-benchmark.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/raise-ambition-until-ai-frontier.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖文强调通过 token 配置与价值分配来规模化智能，贴近智能体规模化工程主题。"
+    },
+    {
+      "path": "topics/intelligence-as-anthropocentric-benchmark.md",
+      "action": "unchanged",
+      "reason": "帖文反思高 IQ 自我形象与解题能力商品化，贴近智能作为人类中心主义指标的讨论。"
+    },
+    {
+      "path": "topics/raise-ambition-until-ai-frontier.md",
+      "action": "unchanged",
+      "reason": "帖文提出新的优化指标与杠杆转移，贴近把目标抬到 AI 前沿并重新定位努力方向的思路。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/intelligence-as-anthropocentric-benchmark.md": "帖文反思高 IQ 自我形象与解题能力商品化，贴近智能作为人类中心主义指标的讨论。",
+    "topics/agent-scaled-engineering.md": "帖文强调通过 token 配置与价值分配来规模化智能，贴近智能体规模化工程主题。",
+    "topics/raise-ambition-until-ai-frontier.md": "帖文提出新的优化指标与杠杆转移，贴近把目标抬到 AI 前沿并重新定位努力方向的思路。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/rauch-acknowledge-and-maximize-agentic-superintelligence.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/intelligence-as-anthropocentric-benchmark.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/raise-ambition-until-ai-frontier.md"
+    ],
+    "selection_reasons": {
+      "topics/intelligence-as-anthropocentric-benchmark.md": "帖文反思高 IQ 自我形象与解题能力商品化，贴近智能作为人类中心主义指标的讨论。",
+      "topics/agent-scaled-engineering.md": "帖文强调通过 token 配置与价值分配来规模化智能，贴近智能体规模化工程主题。",
+      "topics/raise-ambition-until-ai-frontier.md": "帖文提出新的优化指标与杠杆转移，贴近把目标抬到 AI 前沿并重新定位努力方向的思路。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/rauch-acknowledge-and-maximize-agentic-superintelligence.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

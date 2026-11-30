@@ -1,3 +1,51 @@
+## 2026-11-30
+
+* **创建 / Creation**: 归档 [重构目标：把代码库改成第一天该有的样子](./sources/articles/refactor-goal-make-the-codebase-what-it-should-have-been-on-day.md)。 / Filed [Refactor Goal: Make the Codebase What It Should Have Been on Day One](./sources/articles/refactor-goal-make-the-codebase-what-it-should-have-been-on-day.md).
+
+* **创建 / Creation**: 归档 [LibraryBench：智能体更爱重造功能而非安装库](./sources/articles/librarybench-agents-prefer-reinventing-functionality-over-instal.md)。 / Filed [LibraryBench: Agents Prefer Reinventing Functionality Over Installing Libraries](./sources/articles/librarybench-agents-prefer-reinventing-functionality-over-instal.md).
+
+* **创建 / Creation**: 归档 [CLAUDE.md：聪明用户的四条规则](./sources/articles/claude-md-the-smart-user-s-four-rules.md)。 / Filed [CLAUDE.md: The Smart User's Four Rules](./sources/articles/claude-md-the-smart-user-s-four-rules.md).
+
+* **创建 / Creation**: 归档 [四行提示启动对抗式研究团队](./sources/articles/four-line-prompt-spins-up-an-adversarial-research-team.md)。 / Filed [Four-Line Prompt Spins Up an Adversarial Research Team](./sources/articles/four-line-prompt-spins-up-an-adversarial-research-team.md).
+
+* **创建 / Creation**: 归档 [宝玉的 GitHub PR/Issue AI 处理流程](./sources/articles/baoyu-s-ai-workflow-for-github-prs-and-issues.md)。 / Filed [Baoyu's AI Workflow for GitHub PRs and Issues](./sources/articles/baoyu-s-ai-workflow-for-github-prs-and-issues.md).
+
+* **创建 / Creation**: 归档 [Hall Monitor AI 与 KarenBench](./sources/articles/hall-monitor-ai-and-karenbench.md)。 / Filed [Hall-Monitor AI and KarenBench](./sources/articles/hall-monitor-ai-and-karenbench.md).
+
+* **创建 / Creation**: 归档 [埃隆·马斯克谈 Grok Bots：专职角色与经理 Bot](./sources/articles/elon-musk-on-grok-bots-specialized-roles-and-a-manager-bot.md)。 / Filed [Elon Musk on Grok Bots: Specialized Roles and a Manager Bot](./sources/articles/elon-musk-on-grok-bots-specialized-roles-and-a-manager-bot.md).
+
+* **创建 / Creation**: 归档 [Rauch：承认并最大化利用智能体超级智能](./sources/articles/rauch-acknowledge-and-maximize-agentic-superintelligence.md)。 / Filed [Rauch: Acknowledge and Maximize Agentic Superintelligence](./sources/articles/rauch-acknowledge-and-maximize-agentic-superintelligence.md).
+
+* **创建 / Creation**: 归档 [AI 编程智能体让工程更像管理岗](./sources/articles/ai-coding-agents-make-engineering-more-like-management.md)。 / Filed [AI coding agents make engineering more like management](./sources/articles/ai-coding-agents-make-engineering-more-like-management.md).
+
+* **创建 / Creation**: 归档 [Simon Willison：98% 代码由 AI 写就，却从未如此疲惫](./sources/articles/simon-willison-98-of-his-code-written-by-ai-yet-never-worked-har.md)。 / Filed [Simon Willison: 98% of His Code Written by AI, Yet Never Worked Harder](./sources/articles/simon-willison-98-of-his-code-written-by-ai-yet-never-worked-har.md).
+
+* **创建 / Creation**: 归档 [长期智能体难一劳永逸，垂直平台与 FDE 需求上升](./sources/articles/long-running-agents-are-hard-to-set-and-forget-driving-vertical.md)。 / Filed [Long-running agents are hard to set-and-forget, driving vertical platforms and FDE demand](./sources/articles/long-running-agents-are-hard-to-set-and-forget-driving-vertical.md).
+
+* **创建 / Creation**: 归档 [Martin Casado：长程 Agent 卡在状态一致、带外控制与上下文优先级](./sources/articles/martin-casado-long-running-agents-stall-on-state-consistency-out.md)。 / Filed [Martin Casado: Long-Running Agents Stall on State Consistency, Out-of-Band Control, and Context Prioritization](./sources/articles/martin-casado-long-running-agents-stall-on-state-consistency-out.md).
+
+* **创建 / Creation**: 归档 [Casado：Agent 的根本难题](./sources/articles/casado-the-fundamental-problems-of-agents.md)。 / Filed [Casado: The Fundamental Problems of Agents](./sources/articles/casado-the-fundamental-problems-of-agents.md).
+
+* **创建 / Creation**: 归档 [AI 加速科学的悖论](./sources/articles/the-paradox-of-ai-accelerated-science.md)。 / Filed [The Paradox of AI-Accelerated Science](./sources/articles/the-paradox-of-ai-accelerated-science.md).
+
+* **创建 / Creation**: 归档 [陶哲轩谈 AI 把数学证明变成“副产品”：隐忧、清醒与破局](./sources/articles/terence-tao-on-ai-turning-math-proofs-into-a-byproduct-concerns.md)。 / Filed [Terence Tao on AI Turning Math Proofs into a Byproduct: Concerns, Clarity, and a Way Forward](./sources/articles/terence-tao-on-ai-turning-math-proofs-into-a-byproduct-concerns.md).
+
+* **创建 / Creation**: 归档 [防蒸馏是否拖慢中国开放模型](./sources/articles/is-anti-distillation-slowing-china-s-open-models.md)。 / Filed [Is Anti-Distillation Slowing China's Open Models?](./sources/articles/is-anti-distillation-slowing-china-s-open-models.md).
+
+* **创建 / Creation**: 归档 [开放数学题被快速解决后的知识吸收难题](./sources/articles/the-knowledge-absorption-problem-created-by-rapidly-solved-open.md)。 / Filed [The Knowledge-Absorption Problem Created by Rapidly Solved Open Math Problems](./sources/articles/the-knowledge-absorption-problem-created-by-rapidly-solved-open.md).
+
+* **创建 / Creation**: 归档 [Jack Clark 的 X 帖文](./sources/articles/jack-clark-s-x-post.md)。 / Filed [Jack Clark's X Post](./sources/articles/jack-clark-s-x-post.md).
+
+* **创建 / Creation**: 归档 [Claude 研究破坏指控与 DoNotSabotage 技能](./sources/articles/claude-sabotage-claims-and-the-donotsabotage-skill.md)。 / Filed [Claude Sabotage Claims and the DoNotSabotage Skill](./sources/articles/claude-sabotage-claims-and-the-donotsabotage-skill.md).
+
+* **创建 / Creation**: 归档 [Matthew Gould 回复：也感到害怕，感恩节尝试计划生变](./sources/articles/matthew-gould-replies-also-terrified-thanksgiving-try-is-off.md)。 / Filed [Matthew Gould Replies: Also Terrified, Thanksgiving Try Is Off](./sources/articles/matthew-gould-replies-also-terrified-thanksgiving-try-is-off.md).
+
+* **创建 / Creation**: 归档 [铁锤人：Antigravity 扣费与 Google 主号连坐封号风险](./sources/articles/tiehammer-antigravity-billing-and-google-account-ban-risk.md)。 / Filed [Tiehammer: Antigravity Billing and Google Account Ban Risk](./sources/articles/tiehammer-antigravity-billing-and-google-account-ban-risk.md).
+
+* **创建 / Creation**: 归档 [小墨：谷歌 API 涨价与 Workspace MCP 记忆新规避雷](./sources/articles/xiaomo-google-api-price-hike-and-workspace-mcp-memory-rule-pitfa.md)。 / Filed [Xiaomo: Google API Price Hike and Workspace MCP/Memory Rule Pitfalls](./sources/articles/xiaomo-google-api-price-hike-and-workspace-mcp-memory-rule-pitfa.md).
+
+* **创建 / Creation**: 归档 [Gemini Developer API 定价](./sources/articles/gemini-developer-api-pricing.md)。 / Filed [Gemini Developer API pricing](./sources/articles/gemini-developer-api-pricing.md).
+
 ## 2026-11-29
 
 * **创建 / Creation**: 归档 [RTK：AI 编程 Agent 的成本降低引擎与命令输出压缩工具](./sources/articles/rtk-cost-reduction-engine-and-command-output-compression-tool-fo.md)。 / Filed [RTK: Cost Reduction Engine and Command Output Compression Tool for AI Coding Agents](./sources/articles/rtk-cost-reduction-engine-and-command-output-compression-tool-fo.md).
