@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:12:16.846Z",
+  "url": "https://x.com/dotey/status/2127141460021506415",
+  "slug": "25b2366de8fdcb9c",
+  "content_hash": "9829c380b7b4c9e945c54a7d88d15db7bf72ea147f9630d828463b4e0e975e1e",
+  "source": {
+    "path": "sources/articles/moeru-ai-open-sources-verre-26b-a3b-preview-turning-inkling-2-mi.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "文中明确说明预览版无跑分、无第三方测评，仅为官方自选示例，呼应社区实测与刷分碰瓷的议题。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章介绍的 Verre 是可本地运行的开放权重助手模型，与本地开放助手与小模型主题直接相关。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "Verre 权重免费下载、可商用，属于开放权重模型发布。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "文章介绍的 Verre 是可本地运行的开放权重助手模型，与本地开放助手与小模型主题直接相关。",
+    "topics/open-weight-frontier-models.md": "Verre 权重免费下载、可商用，属于开放权重模型发布。",
+    "topics/community-evals-vs-score-hype.md": "文中明确说明预览版无跑分、无第三方测评，仅为官方自选示例，呼应社区实测与刷分碰瓷的议题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/moeru-ai-open-sources-verre-26b-a3b-preview-turning-inkling-2-mi.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/local-open-assistant-models.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/community-evals-vs-score-hype.md"
+    ],
+    "selection_reasons": {
+      "topics/local-open-assistant-models.md": "文章介绍的 Verre 是可本地运行的开放权重助手模型，与本地开放助手与小模型主题直接相关。",
+      "topics/open-weight-frontier-models.md": "Verre 权重免费下载、可商用，属于开放权重模型发布。",
+      "topics/community-evals-vs-score-hype.md": "文中明确说明预览版无跑分、无第三方测评，仅为官方自选示例，呼应社区实测与刷分碰瓷的议题。"
+    },
+    "notes": "来源为 X 上 @dotey 的帖文，引用 Moeru AI 官方博客与模型发布推文；未独立核实模型性能或安全评估。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/moeru-ai-open-sources-verre-26b-a3b-preview-turning-inkling-2-mi.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

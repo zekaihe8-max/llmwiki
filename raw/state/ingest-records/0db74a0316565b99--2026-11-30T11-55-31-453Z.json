@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T11:55:31.453Z",
+  "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+  "slug": "0db74a0316565b99",
+  "content_hash": "db50b4cd01992030166f5b381067bbb7339023f2e477e7f70d2b42025d62bb93",
+  "source": {
+    "path": "sources/articles/google-responds-to-account-suspension-unrelated-to-ai-usage.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/agent-identity-platform-keys.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Google 账号安全、误封、验证与恢复，与账号和资产安全卫生主题最接近。"
+    },
+    {
+      "path": "topics/agent-identity-platform-keys.md",
+      "action": "unchanged",
+      "reason": "事件涉及平台账号身份、访问控制与平台侧风控，和 Agent 身份与平台握钥主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文章核心是 Google 账号安全、误封、验证与恢复，与账号和资产安全卫生主题最接近。",
+    "topics/agent-identity-platform-keys.md": "事件涉及平台账号身份、访问控制与平台侧风控，和 Agent 身份与平台握钥主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-responds-to-account-suspension-unrelated-to-ai-usage.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/agent-identity-platform-keys.md"
+    ],
+    "selection_reasons": {
+      "topics/account-and-asset-security-hygiene.md": "文章核心是 Google 账号安全、误封、验证与恢复，与账号和资产安全卫生主题最接近。",
+      "topics/agent-identity-platform-keys.md": "事件涉及平台账号身份、访问控制与平台侧风控，和 Agent 身份与平台握钥主题相关。"
+    },
+    "notes": "内容仅基于给定文章与引用帖文，未补充外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-responds-to-account-suspension-unrelated-to-ai-usage.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

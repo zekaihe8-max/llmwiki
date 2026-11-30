@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/ai-native-companies.md",
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "selection_reasons": {
+    "topics/china-open-source-lead-us-compute.md": "文章提到中国 AI 在视频/图像模型的供应链与内容渠道优势，与该主题的中国 AI 算力与开源优势相近。",
+    "topics/ai-native-companies.md": "文中提到字节小豆（ByteDance Doubao）及中国 AI 公司创业优势，与 AI 原生公司主题相关。",
+    "topics/podcast-ai-fine-transcription-close-reads.md": "帖文核心是推荐一期 AI 播客（Next Token），与播客精读主题相近。",
+    "topics/agent-compute-and-governance.md": "文中涉及 Opus 5.6 模型路由与模型编排讨论，与面向 Agent 的模型渠道取舍相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "文章提到中国 AI 在视频/图像模型的供应链与内容渠道优势，与该主题的中国 AI 算力与开源优势相近。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "文中提到字节小豆（ByteDance Doubao）及中国 AI 公司创业优势，与 AI 原生公司主题相关。"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "帖文核心是推荐一期 AI 播客（Next Token），与播客精读主题相近。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中涉及 Opus 5.6 模型路由与模型编排讨论，与面向 Agent 的模型渠道取舍相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于帖文与原推文内容，未引入外部事实。"
+}

@@ -1,5 +1,99 @@
 ## 2026-11-30
 
+* **创建 / Creation**: 归档 [一站式播客订阅工作台](./sources/articles/a-one-stop-podcast-subscription-workbench.md)。 / Filed [A One-Stop Podcast Subscription Workbench](./sources/articles/a-one-stop-podcast-subscription-workbench.md).
+
+* **创建 / Creation**: 归档 [CrommaCode 多 Agent 协作](./sources/articles/crommacode-multi-agent-collaboration.md)。 / Filed [CrommaCode Multi-Agent Collaboration](./sources/articles/crommacode-multi-agent-collaboration.md).
+
+* **创建 / Creation**: 归档 [谷歌黑五会员续费焦虑下的 5 个开源订阅平替](./sources/articles/five-open-source-subscription-alternatives-amid-google-black-fri.md)。 / Filed [Five Open-Source Subscription Alternatives Amid Google Black Friday Renewal Anxiety](./sources/articles/five-open-source-subscription-alternatives-amid-google-black-fri.md).
+
+* **创建 / Creation**: 归档 [TRAE 宝：云端个人编码助理](./sources/articles/trae-bao-cloud-based-personal-coding-assistant.md)。 / Filed [TRAE Bao: Cloud-based Personal Coding Assistant](./sources/articles/trae-bao-cloud-based-personal-coding-assistant.md).
+
+* **创建 / Creation**: 归档 [谷歌开放 Gemini Notebook API](./sources/articles/google-opens-gemini-notebook-api.md)。 / Filed [Google Opens Gemini Notebook API](./sources/articles/google-opens-gemini-notebook-api.md).
+
+* **创建 / Creation**: 归档 [Gemini Notebook API 文档](./sources/articles/gemini-notebook-api-docs.md)。 / Filed [Gemini Notebook API docs](./sources/articles/gemini-notebook-api-docs.md).
+
+* **创建 / Creation**: 归档 [Moeru AI 开源 Verre-26B-A3B-Preview，把 Inkling 2 Mini 调成不说教的聊天模型](./sources/articles/moeru-ai-open-sources-verre-26b-a3b-preview-turning-inkling-2-mi.md)。 / Filed [Moeru AI Open-Sources Verre-26B-A3B-Preview, Turning Inkling 2 Mini into an Unpreachy Chat Model](./sources/articles/moeru-ai-open-sources-verre-26b-a3b-preview-turning-inkling-2-mi.md).
+
+* **创建 / Creation**: 归档 [Kandinsky ImageSR 2.0：开源图像放大，本地实测效果好但吃显存](./sources/articles/kandinsky-imagesr-2-0-open-source-image-upscaling-that-works-loc.md)。 / Filed [Kandinsky ImageSR 2.0: Open-Source Image Upscaling That Works Locally but Demands VRAM](./sources/articles/kandinsky-imagesr-2-0-open-source-image-upscaling-that-works-loc.md).
+
+* **创建 / Creation**: 归档 [美国讨论将英伟达 Jetson 系列纳入对华芯片出口管制](./sources/articles/us-discusses-adding-nvidia-jetson-series-to-chip-export-controls.md)。 / Filed [US discusses adding NVIDIA Jetson series to chip export controls on China](./sources/articles/us-discusses-adding-nvidia-jetson-series-to-chip-export-controls.md).
+
+* **创建 / Creation**: 归档 [未具名热门 AI 服务商两次把 Claude 请求转给 DeepSeek](./sources/articles/unnamed-ai-provider-twice-re-routed-claude-requests-to-deepseek.md)。 / Filed [Unnamed AI Provider Twice Re-routed Claude Requests to DeepSeek](./sources/articles/unnamed-ai-provider-twice-re-routed-claude-requests-to-deepseek.md).
+
+* **创建 / Creation**: 归档 [火山引擎 Seed Audio 1.5 支持视频画面配音](./sources/articles/volcano-engine-seed-audio-1-5-adds-video-referenced-dubbing.md)。 / Filed [Volcano Engine Seed Audio 1.5 Adds Video-Referenced Dubbing](./sources/articles/volcano-engine-seed-audio-1-5-adds-video-referenced-dubbing.md).
+
+* **创建 / Creation**: 归档 [洪乐潼创办的 Axiom Math 用 Claude 和 Lean 4 证明扩展黎曼猜想两大类数域](./sources/articles/axiom-math-founded-by-hong-letong-uses-claude-and-lean-4-to-prov.md)。 / Filed [Axiom Math, founded by Hong Letong, uses Claude and Lean 4 to prove extended Riemann Hypothesis for two major classes of number fields](./sources/articles/axiom-math-founded-by-hong-letong-uses-claude-and-lean-4-to-prov.md).
+
+* **创建 / Creation**: 归档 [常驻智能体多数时间其实在休眠：Claude 和 Grok Bot 团队两场分享讲清何时唤醒、记住什么、何时开口](./sources/articles/always-on-agents-mostly-sleep-claude-and-grok-bot-teams-explain.md)。 / Filed [Always-on Agents Mostly Sleep: Claude and Grok Bot Teams Explain When to Wake, What to Remember, When to Speak](./sources/articles/always-on-agents-mostly-sleep-claude-and-grok-bot-teams-explain.md).
+
+* **创建 / Creation**: 归档 [面向 LLM Agent 的编程语言立场与可删除构建体系](./sources/articles/llm-agent-native-programming-language-stance-and-deletable-build.md)。 / Filed [LLM-Agent-Native Programming Language Stance and Deletable Build Systems](./sources/articles/llm-agent-native-programming-language-stance-and-deletable-build.md).
+
+* **创建 / Creation**: 归档 [谷歌 Gemini 4 Neon 课程拆出的 5 条生产级 Agent 铁律](./sources/articles/five-production-rules-for-agents-from-google-s-gemini-4-neon-cou.md)。 / Filed [Five Production Rules for Agents from Google's Gemini 4 Neon Course](./sources/articles/five-production-rules-for-agents-from-google-s-gemini-4-neon-cou.md).
+
+* **创建 / Creation**: 归档 [中文 X 圈的 AI 垃圾、流量抱团与归藏之争](./sources/articles/ai-slop-traffic-cliques-and-the-gui-zang-dispute-in-the-chinese.md)。 / Filed [AI Slop, Traffic Cliques, and the Gui Zang Dispute in the Chinese X Community](./sources/articles/ai-slop-traffic-cliques-and-the-gui-zang-dispute-in-the-chinese.md).
+
+* **创建 / Creation**: 归档 [今天也是 ChatGPT 四周年，他把谷歌最近的抽风和 GPT 这四年的下坡路放在一起看](./sources/articles/on-chatgpt-s-4th-anniversary-comparing-google-s-recent-glitches.md)。 / Filed [On ChatGPT's 4th Anniversary, Comparing Google's Recent Glitches with GPT's Four-Year Decline](./sources/articles/on-chatgpt-s-4th-anniversary-comparing-google-s-recent-glitches.md).
+
+* **创建 / Creation**: 归档 [读完冯骥长文，对“一个人加 AI 就是一家公司”更冷静](./sources/articles/after-reading-feng-ji-s-essay-more-skeptical-of-one-person-ai-is.md)。 / Filed [After Reading Feng Ji's Essay, More Skeptical of “One Person + AI Is a Company”](./sources/articles/after-reading-feng-ji-s-essay-more-skeptical-of-one-person-ai-is.md).
+
+* **创建 / Creation**: 归档 [Pi 官方下场做沙盒，又挖到 5 个硬核新插件](./sources/articles/pi-official-sandbox-yields-5-hardcore-new-plugins.md)。 / Filed [Pi official sandbox yields 5 hardcore new plugins](./sources/articles/pi-official-sandbox-yields-5-hardcore-new-plugins.md).
+
+* **创建 / Creation**: 归档 [读懂 Harness 源码的 5 个极简开源库](./sources/articles/5-minimal-open-source-libraries-for-reading-agent-harness-source.md)。 / Filed [5 Minimal Open-Source Libraries for Reading Agent Harness Source](./sources/articles/5-minimal-open-source-libraries-for-reading-agent-harness-source.md).
+
+* **创建 / Creation**: 归档 [UU 远程官方 Linux 版开启内测：躺床上用手机接管家里的 Ubuntu 推理机](./sources/articles/uu-remote-s-official-linux-beta-taking-over-a-home-ubuntu-infere.md)。 / Filed [UU Remote's Official Linux Beta: Taking Over a Home Ubuntu Inference Box from Bed via Phone](./sources/articles/uu-remote-s-official-linux-beta-taking-over-a-home-ubuntu-infere.md).
+
+* **创建 / Creation**: 归档 [Scarlet 加入 Gemini 4 Neon，本地开源 AI 视频剪辑器获推荐](./sources/articles/scarlet-adds-gemini-4-neon-locally-run-open-source-ai-video-edit.md)。 / Filed [Scarlet Adds Gemini 4 Neon, Locally Run Open-Source AI Video Editor Recommended](./sources/articles/scarlet-adds-gemini-4-neon-locally-run-open-source-ai-video-edit.md).
+
+* **创建 / Creation**: 归档 [Antigravity 封号连夜反转：闲置号领试用撞风控，官方客户端照用](./sources/articles/antigravity-ban-reversed-overnight-dormant-account-claiming-a-tr.md)。 / Filed [Antigravity Ban Reversed Overnight: Dormant Account Claiming a Trial Hit Risk Control, Official Clients Still Work](./sources/articles/antigravity-ban-reversed-overnight-dormant-account-claiming-a-tr.md).
+
+* **创建 / Creation**: 归档 [封号风波后回归官方 Antigravity，并给订阅做减法](./sources/articles/back-to-official-antigravity-after-the-ban-scare-and-trimming-su.md)。 / Filed [Back to Official Antigravity After the Ban Scare, and Trimming Subscriptions](./sources/articles/back-to-official-antigravity-after-the-ban-scare-and-trimming-su.md).
+
+* **创建 / Creation**: 归档 [Grok Bot 全自动更新的 X 中文日报站 xnews](./sources/articles/xnews-an-x-chinese-daily-digest-site-updated-entirely-by-a-grok.md)。 / Filed [xnews: An X Chinese Daily Digest Site Updated Entirely by a Grok Bot](./sources/articles/xnews-an-x-chinese-daily-digest-site-updated-entirely-by-a-grok.md).
+
+* **创建 / Creation**: 归档 [项目清单：向阳乔木重点维护的开源工具](./sources/articles/project-list-open-source-tools-maintained-by-xiangyang-qiaomu.md)。 / Filed [Project List: Open-Source Tools Maintained by Xiangyang Qiaomu](./sources/articles/project-list-open-source-tools-maintained-by-xiangyang-qiaomu.md).
+
+* **创建 / Creation**: 归档 [RSS 阅读](./sources/articles/rss-reading.md)。 / Filed [RSS Reading](./sources/articles/rss-reading.md).
+
+* **创建 / Creation**: 归档 [Podbay 多轨播客录音工具](./sources/articles/podbay-multi-track-podcast-recording-tool.md)。 / Filed [Podbay Multi-track Podcast Recording Tool](./sources/articles/podbay-multi-track-podcast-recording-tool.md).
+
+* **创建 / Creation**: 归档 [常用的 4 个 Obsidian 插件改成 Antigravity 原生插件](./sources/articles/turning-four-commonly-used-obsidian-plugins-into-native-antigrav.md)。 / Filed [Turning Four Commonly Used Obsidian Plugins into Native Antigravity Plugins](./sources/articles/turning-four-commonly-used-obsidian-plugins-into-native-antigrav.md).
+
+* **创建 / Creation**: 归档 [他把「乔木 UI 学习」做成了 Antigravity 插件，1.3 万套 UI 参考可发给 Agent 复刻](./sources/articles/qiao-ui-learning-remade-as-antigravity-plugin-13-561-ui-referenc.md)。 / Filed [Qiao UI Learning remade as Antigravity plugin, 13,561 UI references for Agent replication](./sources/articles/qiao-ui-learning-remade-as-antigravity-plugin-13-561-ui-referenc.md).
+
+* **创建 / Creation**: 归档 [乔木 UI 学习 Antigravity 插件](./sources/articles/qiaomu-ui-learn-antigravity-plugin.md)。 / Filed [Qiaomu UI Learn Antigravity Plugin](./sources/articles/qiaomu-ui-learn-antigravity-plugin.md).
+
+* **创建 / Creation**: 归档 [他推荐了这期 Next Token，说年底写 OKR 复盘会有用](./sources/articles/he-recommends-this-next-token-episode-saying-it-helps-with-year.md)。 / Filed [He recommends this Next Token episode, saying it helps with year-end OKR reviews](./sources/articles/he-recommends-this-next-token-episode-saying-it-helps-with-year.md).
+
+* **创建 / Creation**: 归档 [模型走红后降智常态化？帖文称 Opus 5.5 与 Fable 5.2 已现此感](./sources/articles/post-launch-dumbing-down-as-the-new-normal-a-post-on-opus-5-5-an.md)。 / Filed [Post-Launch Dumbing-Down as the New Normal? A Post on Opus 5.5 and Fable 5.2](./sources/articles/post-launch-dumbing-down-as-the-new-normal-a-post-on-opus-5-5-an.md).
+
+* **创建 / Creation**: 归档 [ChatGPT 满四周年，他转发了萨姆·阿尔特曼四年前的发布帖](./sources/articles/chatgpt-turns-four-user-reposts-sam-altman-s-four-year-old-launc.md)。 / Filed [ChatGPT turns four; user reposts Sam Altman's four-year-old launch post](./sources/articles/chatgpt-turns-four-user-reposts-sam-altman-s-four-year-old-launc.md).
+
+* **创建 / Creation**: 归档 [歸藏设计插件适配 Antigravity](./sources/articles/guizang-design-plugin-adapted-to-antigravity.md)。 / Filed [Guizang Design Plugin Adapted to Antigravity](./sources/articles/guizang-design-plugin-adapted-to-antigravity.md).
+
+* **创建 / Creation**: 归档 [nihui 将 MiniMax H3 塞进 ncnn + Vulkan，6GB 显存可本地跑未量化 BF16 视频模型](./sources/articles/nihui-ports-minimax-h3-to-ncnn-vulkan-enabling-unquantized-bf16.md)。 / Filed [nihui ports MiniMax H3 to ncnn + Vulkan, enabling unquantized BF16 video model on 6GB VRAM locally](./sources/articles/nihui-ports-minimax-h3-to-ncnn-vulkan-enabling-unquantized-bf16.md).
+
+* **创建 / Creation**: 归档 [MacBook Air 零本地显卡出 2K《龙珠》打戏：Antigravity+Neon 遥控 Colab 白送算力](./sources/articles/macbook-air-zero-local-gpu-2k-dragon-ball-fight-demo-via-antigra.md)。 / Filed [MacBook Air, Zero Local GPU: 2K Dragon Ball Fight Demo via Antigravity + Neon Remote-Controlling Free Colab Compute](./sources/articles/macbook-air-zero-local-gpu-2k-dragon-ball-fight-demo-via-antigra.md).
+
+* **创建 / Creation**: 归档 [别浪费 Google 订阅白送的 A100！用透 Google AI 200–1000 算力：Antigravity+Neon 遥控 Colab 保姆全攻略](./sources/articles/don-t-waste-google-subscription-s-free-a100-master-google-ai-200.md)。 / Filed [Don't Waste Google Subscription's Free A100! Master Google AI 200–1000 Compute Units: Antigravity+Neon Remote-Control Colab Full Guide](./sources/articles/don-t-waste-google-subscription-s-free-a100-master-google-ai-200.md).
+
+* **创建 / Creation**: 归档 [ChatGPT 四周年：北京 AI 浓度最高街头的随机采访](./sources/articles/chatgpt-s-fourth-anniversary-random-interviews-on-beijing-s-most.md)。 / Filed [ChatGPT’s Fourth Anniversary: Random Interviews on Beijing’s Most AI-Dense Street](./sources/articles/chatgpt-s-fourth-anniversary-random-interviews-on-beijing-s-most.md).
+
+* **创建 / Creation**: 归档 [“会用 AI”不是护城河，品味和判断力才难被替代](./sources/articles/knowing-how-to-use-ai-is-not-the-moat-taste-and-judgment-are-har.md)。 / Filed [Knowing how to use AI is not the moat; taste and judgment are hard to replace](./sources/articles/knowing-how-to-use-ai-is-not-the-moat-taste-and-judgment-are-har.md).
+
+* **创建 / Creation**: 归档 [前 OpenAI 研究员谈 Anthropic 与 OpenAI 的招聘与文化差异](./sources/articles/ex-openai-researcher-on-anthropic-and-openai-hiring-and-culture.md)。 / Filed [Ex-OpenAI researcher on Anthropic and OpenAI hiring and culture differences](./sources/articles/ex-openai-researcher-on-anthropic-and-openai-hiring-and-culture.md).
+
+* **创建 / Creation**: 归档 [Google 回应账号误封：与 AI 使用无关](./sources/articles/google-responds-to-account-suspension-unrelated-to-ai-usage.md)。 / Filed [Google Responds to Account Suspension: Unrelated to AI Usage](./sources/articles/google-responds-to-account-suspension-unrelated-to-ai-usage.md).
+
+* **创建 / Creation**: 归档 [Noah Google 封号风波：官方承诺 AI 违规不株连主账号](./sources/articles/noah-google-account-ban-incident-official-promise-that-ai-violat.md)。 / Filed [Noah Google Account Ban Incident: Official Promise That AI Violations Won't Affect Main Account](./sources/articles/noah-google-account-ban-incident-official-promise-that-ai-violat.md).
+
+* **创建 / Creation**: 归档 [Google 订阅权益可放心薅，Personal Agent 串联生态在望](./sources/articles/google-subscription-perks-are-fair-game-as-personal-agent-ecosys.md)。 / Filed [Google Subscription Perks Are Fair Game as Personal Agent Ecosystem Looms](./sources/articles/google-subscription-perks-are-fair-game-as-personal-agent-ecosys.md).
+
+* **创建 / Creation**: 归档 [兴奋过后他发了一条很长的感谢](./sources/articles/after-the-excitement-he-posted-a-long-thank-you.md)。 / Filed [After the excitement, he posted a long thank-you](./sources/articles/after-the-excitement-he-posted-a-long-thank-you.md).
+
+* **创建 / Creation**: 归档 [马斯克后来真的回复了他](./sources/articles/elon-musk-later-really-replied-to-him.md)。 / Filed [Elon Musk Later Really Replied to Him](./sources/articles/elon-musk-later-really-replied-to-him.md).
+
+* **创建 / Creation**: 归档 [杭州这场 Meetup 被他称为目前能查到的全球最大 Grok Bot 线下会](./sources/articles/hangzhou-meetup-called-the-largest-verifiable-grok-bot-offline-e.md)。 / Filed [Hangzhou Meetup Called the Largest Verifiable Grok Bot Offline Event](./sources/articles/hangzhou-meetup-called-the-largest-verifiable-grok-bot-offline-e.md).
+
 * **创建 / Creation**: 归档 [重构目标：把代码库改成第一天该有的样子](./sources/articles/refactor-goal-make-the-codebase-what-it-should-have-been-on-day.md)。 / Filed [Refactor Goal: Make the Codebase What It Should Have Been on Day One](./sources/articles/refactor-goal-make-the-codebase-what-it-should-have-been-on-day.md).
 
 * **创建 / Creation**: 归档 [LibraryBench：智能体更爱重造功能而非安装库](./sources/articles/librarybench-agents-prefer-reinventing-functionality-over-instal.md)。 / Filed [LibraryBench: Agents Prefer Reinventing Functionality Over Installing Libraries](./sources/articles/librarybench-agents-prefer-reinventing-functionality-over-instal.md).

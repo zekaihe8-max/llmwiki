@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/mobile-agent-dev-full-chain.md",
+    "topics/multi-harness-router-vs-personal-dispatch.md"
+  ],
+  "selection_reasons": {
+    "topics/personal-agent-cloud-env-pitfalls.md": "帖文强调个人 Agent 的云端电脑、关机后继续运行和定时检查，与该主题的个人 Agent 云环境与定时检查最贴近。",
+    "topics/personal-agent-foreman-over-coding-agents.md": "帖文把 TRAE 宝描述为调度编码任务、随时派活的个人助理，符合个人 Agent 当包工头调度编程 Agent 的主题。",
+    "topics/mobile-agent-dev-full-chain.md": "帖文重点提到手机端随时派活和打通手机端，与手机端 Agent 全链路开发相关。",
+    "topics/multi-harness-router-vs-personal-dispatch.md": "帖文突出的是个人助手派活体验，而非多 Harness 路由基建，可用于区分个人助手派活与路由基建。"
+  },
+  "topics": [
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "帖文强调个人 Agent 的云端电脑、关机后继续运行和定时检查，与该主题的个人 Agent 云环境与定时检查最贴近。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "帖文把 TRAE 宝描述为调度编码任务、随时派活的个人助理，符合个人 Agent 当包工头调度编程 Agent 的主题。"
+    },
+    {
+      "path": "topics/mobile-agent-dev-full-chain.md",
+      "action": "unchanged",
+      "reason": "帖文重点提到手机端随时派活和打通手机端，与手机端 Agent 全链路开发相关。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "帖文突出的是个人助手派活体验，而非多 Harness 路由基建，可用于区分个人助手派活与路由基建。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "帖文标注 Paid partnership。"
+}

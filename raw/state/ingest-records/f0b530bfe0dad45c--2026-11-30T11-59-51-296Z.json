@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T11:59:51.296Z",
+  "url": "https://x.com/op7418/status/2127253603366912384",
+  "slug": "f0b530bfe0dad45c",
+  "content_hash": "78868365a3651544faeb1fab6a827753bc186bbc460d473a69331ec6846e3368",
+  "source": {
+    "path": "sources/articles/post-launch-dumbing-down-as-the-new-normal-a-post-on-opus-5-5-an.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/usage-limit-ab-tests.md",
+    "topics/model-fingerprint-confidence-not-confirmation.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "群聊观感属于社区实测反馈，与该主题社区实测与宣传口径的对照相关。"
+    },
+    {
+      "path": "topics/model-fingerprint-confidence-not-confirmation.md",
+      "action": "unchanged",
+      "reason": "降智属于从使用行为推断底层模型或服务变化，与该主题的行为指纹置信度问题相关。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "用量上升后疑似降智，最接近用量上限与平台侧策略影响体验的讨论。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/usage-limit-ab-tests.md": "用量上升后疑似降智，最接近用量上限与平台侧策略影响体验的讨论。",
+    "topics/model-fingerprint-confidence-not-confirmation.md": "降智属于从使用行为推断底层模型或服务变化，与该主题的行为指纹置信度问题相关。",
+    "topics/community-evals-vs-score-hype.md": "群聊观感属于社区实测反馈，与该主题社区实测与宣传口径的对照相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/post-launch-dumbing-down-as-the-new-normal-a-post-on-opus-5-5-an.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/usage-limit-ab-tests.md",
+      "topics/model-fingerprint-confidence-not-confirmation.md",
+      "topics/community-evals-vs-score-hype.md"
+    ],
+    "selection_reasons": {
+      "topics/usage-limit-ab-tests.md": "用量上升后疑似降智，最接近用量上限与平台侧策略影响体验的讨论。",
+      "topics/model-fingerprint-confidence-not-confirmation.md": "降智属于从使用行为推断底层模型或服务变化，与该主题的行为指纹置信度问题相关。",
+      "topics/community-evals-vs-score-hype.md": "群聊观感属于社区实测反馈，与该主题社区实测与宣传口径的对照相关。"
+    },
+    "notes": "帖文为 2026-11-30 发布的短帖，降智观感与 Anthropic 发布时间均为作者未核实主张，摘要与要点已用「帖文称」标注。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/post-launch-dumbing-down-as-the-new-normal-a-post-on-opus-5-5-an.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

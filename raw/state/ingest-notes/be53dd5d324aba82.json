@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/multiagent-infra-four-problems.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "selection_reasons": {
+    "topics/personal-agent-foreman-over-coding-agents.md": "帖文描述一个 Agent 指挥另一个模型干活，贴近个人 Agent 当包工头调度编程 Agent 的主题。",
+    "topics/multiagent-infra-four-problems.md": "CrommaCode 的多 Agent 协作属于多智能体基础设施议题。",
+    "topics/agent-scaled-engineering.md": "多 Agent 协作展示智能体规模化工程的一种场景。"
+  },
+  "topics": [
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "帖文描述一个 Agent 指挥另一个模型干活，贴近个人 Agent 当包工头调度编程 Agent 的主题。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "CrommaCode 的多 Agent 协作属于多智能体基础设施议题。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "多 Agent 协作展示智能体规模化工程的一种场景。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/chunxiangai/status/2127308373083476472; raw slug: be53dd5d324aba82"
+}

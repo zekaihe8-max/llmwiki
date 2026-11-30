@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T11:54:39.837Z",
+  "url": "https://x.com/cgnot996/status/2127266515779309881",
+  "slug": "ba9fb4a8e6276182",
+  "content_hash": "a9839dc3231aaea754571319f90bcc00605e3c7abb24470d4e55557c7cbe4ac2",
+  "source": {
+    "path": "sources/articles/google-subscription-perks-are-fair-game-as-personal-agent-ecosys.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/personal-agent-hype-familiarity-gap.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文章涉及算力、订阅权益和平台规则下的 Agent 产品竞争。"
+    },
+    {
+      "path": "topics/personal-agent-hype-familiarity-gap.md",
+      "action": "unchanged",
+      "reason": "文章提到 Personal Agent 串联 Google 生态，与个人 Agent 热潮相关。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Google 订阅权益的价值与使用边界。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "文章核心是 Google 订阅权益的价值与使用边界。",
+    "topics/personal-agent-hype-familiarity-gap.md": "文章提到 Personal Agent 串联 Google 生态，与个人 Agent 热潮相关。",
+    "topics/agent-compute-and-governance.md": "文章涉及算力、订阅权益和平台规则下的 Agent 产品竞争。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-subscription-perks-are-fair-game-as-personal-agent-ecosys.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/premium-ai-subscription-value.md",
+      "topics/personal-agent-hype-familiarity-gap.md",
+      "topics/agent-compute-and-governance.md"
+    ],
+    "selection_reasons": {
+      "topics/premium-ai-subscription-value.md": "文章核心是 Google 订阅权益的价值与使用边界。",
+      "topics/personal-agent-hype-familiarity-gap.md": "文章提到 Personal Agent 串联 Google 生态，与个人 Agent 热潮相关。",
+      "topics/agent-compute-and-governance.md": "文章涉及算力、订阅权益和平台规则下的 Agent 产品竞争。"
+    },
+    "notes": "未核实主张均以「帖文称」或转述方式表述。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-subscription-perks-are-fair-game-as-personal-agent-ecosys.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

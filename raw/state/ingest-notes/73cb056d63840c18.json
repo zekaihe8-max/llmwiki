@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文章提醒自建服务锁公网端口、拉最新镜像修复漏洞，并涉及账号与资产安全习惯。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "虽非 Agent 场景，但个人服务器或云环境的备份、隔离与检查可复用该主题。",
+    "topics/premium-ai-subscription-value.md": "文章讨论订阅折扣、续费成本与开源平替价值，可复用订阅价值判断主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章提醒自建服务锁公网端口、拉最新镜像修复漏洞，并涉及账号与资产安全习惯。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "虽非 Agent 场景，但个人服务器或云环境的备份、隔离与检查可复用该主题。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章讨论订阅折扣、续费成本与开源平替价值，可复用订阅价值判断主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章为 X 帖文，Star 数、漏洞修复与备份建议均以帖文表述为准。"
+}

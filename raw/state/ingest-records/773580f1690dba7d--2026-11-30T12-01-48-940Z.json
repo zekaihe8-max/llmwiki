@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:01:48.940Z",
+  "url": "https://x.com/vista8/status/2127306217454481643",
+  "slug": "773580f1690dba7d",
+  "content_hash": "99b5bfe10a1bf1f84d2ad7e2f597bd80161f21d622c076e3e1380df8e2666846",
+  "source": {
+    "path": "sources/articles/turning-four-commonly-used-obsidian-plugins-into-native-antigrav.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-source-in-ai-assistant-editing.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/unified-agent-resource-library.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "RSS 阅读与电子书划线导出笔记对应 AI 辅助剪藏与媒体笔记。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "帖文核心是开源插件被装进 Antigravity 这类 AI 助手侧边栏使用。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "UI 参考、组件词典、模板字体等资源被整理成可喂给 Agent 的资源库。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-source-in-ai-assistant-editing.md": "帖文核心是开源插件被装进 Antigravity 这类 AI 助手侧边栏使用。",
+    "topics/ai-assisted-clipping-and-notes.md": "RSS 阅读与电子书划线导出笔记对应 AI 辅助剪藏与媒体笔记。",
+    "topics/unified-agent-resource-library.md": "UI 参考、组件词典、模板字体等资源被整理成可喂给 Agent 的资源库。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/turning-four-commonly-used-obsidian-plugins-into-native-antigrav.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-source-in-ai-assistant-editing.md",
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/unified-agent-resource-library.md"
+    ],
+    "selection_reasons": {
+      "topics/open-source-in-ai-assistant-editing.md": "帖文核心是开源插件被装进 Antigravity 这类 AI 助手侧边栏使用。",
+      "topics/ai-assisted-clipping-and-notes.md": "RSS 阅读与电子书划线导出笔记对应 AI 辅助剪藏与媒体笔记。",
+      "topics/unified-agent-resource-library.md": "UI 参考、组件词典、模板字体等资源被整理成可喂给 Agent 的资源库。"
+    },
+    "notes": "仅依据帖文与嵌入卡片信息整理，未补充外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/turning-four-commonly-used-obsidian-plugins-into-native-antigrav.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

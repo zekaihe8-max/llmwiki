@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/millenarian-apocalypse-discourse.md",
+    "topics/ai-native-companies.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "selection_reasons": {
+    "topics/millenarian-apocalypse-discourse.md": "访谈提到末日信念、狂热氛围和教派般气质，与该主题最接近。",
+    "topics/ai-native-companies.md": "内容核心是 OpenAI 与 Anthropic 这类 AI 实验室的公司文化、使命感和组织气质。",
+    "topics/tech-misuse-concern-continuity.md": "访谈涉及有效利他主义、AI 安全圈和慈善捐赠等关切，可复用该主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/millenarian-apocalypse-discourse.md",
+      "action": "unchanged",
+      "reason": "访谈提到末日信念、狂热氛围和教派般气质，与该主题最接近。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "内容核心是 OpenAI 与 Anthropic 这类 AI 实验室的公司文化、使命感和组织气质。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "访谈涉及有效利他主义、AI 安全圈和慈善捐赠等关切，可复用该主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未核实主张均以“帖文称”表述。"
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "文章介绍的 Verre 是可本地运行的开放权重助手模型，与本地开放助手与小模型主题直接相关。",
+    "topics/open-weight-frontier-models.md": "Verre 权重免费下载、可商用，属于开放权重模型发布。",
+    "topics/community-evals-vs-score-hype.md": "文中明确说明预览版无跑分、无第三方测评，仅为官方自选示例，呼应社区实测与刷分碰瓷的议题。"
+  },
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章介绍的 Verre 是可本地运行的开放权重助手模型，与本地开放助手与小模型主题直接相关。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "Verre 权重免费下载、可商用，属于开放权重模型发布。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "文中明确说明预览版无跑分、无第三方测评，仅为官方自选示例，呼应社区实测与刷分碰瓷的议题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 上 @dotey 的帖文，引用 Moeru AI 官方博客与模型发布推文；未独立核实模型性能或安全评估。"
+}

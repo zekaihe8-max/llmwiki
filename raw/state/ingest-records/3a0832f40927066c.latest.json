@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T11:55:13.737Z",
+  "url": "https://x.com/dotey/status/2127234876529119588",
+  "slug": "3a0832f40927066c",
+  "content_hash": "28c05cf9842b7db32cfd6cb1411cc561fa4ce076c425e5ccb2cc2c176aee020e",
+  "source": {
+    "path": "sources/articles/noah-google-account-ban-incident-official-promise-that-ai-violat.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/claude-subscription-risk-control-weights.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章核心围绕 Google 主账号被封、服务隔离与数据安全，直接对应账号与资产安全卫生议题。"
+    },
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "事件涉及订阅试用触发的风控误判与权重机制，与订阅风控权重议题有技术层面的呼应。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "文中建议将个人生活主号与实验性开发号分开，涉及云环境隔离与备份，与该议题高度相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文章核心围绕 Google 主账号被封、服务隔离与数据安全，直接对应账号与资产安全卫生议题。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "文中建议将个人生活主号与实验性开发号分开，涉及云环境隔离与备份，与该议题高度相关。",
+    "topics/claude-subscription-risk-control-weights.md": "事件涉及订阅试用触发的风控误判与权重机制，与订阅风控权重议题有技术层面的呼应。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/noah-google-account-ban-incident-official-promise-that-ai-violat.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/personal-agent-cloud-env-pitfalls.md",
+      "topics/claude-subscription-risk-control-weights.md"
+    ],
+    "selection_reasons": {
+      "topics/account-and-asset-security-hygiene.md": "文章核心围绕 Google 主账号被封、服务隔离与数据安全，直接对应账号与资产安全卫生议题。",
+      "topics/personal-agent-cloud-env-pitfalls.md": "文中建议将个人生活主号与实验性开发号分开，涉及云环境隔离与备份，与该议题高度相关。",
+      "topics/claude-subscription-risk-control-weights.md": "事件涉及订阅试用触发的风控误判与权重机制，与订阅风控权重议题有技术层面的呼应。"
+    },
+    "notes": "Source: https://x.com/dotey/status/2127234876529119588",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/noah-google-account-ban-incident-official-promise-that-ai-violat.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:10:57.799Z",
+  "url": "https://x.com/0xLogicrw/status/2127358980200734721",
+  "slug": "de0253b21230f660",
+  "content_hash": "51ea60b91efb518b04f9873c05cb4799f40b0c8cdb2ee7c359b730f2d8fa50c2",
+  "source": {
+    "path": "sources/articles/unnamed-ai-provider-twice-re-routed-claude-requests-to-deepseek.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/model-fingerprint-confidence-not-confirmation.md",
+    "topics/deepseek-inference-vs-aggregators.md",
+    "topics/cloud-auto-model-routing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "文章描述平台接口把 Claude 请求异常路由到 DeepSeek，属于云平台模型路由与透明度问题。"
+    },
+    {
+      "path": "topics/deepseek-inference-vs-aggregators.md",
+      "action": "unchanged",
+      "reason": "事件涉及 DeepSeek 模型被聚合或服务渠道转接、价格差和零留存承诺，适合复用该主题。"
+    },
+    {
+      "path": "topics/model-fingerprint-confidence-not-confirmation.md",
+      "action": "unchanged",
+      "reason": "文章核心是通过 tokenizer 指纹、问卷和截断位置推断底层模型，而该主题强调行为指纹只是置信度而非确认，正好对应报告未断定故意或故障。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/model-fingerprint-confidence-not-confirmation.md": "文章核心是通过 tokenizer 指纹、问卷和截断位置推断底层模型，而该主题强调行为指纹只是置信度而非确认，正好对应报告未断定故意或故障。",
+    "topics/deepseek-inference-vs-aggregators.md": "事件涉及 DeepSeek 模型被聚合或服务渠道转接、价格差和零留存承诺，适合复用该主题。",
+    "topics/cloud-auto-model-routing.md": "文章描述平台接口把 Claude 请求异常路由到 DeepSeek，属于云平台模型路由与透明度问题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/unnamed-ai-provider-twice-re-routed-claude-requests-to-deepseek.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/model-fingerprint-confidence-not-confirmation.md",
+      "topics/deepseek-inference-vs-aggregators.md",
+      "topics/cloud-auto-model-routing.md"
+    ],
+    "selection_reasons": {
+      "topics/model-fingerprint-confidence-not-confirmation.md": "文章核心是通过 tokenizer 指纹、问卷和截断位置推断底层模型，而该主题强调行为指纹只是置信度而非确认，正好对应报告未断定故意或故障。",
+      "topics/deepseek-inference-vs-aggregators.md": "事件涉及 DeepSeek 模型被聚合或服务渠道转接、价格差和零留存承诺，适合复用该主题。",
+      "topics/cloud-auto-model-routing.md": "文章描述平台接口把 Claude 请求异常路由到 DeepSeek，属于云平台模型路由与透明度问题。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/unnamed-ai-provider-twice-re-routed-claude-requests-to-deepseek.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

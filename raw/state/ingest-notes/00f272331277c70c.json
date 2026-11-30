@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/skills-stack-native-app-recreation.md",
+    "topics/unified-agent-resource-library.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章核心是设计插件内置多个 Skill，并用于内容生产，与 Agent Skill 编写主题最接近。",
+    "topics/skills-stack-native-app-recreation.md": "插件通过组合 PPT、图文卡片、文案提取、网页排版等 Skill 提供内容生产体验，贴近用 Skills 组合复刻应用体验。",
+    "topics/unified-agent-resource-library.md": "帖文提到内容整合到看板以及复用设计资源库组件，与跨 Agent 统一资源库主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章核心是设计插件内置多个 Skill，并用于内容生产，与 Agent Skill 编写主题最接近。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "插件通过组合 PPT、图文卡片、文案提取、网页排版等 Skill 提供内容生产体验，贴近用 Skills 组合复刻应用体验。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "帖文提到内容整合到看板以及复用设计资源库组件，与跨 Agent 统一资源库主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/op7418/status/2127274510093336732"
+}

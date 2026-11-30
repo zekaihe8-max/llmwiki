@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:21:40.866Z",
+  "url": "https://subcast.qiaomu.ai/",
+  "slug": "7085cfd3fe5e513d",
+  "content_hash": "ad699fd696f6ec521eda7bcda2d969b6ef7368a088d148163970bcf402d9a2c2",
+  "source": {
+    "path": "sources/articles/a-one-stop-podcast-subscription-workbench.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/unified-agent-resource-library.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "现有主题涉及媒体内容收集与整理，本文的链接订阅和内容聚合与其相近。"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "现有主题与播客内容处理相关，本文属于播客订阅入口，可复用现有播客主题。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "现有主题强调统一资源库，本文把多来源播客订阅集中到一处，概念相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/podcast-ai-fine-transcription-close-reads.md": "现有主题与播客内容处理相关，本文属于播客订阅入口，可复用现有播客主题。",
+    "topics/ai-assisted-clipping-and-notes.md": "现有主题涉及媒体内容收集与整理，本文的链接订阅和内容聚合与其相近。",
+    "topics/unified-agent-resource-library.md": "现有主题强调统一资源库，本文把多来源播客订阅集中到一处，概念相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/a-one-stop-podcast-subscription-workbench.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/podcast-ai-fine-transcription-close-reads.md",
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/unified-agent-resource-library.md"
+    ],
+    "selection_reasons": {
+      "topics/podcast-ai-fine-transcription-close-reads.md": "现有主题与播客内容处理相关，本文属于播客订阅入口，可复用现有播客主题。",
+      "topics/ai-assisted-clipping-and-notes.md": "现有主题涉及媒体内容收集与整理，本文的链接订阅和内容聚合与其相近。",
+      "topics/unified-agent-resource-library.md": "现有主题强调统一资源库，本文把多来源播客订阅集中到一处，概念相近。"
+    },
+    "notes": "未新增主题；文章内容仅涉及播客搜索与链接订阅。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/a-one-stop-podcast-subscription-workbench.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

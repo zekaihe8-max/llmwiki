@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:07:18.315Z",
+  "url": "https://x.com/xiaomovps/status/2127322253541155092",
+  "slug": "137fc11ac9ea5d52",
+  "content_hash": "8d929e8d5a235a7a5c0c5132930aec5ec5077dc931fd1af9b0bf93d1192fd3df",
+  "source": {
+    "path": "sources/articles/on-chatgpt-s-4th-anniversary-comparing-google-s-recent-glitches.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-compute-and-governance.md",
+    "topics/usage-limit-ab-tests.md",
+    "topics/cloud-auto-model-routing.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文章重点描写谷歌内部算力池紧张、TPU 地盘战与模型降级，与智能体算力与治理主题直接相关。"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "后台将任务悄悄降级扔给轻量版 Hydrogen，涉及跨模型自动编排与降级路由。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "讨论 Ultra 付费账号待遇、额度消耗及订阅服务是否物有所值，与高端 AI 订阅价值相关。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "文中提到半价促销、连续额度重置及额度被暗扣/砍减，属于用量上限与 A/B 测试范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-compute-and-governance.md": "文章重点描写谷歌内部算力池紧张、TPU 地盘战与模型降级，与智能体算力与治理主题直接相关。",
+    "topics/usage-limit-ab-tests.md": "文中提到半价促销、连续额度重置及额度被暗扣/砍减，属于用量上限与 A/B 测试范畴。",
+    "topics/cloud-auto-model-routing.md": "后台将任务悄悄降级扔给轻量版 Hydrogen，涉及跨模型自动编排与降级路由。",
+    "topics/premium-ai-subscription-value.md": "讨论 Ultra 付费账号待遇、额度消耗及订阅服务是否物有所值，与高端 AI 订阅价值相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/on-chatgpt-s-4th-anniversary-comparing-google-s-recent-glitches.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-compute-and-governance.md",
+      "topics/usage-limit-ab-tests.md",
+      "topics/cloud-auto-model-routing.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-compute-and-governance.md": "文章重点描写谷歌内部算力池紧张、TPU 地盘战与模型降级，与智能体算力与治理主题直接相关。",
+      "topics/usage-limit-ab-tests.md": "文中提到半价促销、连续额度重置及额度被暗扣/砍减，属于用量上限与 A/B 测试范畴。",
+      "topics/cloud-auto-model-routing.md": "后台将任务悄悄降级扔给轻量版 Hydrogen，涉及跨模型自动编排与降级路由。",
+      "topics/premium-ai-subscription-value.md": "讨论 Ultra 付费账号待遇、额度消耗及订阅服务是否物有所值，与高端 AI 订阅价值相关。"
+    },
+    "notes": "所有主张均标注为帖文所述，未独立核实；未引用图片内容，仅基于提供的推文正文。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/on-chatgpt-s-4th-anniversary-comparing-google-s-recent-glitches.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

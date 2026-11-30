@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/languages-for-agents.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/agent-worktree-cleanup.md"
+  ],
+  "selection_reasons": {
+    "topics/languages-for-agents.md": "帖文直接讨论面向 LLM Agent 的编程语言立场、规格输入与前端约束。",
+    "topics/agent-scaled-engineering.md": "帖文关注大量 Agent 并行生成代码、缓存和构建产物时的工程治理问题。",
+    "topics/agent-worktree-cleanup.md": "帖文强调删除无用模块、依赖、仓库和缓存，与 Agent 工作区完成即清理的主题相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/languages-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文直接讨论面向 LLM Agent 的编程语言立场、规格输入与前端约束。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖文关注大量 Agent 并行生成代码、缓存和构建产物时的工程治理问题。"
+    },
+    {
+      "path": "topics/agent-worktree-cleanup.md",
+      "action": "unchanged",
+      "reason": "帖文强调删除无用模块、依赖、仓库和缓存，与 Agent 工作区完成即清理的主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Article URL: https://x.com/lidangzzz/status/2127289955172954223"
+}

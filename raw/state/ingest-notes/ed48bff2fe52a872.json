@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/company-agent-harness.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/workflows-before-agents.md",
+    "topics/adversarial-review-external-evidence.md"
+  ],
+  "selection_reasons": {
+    "topics/company-agent-harness.md": "文章把 Agent 描述为 Model、Tools、State、Control flow、Guardrails、Evals 组成的软件系统，与公司级 Agent Harness 五原语主题最接近。",
+    "topics/context-engineering-for-agents.md": "文章讨论分层记忆、独立评审上下文和上下文污染，属于 Agent 上下文工程范畴。",
+    "topics/workflows-before-agents.md": "文章强调能用普通代码保证准确的事不要交给模型，并反对无必要地上 Graph 或多 Agent，与工作流优先于智能体一致。",
+    "topics/adversarial-review-external-evidence.md": "文章要求 Reviewer 在干净独立上下文中按验收标准审查，体现对抗评审与外部证据的思想。"
+  },
+  "topics": [
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "文章把 Agent 描述为 Model、Tools、State、Control flow、Guardrails、Evals 组成的软件系统，与公司级 Agent Harness 五原语主题最接近。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文章讨论分层记忆、独立评审上下文和上下文污染，属于 Agent 上下文工程范畴。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "文章强调能用普通代码保证准确的事不要交给模型，并反对无必要地上 Graph 或多 Agent，与工作流优先于智能体一致。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "文章要求 Reviewer 在干净独立上下文中按验收标准审查，体现对抗评审与外部证据的思想。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "保留帖文中的课程、GEMINI.md、Antigravity 与视频链接等原始信息，不扩展未给出的事实。"
+}

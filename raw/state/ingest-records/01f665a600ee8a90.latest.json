@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:00:52.095Z",
+  "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
+  "slug": "01f665a600ee8a90",
+  "content_hash": "ed13970525724a9fbfaeb660b16326831d2ed121ca772a60bb6d224dcaf675ce",
+  "source": {
+    "path": "sources/articles/qiaomu-ui-learn-antigravity-plugin.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/unified-agent-resource-library.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章包含 SKILL.md、Agent Skill 目录和 MCP 工具，直接涉及如何编写供 Agent 调用的技能说明。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "文章把设计图库、组件词典、风格图鉴和学习笔记组织成 Agent 可检索的统一资源库。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "文章强调侧边栏、双入口、一键发送、MCP 工具等面向开发者与 Agent 的使用体验。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章包含 SKILL.md、Agent Skill 目录和 MCP 工具，直接涉及如何编写供 Agent 调用的技能说明。",
+    "topics/unified-agent-resource-library.md": "文章把设计图库、组件词典、风格图鉴和学习笔记组织成 Agent 可检索的统一资源库。",
+    "topics/ux-dx-and-ax.md": "文章强调侧边栏、双入口、一键发送、MCP 工具等面向开发者与 Agent 的使用体验。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/qiaomu-ui-learn-antigravity-plugin.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/unified-agent-resource-library.md",
+      "topics/ux-dx-and-ax.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "文章包含 SKILL.md、Agent Skill 目录和 MCP 工具，直接涉及如何编写供 Agent 调用的技能说明。",
+      "topics/unified-agent-resource-library.md": "文章把设计图库、组件词典、风格图鉴和学习笔记组织成 Agent 可检索的统一资源库。",
+      "topics/ux-dx-and-ax.md": "文章强调侧边栏、双入口、一键发送、MCP 工具等面向开发者与 Agent 的使用体验。"
+    },
+    "notes": "未创建新主题；沿用现有主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/qiaomu-ui-learn-antigravity-plugin.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

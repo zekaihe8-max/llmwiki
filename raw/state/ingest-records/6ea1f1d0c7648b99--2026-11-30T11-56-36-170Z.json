@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T11:56:36.170Z",
+  "url": "https://x.com/dotey/status/2127279709046141327",
+  "slug": "6ea1f1d0c7648b99",
+  "content_hash": "207be033806831a77f946182821da831282c062a27b922c5587f1c2a70a3f4a4",
+  "source": {
+    "path": "sources/articles/knowing-how-to-use-ai-is-not-the-moat-taste-and-judgment-are-har.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/enterprise-ai-digital-employee-headcount.md",
+    "topics/design-taste-led-linux-desktop-trial.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "文中提到杭州公司全员 All in AI 及团队规模变化，与 AI 原生公司主题相关。"
+    },
+    {
+      "path": "topics/design-taste-led-linux-desktop-trial.md",
+      "action": "unchanged",
+      "reason": "文中核心讨论“品味”在 AI 生成内容中的判断作用，与设计品味相关。"
+    },
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "文中涉及 AI 导致人员扩张后成本压力与编制问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "文中提到杭州公司全员 All in AI 及团队规模变化，与 AI 原生公司主题相关。",
+    "topics/enterprise-ai-digital-employee-headcount.md": "文中涉及 AI 导致人员扩张后成本压力与编制问题。",
+    "topics/design-taste-led-linux-desktop-trial.md": "文中核心讨论“品味”在 AI 生成内容中的判断作用，与设计品味相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/knowing-how-to-use-ai-is-not-the-moat-taste-and-judgment-are-har.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-native-companies.md",
+      "topics/enterprise-ai-digital-employee-headcount.md",
+      "topics/design-taste-led-linux-desktop-trial.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-native-companies.md": "文中提到杭州公司全员 All in AI 及团队规模变化，与 AI 原生公司主题相关。",
+      "topics/enterprise-ai-digital-employee-headcount.md": "文中涉及 AI 导致人员扩张后成本压力与编制问题。",
+      "topics/design-taste-led-linux-desktop-trial.md": "文中核心讨论“品味”在 AI 生成内容中的判断作用，与设计品味相关。"
+    },
+    "notes": "所有主题均复用现有条目并保持 unchanged，未创建新主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/knowing-how-to-use-ai-is-not-the-moat-taste-and-judgment-are-har.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

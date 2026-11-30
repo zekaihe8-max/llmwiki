@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/enterprise-ai-digital-employee-headcount.md",
+    "topics/design-taste-led-linux-desktop-trial.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "文中提到杭州公司全员 All in AI 及团队规模变化，与 AI 原生公司主题相关。",
+    "topics/enterprise-ai-digital-employee-headcount.md": "文中涉及 AI 导致人员扩张后成本压力与编制问题。",
+    "topics/design-taste-led-linux-desktop-trial.md": "文中核心讨论“品味”在 AI 生成内容中的判断作用，与设计品味相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "文中提到杭州公司全员 All in AI 及团队规模变化，与 AI 原生公司主题相关。"
+    },
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "文中涉及 AI 导致人员扩张后成本压力与编制问题。"
+    },
+    {
+      "path": "topics/design-taste-led-linux-desktop-trial.md",
+      "action": "unchanged",
+      "reason": "文中核心讨论“品味”在 AI 生成内容中的判断作用，与设计品味相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主题均复用现有条目并保持 unchanged，未创建新主题。"
+}

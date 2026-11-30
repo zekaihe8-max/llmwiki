@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/community-evals-vs-score-hype.md",
+    "topics/ai-product-self-rec-amplify.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "selection_reasons": {
+    "topics/community-evals-vs-score-hype.md": "帖文主要讲社区互刷流量、涨粉、刷评论和舆论攻击，与该主题的社区刷分/碰瓷语境最接近。",
+    "topics/ai-product-self-rec-amplify.md": "帖文批评 AI 博主自荐、互推、抱团加热和快速涨粉，与 AI 产品自荐和加热机制相关。",
+    "topics/tech-misuse-concern-continuity.md": "帖文列举黑产、诈骗、擦边、AI 垃圾等技术滥用现象，可归入技术滥用关切的连续性。"
+  },
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文主要讲社区互刷流量、涨粉、刷评论和舆论攻击，与该主题的社区刷分/碰瓷语境最接近。"
+    },
+    {
+      "path": "topics/ai-product-self-rec-amplify.md",
+      "action": "unchanged",
+      "reason": "帖文批评 AI 博主自荐、互推、抱团加热和快速涨粉，与 AI 产品自荐和加热机制相关。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文列举黑产、诈骗、擦边、AI 垃圾等技术滥用现象，可归入技术滥用关切的连续性。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未创建新主题；帖文包含对 @op7418 原帖的转引。"
+}

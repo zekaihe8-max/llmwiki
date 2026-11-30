@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/unified-agent-resource-library.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章包含 SKILL.md、Agent Skill 目录和 MCP 工具，直接涉及如何编写供 Agent 调用的技能说明。",
+    "topics/unified-agent-resource-library.md": "文章把设计图库、组件词典、风格图鉴和学习笔记组织成 Agent 可检索的统一资源库。",
+    "topics/ux-dx-and-ax.md": "文章强调侧边栏、双入口、一键发送、MCP 工具等面向开发者与 Agent 的使用体验。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章包含 SKILL.md、Agent Skill 目录和 MCP 工具，直接涉及如何编写供 Agent 调用的技能说明。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "文章把设计图库、组件词典、风格图鉴和学习笔记组织成 Agent 可检索的统一资源库。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "文章强调侧边栏、双入口、一键发送、MCP 工具等面向开发者与 Agent 的使用体验。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未创建新主题；沿用现有主题。"
+}

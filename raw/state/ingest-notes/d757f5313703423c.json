@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/claude-subscription-risk-control-weights.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/coding-agent-ux-vs-quota.md"
+  ],
+  "selection_reasons": {
+    "topics/claude-subscription-risk-control-weights.md": "帖文核心是封号风波后为避封号回到官方 Antigravity，该主题是现有主题中最贴近账号封禁与订阅风控的。",
+    "topics/premium-ai-subscription-value.md": "帖文列出 Claude Code、Google One、Codex 的订阅花费，并称 Codex 200 美元浪费、打算降到 100 美元，对应该主题的高端订阅价值权衡。",
+    "topics/coding-agent-ux-vs-quota.md": "帖文称 Antigravity 习惯后「也还是能忍」，同时精简编程工具订阅开销，对应该主题的体验与额度取舍。"
+  },
+  "topics": [
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "帖文核心是封号风波后为避封号回到官方 Antigravity，该主题是现有主题中最贴近账号封禁与订阅风控的。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文列出 Claude Code、Google One、Codex 的订阅花费，并称 Codex 200 美元浪费、打算降到 100 美元，对应该主题的高端订阅价值权衡。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "帖文称 Antigravity 习惯后「也还是能忍」，同时精简编程工具订阅开销，对应该主题的体验与额度取舍。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "帖文未说明「封号风波」的具体起因；文中工具与价格均为帖文自述，未作核实。Antigravity 团队与 Windsurf 的关联、产品力评价均为帖文说法。"
+}

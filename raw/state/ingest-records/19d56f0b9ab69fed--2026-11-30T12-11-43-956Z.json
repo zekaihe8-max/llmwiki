@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:11:43.956Z",
+  "url": "https://x.com/dotey/status/2127178148689109172",
+  "slug": "19d56f0b9ab69fed",
+  "content_hash": "309fa772215861917ea5dbfe55ecbe807aaf6c351f8a9447350b4c9328e921bc",
+  "source": {
+    "path": "sources/articles/kandinsky-imagesr-2-0-open-source-image-upscaling-that-works-loc.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "帖文强调 8.1 GB 模型与约 16 GB 显存的开销，与消费级 GPU 跑 AI 的算力门槛直接相关。"
+    },
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "同为生图/图像模型主题，涉及放大与画质边界，是目录中最接近的图像模型条目。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "涉及本地运行开源模型的实践，与本地实测开源超分模型相呼应。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "帖文强调 8.1 GB 模型与约 16 GB 显存的开销，与消费级 GPU 跑 AI 的算力门槛直接相关。",
+    "topics/image-generation-pose-reference-libraries.md": "同为生图/图像模型主题，涉及放大与画质边界，是目录中最接近的图像模型条目。",
+    "topics/local-open-assistant-models.md": "涉及本地运行开源模型的实践，与本地实测开源超分模型相呼应。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/kandinsky-imagesr-2-0-open-source-image-upscaling-that-works-loc.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/image-generation-pose-reference-libraries.md",
+      "topics/local-open-assistant-models.md"
+    ],
+    "selection_reasons": {
+      "topics/gpu-ai-compute-unlock.md": "帖文强调 8.1 GB 模型与约 16 GB 显存的开销，与消费级 GPU 跑 AI 的算力门槛直接相关。",
+      "topics/image-generation-pose-reference-libraries.md": "同为生图/图像模型主题，涉及放大与画质边界，是目录中最接近的图像模型条目。",
+      "topics/local-open-assistant-models.md": "涉及本地运行开源模型的实践，与本地实测开源超分模型相呼应。"
+    },
+    "notes": "抓取文本在「只需调一下 0–8」处截断，未推断后续内容；效果与资源占用均为帖文主张，未独立核实。所引 lencx_ 帖文日期为 11 月 29 日，原文未标年份。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/kandinsky-imagesr-2-0-open-source-image-upscaling-that-works-loc.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

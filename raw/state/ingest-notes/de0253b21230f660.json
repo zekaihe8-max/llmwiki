@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/model-fingerprint-confidence-not-confirmation.md",
+    "topics/deepseek-inference-vs-aggregators.md",
+    "topics/cloud-auto-model-routing.md"
+  ],
+  "selection_reasons": {
+    "topics/model-fingerprint-confidence-not-confirmation.md": "文章核心是通过 tokenizer 指纹、问卷和截断位置推断底层模型，而该主题强调行为指纹只是置信度而非确认，正好对应报告未断定故意或故障。",
+    "topics/deepseek-inference-vs-aggregators.md": "事件涉及 DeepSeek 模型被聚合或服务渠道转接、价格差和零留存承诺，适合复用该主题。",
+    "topics/cloud-auto-model-routing.md": "文章描述平台接口把 Claude 请求异常路由到 DeepSeek，属于云平台模型路由与透明度问题。"
+  },
+  "topics": [
+    {
+      "path": "topics/model-fingerprint-confidence-not-confirmation.md",
+      "action": "unchanged",
+      "reason": "文章核心是通过 tokenizer 指纹、问卷和截断位置推断底层模型，而该主题强调行为指纹只是置信度而非确认，正好对应报告未断定故意或故障。"
+    },
+    {
+      "path": "topics/deepseek-inference-vs-aggregators.md",
+      "action": "unchanged",
+      "reason": "事件涉及 DeepSeek 模型被聚合或服务渠道转接、价格差和零留存承诺，适合复用该主题。"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "文章描述平台接口把 Claude 请求异常路由到 DeepSeek，属于云平台模型路由与透明度问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}
