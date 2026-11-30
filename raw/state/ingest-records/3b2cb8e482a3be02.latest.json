@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T00:35:36.850Z",
+  "url": "https://x.com/Voxyz_ai/status/2127115383467352102",
+  "slug": "3b2cb8e482a3be02",
+  "content_hash": "da52a585a1a3ee701e45fd5417b77512e765c330216d84d662bc7db606f54be4",
+  "source": {
+    "path": "sources/articles/four-line-prompt-spins-up-an-adversarial-research-team.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/adversarial-review-external-evidence.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "帖文核心是外部证据检索、逐条引用与多代理对抗评审。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "四行提示把多代理研究、实验验证和回滚组织成规模化智能体工程流程。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "自动研究循环与只保留有指标提升的变更，接近自动化生产与优化流水线。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/adversarial-review-external-evidence.md": "帖文核心是外部证据检索、逐条引用与多代理对抗评审。",
+    "topics/agent-scaled-engineering.md": "四行提示把多代理研究、实验验证和回滚组织成规模化智能体工程流程。",
+    "topics/software-factory.md": "自动研究循环与只保留有指标提升的变更，接近自动化生产与优化流水线。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/four-line-prompt-spins-up-an-adversarial-research-team.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/adversarial-review-external-evidence.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/adversarial-review-external-evidence.md": "帖文核心是外部证据检索、逐条引用与多代理对抗评审。",
+      "topics/agent-scaled-engineering.md": "四行提示把多代理研究、实验验证和回滚组织成规模化智能体工程流程。",
+      "topics/software-factory.md": "自动研究循环与只保留有指标提升的变更，接近自动化生产与优化流水线。"
+    },
+    "notes": "仅依据帖文内容整理，未核实模型名称、实际效果或性能声明。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/four-line-prompt-spins-up-an-adversarial-research-team.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

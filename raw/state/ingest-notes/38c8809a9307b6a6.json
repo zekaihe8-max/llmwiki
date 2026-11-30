@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/reuse-before-write.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md"
+  ],
+  "selection_reasons": {
+    "topics/reuse-before-write.md": "直接对应智能体不安装库而重写功能的发现。",
+    "topics/agent-scaled-engineering.md": "涉及智能体在软件工程任务中的行为模式。",
+    "topics/software-factory.md": "与软件生产和实现方式相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "直接对应智能体不安装库而重写功能的发现。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "涉及智能体在软件工程任务中的行为模式。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "与软件生产和实现方式相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文内容，未补充外部事实。"
+}

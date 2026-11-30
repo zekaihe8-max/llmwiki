@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/multiagent-infra-four-problems.md",
+    "topics/workflows-before-agents.md",
+    "topics/context-engineering-for-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "帖文核心是长期智能体在真实业务中的规模化工程、升级、评测与实施难题。",
+    "topics/multiagent-infra-four-problems.md": "帖文提到 agent swarms、background agents 与跨领域平台，需要多智能体基础设施视角。",
+    "topics/workflows-before-agents.md": "帖文强调要区分 agentic 与 deterministic，并处理流程再工程，符合工作流优先于智能体的主题。",
+    "topics/context-engineering-for-agents.md": "帖文明确提到 context rot 与每个用例的上下文/决策问题，与 Agent 上下文工程高度相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖文核心是长期智能体在真实业务中的规模化工程、升级、评测与实施难题。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "帖文提到 agent swarms、background agents 与跨领域平台，需要多智能体基础设施视角。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "帖文强调要区分 agentic 与 deterministic，并处理流程再工程，符合工作流优先于智能体的主题。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文明确提到 context rot 与每个用例的上下文/决策问题，与 Agent 上下文工程高度相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据给定帖文与引用内容整理，不扩展外部事实。"
+}

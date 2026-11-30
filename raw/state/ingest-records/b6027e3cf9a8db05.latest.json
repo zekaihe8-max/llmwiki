@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T00:32:30.540Z",
+  "url": "https://x.com/martin_casado/status/2127090303610020153",
+  "slug": "b6027e3cf9a8db05",
+  "content_hash": "15ab4d7d62d7507211826260bf35a23723f3be410a8f0377793df38b02ec202b",
+  "source": {
+    "path": "sources/articles/casado-the-fundamental-problems-of-agents.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/multiagent-infra-four-problems.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/company-agent-harness.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "帖文提到 Agent harness、结构化通信与状态控制原语，以及可靠系统构建，可复用该主题。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文强调上下文优先级依赖人类和业务需求，且难以通过 markdown 完全表达，对应该主题。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "文章核心涉及 Agent/多智能体在复杂系统中的状态一致性、OOB 控制与上下文优先级等基建难题，与该主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/multiagent-infra-four-problems.md": "文章核心涉及 Agent/多智能体在复杂系统中的状态一致性、OOB 控制与上下文优先级等基建难题，与该主题最接近。",
+    "topics/context-engineering-for-agents.md": "帖文强调上下文优先级依赖人类和业务需求，且难以通过 markdown 完全表达，对应该主题。",
+    "topics/company-agent-harness.md": "帖文提到 Agent harness、结构化通信与状态控制原语，以及可靠系统构建，可复用该主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/casado-the-fundamental-problems-of-agents.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/multiagent-infra-four-problems.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/company-agent-harness.md"
+    ],
+    "selection_reasons": {
+      "topics/multiagent-infra-four-problems.md": "文章核心涉及 Agent/多智能体在复杂系统中的状态一致性、OOB 控制与上下文优先级等基建难题，与该主题最接近。",
+      "topics/context-engineering-for-agents.md": "帖文强调上下文优先级依赖人类和业务需求，且难以通过 markdown 完全表达，对应该主题。",
+      "topics/company-agent-harness.md": "帖文提到 Agent harness、结构化通信与状态控制原语，以及可靠系统构建，可复用该主题。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/casado-the-fundamental-problems-of-agents.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

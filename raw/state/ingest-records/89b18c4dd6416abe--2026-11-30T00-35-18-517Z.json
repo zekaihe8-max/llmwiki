@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T00:35:18.517Z",
+  "url": "https://x.com/dotey/status/2127192584267395428",
+  "slug": "89b18c4dd6416abe",
+  "content_hash": "f9fd84f0e196497da198dcdf09f17e50981384ed0829f6c4d3243e0d68fdeffb",
+  "source": {
+    "path": "sources/articles/baoyu-s-ai-workflow-for-github-prs-and-issues.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/deterministic-refactor-automerge.md",
+    "topics/adversarial-review-external-evidence.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "该主题强调评审与外部证据，对应帖文要求本地验证并给出合并前后截图或报告。"
+    },
+    {
+      "path": "topics/deterministic-refactor-automerge.md",
+      "action": "unchanged",
+      "reason": "该主题涉及 PR 的确定性自动合入，与帖文中评估 PR 后选择合并或 followup 的流程最接近。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "该主题强调工作流优先于智能体，对应帖文先建立 AI 处理 PR/Issue 的流程。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/deterministic-refactor-automerge.md": "该主题涉及 PR 的确定性自动合入，与帖文中评估 PR 后选择合并或 followup 的流程最接近。",
+    "topics/adversarial-review-external-evidence.md": "该主题强调评审与外部证据，对应帖文要求本地验证并给出合并前后截图或报告。",
+    "topics/workflows-before-agents.md": "该主题强调工作流优先于智能体，对应帖文先建立 AI 处理 PR/Issue 的流程。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/baoyu-s-ai-workflow-for-github-prs-and-issues.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/deterministic-refactor-automerge.md",
+      "topics/adversarial-review-external-evidence.md",
+      "topics/workflows-before-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/deterministic-refactor-automerge.md": "该主题涉及 PR 的确定性自动合入，与帖文中评估 PR 后选择合并或 followup 的流程最接近。",
+      "topics/adversarial-review-external-evidence.md": "该主题强调评审与外部证据，对应帖文要求本地验证并给出合并前后截图或报告。",
+      "topics/workflows-before-agents.md": "该主题强调工作流优先于智能体，对应帖文先建立 AI 处理 PR/Issue 的流程。"
+    },
+    "notes": "Source.resource: https://x.com/dotey/status/2127192584267395428",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/baoyu-s-ai-workflow-for-github-prs-and-issues.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

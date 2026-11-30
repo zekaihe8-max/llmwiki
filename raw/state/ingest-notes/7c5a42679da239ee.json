@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/agentic-ai-foundation.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "抓取内容无正文，无法确认具体主题；该条目作为宽泛 AI 公司语境候选，保持复用。",
+    "topics/agentic-ai-foundation.md": "抓取内容无正文，无法确认具体主题；该条目作为宽泛智能体治理语境候选，保持复用。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "抓取内容无正文，无法确认具体主题；该条目作为宽泛 AI 公司语境候选，保持复用。"
+    },
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "抓取内容无正文，无法确认具体主题；该条目作为宽泛智能体治理语境候选，保持复用。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "抓取内容缺少正文，未进行事实扩展。"
+}

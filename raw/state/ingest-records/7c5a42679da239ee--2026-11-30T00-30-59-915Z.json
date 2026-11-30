@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T00:30:59.915Z",
+  "url": "https://x.com/jackclarkSF/status/2126380579512057911",
+  "slug": "7c5a42679da239ee",
+  "content_hash": "582b36b8c1eb03f432d18d31562b34a667a01efe51ee466e1bb45337b197cc5b",
+  "source": {
+    "path": "sources/articles/jack-clark-s-x-post.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/agentic-ai-foundation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "抓取内容无正文，无法确认具体主题；该条目作为宽泛智能体治理语境候选，保持复用。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "抓取内容无正文，无法确认具体主题；该条目作为宽泛 AI 公司语境候选，保持复用。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "抓取内容无正文，无法确认具体主题；该条目作为宽泛 AI 公司语境候选，保持复用。",
+    "topics/agentic-ai-foundation.md": "抓取内容无正文，无法确认具体主题；该条目作为宽泛智能体治理语境候选，保持复用。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/jack-clark-s-x-post.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-native-companies.md",
+      "topics/agentic-ai-foundation.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-native-companies.md": "抓取内容无正文，无法确认具体主题；该条目作为宽泛 AI 公司语境候选，保持复用。",
+      "topics/agentic-ai-foundation.md": "抓取内容无正文，无法确认具体主题；该条目作为宽泛智能体治理语境候选，保持复用。"
+    },
+    "notes": "抓取内容缺少正文，未进行事实扩展。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/jack-clark-s-x-post.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

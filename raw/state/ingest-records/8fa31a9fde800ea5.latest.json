@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T00:31:44.053Z",
+  "url": "https://x.com/dotey/status/2127150014069911865",
+  "slug": "8fa31a9fde800ea5",
+  "content_hash": "1694b663d54db2edf50e950a368a9ce9e08d7497d60dcb8bb1b466328f90d838",
+  "source": {
+    "path": "sources/articles/terence-tao-on-ai-turning-math-proofs-into-a-byproduct-concerns.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/llm-formal-verification.md",
+    "topics/intelligence-as-anthropocentric-benchmark.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "文章核心正是 AI 生成证明冲击同行评议与科研公开质询规范，与该主题最贴合。"
+    },
+    {
+      "path": "topics/intelligence-as-anthropocentric-benchmark.md",
+      "action": "unchanged",
+      "reason": "古德哈特定律与“指标刷爆后失去理解”的论述，契合智能作为人类中心主义指标的讨论。"
+    },
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "涉及前沿模型独立生成数学证明、形式化能力，与 LLM 形式化验证主题直接相关。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "陶哲轩对透明度缺失、认知外包与滥用风险的持续关切，与该主题一致。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-peer-review-science-adaptation.md": "文章核心正是 AI 生成证明冲击同行评议与科研公开质询规范，与该主题最贴合。",
+    "topics/llm-formal-verification.md": "涉及前沿模型独立生成数学证明、形式化能力，与 LLM 形式化验证主题直接相关。",
+    "topics/intelligence-as-anthropocentric-benchmark.md": "古德哈特定律与“指标刷爆后失去理解”的论述，契合智能作为人类中心主义指标的讨论。",
+    "topics/tech-misuse-concern-continuity.md": "陶哲轩对透明度缺失、认知外包与滥用风险的持续关切，与该主题一致。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/terence-tao-on-ai-turning-math-proofs-into-a-byproduct-concerns.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-peer-review-science-adaptation.md",
+      "topics/llm-formal-verification.md",
+      "topics/intelligence-as-anthropocentric-benchmark.md",
+      "topics/tech-misuse-concern-continuity.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-peer-review-science-adaptation.md": "文章核心正是 AI 生成证明冲击同行评议与科研公开质询规范，与该主题最贴合。",
+      "topics/llm-formal-verification.md": "涉及前沿模型独立生成数学证明、形式化能力，与 LLM 形式化验证主题直接相关。",
+      "topics/intelligence-as-anthropocentric-benchmark.md": "古德哈特定律与“指标刷爆后失去理解”的论述，契合智能作为人类中心主义指标的讨论。",
+      "topics/tech-misuse-concern-continuity.md": "陶哲轩对透明度缺失、认知外包与滥用风险的持续关切，与该主题一致。"
+    },
+    "notes": "文章为宝玉编译的 Hard Fork 播客对谈（受访：Terence Tao），涉及主观评价与未核实主张处已用「帖文称」标注；所有要点均取自原文，未引入外部事实或链接。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/terence-tao-on-ai-turning-math-proofs-into-a-byproduct-concerns.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

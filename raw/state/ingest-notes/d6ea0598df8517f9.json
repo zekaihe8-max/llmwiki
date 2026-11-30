@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agents-md-token-efficiency.md",
+    "topics/one-question-at-a-time.md",
+    "topics/deterministic-refactor-automerge.md"
+  ],
+  "selection_reasons": {
+    "topics/agents-md-token-efficiency.md": "帖文核心是 CLAUDE.md 这类项目指令文件的内容，与项目指令主题最接近。",
+    "topics/one-question-at-a-time.md": "规则强调不确定时先提问，与先澄清、一次只问一个问题的主题相关。",
+    "topics/deterministic-refactor-automerge.md": "规则强调只改必要处、不顺手重构邻近代码，与约束重构主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 CLAUDE.md 这类项目指令文件的内容，与项目指令主题最接近。"
+    },
+    {
+      "path": "topics/one-question-at-a-time.md",
+      "action": "unchanged",
+      "reason": "规则强调不确定时先提问，与先澄清、一次只问一个问题的主题相关。"
+    },
+    {
+      "path": "topics/deterministic-refactor-automerge.md",
+      "action": "unchanged",
+      "reason": "规则强调只改必要处、不顺手重构邻近代码，与约束重构主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文内容整理，未扩展外部事实。"
+}

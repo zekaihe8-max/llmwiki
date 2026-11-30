@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/multiagent-infra-four-problems.md",
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/ai-management-span-of-control.md"
+  ],
+  "selection_reasons": {
+    "topics/multiagent-infra-four-problems.md": "帖文涉及多个 Bot 的分工、协调与多智能体运行问题。",
+    "topics/personal-agent-foreman-over-coding-agents.md": "经理 Bot 监督协调其他 Bot，类似包工头式调度 Agent。",
+    "topics/ai-management-span-of-control.md": "单个 Bot 过载会漏任务，涉及管理跨度与负载分配。"
+  },
+  "topics": [
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "帖文涉及多个 Bot 的分工、协调与多智能体运行问题。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "经理 Bot 监督协调其他 Bot，类似包工头式调度 Agent。"
+    },
+    {
+      "path": "topics/ai-management-span-of-control.md",
+      "action": "unchanged",
+      "reason": "单个 Bot 过载会漏任务，涉及管理跨度与负载分配。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/elonmusk/status/2126413886576590925"
+}

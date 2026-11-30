@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/agent-identity-platform-keys.md",
+    "topics/agent-model-channel-tradeoffs.md"
+  ],
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文章核心是 Google 主号、Gmail、网盘等账号资产因风控连坐停用，属于账号与资产安全卫生。",
+    "topics/agent-identity-platform-keys.md": "文章讨论登录态、平台账号、第三方 Harness 与 API Key 替代路径，涉及 Agent 身份与平台握钥。",
+    "topics/agent-model-channel-tradeoffs.md": "文章比较官方客户端、agy、ACP T3 Code 与 AI Studio API Key 等模型接入渠道的稳定性和风险。"
+  },
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Google 主号、Gmail、网盘等账号资产因风控连坐停用，属于账号与资产安全卫生。"
+    },
+    {
+      "path": "topics/agent-identity-platform-keys.md",
+      "action": "unchanged",
+      "reason": "文章讨论登录态、平台账号、第三方 Harness 与 API Key 替代路径，涉及 Agent 身份与平台握钥。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "文章比较官方客户端、agy、ACP T3 Code 与 AI Studio API Key 等模型接入渠道的稳定性和风险。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文与嵌入内容整理，未核实外部事实。"
+}

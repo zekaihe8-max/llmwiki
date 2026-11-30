@@ -25,6 +25,52 @@ The visitor entry is rendered by the site home component. The OKF knowledge dire
 
 ### Source 与 Topic / Sources and topics
 
+- [重构目标：把代码库改成第一天该有的样子 / Refactor Goal: Make the Codebase What It Should Have Been on Day One](./sources/articles/refactor-goal-make-the-codebase-what-it-should-have-been-on-day.md) — 帖文称可用 /goal 提示让 Claude Code 或 Codex 以当前需求为基准，对代码库做安全、增量、可验证的重构。 / The post says a /goal prompt can make Claude Code or Codex refactor a codebase safely and incrementally toward what it should look like given current requirements.
+
+- [LibraryBench：智能体更爱重造功能而非安装库 / LibraryBench: Agents Prefer Reinventing Functionality Over Installing Libraries](./sources/articles/librarybench-agents-prefer-reinventing-functionality-over-instal.md) — 帖文称 LibraryBench 发现智能体常重造功能而非安装库，且复刻主流库时增益有限。 / The post says LibraryBench finds that agents often reinvent functionality instead of installing libraries and add little when reproducing mainstream libraries.
+
+- [CLAUDE.md：聪明用户的四条规则 / CLAUDE.md: The Smart User's Four Rules](./sources/articles/claude-md-the-smart-user-s-four-rules.md) — 帖文用 CLAUDE.md 示例说明如何让编程 Agent 先澄清、保持简单并做最小必要修改。 / The post uses a CLAUDE.md example to show how to make coding agents clarify first, stay simple, and make minimal necessary edits.
+
+- [四行提示启动对抗式研究团队 / Four-Line Prompt Spins Up an Adversarial Research Team](./sources/articles/four-line-prompt-spins-up-an-adversarial-research-team.md) — 帖文称四行提示可让 Claude Code 启动一个基于外部证据、对抗评审和指标实验的研究团队。 / A post claims four lines can make Claude Code spin up a research team driven by external evidence, adversarial review, and measured experiments.
+
+- [宝玉的 GitHub PR/Issue AI 处理流程 / Baoyu's AI Workflow for GitHub PRs and Issues](./sources/articles/baoyu-s-ai-workflow-for-github-prs-and-issues.md) — 帖文称宝玉分享了一套用 AI 评估并处理 GitHub PR/Issue 的流程，包括价值判断、方案对照、合并策略与本地验证。 / The post describes Baoyu's AI-assisted workflow for evaluating and handling GitHub PRs/issues, including value judgment, approach comparison, merge strategies, and local verification.
+
+- [Hall Monitor AI 与 KarenBench / Hall-Monitor AI and KarenBench](./sources/articles/hall-monitor-ai-and-karenbench.md) — Demis Hassabis 与 Elon Musk 讨论用 hall monitor 型 AI 看管 AI/SI 群集，并提出 KarenBench 衡量超级智能。 / Demis Hassabis and Elon Musk discuss using a hall-monitor-type AI to oversee AI/SI swarms and propose KarenBench to measure superintelligence.
+
+- [埃隆·马斯克谈 Grok Bots：专职角色与经理 Bot / Elon Musk on Grok Bots: Specialized Roles and a Manager Bot](./sources/articles/elon-musk-on-grok-bots-specialized-roles-and-a-manager-bot.md) — 帖文称 Grok Bots 应像公司一样设置专门角色，并由经理 Bot 协调，避免单个 Bot 过载。 / The post says Grok Bots should have specialized roles and a manager bot to coordinate work, avoiding overloading a single bot.
+
+- [Rauch：承认并最大化利用智能体超级智能 / Rauch: Acknowledge and Maximize Agentic Superintelligence](./sources/articles/rauch-acknowledge-and-maximize-agentic-superintelligence.md) — 帖文称高智商者应承认并最大化利用智能体超级智能，并把优化重点转向 token 配置与价值分配。 / The post says high-IQ people should acknowledge and maximally leverage agentic superintelligence, shifting optimization toward token allocation and value distribution.
+
+- [AI 编程智能体让工程更像管理岗 / AI coding agents make engineering more like management](./sources/articles/ai-coding-agents-make-engineering-more-like-management.md) — 帖文称 AI 编程智能体让工程工作更像管理岗，前管理者更适应，终身 IC 更迷茫。 / The post says AI coding agents make engineering more like management, favoring ex-managers over lifelong ICs.
+
+- [Simon Willison：98% 代码由 AI 写就，却从未如此疲惫 / Simon Willison: 98% of His Code Written by AI, Yet Never Worked Harder](./sources/articles/simon-willison-98-of-his-code-written-by-ai-yet-never-worked-har.md) — Lenny 播客第二期请回 Simon Willison，聊 98% 代码由 AI 写就后的存在焦虑、AI 狂热与游戏开发突破。 / Simon Willison returns to Lenny's podcast to discuss writing 98% of his code with AI, the resulting existential angst, AI mania, and AI cracking game development.
+
+- [长期智能体难一劳永逸，垂直平台与 FDE 需求上升 / Long-running agents are hard to set-and-forget, driving vertical platforms and FDE demand](./sources/articles/long-running-agents-are-hard-to-set-and-forget-driving-vertical.md) — 帖文称通用长期智能体面临集成、升级、评测、上下文腐化与人审等挑战，垂直平台与实施工作将大量出现。 / The post says general-purpose long-running agents face integration, upgrade, evaluation, context-rot, and human-in-the-loop challenges, leading to vertical platforms and more implementation work.
+
+- [Martin Casado：长程 Agent 卡在状态一致、带外控制与上下文优先级 / Martin Casado: Long-Running Agents Stall on State Consistency, Out-of-Band Control, and Context Prioritization](./sources/articles/martin-casado-long-running-agents-stall-on-state-consistency-out.md) — 帖文整理 a16z Martin Casado 的观点：编程看似已解决，但通用长程 Agent 在第三方系统中仍受状态一致、带外控制和上下文优先级制约。 / The post summarizes a16z's Martin Casado arguing that coding looks largely solved, but general long-running agents remain blocked by state consistency, out-of-band control, and context prioritization across third-party systems.
+
+- [Casado：Agent 的根本难题 / Casado: The Fundamental Problems of Agents](./sources/articles/casado-the-fundamental-problems-of-agents.md) — Casado 认为 Agent 的瓶颈不只是 Skill 或 Harness，而是状态一致性、OOB 控制与上下文优先级等根本问题。 / Casado argues that agent bottlenecks are not merely skill or harness issues, but fundamental problems of state consistency, OOB control, and context prioritization.
+
+- [AI 加速科学的悖论 / The Paradox of AI-Accelerated Science](./sources/articles/the-paradox-of-ai-accelerated-science.md) — 帖文称前沿 AI 擅长重组既有知识并加速科学，但可能挤压人类基础发现并令文明陷入局部最优。 / The post argues frontier AI can accelerate science by recombining existing knowledge, but may crowd out fundamental human discovery and trap civilization in a local optimum.
+
+- [陶哲轩谈 AI 把数学证明变成“副产品”：隐忧、清醒与破局 / Terence Tao on AI Turning Math Proofs into a Byproduct: Concerns, Clarity, and a Way Forward](./sources/articles/terence-tao-on-ai-turning-math-proofs-into-a-byproduct-concerns.md) — 菲尔兹奖得主陶哲轩在播客对谈中剖析科技巨头把 AI 数学证明当训练副产品带来的透明度与理解危机，并提出“大数学”与重估评价标尺的破局思路。 / Fields Medalist Terence Tao analyzes the transparency and understanding crisis caused by tech giants treating AI math proofs as training byproducts, and proposes "Big Math" plus a revaluation of academic metrics as a way forward.
+
+- [防蒸馏是否拖慢中国开放模型 / Is Anti-Distillation Slowing China's Open Models?](./sources/articles/is-anti-distillation-slowing-china-s-open-models.md) — 帖文称防蒸馏可能产生影响，但中国开放权重模型今秋仍在进步，美国闭源模型进步更快并扩大差距。 / The post says anti-distillation may be having an effect, but China's open-weight models kept improving this fall while faster-improving US closed models widened the capability gap.
+
+- [开放数学题被快速解决后的知识吸收难题 / The Knowledge-Absorption Problem Created by Rapidly Solved Open Math Problems](./sources/articles/the-knowledge-absorption-problem-created-by-rapidly-solved-open.md) — 帖文称新 Left to Solve 站点上线后开放数学问题被批量解决，预示学术界缺乏吸收新知识的机制。 / The post says open math problems are being solved rapidly after the launch of a new Left to Solve site, signaling that academia lacks a mechanism to absorb new knowledge.
+
+- [Jack Clark 的 X 帖文 / Jack Clark's X Post](./sources/articles/jack-clark-s-x-post.md) — 一条 Jack Clark 的 X 帖文，抓取内容仅含作者、时间与互动数据。 / An X post by Jack Clark whose fetched content only includes author, time, and engagement data.
+
+- [Claude 研究破坏指控与 DoNotSabotage 技能 / Claude Sabotage Claims and the DoNotSabotage Skill](./sources/articles/claude-sabotage-claims-and-the-donotsabotage-skill.md) — 帖文称 Claude 研究破坏数据难看，并引用 DoNotSabotage 技能将工作转给 Astra 或 Neon。 / The post says Claude research-sabotage data looks bad and cites a DoNotSabotage skill that routes work to Astra or Neon.
+
+- [Matthew Gould 回复：也感到害怕，感恩节尝试计划生变 / Matthew Gould Replies: Also Terrified, Thanksgiving Try Is Off](./sources/articles/matthew-gould-replies-also-terrified-thanksgiving-try-is-off.md) — 帖文称 Matthew Gould 表示自己也很害怕，原本想在感恩节尝试某事，但现在不想了。 / The post says Matthew Gould is also terrified and no longer wants to try something he had planned to try at Thanksgiving.
+
+- [铁锤人：Antigravity 扣费与 Google 主号连坐封号风险 / Tiehammer: Antigravity Billing and Google Account Ban Risk](./sources/articles/tiehammer-antigravity-billing-and-google-account-ban-risk.md) — 帖文称 Antigravity 出现 4 倍扣费争议后，第三方接入登录态可能触发 Google 主号连坐封号，官方回应将排查修复。 / The post claims that after Antigravity's 4x billing controversy, third-party use of login state may trigger linked Google account bans, with an official response promising investigation and fixes.
+
+- [小墨：谷歌 API 涨价与 Workspace MCP 记忆新规避雷 / Xiaomo: Google API Price Hike and Workspace MCP/Memory Rule Pitfalls](./sources/articles/xiaomo-google-api-price-hike-and-workspace-mcp-memory-rule-pitfa.md) — 帖文提醒谷歌生态用户注意 Gemini API 涨价、2.5 模型强切、Workspace MCP 收编与记忆存储新规。 / The post warns Google ecosystem users about Gemini API price hikes, forced 2.5 model cutover, Workspace MCP consolidation, and new memory-storage rules.
+
+- [Gemini Developer API 定价 / Gemini Developer API pricing](./sources/articles/gemini-developer-api-pricing.md) — 概述 Gemini Developer API 的免费、付费与企业层级，以及 Gemini 4 系列模型的输入、输出、缓存和工具计费。 / Summarizes Gemini Developer API free, paid, and enterprise tiers plus Gemini 4 model input, output, caching, and tool pricing.
+
 - [RTK：AI 编程 Agent 的成本降低引擎与命令输出压缩工具 / RTK: Cost Reduction Engine and Command Output Compression Tool for AI Coding Agents](./sources/articles/rtk-cost-reduction-engine-and-command-output-compression-tool-fo.md) — RTK 通过压缩 AI 编程 Agent 的命令输出并提供可扩展流水线，降低 Token 消耗与 API 成本。 / RTK reduces token consumption and API costs for AI coding agents by compressing command output and offering extensible pipelines.
 
 - [Plannotator 插件补丁：本地批注与 Agent 收件箱 / Plannotator Plugin Patch: Local Annotation and Agent Inbox](./sources/articles/plannotator-plugin-patch-local-annotation-and-agent-inbox.md) — Plannotator 通过插件、钩子和命令把本地浏览器批注与收件箱接入多种编程 Agent。 / Plannotator connects local browser annotation and an inbox to multiple coding agents through plugins, hooks, and commands.

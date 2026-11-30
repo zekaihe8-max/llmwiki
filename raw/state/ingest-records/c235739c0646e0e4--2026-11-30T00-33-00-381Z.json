@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T00:33:00.381Z",
+  "url": "https://x.com/shao__meng/status/2127185914489397308",
+  "slug": "c235739c0646e0e4",
+  "content_hash": "22d9c379e3f50768a00fa47255f737edc23a93366f6d8bfad263d4924d0c47d7",
+  "source": {
+    "path": "sources/articles/martin-casado-long-running-agents-stall-on-state-consistency-out.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/multiagent-infra-four-problems.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章讨论通用长程 Agent 为何离可投产很远，属于智能体规模化工程议题。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文中把上下文优先级列为根本问题，并强调排序难、窗口变大解决不了。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "文章核心是长程 Agent 的基建性难题，与状态一致、控制回路和上下文优先级高度相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/multiagent-infra-four-problems.md": "文章核心是长程 Agent 的基建性难题，与状态一致、控制回路和上下文优先级高度相关。",
+    "topics/context-engineering-for-agents.md": "文中把上下文优先级列为根本问题，并强调排序难、窗口变大解决不了。",
+    "topics/agent-scaled-engineering.md": "文章讨论通用长程 Agent 为何离可投产很远，属于智能体规模化工程议题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/martin-casado-long-running-agents-stall-on-state-consistency-out.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/multiagent-infra-four-problems.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/agent-scaled-engineering.md"
+    ],
+    "selection_reasons": {
+      "topics/multiagent-infra-four-problems.md": "文章核心是长程 Agent 的基建性难题，与状态一致、控制回路和上下文优先级高度相关。",
+      "topics/context-engineering-for-agents.md": "文中把上下文优先级列为根本问题，并强调排序难、窗口变大解决不了。",
+      "topics/agent-scaled-engineering.md": "文章讨论通用长程 Agent 为何离可投产很远，属于智能体规模化工程议题。"
+    },
+    "notes": "Raw slug: c235739c0646e0e4",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/martin-casado-long-running-agents-stall-on-state-consistency-out.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
