@@ -1,0 +1,33 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:20:57.629Z",
+  "url": "https://x.com/xiaomovps/status/2127354451984052699",
+  "slug": "7e212dfcb8c44069",
+  "content_hash": "0cbcf5bfba10e98dfbbd68ce237ca603871b00f058c27cf48d297d23851bb19b",
+  "source": {
+    "path": "sources/articles/pi-official-sandbox-yields-5-hardcore-new-plugins.md",
+    "action": "update"
+  },
+  "topics_consulted": [],
+  "topics": [],
+  "new_topic_reasons": {},
+  "selection_reasons": {},
+  "files_changed": [
+    "sources/articles/pi-official-sandbox-yields-5-hardcore-new-plugins.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [],
+    "selection_reasons": null,
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/pi-official-sandbox-yields-5-hardcore-new-plugins.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

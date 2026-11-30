@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:09:42.030Z",
+  "url": "https://x.com/shao__meng/status/2127302265241489430",
+  "slug": "f484843150216a36",
+  "content_hash": "b4a215d48276cf501f2d5d3143884e104871ef05257e1dcc80557a3047e28d3e",
+  "source": {
+    "path": "sources/articles/always-on-agents-mostly-sleep-claude-and-grok-bot-teams-explain.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/company-agent-harness.md",
+    "topics/agent-in-inbox.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/agent-auto-mode.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "文中讨论自动模式、凭据代理、挂起等待批准与不可逆操作人审，与自动模式主题重叠。"
+    },
+    {
+      "path": "topics/agent-in-inbox.md",
+      "action": "unchanged",
+      "reason": "事件收件箱是唤醒与持久化的关键原语，与该主题高度相关。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "文章核心即 William Hu 的五原语与公司级 Agent Harness 构建直接对应。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文中涉及提示缓存、长对话压缩与记忆分层，属上下文工程范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/company-agent-harness.md": "文章核心即 William Hu 的五原语与公司级 Agent Harness 构建直接对应。",
+    "topics/agent-in-inbox.md": "事件收件箱是唤醒与持久化的关键原语，与该主题高度相关。",
+    "topics/context-engineering-for-agents.md": "文中涉及提示缓存、长对话压缩与记忆分层，属上下文工程范畴。",
+    "topics/agent-auto-mode.md": "文中讨论自动模式、凭据代理、挂起等待批准与不可逆操作人审，与自动模式主题重叠。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/always-on-agents-mostly-sleep-claude-and-grok-bot-teams-explain.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/company-agent-harness.md",
+      "topics/agent-in-inbox.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/agent-auto-mode.md"
+    ],
+    "selection_reasons": {
+      "topics/company-agent-harness.md": "文章核心即 William Hu 的五原语与公司级 Agent Harness 构建直接对应。",
+      "topics/agent-in-inbox.md": "事件收件箱是唤醒与持久化的关键原语，与该主题高度相关。",
+      "topics/context-engineering-for-agents.md": "文中涉及提示缓存、长对话压缩与记忆分层，属上下文工程范畴。",
+      "topics/agent-auto-mode.md": "文中讨论自动模式、凭据代理、挂起等待批准与不可逆操作人审，与自动模式主题重叠。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/always-on-agents-mostly-sleep-claude-and-grok-bot-teams-explain.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

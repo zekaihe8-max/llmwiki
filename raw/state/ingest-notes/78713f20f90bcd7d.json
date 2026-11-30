@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/agent-output-to-notion-reading.md",
+    "topics/podcast-ai-fine-transcription-close-reads.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-assisted-clipping-and-notes.md": "RSS 阅读常与剪藏、媒体笔记和后续整理相关。",
+    "topics/agent-output-to-notion-reading.md": "页面涉及阅读入口与内容整理，和阅读产出场景接近。",
+    "topics/podcast-ai-fine-transcription-close-reads.md": "页面包含源文稿与转写提示，和 AI 转写精读主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "RSS 阅读常与剪藏、媒体笔记和后续整理相关。"
+    },
+    {
+      "path": "topics/agent-output-to-notion-reading.md",
+      "action": "unchanged",
+      "reason": "页面涉及阅读入口与内容整理，和阅读产出场景接近。"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "页面包含源文稿与转写提示，和 AI 转写精读主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "抓取到的正文主要为页面界面与提示文本，未包含可核实的 RSS 阅读实质内容。"
+}

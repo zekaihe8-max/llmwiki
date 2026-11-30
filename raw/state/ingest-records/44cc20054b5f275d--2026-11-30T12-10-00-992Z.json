@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:10:00.992Z",
+  "url": "https://x.com/0xLogicrw/status/2127292002433912931",
+  "slug": "44cc20054b5f275d",
+  "content_hash": "87b7e1531ba0411ce88f6eaf3ed335b6ddcb60e157100d1602128421e8f7e0d5",
+  "source": {
+    "path": "sources/articles/axiom-math-founded-by-hong-letong-uses-claude-and-lean-4-to-prov.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/llm-formal-verification.md",
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/ai-native-companies.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "Axiom Math 是以 AI 为核心的数学公司，符合 AI 原生公司议题。"
+    },
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "AI 参与前沿数学猜想证明并开源代码论文，涉及科研实践与审验适配。"
+    },
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Lean 4 形式化证明与 LLM 辅助数学证明，直接命题该主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/llm-formal-verification.md": "文章核心是 Lean 4 形式化证明与 LLM 辅助数学证明，直接命题该主题。",
+    "topics/ai-peer-review-science-adaptation.md": "AI 参与前沿数学猜想证明并开源代码论文，涉及科研实践与审验适配。",
+    "topics/ai-native-companies.md": "Axiom Math 是以 AI 为核心的数学公司，符合 AI 原生公司议题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/axiom-math-founded-by-hong-letong-uses-claude-and-lean-4-to-prov.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/llm-formal-verification.md",
+      "topics/ai-peer-review-science-adaptation.md",
+      "topics/ai-native-companies.md"
+    ],
+    "selection_reasons": {
+      "topics/llm-formal-verification.md": "文章核心是 Lean 4 形式化证明与 LLM 辅助数学证明，直接命题该主题。",
+      "topics/ai-peer-review-science-adaptation.md": "AI 参与前沿数学猜想证明并开源代码论文，涉及科研实践与审验适配。",
+      "topics/ai-native-companies.md": "Axiom Math 是以 AI 为核心的数学公司，符合 AI 原生公司议题。"
+    },
+    "notes": "所有主张均基于提供的帖文摘录，未引入外部事实或 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/axiom-math-founded-by-hong-letong-uses-claude-and-lean-4-to-prov.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

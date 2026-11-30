@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/claude-subscription-risk-control-weights.md"
+  ],
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文章核心围绕 Google 主账号被封、服务隔离与数据安全，直接对应账号与资产安全卫生议题。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "文中建议将个人生活主号与实验性开发号分开，涉及云环境隔离与备份，与该议题高度相关。",
+    "topics/claude-subscription-risk-control-weights.md": "事件涉及订阅试用触发的风控误判与权重机制，与订阅风控权重议题有技术层面的呼应。"
+  },
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章核心围绕 Google 主账号被封、服务隔离与数据安全，直接对应账号与资产安全卫生议题。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "文中建议将个人生活主号与实验性开发号分开，涉及云环境隔离与备份，与该议题高度相关。"
+    },
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "事件涉及订阅试用触发的风控误判与权重机制，与订阅风控权重议题有技术层面的呼应。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source: https://x.com/dotey/status/2127234876529119588"
+}

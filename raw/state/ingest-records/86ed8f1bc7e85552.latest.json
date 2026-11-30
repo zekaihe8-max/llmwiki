@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:02:26.125Z",
+  "url": "https://podbay.qiaomu.ai/",
+  "slug": "86ed8f1bc7e85552",
+  "content_hash": "0d11613db7ddefd9871e5222ce598d318c78ceb6bbe85adfb1bdfa8ac13ce792",
+  "source": {
+    "path": "sources/articles/podbay-multi-track-podcast-recording-tool.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/voice-input-oral-vs-document-for-agents.md",
+    "topics/ai-assisted-clipping-and-notes.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "涉及媒体笔记与剪辑辅助，与音效板和章节功能有相邻关系"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "播客录音与音频内容主题最贴近 Podbay 工具定位"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "涉及麦克风输入与语音采集，与多轨录音功能相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/podcast-ai-fine-transcription-close-reads.md": "播客录音与音频内容主题最贴近 Podbay 工具定位",
+    "topics/voice-input-oral-vs-document-for-agents.md": "涉及麦克风输入与语音采集，与多轨录音功能相关",
+    "topics/ai-assisted-clipping-and-notes.md": "涉及媒体笔记与剪辑辅助，与音效板和章节功能有相邻关系"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/podbay-multi-track-podcast-recording-tool.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/podcast-ai-fine-transcription-close-reads.md",
+      "topics/voice-input-oral-vs-document-for-agents.md",
+      "topics/ai-assisted-clipping-and-notes.md"
+    ],
+    "selection_reasons": {
+      "topics/podcast-ai-fine-transcription-close-reads.md": "播客录音与音频内容主题最贴近 Podbay 工具定位",
+      "topics/voice-input-oral-vs-document-for-agents.md": "涉及麦克风输入与语音采集，与多轨录音功能相关",
+      "topics/ai-assisted-clipping-and-notes.md": "涉及媒体笔记与剪辑辅助，与音效板和章节功能有相邻关系"
+    },
+    "notes": "来源仅为一段功能介绍，未提及定价、平台或发布日期，故未编造相关事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/podbay-multi-track-podcast-recording-tool.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

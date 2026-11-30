@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/agentic-video-editing.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/laptop-light-battery-remote-ai-coding.md"
+  ],
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "帖文以「扔掉 4090」为钩子，主张零本地显卡、改用云端算力，与消费级 GPU 算力解锁主题最接近。",
+    "topics/agentic-video-editing.md": "演示内容是 AI 生成并升清的《龙珠》打戏视频，属于智能体视频剪辑/生成范畴。",
+    "topics/premium-ai-subscription-value.md": "核心卖点是 Google AI 订阅白送的 Colab 算力（Pro 200/Ultra 1000），与高端 AI 订阅价值直接相关。",
+    "topics/laptop-light-battery-remote-ai-coding.md": "用一台 MacBook Air 作瘦客户端远程遥控云端算力，与远程 AI 工作时笔记本只需轻薄的思路相通。"
+  },
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "帖文以「扔掉 4090」为钩子，主张零本地显卡、改用云端算力，与消费级 GPU 算力解锁主题最接近。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "演示内容是 AI 生成并升清的《龙珠》打戏视频，属于智能体视频剪辑/生成范畴。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "核心卖点是 Google AI 订阅白送的 Colab 算力（Pro 200/Ultra 1000），与高端 AI 订阅价值直接相关。"
+    },
+    {
+      "path": "topics/laptop-light-battery-remote-ai-coding.md",
+      "action": "unchanged",
+      "reason": "用一台 MacBook Air 作瘦客户端远程遥控云端算力，与远程 AI 工作时笔记本只需轻薄的思路相通。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Raw slug: d3b095477a079cd5。帖文中的显存、速度、算力与坑数等数字均未经独立核实，正文以「帖文称」标注；Fable5.2 等名称按原文照录。"
+}

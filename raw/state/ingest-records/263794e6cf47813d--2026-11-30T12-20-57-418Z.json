@@ -1,0 +1,74 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:20:57.418Z",
+  "url": "https://x.com/servasyy_ai/status/2127254272651968897",
+  "slug": "263794e6cf47813d",
+  "content_hash": "2205dab7d9ee49a2f15822f639f24bbf3536259a8eaa826b1cf3f780de8c5b0e",
+  "source": {
+    "path": "sources/articles/don-t-waste-google-subscription-s-free-a100-master-google-ai-200.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/agent-compute-and-governance.md",
+    "topics/laptop-light-battery-remote-ai-coding.md",
+    "topics/agentic-video-editing.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文章核心是管理与调度 Google Colab 计算单元（CU）和云端 GPU 算力，属智能体/个人算力治理范畴。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文中详细实测 ComfyUI + MiniMax H3 图生视频、FlashVSR+ 超分及 ffmpeg 本地收口，属智能体视频剪辑与流水线。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "通过 Colab CLI 借用云端 T4/L4/A100 而无需本地独显，属消费级 GPU AI 算力解锁与替代方案。"
+    },
+    {
+      "path": "topics/laptop-light-battery-remote-ai-coding.md",
+      "action": "unchanged",
+      "reason": "全文在一台无独显的 MacBook Air 上远程完成重型 3D 渲染与 AI 视频，印证轻本远程 AI 作业。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-compute-and-governance.md": "文章核心是管理与调度 Google Colab 计算单元（CU）和云端 GPU 算力，属智能体/个人算力治理范畴。",
+    "topics/laptop-light-battery-remote-ai-coding.md": "全文在一台无独显的 MacBook Air 上远程完成重型 3D 渲染与 AI 视频，印证轻本远程 AI 作业。",
+    "topics/agentic-video-editing.md": "文中详细实测 ComfyUI + MiniMax H3 图生视频、FlashVSR+ 超分及 ffmpeg 本地收口，属智能体视频剪辑与流水线。",
+    "topics/gpu-ai-compute-unlock.md": "通过 Colab CLI 借用云端 T4/L4/A100 而无需本地独显，属消费级 GPU AI 算力解锁与替代方案。"
+  },
+  "files_changed": [
+    "sources/articles/don-t-waste-google-subscription-s-free-a100-master-google-ai-200.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-compute-and-governance.md",
+      "topics/laptop-light-battery-remote-ai-coding.md",
+      "topics/agentic-video-editing.md",
+      "topics/gpu-ai-compute-unlock.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-compute-and-governance.md": "文章核心是管理与调度 Google Colab 计算单元（CU）和云端 GPU 算力，属智能体/个人算力治理范畴。",
+      "topics/laptop-light-battery-remote-ai-coding.md": "全文在一台无独显的 MacBook Air 上远程完成重型 3D 渲染与 AI 视频，印证轻本远程 AI 作业。",
+      "topics/agentic-video-editing.md": "文中详细实测 ComfyUI + MiniMax H3 图生视频、FlashVSR+ 超分及 ffmpeg 本地收口，属智能体视频剪辑与流水线。",
+      "topics/gpu-ai-compute-unlock.md": "通过 Colab CLI 借用云端 T4/L4/A100 而无需本地独显，属消费级 GPU AI 算力解锁与替代方案。"
+    },
+    "notes": "来源为 X 平台 @servasyy_ai 的长文文章，所有数据均来自该文实测记录，未引入外部事实。",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/don-t-waste-google-subscription-s-free-a100-master-google-ai-200.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/open-source-in-ai-assistant-editing.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/unified-agent-resource-library.md"
+  ],
+  "selection_reasons": {
+    "topics/open-source-in-ai-assistant-editing.md": "帖文核心是开源插件被装进 Antigravity 这类 AI 助手侧边栏使用。",
+    "topics/ai-assisted-clipping-and-notes.md": "RSS 阅读与电子书划线导出笔记对应 AI 辅助剪藏与媒体笔记。",
+    "topics/unified-agent-resource-library.md": "UI 参考、组件词典、模板字体等资源被整理成可喂给 Agent 的资源库。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "帖文核心是开源插件被装进 Antigravity 这类 AI 助手侧边栏使用。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "RSS 阅读与电子书划线导出笔记对应 AI 辅助剪藏与媒体笔记。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "UI 参考、组件词典、模板字体等资源被整理成可喂给 Agent 的资源库。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文与嵌入卡片信息整理，未补充外部事实。"
+}

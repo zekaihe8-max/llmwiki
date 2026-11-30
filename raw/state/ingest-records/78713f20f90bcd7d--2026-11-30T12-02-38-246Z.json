@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:02:38.246Z",
+  "url": "https://rss.qiaomu.ai/",
+  "slug": "78713f20f90bcd7d",
+  "content_hash": "6b11bce11235bab4444e1d3067daa3b546e268f46400814b0d00c7a64edcd48a",
+  "source": {
+    "path": "sources/articles/rss-reading.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/agent-output-to-notion-reading.md",
+    "topics/podcast-ai-fine-transcription-close-reads.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-output-to-notion-reading.md",
+      "action": "unchanged",
+      "reason": "页面涉及阅读入口与内容整理，和阅读产出场景接近。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "RSS 阅读常与剪藏、媒体笔记和后续整理相关。"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "页面包含源文稿与转写提示，和 AI 转写精读主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-assisted-clipping-and-notes.md": "RSS 阅读常与剪藏、媒体笔记和后续整理相关。",
+    "topics/agent-output-to-notion-reading.md": "页面涉及阅读入口与内容整理，和阅读产出场景接近。",
+    "topics/podcast-ai-fine-transcription-close-reads.md": "页面包含源文稿与转写提示，和 AI 转写精读主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/rss-reading.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/agent-output-to-notion-reading.md",
+      "topics/podcast-ai-fine-transcription-close-reads.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-assisted-clipping-and-notes.md": "RSS 阅读常与剪藏、媒体笔记和后续整理相关。",
+      "topics/agent-output-to-notion-reading.md": "页面涉及阅读入口与内容整理，和阅读产出场景接近。",
+      "topics/podcast-ai-fine-transcription-close-reads.md": "页面包含源文稿与转写提示，和 AI 转写精读主题相关。"
+    },
+    "notes": "抓取到的正文主要为页面界面与提示文本，未包含可核实的 RSS 阅读实质内容。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/rss-reading.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

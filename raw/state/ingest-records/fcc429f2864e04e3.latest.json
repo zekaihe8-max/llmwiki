@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:03:44.231Z",
+  "url": "https://x.com/lxfater/status/2127248216185766256",
+  "slug": "fcc429f2864e04e3",
+  "content_hash": "92dcac0706cc928492380fc0ab3f9ce40f9dc784266cdc536fdb4febabd3caac",
+  "source": {
+    "path": "sources/articles/antigravity-ban-reversed-overnight-dormant-account-claiming-a-tr.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/claude-subscription-risk-control-weights.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/agents-md-token-efficiency.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Google 主号被封又解封、账号安全，与账号与资产安全卫生主题最贴近。"
+    },
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "官方解法把定制指令挪进 AGENTS.md 或 Skill 以恢复正常倍率，契合项目指令与 Token 效率主题。"
+    },
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "闲置号突然领试用触发反欺诈风控，与订阅风控权重主题的风控机制高度对应。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "1.5.17 自定义 --agent 的 4 倍扣费与额度消耗，直接对应编程 Agent 体验与额度主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文章核心是 Google 主号被封又解封、账号安全，与账号与资产安全卫生主题最贴近。",
+    "topics/claude-subscription-risk-control-weights.md": "闲置号突然领试用触发反欺诈风控，与订阅风控权重主题的风控机制高度对应。",
+    "topics/coding-agent-ux-vs-quota.md": "1.5.17 自定义 --agent 的 4 倍扣费与额度消耗，直接对应编程 Agent 体验与额度主题。",
+    "topics/agents-md-token-efficiency.md": "官方解法把定制指令挪进 AGENTS.md 或 Skill 以恢复正常倍率，契合项目指令与 Token 效率主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/antigravity-ban-reversed-overnight-dormant-account-claiming-a-tr.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/claude-subscription-risk-control-weights.md",
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/agents-md-token-efficiency.md"
+    ],
+    "selection_reasons": {
+      "topics/account-and-asset-security-hygiene.md": "文章核心是 Google 主号被封又解封、账号安全，与账号与资产安全卫生主题最贴近。",
+      "topics/claude-subscription-risk-control-weights.md": "闲置号突然领试用触发反欺诈风控，与订阅风控权重主题的风控机制高度对应。",
+      "topics/coding-agent-ux-vs-quota.md": "1.5.17 自定义 --agent 的 4 倍扣费与额度消耗，直接对应编程 Agent 体验与额度主题。",
+      "topics/agents-md-token-efficiency.md": "官方解法把定制指令挪进 AGENTS.md 或 Skill 以恢复正常倍率，契合项目指令与 Token 效率主题。"
+    },
+    "notes": "文章为 @lxfater 转述并含未核实主张（如浏览量、官方表态），摘要以「帖文称」标注；未新增 URL 或文外事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/antigravity-ban-reversed-overnight-dormant-account-claiming-a-tr.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

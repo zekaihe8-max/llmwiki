@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/open-source-in-ai-assistant-editing.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "帖文核心是本地 AI 视频剪辑与 Agent 驱动剪辑，直接命中该主题。",
+    "topics/open-source-in-ai-assistant-editing.md": "Scarlet 是 MIT 开源的 AI 助手自然语言剪辑工具，与该主题高度相关。",
+    "topics/ai-assisted-clipping-and-notes.md": "文中提到自动剪辑废片、字幕与动效标题，属 AI 辅助剪辑与媒体笔记范畴。",
+    "topics/agent-skill-authoring.md": "帖文提到将剪辑套路做成 Markdown Skill，敲斜杠调用，涉及 Agent Skill 编写。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文核心是本地 AI 视频剪辑与 Agent 驱动剪辑，直接命中该主题。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "Scarlet 是 MIT 开源的 AI 助手自然语言剪辑工具，与该主题高度相关。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "文中提到自动剪辑废片、字幕与动效标题，属 AI 辅助剪辑与媒体笔记范畴。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文提到将剪辑套路做成 Markdown Skill，敲斜杠调用，涉及 Agent Skill 编写。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未独立核实的主张均源自该帖文；文中模型名称按帖文原文“Gemini 4 Neon”保留。"
+}

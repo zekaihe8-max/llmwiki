@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:04:44.585Z",
+  "url": "https://x.com/xiaomovps/status/2127337455141753237",
+  "slug": "17242c8e1d083b48",
+  "content_hash": "d19408f3170f899c9b9c900d2049d2302cb98ff73bdd763576a52dd46ed7a103",
+  "source": {
+    "path": "sources/articles/5-minimal-open-source-libraries-for-reading-agent-harness-source.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/company-agent-harness.md",
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/minimal-core-community-extensions.md",
+    "topics/reuse-before-write.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "同讲 Agent Harness 的构成原语，本文正是把这些原语拆成可读的最小实现。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "第二个库直接横比四套 Harness，与既有的 Harness 对比主题高度重合。"
+    },
+    {
+      "path": "topics/minimal-core-community-extensions.md",
+      "action": "unchanged",
+      "reason": "五个库的共同卖点就是极简核心加教学扩展，与该主题一致。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "帖文主旨是先读现成极简库再动手，属于先复用再编写。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/company-agent-harness.md": "同讲 Agent Harness 的构成原语，本文正是把这些原语拆成可读的最小实现。",
+    "topics/harness-comparison-beyond-tokens.md": "第二个库直接横比四套 Harness，与既有的 Harness 对比主题高度重合。",
+    "topics/minimal-core-community-extensions.md": "五个库的共同卖点就是极简核心加教学扩展，与该主题一致。",
+    "topics/reuse-before-write.md": "帖文主旨是先读现成极简库再动手，属于先复用再编写。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/5-minimal-open-source-libraries-for-reading-agent-harness-source.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/company-agent-harness.md",
+      "topics/harness-comparison-beyond-tokens.md",
+      "topics/minimal-core-community-extensions.md",
+      "topics/reuse-before-write.md"
+    ],
+    "selection_reasons": {
+      "topics/company-agent-harness.md": "同讲 Agent Harness 的构成原语，本文正是把这些原语拆成可读的最小实现。",
+      "topics/harness-comparison-beyond-tokens.md": "第二个库直接横比四套 Harness，与既有的 Harness 对比主题高度重合。",
+      "topics/minimal-core-community-extensions.md": "五个库的共同卖点就是极简核心加教学扩展，与该主题一致。",
+      "topics/reuse-before-write.md": "帖文主旨是先读现成极简库再动手，属于先复用再编写。"
+    },
+    "notes": "文中五个 GitHub 链接均为 t.co 短链，未展开为完整仓库地址；Star 数与跑分均为帖文自述，未独立核实。文末还附带一条 11 月 29 日的相关帖文（Harness 记忆 5 篇好文），本次未纳入正文。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/5-minimal-open-source-libraries-for-reading-agent-harness-source.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

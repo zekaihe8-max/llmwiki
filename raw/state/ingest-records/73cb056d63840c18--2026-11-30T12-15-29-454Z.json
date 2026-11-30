@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:15:29.454Z",
+  "url": "https://x.com/xiaomovps/status/2127298332049678465",
+  "slug": "73cb056d63840c18",
+  "content_hash": "f9196e68af42ffaf4adec11f4fa5c8206f23dec20635b7b40109e7c392f5c694",
+  "source": {
+    "path": "sources/articles/five-open-source-subscription-alternatives-amid-google-black-fri.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章提醒自建服务锁公网端口、拉最新镜像修复漏洞，并涉及账号与资产安全习惯。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "虽非 Agent 场景，但个人服务器或云环境的备份、隔离与检查可复用该主题。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章讨论订阅折扣、续费成本与开源平替价值，可复用订阅价值判断主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文章提醒自建服务锁公网端口、拉最新镜像修复漏洞，并涉及账号与资产安全习惯。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "虽非 Agent 场景，但个人服务器或云环境的备份、隔离与检查可复用该主题。",
+    "topics/premium-ai-subscription-value.md": "文章讨论订阅折扣、续费成本与开源平替价值，可复用订阅价值判断主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/five-open-source-subscription-alternatives-amid-google-black-fri.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/personal-agent-cloud-env-pitfalls.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/account-and-asset-security-hygiene.md": "文章提醒自建服务锁公网端口、拉最新镜像修复漏洞，并涉及账号与资产安全习惯。",
+      "topics/personal-agent-cloud-env-pitfalls.md": "虽非 Agent 场景，但个人服务器或云环境的备份、隔离与检查可复用该主题。",
+      "topics/premium-ai-subscription-value.md": "文章讨论订阅折扣、续费成本与开源平替价值，可复用订阅价值判断主题。"
+    },
+    "notes": "文章为 X 帖文，Star 数、漏洞修复与备份建议均以帖文表述为准。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/five-open-source-subscription-alternatives-amid-google-black-fri.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

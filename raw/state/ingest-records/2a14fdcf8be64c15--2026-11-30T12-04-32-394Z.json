@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:04:32.394Z",
+  "url": "https://x.com/lxfater/status/2127228154590724459",
+  "slug": "2a14fdcf8be64c15",
+  "content_hash": "40ab3b0f8368ca9ba4e10073ea1a38e78e838a2f0c0d22e9350defd17c365a54",
+  "source": {
+    "path": "sources/articles/uu-remote-s-official-linux-beta-taking-over-a-home-ubuntu-infere.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/phone-own-server-agent-workbench.md",
+    "topics/laptop-light-battery-remote-ai-coding.md",
+    "topics/computer-use.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "文章主体是远程桌面控制与文件传输，涉及延迟、画质与操作跟手度，与 Computer Use 主题相关。"
+    },
+    {
+      "path": "topics/laptop-light-battery-remote-ai-coding.md",
+      "action": "unchanged",
+      "reason": "作者躺床上 Vibe Coding、不想起身切屏幕，属于远程 AI Coding 的触发场景。"
+    },
+    {
+      "path": "topics/phone-own-server-agent-workbench.md",
+      "action": "unchanged",
+      "reason": "核心场景是掏出手机远程打开并操作家中 Ubuntu 机器的桌面，与「手机连自有服务器操控工作台」最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/phone-own-server-agent-workbench.md": "核心场景是掏出手机远程打开并操作家中 Ubuntu 机器的桌面，与「手机连自有服务器操控工作台」最接近。",
+    "topics/laptop-light-battery-remote-ai-coding.md": "作者躺床上 Vibe Coding、不想起身切屏幕，属于远程 AI Coding 的触发场景。",
+    "topics/computer-use.md": "文章主体是远程桌面控制与文件传输，涉及延迟、画质与操作跟手度，与 Computer Use 主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/uu-remote-s-official-linux-beta-taking-over-a-home-ubuntu-infere.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/phone-own-server-agent-workbench.md",
+      "topics/laptop-light-battery-remote-ai-coding.md",
+      "topics/computer-use.md"
+    ],
+    "selection_reasons": {
+      "topics/phone-own-server-agent-workbench.md": "核心场景是掏出手机远程打开并操作家中 Ubuntu 机器的桌面，与「手机连自有服务器操控工作台」最接近。",
+      "topics/laptop-light-battery-remote-ai-coding.md": "作者躺床上 Vibe Coding、不想起身切屏幕，属于远程 AI Coding 的触发场景。",
+      "topics/computer-use.md": "文章主体是远程桌面控制与文件传输，涉及延迟、画质与操作跟手度，与 Computer Use 主题相关。"
+    },
+    "notes": "所有性能、兼容性与免费政策均来自帖文作者个人实测或转述，未经独立核实，摘要中用「帖文称」「作者称」标注；未补充 UU 远程的厂商归属等文章未提及的信息。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/uu-remote-s-official-linux-beta-taking-over-a-home-ubuntu-infere.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

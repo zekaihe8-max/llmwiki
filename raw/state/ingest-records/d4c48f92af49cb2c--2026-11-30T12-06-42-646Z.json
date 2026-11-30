@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:06:42.646Z",
+  "url": "https://x.com/xiaomovps/status/2127282464964087841",
+  "slug": "d4c48f92af49cb2c",
+  "content_hash": "ee9af5220f8b8e87f8c9789ce908abe41c20dea3ad317e4eea6b74903991aa3b",
+  "source": {
+    "path": "sources/articles/after-reading-feng-ji-s-essay-more-skeptical-of-one-person-ai-is.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/peer-economics-before-vibe-coding.md",
+    "topics/ai-native-companies.md",
+    "topics/geo-personal-website-first-step.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "文章直接回应“一个人加 AI 就是一家公司”的 AI 原生公司叙事，并给出更冷静的入口与信任判断。"
+    },
+    {
+      "path": "topics/geo-personal-website-first-step.md",
+      "action": "unchanged",
+      "reason": "结论强调真实入口、被点开名字和长期信任，与个人网站、友情链接作为入口资产的主题相近。"
+    },
+    {
+      "path": "topics/peer-economics-before-vibe-coding.md",
+      "action": "unchanged",
+      "reason": "帖文核心正是 AI 降低门槛后，普通人做内容或产品前必须面对同行竞争与赚钱现实。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/peer-economics-before-vibe-coding.md": "帖文核心正是 AI 降低门槛后，普通人做内容或产品前必须面对同行竞争与赚钱现实。",
+    "topics/ai-native-companies.md": "文章直接回应“一个人加 AI 就是一家公司”的 AI 原生公司叙事，并给出更冷静的入口与信任判断。",
+    "topics/geo-personal-website-first-step.md": "结论强调真实入口、被点开名字和长期信任，与个人网站、友情链接作为入口资产的主题相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/after-reading-feng-ji-s-essay-more-skeptical-of-one-person-ai-is.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/peer-economics-before-vibe-coding.md",
+      "topics/ai-native-companies.md",
+      "topics/geo-personal-website-first-step.md"
+    ],
+    "selection_reasons": {
+      "topics/peer-economics-before-vibe-coding.md": "帖文核心正是 AI 降低门槛后，普通人做内容或产品前必须面对同行竞争与赚钱现实。",
+      "topics/ai-native-companies.md": "文章直接回应“一个人加 AI 就是一家公司”的 AI 原生公司叙事，并给出更冷静的入口与信任判断。",
+      "topics/geo-personal-website-first-step.md": "结论强调真实入口、被点开名字和长期信任，与个人网站、友情链接作为入口资产的主题相近。"
+    },
+    "notes": "未创建新主题；内容均基于帖文转述，未补充外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/after-reading-feng-ji-s-essay-more-skeptical-of-one-person-ai-is.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

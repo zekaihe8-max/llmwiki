@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "帖文核心是消费级显卡（RTX 3060、AMD RX 9060 XT、Mac）本地推理大模型，直接对应消费级 GPU AI 算力解锁主题。",
+    "topics/open-weight-frontier-models.md": "MiniMax H3 属于开放权重前沿视频生成模型，帖文聚焦其社区工程移植与本地运行。",
+    "topics/local-open-assistant-models.md": "内容涉及本地开放模型的部署与运行，虽侧重视频生成而非助手，但属本地开放模型范畴。"
+  },
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "帖文核心是消费级显卡（RTX 3060、AMD RX 9060 XT、Mac）本地推理大模型，直接对应消费级 GPU AI 算力解锁主题。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "MiniMax H3 属于开放权重前沿视频生成模型，帖文聚焦其社区工程移植与本地运行。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "内容涉及本地开放模型的部署与运行，虽侧重视频生成而非助手，但属本地开放模型范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 帖文，未核实仓库链接与具体性能数据，已在摘要中用「帖文称」标注未核实主张。"
+}

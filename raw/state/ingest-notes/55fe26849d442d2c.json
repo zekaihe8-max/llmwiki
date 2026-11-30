@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/llm-maintained-wiki.md",
+    "topics/unified-agent-resource-library.md",
+    "topics/ai-assisted-clipping-and-notes.md"
+  ],
+  "selection_reasons": {
+    "topics/llm-maintained-wiki.md": "该主题涉及由模型维护的知识库/维基，与 Notebook API 管理持久笔记本和来源相近。",
+    "topics/unified-agent-resource-library.md": "该主题关注跨 Agent 的统一资源库，与 API 将多来源材料纳入 notebook 的资源管理思路相近。",
+    "topics/ai-assisted-clipping-and-notes.md": "该主题涉及 AI 辅助剪藏与媒体笔记，与摄入网页、视频和文件形成可检索笔记的能力相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/llm-maintained-wiki.md",
+      "action": "unchanged",
+      "reason": "该主题涉及由模型维护的知识库/维基，与 Notebook API 管理持久笔记本和来源相近。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "该主题关注跨 Agent 的统一资源库，与 API 将多来源材料纳入 notebook 的资源管理思路相近。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "该主题涉及 AI 辅助剪藏与媒体笔记，与摄入网页、视频和文件形成可检索笔记的能力相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "原文在 REST 示例处截断，本摘要仅基于可见内容。"
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:11:31.573Z",
+  "url": "https://x.com/0xLogicrw/status/2127289717611991361",
+  "slug": "931d370888b96efc",
+  "content_hash": "7f20e1c1a133a0ecf6644534573d5c46e9dc41fad6fa766f69f6e53cfc7d712e",
+  "source": {
+    "path": "sources/articles/us-discusses-adding-nvidia-jetson-series-to-chip-export-controls.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/programmable-edge-compute.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "涉及美国算力优势与中国技术获取的博弈，与对华芯片出口管制主题密切相关。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "Jetson 属于 GPU/AI 计算芯片，讨论其出口管制与消费级及边缘 AI 算力管制相关。"
+    },
+    {
+      "path": "topics/programmable-edge-compute.md",
+      "action": "unchanged",
+      "reason": "Jetson 系列广泛用于机器人边缘计算，属于可编程边缘计算设备范畴。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "出口管制属于对技术在机器人等领域潜在滥用的关切与连续性管理。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/china-open-source-lead-us-compute.md": "涉及美国算力优势与中国技术获取的博弈，与对华芯片出口管制主题密切相关。",
+    "topics/gpu-ai-compute-unlock.md": "Jetson 属于 GPU/AI 计算芯片，讨论其出口管制与消费级及边缘 AI 算力管制相关。",
+    "topics/programmable-edge-compute.md": "Jetson 系列广泛用于机器人边缘计算，属于可编程边缘计算设备范畴。",
+    "topics/tech-misuse-concern-continuity.md": "出口管制属于对技术在机器人等领域潜在滥用的关切与连续性管理。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/us-discusses-adding-nvidia-jetson-series-to-chip-export-controls.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/china-open-source-lead-us-compute.md",
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/programmable-edge-compute.md",
+      "topics/tech-misuse-concern-continuity.md"
+    ],
+    "selection_reasons": {
+      "topics/china-open-source-lead-us-compute.md": "涉及美国算力优势与中国技术获取的博弈，与对华芯片出口管制主题密切相关。",
+      "topics/gpu-ai-compute-unlock.md": "Jetson 属于 GPU/AI 计算芯片，讨论其出口管制与消费级及边缘 AI 算力管制相关。",
+      "topics/programmable-edge-compute.md": "Jetson 系列广泛用于机器人边缘计算，属于可编程边缘计算设备范畴。",
+      "topics/tech-misuse-concern-continuity.md": "出口管制属于对技术在机器人等领域潜在滥用的关切与连续性管理。"
+    },
+    "notes": "抓取页面还包含一条关于 Meta 与傅利叶合作的人形机器人原型的旧帖，但本摘要仅聚焦 Jetson 出口管制讨论。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/us-discusses-adding-nvidia-jetson-series-to-chip-export-controls.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

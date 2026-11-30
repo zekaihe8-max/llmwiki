@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-11-30T12:08:11.986Z",
+  "url": "https://x.com/dingyi/status/2127310669318156774",
+  "slug": "c76692420848cdbf",
+  "content_hash": "303980626cf49b971a2dec32d9e7143a15c3ad9324c1b7e8689e06201bc0ac99",
+  "source": {
+    "path": "sources/articles/ai-slop-traffic-cliques-and-the-gui-zang-dispute-in-the-chinese.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/community-evals-vs-score-hype.md",
+    "topics/ai-product-self-rec-amplify.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-product-self-rec-amplify.md",
+      "action": "unchanged",
+      "reason": "帖文批评 AI 博主自荐、互推、抱团加热和快速涨粉，与 AI 产品自荐和加热机制相关。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文主要讲社区互刷流量、涨粉、刷评论和舆论攻击，与该主题的社区刷分/碰瓷语境最接近。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文列举黑产、诈骗、擦边、AI 垃圾等技术滥用现象，可归入技术滥用关切的连续性。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/community-evals-vs-score-hype.md": "帖文主要讲社区互刷流量、涨粉、刷评论和舆论攻击，与该主题的社区刷分/碰瓷语境最接近。",
+    "topics/ai-product-self-rec-amplify.md": "帖文批评 AI 博主自荐、互推、抱团加热和快速涨粉，与 AI 产品自荐和加热机制相关。",
+    "topics/tech-misuse-concern-continuity.md": "帖文列举黑产、诈骗、擦边、AI 垃圾等技术滥用现象，可归入技术滥用关切的连续性。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/ai-slop-traffic-cliques-and-the-gui-zang-dispute-in-the-chinese.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/community-evals-vs-score-hype.md",
+      "topics/ai-product-self-rec-amplify.md",
+      "topics/tech-misuse-concern-continuity.md"
+    ],
+    "selection_reasons": {
+      "topics/community-evals-vs-score-hype.md": "帖文主要讲社区互刷流量、涨粉、刷评论和舆论攻击，与该主题的社区刷分/碰瓷语境最接近。",
+      "topics/ai-product-self-rec-amplify.md": "帖文批评 AI 博主自荐、互推、抱团加热和快速涨粉，与 AI 产品自荐和加热机制相关。",
+      "topics/tech-misuse-concern-continuity.md": "帖文列举黑产、诈骗、擦边、AI 垃圾等技术滥用现象，可归入技术滥用关切的连续性。"
+    },
+    "notes": "未创建新主题；帖文包含对 @op7418 原帖的转引。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/ai-slop-traffic-cliques-and-the-gui-zang-dispute-in-the-chinese.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
