@@ -1,3 +1,59 @@
+## 2026-12-01
+
+* **创建 / Creation**: 归档 [OpenAI 呼吁为人类保留控制权：超级智能设动态上限](./sources/articles/openai-calls-for-dynamic-limits-on-superintelligence-to-keep-hum.md)。 / Filed [OpenAI Calls for Dynamic Limits on Superintelligence to Keep Humans in Control](./sources/articles/openai-calls-for-dynamic-limits-on-superintelligence-to-keep-hum.md).
+
+* **创建 / Creation**: 新增主题 [实验室文化与组织卓越难在维持](./topics/sustaining-lab-organizational-excellence.md)。 / Added topic [Sustaining lab culture and organizational excellence](./topics/sustaining-lab-organizational-excellence.md).
+
+* **创建 / Creation**: 新增主题 [为前沿踩下节奏的立法原则](./topics/pacing-the-frontier-legislation.md)。 / Added topic [Legislative principles for pacing the frontier](./topics/pacing-the-frontier-legislation.md).
+
+* **创建 / Creation**: 归档 [Anthropic 开源 sentry-autofix：Agent 复现修复 Sentry 新问题，宿主统一开 PR 并即时收回推送权限](./sources/articles/anthropic-open-sources-sentry-autofix-agent-reproduces-and-fixes.md)。 / Filed [Anthropic Open-Sources sentry-autofix: Agent Reproduces and Fixes New Sentry Issues While the Host Opens the PR and Revokes Push Access](./sources/articles/anthropic-open-sources-sentry-autofix-agent-reproduces-and-fixes.md).
+
+* **创建 / Creation**: 归档 [Anthropic 开源 knowledge-wiki：文档读一次做成带来源知识库](./sources/articles/anthropic-open-sources-knowledge-wiki-build-a-cited-knowledge-ba.md)。 / Filed [Anthropic open-sources knowledge-wiki: build a cited knowledge base once and query it cheaply](./sources/articles/anthropic-open-sources-knowledge-wiki-build-a-cited-knowledge-ba.md).
+
+* **创建 / Creation**: 归档 [/review-ui-code：Claude Code 中的 UI 问题审查技能](./sources/articles/review-ui-code-ui-bug-review-skill-inside-claude-code.md)。 / Filed [/review-ui-code: UI-bug review skill inside Claude Code](./sources/articles/review-ui-code-ui-bug-review-skill-inside-claude-code.md).
+
+* **创建 / Creation**: 归档 [GPT-6 系列与 Opus-5.5 时代的智能体编码工作流](./sources/articles/agentic-coding-workflows-in-the-gpt-6-series-and-opus-5-5-era.md)。 / Filed [Agentic Coding Workflows in the GPT-6-Series and Opus-5.5 Era](./sources/articles/agentic-coding-workflows-in-the-gpt-6-series-and-opus-5-5-era.md).
+
+* **创建 / Creation**: 归档 [AI 进展正把黑天鹅拉进日常预报](./sources/articles/ai-progress-pulls-black-swans-into-the-daily-forecast.md)。 / Filed [AI Progress Pulls Black Swans Into the Daily Forecast](./sources/articles/ai-progress-pulls-black-swans-into-the-daily-forecast.md).
+
+* **创建 / Creation**: 归档 [Lambert：构建模型不是魔法，别低估 OpenAI](./sources/articles/lambert-building-models-is-not-magic-do-not-count-out-openai.md)。 / Filed [Lambert: Building models is not magic, do not count out OpenAI](./sources/articles/lambert-building-models-is-not-magic-do-not-count-out-openai.md).
+
+* **创建 / Creation**: 归档 [AI 的品味阶段](./sources/articles/the-taste-phase-of-ai.md)。 / Filed [The Taste Phase of AI](./sources/articles/the-taste-phase-of-ai.md).
+
+* **创建 / Creation**: 归档 [Mollick：AI 仍是单人工具，公司却是多人组织](./sources/articles/mollick-ai-is-still-single-player-companies-are-multiplayer-orga.md)。 / Filed [Mollick: AI Is Still Single-Player, Companies Are Multiplayer Organizations](./sources/articles/mollick-ai-is-still-single-player-companies-are-multiplayer-orga.md).
+
+* **创建 / Creation**: 归档 [企业 AI 的最大缺口：从单人体验到多人协作](./sources/articles/the-biggest-ai-gap-in-firms-from-single-player-to-multiplayer.md)。 / Filed [The Biggest AI Gap in Firms: From Single-Player to Multiplayer](./sources/articles/the-biggest-ai-gap-in-firms-from-single-player-to-multiplayer.md).
+
+* **创建 / Creation**: 归档 [Google AI Studio 现托管全部 Gemini API 文档](./sources/articles/google-ai-studio-now-hosts-all-gemini-api-documentation.md)。 / Filed [Google AI Studio Now Hosts All Gemini API Documentation](./sources/articles/google-ai-studio-now-hosts-all-gemini-api-documentation.md).
+
+* **创建 / Creation**: 归档 [Sundar Pichai 说明账号临时锁定与短信验证扩展](./sources/articles/sundar-pichai-clarifies-temporary-account-lockdown-and-sms-verif.md)。 / Filed [Sundar Pichai Clarifies Temporary Account Lockdown and SMS Verification Expansion](./sources/articles/sundar-pichai-clarifies-temporary-account-lockdown-and-sms-verif.md).
+
+* **创建 / Creation**: 归档 [Qwen-Audio-3.1-TTS-Plus 登顶语音竞技场双榜](./sources/articles/qwen-audio-3-1-tts-plus-tops-both-speech-arena-leaderboards.md)。 / Filed [Qwen-Audio-3.1-TTS-Plus Tops Both Speech Arena Leaderboards](./sources/articles/qwen-audio-3-1-tts-plus-tops-both-speech-arena-leaderboards.md).
+
+* **创建 / Creation**: 归档 [Qwen-Audio-3.1-Live 全双工实时语音模型](./sources/articles/qwen-audio-3-1-live-a-full-duplex-real-time-speech-model.md)。 / Filed [Qwen-Audio-3.1-Live: A Full-Duplex Real-Time Speech Model](./sources/articles/qwen-audio-3-1-live-a-full-duplex-real-time-speech-model.md).
+
+* **创建 / Creation**: 归档 [Codex Cloud 支持浏览器与桌面环境](./sources/articles/codex-cloud-supports-browser-and-desktop-environments.md)。 / Filed [Codex Cloud Supports Browser and Desktop Environments](./sources/articles/codex-cloud-supports-browser-and-desktop-environments.md).
+
+* **创建 / Creation**: 归档 [Claude Projects 并行线程 Beta](./sources/articles/claude-projects-beta-for-parallel-threads.md)。 / Filed [Claude Projects Beta for Parallel Threads](./sources/articles/claude-projects-beta-for-parallel-threads.md).
+
+* **创建 / Creation**: 归档 [Cursor 成为 Grok Build](./sources/articles/cursor-is-now-grok-build.md)。 / Filed [Cursor is now Grok Build](./sources/articles/cursor-is-now-grok-build.md).
+
+* **创建 / Creation**: 归档 [Cursor 更名 Grok Build 并重写](./sources/articles/cursor-becomes-grok-build-in-rewrite.md)。 / Filed [Cursor Becomes Grok Build in Rewrite](./sources/articles/cursor-becomes-grok-build-in-rewrite.md).
+
+* **创建 / Creation**: 归档 [超级智能限制与人类掌控未来](./sources/articles/limits-on-superintelligence-and-keeping-people-in-control.md)。 / Filed [Limits on Superintelligence and Keeping People in Control](./sources/articles/limits-on-superintelligence-and-keeping-people-in-control.md).
+
+* **创建 / Creation**: 归档 [OpenAI 声明：人类必须掌控未来](./sources/articles/openai-people-must-remain-in-control-of-the-future.md)。 / Filed [OpenAI: People must remain in control of the future](./sources/articles/openai-people-must-remain-in-control-of-the-future.md).
+
+* **创建 / Creation**: 归档 [我们必须为前沿踩下节奏（第二篇）](./sources/articles/we-must-pace-the-frontier-part-2.md)。 / Filed [We Must Pace the Frontier, Part 2](./sources/articles/we-must-pace-the-frontier-part-2.md).
+
+* **创建 / Creation**: 归档 [Dario Amodei：放缓 AI 前沿与五项立法原则](./sources/articles/dario-amodei-pacing-the-ai-frontier-and-five-legislative-princip.md)。 / Filed [Dario Amodei: Pacing the AI Frontier and Five Legislative Principles](./sources/articles/dario-amodei-pacing-the-ai-frontier-and-five-legislative-princip.md).
+
+* **创建 / Creation**: 归档 [Claude 发现量子算法，理论上削弱后量子格加密根基](./sources/articles/claude-discovers-a-quantum-algorithm-that-theoretically-weakens.md)。 / Filed [Claude Discovers a Quantum Algorithm That Theoretically Weakens Lattice-Based Post-Quantum Cryptography](./sources/articles/claude-discovers-a-quantum-algorithm-that-theoretically-weakens.md).
+
+* **创建 / Creation**: 归档 [CIRG 对 Anthropic 格密码发现的初步评估](./sources/articles/initial-assessment-of-anthropic-s-findings-on-lattice-cryptograp.md)。 / Filed [Initial Assessment of Anthropic's Findings on Lattice Cryptography](./sources/articles/initial-assessment-of-anthropic-s-findings-on-lattice-cryptograp.md).
+
+* **创建 / Creation**: 归档 [Anthropic 发布格密码理论论文并评估后量子加密风险](./sources/articles/anthropic-publishes-lattice-cryptography-papers-and-assesses-pos.md)。 / Filed [Anthropic Publishes Lattice Cryptography Papers and Assesses Post-Quantum Security](./sources/articles/anthropic-publishes-lattice-cryptography-papers-and-assesses-pos.md).
+
 ## 2026-11-30
 
 * **创建 / Creation**: 归档 [一站式播客订阅工作台](./sources/articles/a-one-stop-podcast-subscription-workbench.md)。 / Filed [A One-Stop Podcast Subscription Workbench](./sources/articles/a-one-stop-podcast-subscription-workbench.md).

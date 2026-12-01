@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:34:34.809Z",
+  "url": "https://x.com/emollick/status/2127453677564633090",
+  "slug": "05bae31f85a5f102",
+  "content_hash": "42f3144a681dd13305ffaa610428dbb12c7ef916814e910a3a322b78a7423747",
+  "source": {
+    "path": "sources/articles/the-taste-phase-of-ai.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/divergent-tasks-human-design-gate.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/calibrating-ai-guidance.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "帖文把 AI 的有效性归因于人类品味和深度知识引导，接近校准对 AI 的引导方式。"
+    },
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "帖文强调有趣工作需要人类的品味与判断来指引，与发散任务先由人把关设计的主题接近。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "帖文讨论 AI 自发工作与人类指导下的能力边界，对应哪些任务可以放心交给 AI。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/divergent-tasks-human-design-gate.md": "帖文强调有趣工作需要人类的品味与判断来指引，与发散任务先由人把关设计的主题接近。",
+    "topics/tasks-confidently-handed-to-ai.md": "帖文讨论 AI 自发工作与人类指导下的能力边界，对应哪些任务可以放心交给 AI。",
+    "topics/calibrating-ai-guidance.md": "帖文把 AI 的有效性归因于人类品味和深度知识引导，接近校准对 AI 的引导方式。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/the-taste-phase-of-ai.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/divergent-tasks-human-design-gate.md",
+      "topics/tasks-confidently-handed-to-ai.md",
+      "topics/calibrating-ai-guidance.md"
+    ],
+    "selection_reasons": {
+      "topics/divergent-tasks-human-design-gate.md": "帖文强调有趣工作需要人类的品味与判断来指引，与发散任务先由人把关设计的主题接近。",
+      "topics/tasks-confidently-handed-to-ai.md": "帖文讨论 AI 自发工作与人类指导下的能力边界，对应哪些任务可以放心交给 AI。",
+      "topics/calibrating-ai-guidance.md": "帖文把 AI 的有效性归因于人类品味和深度知识引导，接近校准对 AI 的引导方式。"
+    },
+    "notes": "仅基于帖文内容生成，未添加外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/the-taste-phase-of-ai.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

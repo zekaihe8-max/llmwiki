@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/embedded-third-party-evals.md"
+  ],
+  "selection_reasons": {
+    "topics/public-benchmark-quality-scrutiny.md": "文章是一次公开语音竞技场（Speech Arena）榜单排名，正对应先审质量再信公开榜的主题。",
+    "topics/community-evals-vs-score-hype.md": "TTS 模型冲榜第一与刷分、实测真伪相关。",
+    "topics/embedded-third-party-evals.md": "Artificial Analysis 作为第三方评测机构发布榜单，与第三方评估主题直接相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文章是一次公开语音竞技场（Speech Arena）榜单排名，正对应先审质量再信公开榜的主题。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "TTS 模型冲榜第一与刷分、实测真伪相关。"
+    },
+    {
+      "path": "topics/embedded-third-party-evals.md",
+      "action": "unchanged",
+      "reason": "Artificial Analysis 作为第三方评测机构发布榜单，与第三方评估主题直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Digest title hint 为 AA（Artificial Analysis）。帖文为第三方榜单公告，排名与价格等主张均出自帖文、未独立核实，正文已用「帖文称」标注。"
+}

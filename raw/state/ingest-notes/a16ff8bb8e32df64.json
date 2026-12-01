@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/multiagent-infra-four-problems.md",
+    "topics/ai-task-horizon-growth.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "selection_reasons": {
+    "topics/multiagent-infra-four-problems.md": "帖文核心是多个线程并行运行，最贴近多智能体基建议题。",
+    "topics/ai-task-horizon-growth.md": "“合上笔记本后继续工作”体现任务时界从当前会话延伸到持续运行。",
+    "topics/agent-scaled-engineering.md": "大型任务被拆成线程并行处理，属于智能体规模化工程的组织方式。"
+  },
+  "topics": [
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "帖文核心是多个线程并行运行，最贴近多智能体基建议题。"
+    },
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "“合上笔记本后继续工作”体现任务时界从当前会话延伸到持续运行。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "大型任务被拆成线程并行处理，属于智能体规模化工程的组织方式。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅基于帖文可见内容，未核实 Beta 开放范围与功能细节。"
+}

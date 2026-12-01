@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/company-agent-harness.md",
+    "topics/agent-skill-authoring.md",
+    "topics/ai-native-companies.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/company-agent-harness.md": "文章讨论公司级 AI 组织基建与共享基础设施，与既有公司级 Agent Harness 主题相近。",
+    "topics/agent-skill-authoring.md": "文章的共享技能象限直接对应 Agent Skill 的编写、库治理与效果边界。",
+    "topics/ai-native-companies.md": "文章关注 AI 改变公司组织形态、小团队高产出带来的组织变革。",
+    "topics/workflows-before-agents.md": "文章强调组织如何协调工作、培训人员与运行公司，触及工作流优先于单点智能体的议题。"
+  },
+  "topics": [
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "文章讨论公司级 AI 组织基建与共享基础设施，与既有公司级 Agent Harness 主题相近。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章的共享技能象限直接对应 Agent Skill 的编写、库治理与效果边界。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "文章关注 AI 改变公司组织形态、小团队高产出带来的组织变革。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "文章强调组织如何协调工作、培训人员与运行公司，触及工作流优先于单点智能体的议题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://www.oneusefulthing.org/p/the-organizational-ai-gap; raw_slug: ee4f4765ef2148cf"
+}

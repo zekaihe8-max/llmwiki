@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:31:01.654Z",
+  "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+  "slug": "422746e672c1f424",
+  "content_hash": "a0b1c66c400a465c2daae515b48ec7ab969f56890635f9d07f15fe3af3ec0e82",
+  "source": {
+    "path": "sources/articles/codex-cloud-supports-browser-and-desktop-environments.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/computer-use.md",
+    "topics/ux-dx-and-ax.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "浏览器与桌面用于构建、测试、复现缺陷，属于智能体辅助软件工程。"
+    },
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 Codex 通过浏览器与桌面操作完成任务。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "涉及私有预览、SSH、默认环境与仓库配置等开发者体验入口。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/computer-use.md": "帖文核心是 Codex 通过浏览器与桌面操作完成任务。",
+    "topics/ux-dx-and-ax.md": "涉及私有预览、SSH、默认环境与仓库配置等开发者体验入口。",
+    "topics/agent-scaled-engineering.md": "浏览器与桌面用于构建、测试、复现缺陷，属于智能体辅助软件工程。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/codex-cloud-supports-browser-and-desktop-environments.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/computer-use.md",
+      "topics/ux-dx-and-ax.md",
+      "topics/agent-scaled-engineering.md"
+    ],
+    "selection_reasons": {
+      "topics/computer-use.md": "帖文核心是 Codex 通过浏览器与桌面操作完成任务。",
+      "topics/ux-dx-and-ax.md": "涉及私有预览、SSH、默认环境与仓库配置等开发者体验入口。",
+      "topics/agent-scaled-engineering.md": "浏览器与桌面用于构建、测试、复现缺陷，属于智能体辅助软件工程。"
+    },
+    "notes": "内容仅基于给定帖文，未引入新主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/codex-cloud-supports-browser-and-desktop-environments.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

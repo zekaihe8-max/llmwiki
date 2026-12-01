@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:29:20.755Z",
+  "url": "https://x.com/OpenAI/status/2127474840118702200",
+  "slug": "d6a979dd3c7ba828",
+  "content_hash": "ecaad2978868c3e0e23cdaf5607993f26ea83737c946bb621abc18bd9b0796d0",
+  "source": {
+    "path": "sources/articles/openai-people-must-remain-in-control-of-the-future.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/tech-misuse-concern-continuity.md",
+    "topics/raise-ambition-until-ai-frontier.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "人类掌控未来与 AI 治理边界相关，可复用现有治理主题。"
+    },
+    {
+      "path": "topics/raise-ambition-until-ai-frontier.md",
+      "action": "unchanged",
+      "reason": "继续构建更智能 AI 的表态与现有关于推进 AI 前沿和野心的主题相符。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文提到限制超级智能，与既有技术滥用关切与连续性主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/tech-misuse-concern-continuity.md": "帖文提到限制超级智能，与既有技术滥用关切与连续性主题最接近。",
+    "topics/raise-ambition-until-ai-frontier.md": "继续构建更智能 AI 的表态与现有关于推进 AI 前沿和野心的主题相符。",
+    "topics/agent-compute-and-governance.md": "人类掌控未来与 AI 治理边界相关，可复用现有治理主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/openai-people-must-remain-in-control-of-the-future.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/tech-misuse-concern-continuity.md",
+      "topics/raise-ambition-until-ai-frontier.md",
+      "topics/agent-compute-and-governance.md"
+    ],
+    "selection_reasons": {
+      "topics/tech-misuse-concern-continuity.md": "帖文提到限制超级智能，与既有技术滥用关切与连续性主题最接近。",
+      "topics/raise-ambition-until-ai-frontier.md": "继续构建更智能 AI 的表态与现有关于推进 AI 前沿和野心的主题相符。",
+      "topics/agent-compute-and-governance.md": "人类掌控未来与 AI 治理边界相关，可复用现有治理主题。"
+    },
+    "notes": "抓取内容未完整展开两个原则；未添加文章外事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/openai-people-must-remain-in-control-of-the-future.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

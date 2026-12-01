@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/frontier-training-containment.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "selection_reasons": {
+    "topics/frontier-training-containment.md": "帖文涉及推迟模型预训练、提升安全与对齐，与前沿训练控制最接近。",
+    "topics/agent-compute-and-governance.md": "帖文讨论 AI 立法原则与治理安排，贴合算力与治理主题。",
+    "topics/tech-misuse-concern-continuity.md": "帖文延续对技术风险与滥用关切的讨论，强调放缓前沿以维持安全与人类控制。"
+  },
+  "topics": [
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "帖文涉及推迟模型预训练、提升安全与对齐，与前沿训练控制最接近。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文讨论 AI 立法原则与治理安排，贴合算力与治理主题。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文延续对技术风险与滥用关切的讨论，强调放缓前沿以维持安全与人类控制。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "沿用现有主题，未创建新主题。"
+}

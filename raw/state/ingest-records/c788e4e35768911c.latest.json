@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:35:50.410Z",
+  "url": "https://x.com/dexhorthy/status/2127507969290195366",
+  "slug": "c788e4e35768911c",
+  "content_hash": "bb739b0323cfa40abbc378040efe80b5b6a6eec4a0cc1403949ee2a5fc620ccf",
+  "source": {
+    "path": "sources/articles/agentic-coding-workflows-in-the-gpt-6-series-and-opus-5-5-era.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agents-md-token-efficiency.md",
+    "topics/software-factory.md",
+    "topics/agent-swarms-cyber-defense.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文大量谈及 skill 文件、rpi（qrspi）技能，以及从 skill packs 转向整体式指令 bundle，与 Agent Skill 编写主题最接近。"
+    },
+    {
+      "path": "topics/agent-swarms-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "帖文提到由编排器统辖蜂群的三层智能体层级，与 Agent Swarm 主题相关，虽然该主题侧重网防场景，仍按复用优先处理。"
+    },
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文明确提到随模型换代重写 agents.md，可复用该主题。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "帖文后半段讲 @factory 的新多人功能与团队协作，可复用该主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文大量谈及 skill 文件、rpi（qrspi）技能，以及从 skill packs 转向整体式指令 bundle，与 Agent Skill 编写主题最接近。",
+    "topics/agents-md-token-efficiency.md": "帖文明确提到随模型换代重写 agents.md，可复用该主题。",
+    "topics/software-factory.md": "帖文后半段讲 @factory 的新多人功能与团队协作，可复用该主题。",
+    "topics/agent-swarms-cyber-defense.md": "帖文提到由编排器统辖蜂群的三层智能体层级，与 Agent Swarm 主题相关，虽然该主题侧重网防场景，仍按复用优先处理。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/agentic-coding-workflows-in-the-gpt-6-series-and-opus-5-5-era.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/agents-md-token-efficiency.md",
+      "topics/software-factory.md",
+      "topics/agent-swarms-cyber-defense.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "帖文大量谈及 skill 文件、rpi（qrspi）技能，以及从 skill packs 转向整体式指令 bundle，与 Agent Skill 编写主题最接近。",
+      "topics/agents-md-token-efficiency.md": "帖文明确提到随模型换代重写 agents.md，可复用该主题。",
+      "topics/software-factory.md": "帖文后半段讲 @factory 的新多人功能与团队协作，可复用该主题。",
+      "topics/agent-swarms-cyber-defense.md": "帖文提到由编排器统辖蜂群的三层智能体层级，与 Agent Swarm 主题相关，虽然该主题侧重网防场景，仍按复用优先处理。"
+    },
+    "notes": "帖文发布日期为 2026-11-30；帖文中「GPT 6 系列与 Opus-5.5 时代」等表述仅来自发帖人。未新增主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/agentic-coding-workflows-in-the-gpt-6-series-and-opus-5-5-era.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
