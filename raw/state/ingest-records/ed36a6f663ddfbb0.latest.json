@@ -1,0 +1,67 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:29:44.993Z",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "slug": "ed36a6f663ddfbb0",
+  "content_hash": "79f2997d077add6318ade8cb63cbbfcd71198487eac8da4080ee5ae1c9c354cd",
+  "source": {
+    "path": "sources/articles/people-must-remain-in-control-of-the-future.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/intelligence-as-anthropocentric-benchmark.md",
+    "topics/frontier-training-containment.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "帖文提到暂停最强模型训练与评估、在能力阈值前证明安全护栏，关联前沿训练中的安全隔离与推进条件。"
+    },
+    {
+      "path": "topics/intelligence-as-anthropocentric-benchmark.md",
+      "action": "unchanged",
+      "reason": "文章用 perplexity 近似模型 IQ，并讨论超级智能相对人类的聪明程度，与“以人类为中心衡量智能”的既有主题最接近。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文拟公开 perplexity 进展并作为共享标准的依据，涉及公开评测指标的可信度与质量审查。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/intelligence-as-anthropocentric-benchmark.md": "文章用 perplexity 近似模型 IQ，并讨论超级智能相对人类的聪明程度，与“以人类为中心衡量智能”的既有主题最接近。",
+    "topics/frontier-training-containment.md": "帖文提到暂停最强模型训练与评估、在能力阈值前证明安全护栏，关联前沿训练中的安全隔离与推进条件。",
+    "topics/public-benchmark-quality-scrutiny.md": "帖文拟公开 perplexity 进展并作为共享标准的依据，涉及公开评测指标的可信度与质量审查。"
+  },
+  "files_changed": [
+    "index.md",
+    "sources/articles/people-must-remain-in-control-of-the-future.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/intelligence-as-anthropocentric-benchmark.md",
+      "topics/frontier-training-containment.md",
+      "topics/public-benchmark-quality-scrutiny.md"
+    ],
+    "selection_reasons": {
+      "topics/intelligence-as-anthropocentric-benchmark.md": "文章用 perplexity 近似模型 IQ，并讨论超级智能相对人类的聪明程度，与“以人类为中心衡量智能”的既有主题最接近。",
+      "topics/frontier-training-containment.md": "帖文提到暂停最强模型训练与评估、在能力阈值前证明安全护栏，关联前沿训练中的安全隔离与推进条件。",
+      "topics/public-benchmark-quality-scrutiny.md": "帖文拟公开 perplexity 进展并作为共享标准的依据，涉及公开评测指标的可信度与质量审查。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "sources/articles/people-must-remain-in-control-of-the-future.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

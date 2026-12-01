@@ -1,0 +1,66 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:39:36.716Z",
+  "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "slug": "7137582ce07d7867",
+  "content_hash": "5a483ca58b320f5b26f4f000d506f7c9002d77701f95e244eb5c0356942baa45",
+  "source": {
+    "path": "sources/articles/we-must-pace-the-frontier-part-2.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/pacing-the-frontier-legislation.md",
+    "topics/embedded-third-party-evals.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/embedded-third-party-evals.md",
+      "action": "add_evidence",
+      "reason": "将该文关于强制驻场评估员、银行监管类比、Anthropic 自愿承诺与白宫协定的主张，整合进已有驻场评估主题，而不是另开重复页面。"
+    },
+    {
+      "path": "topics/pacing-the-frontier-legislation.md",
+      "action": "create",
+      "reason": "没有现有 Topic 能承载整份立法提纲（风险评估、强制测试与叫停、驻场评估员、RSI 等待期、为前沿踩下节奏），故新建一页。"
+    }
+  ],
+  "new_topic_reasons": {
+    "topics/pacing-the-frontier-legislation.md": "现有主题（含驻场第三方评估、前沿训练环境隔离、智能体算力与治理）只能覆盖个别原则或不同问题，无法承载「五项立法原则 + 不能只靠自觉」这一整体主张，因此必须新建。"
+  },
+  "selection_reasons": {
+    "topics/pacing-the-frontier-legislation.md": "本文的核心主张是把五项原则写成前沿 AI 立法提纲，并论证不能只靠实验室自觉；现有主题没有一页专门承载「为前沿踩下节奏的立法原则」这一整体概念。",
+    "topics/embedded-third-party-evals.md": "五项原则中的驻场评估员与已有「驻场第三方评估」主题直接重合，需要把自愿试点扩展为对所有前沿公司的法律要求，并记入 Anthropic 已开始合作的新证据。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/we-must-pace-the-frontier-part-2.md",
+    "topics/embedded-third-party-evals.md",
+    "topics/pacing-the-frontier-legislation.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/pacing-the-frontier-legislation.md",
+      "topics/embedded-third-party-evals.md"
+    ],
+    "selection_reasons": {
+      "topics/pacing-the-frontier-legislation.md": "本文的核心主张是把五项原则写成前沿 AI 立法提纲，并论证不能只靠实验室自觉；现有主题没有一页专门承载「为前沿踩下节奏的立法原则」这一整体概念。",
+      "topics/embedded-third-party-evals.md": "五项原则中的驻场评估员与已有「驻场第三方评估」主题直接重合，需要把自愿试点扩展为对所有前沿公司的法律要求，并记入 Anthropic 已开始合作的新证据。"
+    },
+    "notes": "In-place lint promotion after compile left this Source sourced for missing Topic links. Source body also filled RSI waiting-period and pacing facts from the fetched article. wiki/log.md already mentioned this Source filename, so no second source log line was added.",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/we-must-pace-the-frontier-part-2.md",
+        "topics/embedded-third-party-evals.md",
+        "topics/pacing-the-frontier-legislation.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

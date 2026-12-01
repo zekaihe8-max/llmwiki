@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/tech-misuse-concern-continuity.md",
+    "topics/raise-ambition-until-ai-frontier.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "selection_reasons": {
+    "topics/tech-misuse-concern-continuity.md": "帖文提到限制超级智能，与既有技术滥用关切与连续性主题最接近。",
+    "topics/raise-ambition-until-ai-frontier.md": "继续构建更智能 AI 的表态与现有关于推进 AI 前沿和野心的主题相符。",
+    "topics/agent-compute-and-governance.md": "人类掌控未来与 AI 治理边界相关，可复用现有治理主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文提到限制超级智能，与既有技术滥用关切与连续性主题最接近。"
+    },
+    {
+      "path": "topics/raise-ambition-until-ai-frontier.md",
+      "action": "unchanged",
+      "reason": "继续构建更智能 AI 的表态与现有关于推进 AI 前沿和野心的主题相符。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "人类掌控未来与 AI 治理边界相关，可复用现有治理主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "抓取内容未完整展开两个原则；未添加文章外事实。"
+}

@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agents-md-token-efficiency.md",
+    "topics/ux-dx-and-ax.md",
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/llm-maintained-wiki.md"
+  ],
+  "selection_reasons": {
+    "topics/agents-md-token-efficiency.md": "帖文强调面向 Agent 的 Markdown 分发与 Token 成本，与该主题的 Token 效率关注直接相关。",
+    "topics/ux-dx-and-ax.md": "API 文档与 OpenAPI 规范属于开发者体验（DX）范畴，与该主题相关。",
+    "topics/coding-agent-token-saving-tooling.md": "自动 Markdown 分发以降低 Token 成本，与编程 Agent 省 Token 工具主题相近。",
+    "topics/llm-maintained-wiki.md": "文档站点与 Markdown 页面的组织方式，与 LLM 维护的 wiki 主题有相似之处。"
+  },
+  "topics": [
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文强调面向 Agent 的 Markdown 分发与 Token 成本，与该主题的 Token 效率关注直接相关。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "API 文档与 OpenAPI 规范属于开发者体验（DX）范畴，与该主题相关。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "自动 Markdown 分发以降低 Token 成本，与编程 Agent 省 Token 工具主题相近。"
+    },
+    {
+      "path": "topics/llm-maintained-wiki.md",
+      "action": "unchanged",
+      "reason": "文档站点与 Markdown 页面的组织方式，与 LLM 维护的 wiki 主题有相似之处。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为单条 X 帖文，未引用外部事实；帖文显示的发布时间为 2026 年 11 月 30 日。"
+}

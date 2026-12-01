@@ -1,0 +1,55 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:40:09.598Z",
+  "url": "https://x.com/natolambert/status/2127377335082955196",
+  "slug": "67b2859d70bf1306",
+  "content_hash": "3f00873f199657dc7aa5aa3deb06b809819479b2f42ec0963ea8149fc629442e",
+  "source": {
+    "path": "sources/articles/lambert-building-models-is-not-magic-do-not-count-out-openai.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/sustaining-lab-organizational-excellence.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/sustaining-lab-organizational-excellence.md",
+      "action": "create",
+      "reason": "没有现有 Topic 能承载「实验室文化与组织卓越难在维持、因此既不能神化当前领先者也不能提前排除落后者」这一概念，故新建。"
+    }
+  ],
+  "new_topic_reasons": {
+    "topics/sustaining-lab-organizational-excellence.md": "检索现有主题后，实验室推理成本、上市前人才离职、中国开源与美国算力等页只覆盖相邻但不同的问题，无法承载该帖关于多年文化与组织卓越才是难处的判断，因此必须新建。"
+  },
+  "selection_reasons": {
+    "topics/sustaining-lab-organizational-excellence.md": "该帖的核心判断是造模并非魔法，难在长期维持文化与组织卓越，并据此同时提醒不要把 Anthropic 看成不可撼动、也不要把 OpenAI 排除在外；现有主题没有一页专门承载这一主张。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/lambert-building-models-is-not-magic-do-not-count-out-openai.md",
+    "topics/sustaining-lab-organizational-excellence.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/sustaining-lab-organizational-excellence.md"
+    ],
+    "selection_reasons": {
+      "topics/sustaining-lab-organizational-excellence.md": "该帖的核心判断是造模并非魔法，难在长期维持文化与组织卓越，并据此同时提醒不要把 Anthropic 看成不可撼动、也不要把 OpenAI 排除在外；现有主题没有一页专门承载这一主张。"
+    },
+    "notes": "In-place lint promotion after compile left this Source sourced for missing Topic links. Source body was enriched only from the fetched tweet. wiki/log.md already mentioned this Source filename, so no second source log line was added.",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/lambert-building-models-is-not-magic-do-not-count-out-openai.md",
+        "topics/sustaining-lab-organizational-excellence.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

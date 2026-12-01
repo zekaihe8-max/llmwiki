@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:32:24.495Z",
+  "url": "https://x.com/GoogleAIStudio/status/2127481942493037009",
+  "slug": "00945688e0afac19",
+  "content_hash": "3a5ea23ca4eb77671a7555a85bece4fd89631bffe38092c3f17d77e3efc8a08d",
+  "source": {
+    "path": "sources/articles/google-ai-studio-now-hosts-all-gemini-api-documentation.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agents-md-token-efficiency.md",
+    "topics/ux-dx-and-ax.md",
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/llm-maintained-wiki.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文强调面向 Agent 的 Markdown 分发与 Token 成本，与该主题的 Token 效率关注直接相关。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "自动 Markdown 分发以降低 Token 成本，与编程 Agent 省 Token 工具主题相近。"
+    },
+    {
+      "path": "topics/llm-maintained-wiki.md",
+      "action": "unchanged",
+      "reason": "文档站点与 Markdown 页面的组织方式，与 LLM 维护的 wiki 主题有相似之处。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "API 文档与 OpenAPI 规范属于开发者体验（DX）范畴，与该主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agents-md-token-efficiency.md": "帖文强调面向 Agent 的 Markdown 分发与 Token 成本，与该主题的 Token 效率关注直接相关。",
+    "topics/ux-dx-and-ax.md": "API 文档与 OpenAPI 规范属于开发者体验（DX）范畴，与该主题相关。",
+    "topics/coding-agent-token-saving-tooling.md": "自动 Markdown 分发以降低 Token 成本，与编程 Agent 省 Token 工具主题相近。",
+    "topics/llm-maintained-wiki.md": "文档站点与 Markdown 页面的组织方式，与 LLM 维护的 wiki 主题有相似之处。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-ai-studio-now-hosts-all-gemini-api-documentation.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agents-md-token-efficiency.md",
+      "topics/ux-dx-and-ax.md",
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/llm-maintained-wiki.md"
+    ],
+    "selection_reasons": {
+      "topics/agents-md-token-efficiency.md": "帖文强调面向 Agent 的 Markdown 分发与 Token 成本，与该主题的 Token 效率关注直接相关。",
+      "topics/ux-dx-and-ax.md": "API 文档与 OpenAPI 规范属于开发者体验（DX）范畴，与该主题相关。",
+      "topics/coding-agent-token-saving-tooling.md": "自动 Markdown 分发以降低 Token 成本，与编程 Agent 省 Token 工具主题相近。",
+      "topics/llm-maintained-wiki.md": "文档站点与 Markdown 页面的组织方式，与 LLM 维护的 wiki 主题有相似之处。"
+    },
+    "notes": "来源为单条 X 帖文，未引用外部事实；帖文显示的发布时间为 2026 年 11 月 30 日。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-ai-studio-now-hosts-all-gemini-api-documentation.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

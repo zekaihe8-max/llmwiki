@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:31:25.674Z",
+  "url": "https://x.com/ArtificialAnlys/status/2127484869722931646",
+  "slug": "6414075117f46e76",
+  "content_hash": "bcebc1f4909c9d69f37c04fc945e55fbde3bbf28bd4b841aca14b9ad76c761ec",
+  "source": {
+    "path": "sources/articles/qwen-audio-3-1-tts-plus-tops-both-speech-arena-leaderboards.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/embedded-third-party-evals.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "TTS 模型冲榜第一与刷分、实测真伪相关。"
+    },
+    {
+      "path": "topics/embedded-third-party-evals.md",
+      "action": "unchanged",
+      "reason": "Artificial Analysis 作为第三方评测机构发布榜单，与第三方评估主题直接相关。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文章是一次公开语音竞技场（Speech Arena）榜单排名，正对应先审质量再信公开榜的主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/public-benchmark-quality-scrutiny.md": "文章是一次公开语音竞技场（Speech Arena）榜单排名，正对应先审质量再信公开榜的主题。",
+    "topics/community-evals-vs-score-hype.md": "TTS 模型冲榜第一与刷分、实测真伪相关。",
+    "topics/embedded-third-party-evals.md": "Artificial Analysis 作为第三方评测机构发布榜单，与第三方评估主题直接相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/qwen-audio-3-1-tts-plus-tops-both-speech-arena-leaderboards.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/embedded-third-party-evals.md"
+    ],
+    "selection_reasons": {
+      "topics/public-benchmark-quality-scrutiny.md": "文章是一次公开语音竞技场（Speech Arena）榜单排名，正对应先审质量再信公开榜的主题。",
+      "topics/community-evals-vs-score-hype.md": "TTS 模型冲榜第一与刷分、实测真伪相关。",
+      "topics/embedded-third-party-evals.md": "Artificial Analysis 作为第三方评测机构发布榜单，与第三方评估主题直接相关。"
+    },
+    "notes": "Digest title hint 为 AA（Artificial Analysis）。帖文为第三方榜单公告，排名与价格等主张均出自帖文、未独立核实，正文已用「帖文称」标注。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/qwen-audio-3-1-tts-plus-tops-both-speech-arena-leaderboards.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

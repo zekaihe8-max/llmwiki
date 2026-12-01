@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/llm-formal-verification.md",
+    "topics/adversarial-review-external-evidence.md",
+    "topics/ai-peer-review-science-adaptation.md"
+  ],
+  "selection_reasons": {
+    "topics/llm-formal-verification.md": "文章提到主要定理已写成 Lean 代码，与 LLM/形式化验证主题最接近。",
+    "topics/adversarial-review-external-evidence.md": "CIRG 外部密码学家进行估算并发布初步评估，属于对抗评审与外部证据。",
+    "topics/ai-peer-review-science-adaptation.md": "AI 模型参与发现理论结果并需外部核验，涉及 AI 与科研评审/实践适配。"
+  },
+  "topics": [
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "文章提到主要定理已写成 Lean 代码，与 LLM/形式化验证主题最接近。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "CIRG 外部密码学家进行估算并发布初步评估，属于对抗评审与外部证据。"
+    },
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "AI 模型参与发现理论结果并需外部核验，涉及 AI 与科研评审/实践适配。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/dotey/status/2127549067517370653; raw slug: 37f8f9ee835d89a3"
+}

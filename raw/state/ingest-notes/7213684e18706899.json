@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/pure-speech-full-duplex.md",
+    "topics/voice-input-oral-vs-document-for-agents.md",
+    "topics/near-real-time-decisions-api.md",
+    "topics/company-agent-harness.md"
+  ],
+  "selection_reasons": {
+    "topics/pure-speech-full-duplex.md": "与本帖关系最直接：都是全双工实时语音交互的话题，帖文关于双流时间轴、轮替纠正和内容均为这一主题的扩展实例。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "帖文中的实时语音输入、影子跟读和任务执行，涉及语音如何进入智能体工作流，和该话题贴近。",
+    "topics/near-real-time-decisions-api.md": "流式执行、推理与工具调用不停顿等实时能力，与该话题的近实时决策思路相呼应。",
+    "topics/company-agent-harness.md": "帖文所述“实时任务 harness”将语音、后端模型/智能体、工具与任务管理整合，与该话题的 harness 组织方式相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "与本帖关系最直接：都是全双工实时语音交互的话题，帖文关于双流时间轴、轮替纠正和内容均为这一主题的扩展实例。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文中的实时语音输入、影子跟读和任务执行，涉及语音如何进入智能体工作流，和该话题贴近。"
+    },
+    {
+      "path": "topics/near-real-time-decisions-api.md",
+      "action": "unchanged",
+      "reason": "流式执行、推理与工具调用不停顿等实时能力，与该话题的近实时决策思路相呼应。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "帖文所述“实时任务 harness”将语音、后端模型/智能体、工具与任务管理整合，与该话题的 harness 组织方式相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 帖文（非官方技术文档），主升级、架构细节和适用场景均为账号自述，中文摘要已用「帖文称」标注；试用链接在原文中被截断为 qwencloud.com/models/qwen-au…，未补全。"
+}

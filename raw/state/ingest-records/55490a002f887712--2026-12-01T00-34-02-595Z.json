@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:34:02.595Z",
+  "url": "https://x.com/emollick/status/2127528579454107995",
+  "slug": "55490a002f887712",
+  "content_hash": "603b373c56890bd755715a87751e59ab8fb13c973885703485521a99296eda33",
+  "source": {
+    "path": "sources/articles/the-biggest-ai-gap-in-firms-from-single-player-to-multiplayer.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/company-agent-harness.md",
+    "topics/enterprise-ai-digital-employee-headcount.md",
+    "topics/ai-native-companies.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "该主题讨论 AI 原生公司，能承接从个人 AI 使用转向组织协作的语境。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "该主题涉及公司级 Agent 基础设施，最接近帖文中组织内 AI 多人协作缺口。"
+    },
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "该主题涉及企业 AI 数字员工与编制，可用于理解企业组织采用 AI 的背景。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/company-agent-harness.md": "该主题涉及公司级 Agent 基础设施，最接近帖文中组织内 AI 多人协作缺口。",
+    "topics/enterprise-ai-digital-employee-headcount.md": "该主题涉及企业 AI 数字员工与编制，可用于理解企业组织采用 AI 的背景。",
+    "topics/ai-native-companies.md": "该主题讨论 AI 原生公司，能承接从个人 AI 使用转向组织协作的语境。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/the-biggest-ai-gap-in-firms-from-single-player-to-multiplayer.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/company-agent-harness.md",
+      "topics/enterprise-ai-digital-employee-headcount.md",
+      "topics/ai-native-companies.md"
+    ],
+    "selection_reasons": {
+      "topics/company-agent-harness.md": "该主题涉及公司级 Agent 基础设施，最接近帖文中组织内 AI 多人协作缺口。",
+      "topics/enterprise-ai-digital-employee-headcount.md": "该主题涉及企业 AI 数字员工与编制，可用于理解企业组织采用 AI 的背景。",
+      "topics/ai-native-companies.md": "该主题讨论 AI 原生公司，能承接从个人 AI 使用转向组织协作的语境。"
+    },
+    "notes": "仅依据帖文内容归纳，未核实所链接的外部文章内容。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/the-biggest-ai-gap-in-firms-from-single-player-to-multiplayer.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:30:03.832Z",
+  "url": "https://x.com/sama/status/2127475421830852976",
+  "slug": "062f1e675ac458b8",
+  "content_hash": "3668c6e8e2e615c880a63cd9eed18ff689a00f84a20d0e03148e3f989806319f",
+  "source": {
+    "path": "sources/articles/limits-on-superintelligence-and-keeping-people-in-control.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/intelligence-as-anthropocentric-benchmark.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/intelligence-as-anthropocentric-benchmark.md",
+      "action": "unchanged",
+      "reason": "该 Topic 涉及以人类为参照衡量智能，贴合帖文讨论超级智能相对人类的上限。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "该 Topic 关注对技术滥用与风险的持续关切，贴合帖文强调安全、控制与超级智能风险。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/intelligence-as-anthropocentric-benchmark.md": "该 Topic 涉及以人类为参照衡量智能，贴合帖文讨论超级智能相对人类的上限。",
+    "topics/tech-misuse-concern-continuity.md": "该 Topic 关注对技术滥用与风险的持续关切，贴合帖文强调安全、控制与超级智能风险。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/limits-on-superintelligence-and-keeping-people-in-control.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/intelligence-as-anthropocentric-benchmark.md",
+      "topics/tech-misuse-concern-continuity.md"
+    ],
+    "selection_reasons": {
+      "topics/intelligence-as-anthropocentric-benchmark.md": "该 Topic 涉及以人类为参照衡量智能，贴合帖文讨论超级智能相对人类的上限。",
+      "topics/tech-misuse-concern-continuity.md": "该 Topic 关注对技术滥用与风险的持续关切，贴合帖文强调安全、控制与超级智能风险。"
+    },
+    "notes": "未创建新 Topic；内容仅基于帖文要点，未补充外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/limits-on-superintelligence-and-keeping-people-in-control.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

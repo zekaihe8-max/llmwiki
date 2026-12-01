@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/company-agent-harness.md",
+    "topics/enterprise-ai-digital-employee-headcount.md",
+    "topics/ai-native-companies.md"
+  ],
+  "selection_reasons": {
+    "topics/company-agent-harness.md": "该主题涉及公司级 Agent 基础设施，最接近帖文中组织内 AI 多人协作缺口。",
+    "topics/enterprise-ai-digital-employee-headcount.md": "该主题涉及企业 AI 数字员工与编制，可用于理解企业组织采用 AI 的背景。",
+    "topics/ai-native-companies.md": "该主题讨论 AI 原生公司，能承接从个人 AI 使用转向组织协作的语境。"
+  },
+  "topics": [
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "该主题涉及公司级 Agent 基础设施，最接近帖文中组织内 AI 多人协作缺口。"
+    },
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "该主题涉及企业 AI 数字员工与编制，可用于理解企业组织采用 AI 的背景。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "该主题讨论 AI 原生公司，能承接从个人 AI 使用转向组织协作的语境。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文内容归纳，未核实所链接的外部文章内容。"
+}

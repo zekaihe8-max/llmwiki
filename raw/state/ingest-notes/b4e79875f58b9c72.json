@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/software-factory.md"
+  ],
+  "selection_reasons": {
+    "topics/coding-agent-ux-vs-quota.md": "该帖涉及 Cursor/Grok Build 这类编程 Agent 产品更名与重写后的体验变化，可与既有编程 Agent 体验议题复用。",
+    "topics/coding-agent-token-saving-tooling.md": "帖子强调更快与更少内存，属于编程 Agent 工具效率与开销优化议题。",
+    "topics/software-factory.md": "Cursor/Grok Build 可视为软件生产工具，重写与性能提升可放入软件工厂主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "该帖涉及 Cursor/Grok Build 这类编程 Agent 产品更名与重写后的体验变化，可与既有编程 Agent 体验议题复用。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "帖子强调更快与更少内存，属于编程 Agent 工具效率与开销优化议题。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "Cursor/Grok Build 可视为软件生产工具，重写与性能提升可放入软件工厂主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据给定文章内容，不扩展未提供的功能或背景。"
+}

@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/usage-limit-ab-tests.md"
+  ],
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "最贴近帖文核心：账号临时锁定、自动化安全信号与账号安全处理。",
+    "topics/usage-limit-ab-tests.md": "作为账号限制与风控场景的邻近主题参考；本篇重点是安全验证，不扩展到用量 A/B，故保持不变。"
+  },
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "最贴近帖文核心：账号临时锁定、自动化安全信号与账号安全处理。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "作为账号限制与风控场景的邻近主题参考；本篇重点是安全验证，不扩展到用量 A/B，故保持不变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据所给帖文内容，不补充外部事实。"
+}

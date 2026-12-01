@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:30:14.025Z",
+  "url": "https://x.com/build/status/2127470300136964424",
+  "slug": "b4e79875f58b9c72",
+  "content_hash": "00d05c9070893c1cdf077d8518a1d2837eb64d55dde6d29b4a07bf69edba9384",
+  "source": {
+    "path": "sources/articles/cursor-becomes-grok-build-in-rewrite.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "帖子强调更快与更少内存，属于编程 Agent 工具效率与开销优化议题。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "该帖涉及 Cursor/Grok Build 这类编程 Agent 产品更名与重写后的体验变化，可与既有编程 Agent 体验议题复用。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "Cursor/Grok Build 可视为软件生产工具，重写与性能提升可放入软件工厂主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/coding-agent-ux-vs-quota.md": "该帖涉及 Cursor/Grok Build 这类编程 Agent 产品更名与重写后的体验变化，可与既有编程 Agent 体验议题复用。",
+    "topics/coding-agent-token-saving-tooling.md": "帖子强调更快与更少内存，属于编程 Agent 工具效率与开销优化议题。",
+    "topics/software-factory.md": "Cursor/Grok Build 可视为软件生产工具，重写与性能提升可放入软件工厂主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/cursor-becomes-grok-build-in-rewrite.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/coding-agent-ux-vs-quota.md": "该帖涉及 Cursor/Grok Build 这类编程 Agent 产品更名与重写后的体验变化，可与既有编程 Agent 体验议题复用。",
+      "topics/coding-agent-token-saving-tooling.md": "帖子强调更快与更少内存，属于编程 Agent 工具效率与开销优化议题。",
+      "topics/software-factory.md": "Cursor/Grok Build 可视为软件生产工具，重写与性能提升可放入软件工厂主题。"
+    },
+    "notes": "仅依据给定文章内容，不扩展未提供的功能或背景。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/cursor-becomes-grok-build-in-rewrite.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

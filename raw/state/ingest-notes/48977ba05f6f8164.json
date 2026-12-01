@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/deterministic-refactor-automerge.md",
+    "topics/software-factory.md",
+    "topics/company-agent-harness.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "selection_reasons": {
+    "topics/deterministic-refactor-automerge.md": "同属宿主对 PR 施加约束、以确定性流程产出可自动处理改动的主题，本文的宿主开 PR、规则集前置与去重续跑正对应这种约束式确定性。",
+    "topics/software-factory.md": "sentry-autofix 把缺陷的读取、复现、修复、验证、开 PR 全程流水线化，是软件工厂的一个具体实例。",
+    "topics/company-agent-harness.md": "Managed Agents 会话、MCP/git 代理注入凭据、宿主统一开 PR 并收回令牌，属 Agent Harness 原语范畴。",
+    "topics/agent-scaled-engineering.md": "并发上限 AUTOFIX_MAX_ACTIVE、预算触顶暂停、Webhook 去重与重启后续跑体现规模化 Agent 工程的运维考量。"
+  },
+  "topics": [
+    {
+      "path": "topics/deterministic-refactor-automerge.md",
+      "action": "unchanged",
+      "reason": "同属宿主对 PR 施加约束、以确定性流程产出可自动处理改动的主题，本文的宿主开 PR、规则集前置与去重续跑正对应这种约束式确定性。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "sentry-autofix 把缺陷的读取、复现、修复、验证、开 PR 全程流水线化，是软件工厂的一个具体实例。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "Managed Agents 会话、MCP/git 代理注入凭据、宿主统一开 PR 并收回令牌，属 Agent Harness 原语范畴。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "并发上限 AUTOFIX_MAX_ACTIVE、预算触顶暂停、Webhook 去重与重启后续跑体现规模化 Agent 工程的运维考量。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "内容与统计（含 4:02 AM · Nov 30, 2026 时间戳、2,340 Views）均来自帖文，未独立核实；标题提示 meng shao 为作者名，正文主题为 sentry-autofix。"
+}

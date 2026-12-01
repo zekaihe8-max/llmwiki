@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/divergent-tasks-human-design-gate.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/calibrating-ai-guidance.md"
+  ],
+  "selection_reasons": {
+    "topics/divergent-tasks-human-design-gate.md": "帖文强调有趣工作需要人类的品味与判断来指引，与发散任务先由人把关设计的主题接近。",
+    "topics/tasks-confidently-handed-to-ai.md": "帖文讨论 AI 自发工作与人类指导下的能力边界，对应哪些任务可以放心交给 AI。",
+    "topics/calibrating-ai-guidance.md": "帖文把 AI 的有效性归因于人类品味和深度知识引导，接近校准对 AI 的引导方式。"
+  },
+  "topics": [
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "帖文强调有趣工作需要人类的品味与判断来指引，与发散任务先由人把关设计的主题接近。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "帖文讨论 AI 自发工作与人类指导下的能力边界，对应哪些任务可以放心交给 AI。"
+    },
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "帖文把 AI 的有效性归因于人类品味和深度知识引导，接近校准对 AI 的引导方式。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅基于帖文内容生成，未添加外部事实。"
+}

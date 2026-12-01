@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:30:37.671Z",
+  "url": "https://grok.com/news/cursor-is-now-grok-build",
+  "slug": "8ba2597310ef9de3",
+  "content_hash": "c9170d681c74709f0f7556d7177aad5c347da9c2e702281eab4aba007ae12aa5",
+  "source": {
+    "path": "sources/articles/cursor-is-now-grok-build.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/company-agent-harness.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/multiagent-infra-four-problems.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖文称团队用 Grok Build Projects 重写 Agents Window，并面向数十上百 Agent 并行设计，体现智能体规模化工程。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "帖文强调 Cursor 的 agent harness 进入 TUI，并支撑第三方模型、Agents SDK 与多 Agent 协作，贴合公司级 Agent Harness 主题。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "多人共享上下文、多智能体协调、动态记忆、远程控制和 Agent 间消息，都对应多智能体基建问题。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "帖文中的 code mode 与 workflows 强调自动拆解任务、并行执行、验证和汇总，和工作流优先于智能体的主题一致。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/company-agent-harness.md": "帖文强调 Cursor 的 agent harness 进入 TUI，并支撑第三方模型、Agents SDK 与多 Agent 协作，贴合公司级 Agent Harness 主题。",
+    "topics/agent-scaled-engineering.md": "帖文称团队用 Grok Build Projects 重写 Agents Window，并面向数十上百 Agent 并行设计，体现智能体规模化工程。",
+    "topics/multiagent-infra-four-problems.md": "多人共享上下文、多智能体协调、动态记忆、远程控制和 Agent 间消息，都对应多智能体基建问题。",
+    "topics/workflows-before-agents.md": "帖文中的 code mode 与 workflows 强调自动拆解任务、并行执行、验证和汇总，和工作流优先于智能体的主题一致。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/cursor-is-now-grok-build.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/company-agent-harness.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/multiagent-infra-four-problems.md",
+      "topics/workflows-before-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/company-agent-harness.md": "帖文强调 Cursor 的 agent harness 进入 TUI，并支撑第三方模型、Agents SDK 与多 Agent 协作，贴合公司级 Agent Harness 主题。",
+      "topics/agent-scaled-engineering.md": "帖文称团队用 Grok Build Projects 重写 Agents Window，并面向数十上百 Agent 并行设计，体现智能体规模化工程。",
+      "topics/multiagent-infra-four-problems.md": "多人共享上下文、多智能体协调、动态记忆、远程控制和 Agent 间消息，都对应多智能体基建问题。",
+      "topics/workflows-before-agents.md": "帖文中的 code mode 与 workflows 强调自动拆解任务、并行执行、验证和汇总，和工作流优先于智能体的主题一致。"
+    },
+    "notes": "Source.resource: https://grok.com/news/cursor-is-now-grok-build",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/cursor-is-now-grok-build.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:36:25.588Z",
+  "url": "https://x.com/shao__meng/status/2127209253597519903",
+  "slug": "ee36128c66e02864",
+  "content_hash": "feb475757c9fed5d6307fb2e4ffebf33162b1deed0fe1f78f59baa068b350388",
+  "source": {
+    "path": "sources/articles/anthropic-open-sources-knowledge-wiki-build-a-cited-knowledge-ba.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/llm-maintained-wiki.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/unified-agent-resource-library.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文章讨论用一次性蒸馏知识库替代反复查原文，属于 Agent 上下文与记忆工程。"
+    },
+    {
+      "path": "topics/llm-maintained-wiki.md",
+      "action": "unchanged",
+      "reason": "帖文核心是由 Agent 构建并维护 Markdown 知识库，与该主题最接近。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "知识库作为 Claude Managed Agents 记忆库并支持后续提问复用，贴近统一资源库思路。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/llm-maintained-wiki.md": "帖文核心是由 Agent 构建并维护 Markdown 知识库，与该主题最接近。",
+    "topics/context-engineering-for-agents.md": "文章讨论用一次性蒸馏知识库替代反复查原文，属于 Agent 上下文与记忆工程。",
+    "topics/unified-agent-resource-library.md": "知识库作为 Claude Managed Agents 记忆库并支持后续提问复用，贴近统一资源库思路。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/anthropic-open-sources-knowledge-wiki-build-a-cited-knowledge-ba.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/llm-maintained-wiki.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/unified-agent-resource-library.md"
+    ],
+    "selection_reasons": {
+      "topics/llm-maintained-wiki.md": "帖文核心是由 Agent 构建并维护 Markdown 知识库，与该主题最接近。",
+      "topics/context-engineering-for-agents.md": "文章讨论用一次性蒸馏知识库替代反复查原文，属于 Agent 上下文与记忆工程。",
+      "topics/unified-agent-resource-library.md": "知识库作为 Claude Managed Agents 记忆库并支持后续提问复用，贴近统一资源库思路。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/anthropic-open-sources-knowledge-wiki-build-a-cited-knowledge-ba.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

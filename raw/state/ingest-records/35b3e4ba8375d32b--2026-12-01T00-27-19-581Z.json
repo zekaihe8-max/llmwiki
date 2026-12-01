@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-01T00:27:19.581Z",
+  "url": "https://cirg.org/statements/1",
+  "slug": "35b3e4ba8375d32b",
+  "content_hash": "7458c0f579e9000b9427d2d996db5083e9bcb09ec51af1d5f5eb91b1b4f0e193",
+  "source": {
+    "path": "sources/articles/initial-assessment-of-anthropic-s-findings-on-lattice-cryptograp.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/adversarial-review-external-evidence.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "文章本质是对 Anthropic 外部研究结果的评审与证据核验，可复用该主题。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文章对公开算法性能与安全性主张进行严格审视，适合归入该主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/adversarial-review-external-evidence.md": "文章本质是对 Anthropic 外部研究结果的评审与证据核验，可复用该主题。",
+    "topics/public-benchmark-quality-scrutiny.md": "文章对公开算法性能与安全性主张进行严格审视，适合归入该主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/initial-assessment-of-anthropic-s-findings-on-lattice-cryptograp.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/adversarial-review-external-evidence.md",
+      "topics/public-benchmark-quality-scrutiny.md"
+    ],
+    "selection_reasons": {
+      "topics/adversarial-review-external-evidence.md": "文章本质是对 Anthropic 外部研究结果的评审与证据核验，可复用该主题。",
+      "topics/public-benchmark-quality-scrutiny.md": "文章对公开算法性能与安全性主张进行严格审视，适合归入该主题。"
+    },
+    "notes": "现有目录中没有后量子密码或格密码的专门主题，因此选择两个最接近的主题复用；未新增主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/initial-assessment-of-anthropic-s-findings-on-lattice-cryptograp.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
