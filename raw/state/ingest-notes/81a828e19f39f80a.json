@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/deepseek-inference-vs-aggregators.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/pro-vs-flash-model-strategy.md"
+  ],
+  "selection_reasons": {
+    "topics/deepseek-inference-vs-aggregators.md": "帖文聚焦 DeepSeek 自营推理与底层算力经济，与该主题高度相关。",
+    "topics/lab-inference-serving-cost-efficiency.md": "文中披露单卡推理净赚与成本对比，属大厂推理成本效率议题。",
+    "topics/china-open-source-lead-us-compute.md": "涉及国产昇腾卡开源代码及 CUDA 解耦，关联中国开源与算力格局。",
+    "topics/pro-vs-flash-model-strategy.md": "文中提及 V4.1 Flash 推理负载，与 Flash 模型策略主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/deepseek-inference-vs-aggregators.md",
+      "action": "unchanged",
+      "reason": "帖文聚焦 DeepSeek 自营推理与底层算力经济，与该主题高度相关。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "文中披露单卡推理净赚与成本对比，属大厂推理成本效率议题。"
+    },
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "涉及国产昇腾卡开源代码及 CUDA 解耦，关联中国开源与算力格局。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "文中提及 V4.1 Flash 推理负载，与 Flash 模型策略主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于 @xiaomovps 帖文，未独立核实；未引用图片内容。"
+}

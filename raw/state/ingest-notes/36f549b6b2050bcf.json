@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/local-open-assistant-models.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "帖文强调工具调用次数与输出 Token 的节省，贴近编程 Agent 工具开销优化。",
+    "topics/harness-comparison-beyond-tokens.md": "文章围绕 Pi 1.7.0 这一 Harness 的专属适配，并比较不同时限下的表现。",
+    "topics/local-open-assistant-models.md": "内容涉及本地 GGUF、LoRA、Q8 与 32GB Mac 运行等开放小模型落地方式。",
+    "topics/community-evals-vs-score-hype.md": "帖文提醒高分来自 vLLM、GGUF 未完整复测，符合对跑分与实际复现保持审慎的主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "帖文强调工具调用次数与输出 Token 的节省，贴近编程 Agent 工具开销优化。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文章围绕 Pi 1.7.0 这一 Harness 的专属适配，并比较不同时限下的表现。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "内容涉及本地 GGUF、LoRA、Q8 与 32GB Mac 运行等开放小模型落地方式。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文提醒高分来自 vLLM、GGUF 未完整复测，符合对跑分与实际复现保持审慎的主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

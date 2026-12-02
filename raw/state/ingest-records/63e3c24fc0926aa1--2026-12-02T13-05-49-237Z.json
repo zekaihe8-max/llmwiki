@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T13:05:49.237Z",
+  "url": "https://x.com/0xLogicrw/status/2128063835248476388",
+  "slug": "63e3c24fc0926aa1",
+  "content_hash": "8d0a13ca7f84204885adf6317a9e9f561f2cb6351f61305d39e45325322e5963",
+  "source": {
+    "path": "sources/articles/office-agents-in-china-heavy-ad-spend-slow-sales.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/workflows-before-agents.md",
+    "topics/enterprise-ai-digital-employee-headcount.md",
+    "topics/ai-native-companies.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "帖文以大厂广告预算对比智谱、MiniMax 营收，涉及 AI 公司商业化环境，可归入该主题。"
+    },
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "文章讨论大厂办公 Agent 面向企业客户售卖、席位成交和销售执行，属于企业 AI 产品落地与一线执行议题。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "帖文强调办公 Agent 的单点功能打不通获客到回款链，落地受企业工作流与老系统打通限制，与该主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/workflows-before-agents.md": "帖文强调办公 Agent 的单点功能打不通获客到回款链，落地受企业工作流与老系统打通限制，与该主题最接近。",
+    "topics/enterprise-ai-digital-employee-headcount.md": "文章讨论大厂办公 Agent 面向企业客户售卖、席位成交和销售执行，属于企业 AI 产品落地与一线执行议题。",
+    "topics/ai-native-companies.md": "帖文以大厂广告预算对比智谱、MiniMax 营收，涉及 AI 公司商业化环境，可归入该主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/office-agents-in-china-heavy-ad-spend-slow-sales.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/workflows-before-agents.md",
+      "topics/enterprise-ai-digital-employee-headcount.md",
+      "topics/ai-native-companies.md"
+    ],
+    "selection_reasons": {
+      "topics/workflows-before-agents.md": "帖文强调办公 Agent 的单点功能打不通获客到回款链，落地受企业工作流与老系统打通限制，与该主题最接近。",
+      "topics/enterprise-ai-digital-employee-headcount.md": "文章讨论大厂办公 Agent 面向企业客户售卖、席位成交和销售执行，属于企业 AI 产品落地与一线执行议题。",
+      "topics/ai-native-companies.md": "帖文以大厂广告预算对比智谱、MiniMax 营收，涉及 AI 公司商业化环境，可归入该主题。"
+    },
+    "notes": "按现有目录选择最接近主题，均保持 unchanged。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/office-agents-in-china-heavy-ad-spend-slow-sales.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

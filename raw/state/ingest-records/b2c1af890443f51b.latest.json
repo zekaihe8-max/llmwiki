@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:59:16.485Z",
+  "url": "https://x.com/shao__meng/status/2127950527266959466",
+  "slug": "b2c1af890443f51b",
+  "content_hash": "34a7b6da43c2391aa5c06ace39a57c937a4d6f040f34f3f4ca9b166a354517eb",
+  "source": {
+    "path": "sources/articles/anthropic-engineer-anmol-tukrel-on-evals-for-ai-agents-five-best.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/agent-skill-authoring.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "文章强调换模型时同时比较质量、成本和延迟，与面向 Agent 的模型渠道取舍高度相关。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文中提到 Claude Code 的 /claude-api build-eval 与 hillclimb Skill，涉及 Agent Skill 的使用与编写。"
+    },
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "文章核心是 AI 评测入口、评估构建与评测循环，和该主题的评测与记录入口最接近。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "文章讨论评测打分、过拟合和真实结果，涉及评测与分数可信度，可复用该主题语境。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-eval-work-record-gateway.md": "文章核心是 AI 评测入口、评估构建与评测循环，和该主题的评测与记录入口最接近。",
+    "topics/agent-skill-authoring.md": "文中提到 Claude Code 的 /claude-api build-eval 与 hillclimb Skill，涉及 Agent Skill 的使用与编写。",
+    "topics/agent-model-channel-tradeoffs.md": "文章强调换模型时同时比较质量、成本和延迟，与面向 Agent 的模型渠道取舍高度相关。",
+    "topics/community-evals-vs-score-hype.md": "文章讨论评测打分、过拟合和真实结果，涉及评测与分数可信度，可复用该主题语境。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/anthropic-engineer-anmol-tukrel-on-evals-for-ai-agents-five-best.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-eval-work-record-gateway.md",
+      "topics/agent-skill-authoring.md",
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/community-evals-vs-score-hype.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-eval-work-record-gateway.md": "文章核心是 AI 评测入口、评估构建与评测循环，和该主题的评测与记录入口最接近。",
+      "topics/agent-skill-authoring.md": "文中提到 Claude Code 的 /claude-api build-eval 与 hillclimb Skill，涉及 Agent Skill 的使用与编写。",
+      "topics/agent-model-channel-tradeoffs.md": "文章强调换模型时同时比较质量、成本和延迟，与面向 Agent 的模型渠道取舍高度相关。",
+      "topics/community-evals-vs-score-hype.md": "文章讨论评测打分、过拟合和真实结果，涉及评测与分数可信度，可复用该主题语境。"
+    },
+    "notes": "沿用现有主题，未创建新主题；内容仅基于给定文章 Markdown。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/anthropic-engineer-anmol-tukrel-on-evals-for-ai-agents-five-best.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T13:03:47.595Z",
+  "url": "https://x.com/leaf_sanren/status/2128081750999847153",
+  "slug": "197fdefe018de483",
+  "content_hash": "b8bc1c0c0ab5bc946e865a0dedc9869dd85dc0a41c4f264b9ab772325439edf3",
+  "source": {
+    "path": "sources/articles/he-used-antigravity-and-gemini-4-neon-to-recreate-haileyailabs-v.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/skills-stack-native-app-recreation.md",
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/pro-vs-flash-model-strategy.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章核心是用智能体与生成工具链制作、复刻视频，最接近智能体视频生成与剪辑主题。"
+    },
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "提示词强调参考图像中的角色、道具、画风和一致性，涉及参考图与生成质量控制。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 Gemini 4 Neon 与 Carbon High 的选型、额度消耗和避坑，贴合不同模型档位策略。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "文章强调通过提示词和工具组合复刻爆款作品，与用组合能力复刻原生感作品的思路相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章核心是用智能体与生成工具链制作、复刻视频，最接近智能体视频生成与剪辑主题。",
+    "topics/skills-stack-native-app-recreation.md": "文章强调通过提示词和工具组合复刻爆款作品，与用组合能力复刻原生感作品的思路相近。",
+    "topics/image-generation-pose-reference-libraries.md": "提示词强调参考图像中的角色、道具、画风和一致性，涉及参考图与生成质量控制。",
+    "topics/pro-vs-flash-model-strategy.md": "帖文涉及 Gemini 4 Neon 与 Carbon High 的选型、额度消耗和避坑，贴合不同模型档位策略。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/he-used-antigravity-and-gemini-4-neon-to-recreate-haileyailabs-v.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agentic-video-editing.md",
+      "topics/skills-stack-native-app-recreation.md",
+      "topics/image-generation-pose-reference-libraries.md",
+      "topics/pro-vs-flash-model-strategy.md"
+    ],
+    "selection_reasons": {
+      "topics/agentic-video-editing.md": "文章核心是用智能体与生成工具链制作、复刻视频，最接近智能体视频生成与剪辑主题。",
+      "topics/skills-stack-native-app-recreation.md": "文章强调通过提示词和工具组合复刻爆款作品，与用组合能力复刻原生感作品的思路相近。",
+      "topics/image-generation-pose-reference-libraries.md": "提示词强调参考图像中的角色、道具、画风和一致性，涉及参考图与生成质量控制。",
+      "topics/pro-vs-flash-model-strategy.md": "帖文涉及 Gemini 4 Neon 与 Carbon High 的选型、额度消耗和避坑，贴合不同模型档位策略。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/he-used-antigravity-and-gemini-4-neon-to-recreate-haileyailabs-v.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

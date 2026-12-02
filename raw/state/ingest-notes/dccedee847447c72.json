@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章核心主题是亚马逊发布的开放权重前沿模型 Ergo，与该话题直接相关。",
+    "topics/agent-model-channel-tradeoffs.md": "文章涉及 Ergo 在 Bedrock、Kiro 及 API 渠道的分发与使用方式，属于面向 Agent 的模型渠道取舍。",
+    "topics/lab-inference-serving-cost-efficiency.md": "文章详细披露了 Ergo 的按量定价、缓存折扣、Trainium3 推理成本与速度声明，属于大厂推理成本效率讨论。",
+    "topics/public-benchmark-quality-scrutiny.md": "文章指出亚马逊多数跑分为内部自测、外人难复现，仅两项来自第三方公开榜单，需审慎看待公开榜质量。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章核心主题是亚马逊发布的开放权重前沿模型 Ergo，与该话题直接相关。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "文章涉及 Ergo 在 Bedrock、Kiro 及 API 渠道的分发与使用方式，属于面向 Agent 的模型渠道取舍。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "文章详细披露了 Ergo 的按量定价、缓存折扣、Trainium3 推理成本与速度声明，属于大厂推理成本效率讨论。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文章指出亚马逊多数跑分为内部自测、外人难复现，仅两项来自第三方公开榜单，需审慎看待公开榜质量。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有事实均来源于提供的帖文正文，未引用文章外信息。"
+}

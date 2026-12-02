@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "selection_reasons": {
+    "topics/china-open-source-lead-us-compute.md": "文章聚焦中美算力竞争与美国对华芯片管制对中国云厂商的影响，与该主题高度相关。",
+    "topics/lab-inference-serving-cost-efficiency.md": "涉及腾讯、阿里、字节等大厂在AI芯片与算力上的资本开支与成本决策，与文章预算转向相关。",
+    "topics/gpu-ai-compute-unlock.md": "文章核心为GPU/AI算力采购与国产替代，与该主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "文章聚焦中美算力竞争与美国对华芯片管制对中国云厂商的影响，与该主题高度相关。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "涉及腾讯、阿里、字节等大厂在AI芯片与算力上的资本开支与成本决策，与文章预算转向相关。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章核心为GPU/AI算力采购与国产替代，与该主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为X用户0xLogicrw转发路透社报道，未独立核实所有知情人士说法。"
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:53:31.793Z",
+  "url": "https://x.com/vista8/status/2128011369463325146",
+  "slug": "98601273747358f2",
+  "content_hash": "765f2e5df9063f8e2e136cb1d3fcde15363085b417527f2c39d4363dc48249c3",
+  "source": {
+    "path": "sources/articles/apple-developer-account-payback.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/peer-economics-before-vibe-coding.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/casual-ai-minigame-first-try.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/casual-ai-minigame-first-try.md",
+      "action": "unchanged",
+      "reason": "文章呈现轻松自娱自乐的尝试语气，与该主题接近，但内容并非小游戏，因此保持复用。"
+    },
+    {
+      "path": "topics/peer-economics-before-vibe-coding.md",
+      "action": "unchanged",
+      "reason": "文章涉及开发成本与账号费用回本，与先核算经济性的主题最接近。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "同属订阅或账号价值判断，可复用为背景，但文章不是 AI 订阅，因此不改动。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/peer-economics-before-vibe-coding.md": "文章涉及开发成本与账号费用回本，与先核算经济性的主题最接近。",
+    "topics/premium-ai-subscription-value.md": "同属订阅或账号价值判断，可复用为背景，但文章不是 AI 订阅，因此不改动。",
+    "topics/casual-ai-minigame-first-try.md": "文章呈现轻松自娱自乐的尝试语气，与该主题接近，但内容并非小游戏，因此保持复用。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/apple-developer-account-payback.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/peer-economics-before-vibe-coding.md",
+      "topics/premium-ai-subscription-value.md",
+      "topics/casual-ai-minigame-first-try.md"
+    ],
+    "selection_reasons": {
+      "topics/peer-economics-before-vibe-coding.md": "文章涉及开发成本与账号费用回本，与先核算经济性的主题最接近。",
+      "topics/premium-ai-subscription-value.md": "同属订阅或账号价值判断，可复用为背景，但文章不是 AI 订阅，因此不改动。",
+      "topics/casual-ai-minigame-first-try.md": "文章呈现轻松自娱自乐的尝试语气，与该主题接近，但内容并非小游戏，因此保持复用。"
+    },
+    "notes": "未创建新主题；选择最接近的现有主题并保持 unchanged。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/apple-developer-account-payback.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/usage-limit-ab-tests.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/ai-native-companies.md"
+  ],
+  "selection_reasons": {
+    "topics/usage-limit-ab-tests.md": "涉及测试名额与用量上限的变更，与“名额”主题最贴近。",
+    "topics/coding-agent-ux-vs-quota.md": "讨论 Agent 体验与额度，名额扩容属于额度类话题。",
+    "topics/ai-native-companies.md": "yetone 为 AI 相关产品发布测试名额，涉及 AI 原生公司产品运营。"
+  },
+  "topics": [
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "涉及测试名额与用量上限的变更，与“名额”主题最贴近。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "讨论 Agent 体验与额度，名额扩容属于额度类话题。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "yetone 为 AI 相关产品发布测试名额，涉及 AI 原生公司产品运营。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "“博杯”按音译为 Bo Cup；所有主张均基于该 X 帖文，未独立核实。"
+}

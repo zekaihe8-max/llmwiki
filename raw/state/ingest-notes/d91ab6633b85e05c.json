@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/local-open-assistant-models.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章核心是 Qwen4 三款开放权重模型的泄露、定位与显存门槛。",
+    "topics/local-open-assistant-models.md": "文中详细说明 Qwen4-4B 等模型可在笔记本与消费级显卡上本地部署运行。",
+    "topics/gpu-ai-compute-unlock.md": "文中反复提及 24G 显卡、32G Mac 及 Arc Pro B70 等消费级/工作站显卡的显存门槛与算力适配。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Qwen4 三款开放权重模型的泄露、定位与显存门槛。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文中详细说明 Qwen4-4B 等模型可在笔记本与消费级显卡上本地部署运行。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文中反复提及 24G 显卡、32G Mac 及 Arc Pro B70 等消费级/工作站显卡的显存门槛与算力适配。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均来源于单一 X 帖文，未经独立核实；相关代码仓库条目已 404。"
+}

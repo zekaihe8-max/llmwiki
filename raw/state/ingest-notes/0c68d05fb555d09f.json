@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/raise-ambition-until-ai-frontier.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/company-agent-harness.md"
+  ],
+  "selection_reasons": {
+    "topics/raise-ambition-until-ai-frontier.md": "文章核心是 be more ambitious，把目标定高并大胆交给 Agent。",
+    "topics/tasks-confidently-handed-to-ai.md": "文章直接讨论哪些任务可放心交给 AI，以及完整任务与简单小任务的差别。",
+    "topics/company-agent-harness.md": "文章强调外部反馈闭环、Harness、校验环境和验收标准。"
+  },
+  "topics": [
+    {
+      "path": "topics/raise-ambition-until-ai-frontier.md",
+      "action": "unchanged",
+      "reason": "文章核心是 be more ambitious，把目标定高并大胆交给 Agent。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文章直接讨论哪些任务可放心交给 AI，以及完整任务与简单小任务的差别。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "文章强调外部反馈闭环、Harness、校验环境和验收标准。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

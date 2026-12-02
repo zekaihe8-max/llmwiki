@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T13:10:37.771Z",
+  "url": "https://x.com/Gorden_Sun/status/2128058416765808970",
+  "slug": "2e3eb795fbff1962",
+  "content_hash": "c06e58e3514441b1f27615e31977a62d8985dc9f34cda185d4c2608268758c5d",
+  "source": {
+    "path": "sources/articles/cellgemma-open-biological-foundation-model-for-single-gpu-cell-d.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/interactive-world-models.md",
+    "topics/ai-pharma-opc-lab-acquisition.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-pharma-opc-lab-acquisition.md",
+      "action": "unchanged",
+      "reason": "内容涉及 AI 辅助候选药物发现与肿瘤治疗反应，和 AI 医药研发主题相邻。"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "帖子强调用模型模拟细胞对药物等干预的反应，和仿真/世界模型的预测思路相近。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "CellGemma 是开放/开源的生物基础模型，与开放权重前沿模型主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "CellGemma 是开放/开源的生物基础模型，与开放权重前沿模型主题最接近。",
+    "topics/interactive-world-models.md": "帖子强调用模型模拟细胞对药物等干预的反应，和仿真/世界模型的预测思路相近。",
+    "topics/ai-pharma-opc-lab-acquisition.md": "内容涉及 AI 辅助候选药物发现与肿瘤治疗反应，和 AI 医药研发主题相邻。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/cellgemma-open-biological-foundation-model-for-single-gpu-cell-d.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/interactive-world-models.md",
+      "topics/ai-pharma-opc-lab-acquisition.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "CellGemma 是开放/开源的生物基础模型，与开放权重前沿模型主题最接近。",
+      "topics/interactive-world-models.md": "帖子强调用模型模拟细胞对药物等干预的反应，和仿真/世界模型的预测思路相近。",
+      "topics/ai-pharma-opc-lab-acquisition.md": "内容涉及 AI 辅助候选药物发现与肿瘤治疗反应，和 AI 医药研发主题相邻。"
+    },
+    "notes": "原文模型链接被截断，未补全。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/cellgemma-open-biological-foundation-model-for-single-gpu-cell-d.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

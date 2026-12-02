@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/skills-stack-native-app-recreation.md",
+    "topics/html-image-fun-knowledge-learning.md",
+    "topics/agent-skill-authoring.md",
+    "topics/reuse-before-write.md"
+  ],
+  "selection_reasons": {
+    "topics/skills-stack-native-app-recreation.md": "帖文主题是开发 Mac 和 iOS App 时常用的提示词，与该主题用 Skills 组合复刻原生感 App 的内容最接近，直接复用。",
+    "topics/html-image-fun-knowledge-learning.md": "作者用自研文字转图工具制作图片分享，和该主题的「生图」部分相关，直接复用。",
+    "topics/agent-skill-authoring.md": "帖子核心是沉淀可复用的提示词，与该主题（编写 Agent Skill）相关，直接复用。",
+    "topics/reuse-before-write.md": "把常用提示词总结成可反复取用的素材，属于先复用再编写的思路，直接复用。"
+  },
+  "topics": [
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "帖文主题是开发 Mac 和 iOS App 时常用的提示词，与该主题用 Skills 组合复刻原生感 App 的内容最接近，直接复用。"
+    },
+    {
+      "path": "topics/html-image-fun-knowledge-learning.md",
+      "action": "unchanged",
+      "reason": "作者用自研文字转图工具制作图片分享，和该主题的「生图」部分相关，直接复用。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖子核心是沉淀可复用的提示词，与该主题（编写 Agent Skill）相关，直接复用。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "把常用提示词总结成可反复取用的素材，属于先复用再编写的思路，直接复用。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "抓取的正文只包含帖文文字和图片链接（photo 1–10），图片中提示词的具体内容无法核对；摘要提示中的赞数、收藏数与抓取正文显示的互动数字不一致，因此未在正文条目中引用。"
+}

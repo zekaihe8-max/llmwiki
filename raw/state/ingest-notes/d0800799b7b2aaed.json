@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/raise-ambition-until-ai-frontier.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/divergent-tasks-human-design-gate.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "selection_reasons": {
+    "topics/raise-ambition-until-ai-frontier.md": "文章核心主张是把目标抬到更高野心直到摸清 AI 前沿，与本文 2x 到 100x 阶梯高度相关。",
+    "topics/agent-scaled-engineering.md": "本文讨论 Agent 规模化工程中的 2x、5x、10x、100x 不同阶段及其瓶颈迁移。",
+    "topics/divergent-tasks-human-design-gate.md": "本文强调验证、人工审核与设计闸门，特别是高风险、难验证任务需要人投入时间。",
+    "topics/agent-compute-and-governance.md": "本文涉及 Agent 治理、回滚率、叫停机制与决策节奏，属于算力与治理范畴。"
+  },
+  "topics": [
+    {
+      "path": "topics/raise-ambition-until-ai-frontier.md",
+      "action": "unchanged",
+      "reason": "文章核心主张是把目标抬到更高野心直到摸清 AI 前沿，与本文 2x 到 100x 阶梯高度相关。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "本文讨论 Agent 规模化工程中的 2x、5x、10x、100x 不同阶段及其瓶颈迁移。"
+    },
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "本文强调验证、人工审核与设计闸门，特别是高风险、难验证任务需要人投入时间。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "本文涉及 Agent 治理、回滚率、叫停机制与决策节奏，属于算力与治理范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "引用均来自提供的推文转述文章，未引入外部事实。"
+}

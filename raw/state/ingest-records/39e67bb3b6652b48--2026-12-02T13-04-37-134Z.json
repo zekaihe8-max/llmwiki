@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T13:04:37.134Z",
+  "url": "https://x.com/oran_ge/status/2127748694493843930",
+  "slug": "39e67bb3b6652b48",
+  "content_hash": "35326f97c76cee6d88111f12898814ff2d798521c45531d7b375a1f4c172b148",
+  "source": {
+    "path": "sources/articles/a-new-paradigm-for-commentary-videos-agents-auto-complete-the-vi.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/workflows-before-agents.md",
+    "topics/agent-auto-mode.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "帖文称全片自动完成，体现 Agent 自动化执行模式。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Agent 参与并自动完成视频制作，与该主题最接近。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "标题提示演示了一种解说视频的新流程，符合工作流优先于智能体的主题视角。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章核心是 Agent 参与并自动完成视频制作，与该主题最接近。",
+    "topics/workflows-before-agents.md": "标题提示演示了一种解说视频的新流程，符合工作流优先于智能体的主题视角。",
+    "topics/agent-auto-mode.md": "帖文称全片自动完成，体现 Agent 自动化执行模式。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/a-new-paradigm-for-commentary-videos-agents-auto-complete-the-vi.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agentic-video-editing.md",
+      "topics/workflows-before-agents.md",
+      "topics/agent-auto-mode.md"
+    ],
+    "selection_reasons": {
+      "topics/agentic-video-editing.md": "文章核心是 Agent 参与并自动完成视频制作，与该主题最接近。",
+      "topics/workflows-before-agents.md": "标题提示演示了一种解说视频的新流程，符合工作流优先于智能体的主题视角。",
+      "topics/agent-auto-mode.md": "帖文称全片自动完成，体现 Agent 自动化执行模式。"
+    },
+    "notes": "Article URL: https://x.com/oran_ge/status/2127748694493843930",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/a-new-paradigm-for-commentary-videos-agents-auto-complete-the-vi.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

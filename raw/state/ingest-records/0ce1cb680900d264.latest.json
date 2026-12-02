@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T13:01:20.168Z",
+  "url": "https://x.com/servasyy_ai/status/2127920316374769683",
+  "slug": "0ce1cb680900d264",
+  "content_hash": "66e0a9e974cfac821b52166bf0664dbffaeaed484d961cffcf131d2785cb93bf",
+  "source": {
+    "path": "sources/articles/amazon-releases-1-1t-parameter-open-source-coding-model-ergo-tar.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/cloud-auto-model-routing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "帖文建议难题用 Opus/GPT-6，高频子 Agent 用 Ergo，属于模型渠道取舍。"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "帖文提到在 Bedrock/Kiro 上将 Ergo 作为子 Agent 与顶配模型搭配，涉及跨模型编排。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "帖文重点披露 Token 定价、缓存命中成本及单任务账单，与编程 Agent 成本工具相关。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文主体是亚马逊新发布的开放权重前沿模型 Ergo，直接命中该主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "帖文主体是亚马逊新发布的开放权重前沿模型 Ergo，直接命中该主题。",
+    "topics/agent-model-channel-tradeoffs.md": "帖文建议难题用 Opus/GPT-6，高频子 Agent 用 Ergo，属于模型渠道取舍。",
+    "topics/coding-agent-token-saving-tooling.md": "帖文重点披露 Token 定价、缓存命中成本及单任务账单，与编程 Agent 成本工具相关。",
+    "topics/cloud-auto-model-routing.md": "帖文提到在 Bedrock/Kiro 上将 Ergo 作为子 Agent 与顶配模型搭配，涉及跨模型编排。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/amazon-releases-1-1t-parameter-open-source-coding-model-ergo-tar.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/cloud-auto-model-routing.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "帖文主体是亚马逊新发布的开放权重前沿模型 Ergo，直接命中该主题。",
+      "topics/agent-model-channel-tradeoffs.md": "帖文建议难题用 Opus/GPT-6，高频子 Agent 用 Ergo，属于模型渠道取舍。",
+      "topics/coding-agent-token-saving-tooling.md": "帖文重点披露 Token 定价、缓存命中成本及单任务账单，与编程 Agent 成本工具相关。",
+      "topics/cloud-auto-model-routing.md": "帖文提到在 Bedrock/Kiro 上将 Ergo 作为子 Agent 与顶配模型搭配，涉及跨模型编排。"
+    },
+    "notes": "所有主张均来源于该 X 帖文，未独立核实；未在文中编造 URL 或额外事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/amazon-releases-1-1t-parameter-open-source-coding-model-ergo-tar.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

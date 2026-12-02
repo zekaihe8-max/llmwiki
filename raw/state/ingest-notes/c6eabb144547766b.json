@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/computer-use.md",
+    "topics/interactive-world-models.md"
+  ],
+  "selection_reasons": {
+    "topics/computer-use.md": "文章涉及用 AirPods 传感器感知姿态并驱动数字孪生交互，和设备/传感器使用边界接近。",
+    "topics/interactive-world-models.md": "帖文强调实时感应、姿态复刻与拟真体验，和实时交互世界模型方向最接近。"
+  },
+  "topics": [
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "文章涉及用 AirPods 传感器感知姿态并驱动数字孪生交互，和设备/传感器使用边界接近。"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "帖文强调实时感应、姿态复刻与拟真体验，和实时交互世界模型方向最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据提供的帖文 Markdown 与题面信息，未加入点赞数、收藏数等未在正文出现的数据。"
+}
