@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:52:24.483Z",
+  "url": "https://x.com/dotey/status/2127946475652968733",
+  "slug": "f00fa3464656be3a",
+  "content_hash": "5b8a0f3d0d7ac6d868a6a8aac3fdb0fa37d2b2d36724965450ebffecff2dfc6e",
+  "source": {
+    "path": "sources/articles/claude-code-default-auto-compact-window-lowered-to-400k.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/long-conversation-default-compression.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/coding-agent-ux-vs-quota.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "默认压缩窗口调整会影响编程 Agent 的会话体验与用量控制。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "自动压缩属于 Agent 上下文窗口管理策略的一部分。"
+    },
+    {
+      "path": "topics/long-conversation-default-compression.md",
+      "action": "unchanged",
+      "reason": "文章核心就是长会话默认压缩阈值低于模型窗口，并保留主动配置方式。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/long-conversation-default-compression.md": "文章核心就是长会话默认压缩阈值低于模型窗口，并保留主动配置方式。",
+    "topics/context-engineering-for-agents.md": "自动压缩属于 Agent 上下文窗口管理策略的一部分。",
+    "topics/coding-agent-ux-vs-quota.md": "默认压缩窗口调整会影响编程 Agent 的会话体验与用量控制。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/claude-code-default-auto-compact-window-lowered-to-400k.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/long-conversation-default-compression.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/coding-agent-ux-vs-quota.md"
+    ],
+    "selection_reasons": {
+      "topics/long-conversation-default-compression.md": "文章核心就是长会话默认压缩阈值低于模型窗口，并保留主动配置方式。",
+      "topics/context-engineering-for-agents.md": "自动压缩属于 Agent 上下文窗口管理策略的一部分。",
+      "topics/coding-agent-ux-vs-quota.md": "默认压缩窗口调整会影响编程 Agent 的会话体验与用量控制。"
+    },
+    "notes": "Source.resource: https://x.com/dotey/status/2127946475652968733",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/claude-code-default-auto-compact-window-lowered-to-400k.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

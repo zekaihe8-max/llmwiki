@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T13:03:26.202Z",
+  "url": "https://x.com/leaf_sanren/status/2128048021900271760",
+  "slug": "d5f898bb8b890e6e",
+  "content_hash": "44f99b7fc9d8b88acef61a4b8ae056d57b23ffd237af75c27880b68fe8da8452",
+  "source": {
+    "path": "sources/articles/x-long-post-hits-1-million-views-in-1-5-days-author-reviews-five.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-media-training-corpus-loop.md",
+    "topics/agentic-video-editing.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "作者提及的长文合集包含出片与剪辑环节，与智能体视频剪辑主题相关。"
+    },
+    {
+      "path": "topics/ai-media-training-corpus-loop.md",
+      "action": "unchanged",
+      "reason": "帖文涉及长文内容生产、收藏与传播循环，与媒体内容回灌语料主题相近。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文中引用的 Google 订阅与 Google Flow 自动出片内容，涉及高端 AI 订阅价值。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-media-training-corpus-loop.md": "帖文涉及长文内容生产、收藏与传播循环，与媒体内容回灌语料主题相近。",
+    "topics/agentic-video-editing.md": "作者提及的长文合集包含出片与剪辑环节，与智能体视频剪辑主题相关。",
+    "topics/premium-ai-subscription-value.md": "文中引用的 Google 订阅与 Google Flow 自动出片内容，涉及高端 AI 订阅价值。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/x-long-post-hits-1-million-views-in-1-5-days-author-reviews-five.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-media-training-corpus-loop.md",
+      "topics/agentic-video-editing.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-media-training-corpus-loop.md": "帖文涉及长文内容生产、收藏与传播循环，与媒体内容回灌语料主题相近。",
+      "topics/agentic-video-editing.md": "作者提及的长文合集包含出片与剪辑环节，与智能体视频剪辑主题相关。",
+      "topics/premium-ai-subscription-value.md": "文中引用的 Google 订阅与 Google Flow 自动出片内容，涉及高端 AI 订阅价值。"
+    },
+    "notes": "所有阅读量与收藏数据均引用自帖文，未独立核实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/x-long-post-hits-1-million-views-in-1-5-days-author-reviews-five.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

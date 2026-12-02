@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/open-models-cyber-defense.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "报告核心围绕开放权重模型与前沿模型对比，直接命中该主题。",
+    "topics/china-open-source-lead-us-compute.md": "帖文重点突出 Qwen、Kimi、DeepSeek 等中国实验室在点赞与衍生数上的领先。",
+    "topics/ai-eval-work-record-gateway.md": "文中大量引用 AI World、GPQA、Terminal-Bench、DeepSWE 等评测数据与模型表现。",
+    "topics/open-models-cyber-defense.md": "报告专章讨论开源模型在网络防御与 AAII Cyber Index 中的表现。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "报告核心围绕开放权重模型与前沿模型对比，直接命中该主题。"
+    },
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "帖文重点突出 Qwen、Kimi、DeepSeek 等中国实验室在点赞与衍生数上的领先。"
+    },
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "文中大量引用 AI World、GPQA、Terminal-Bench、DeepSWE 等评测数据与模型表现。"
+    },
+    {
+      "path": "topics/open-models-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "报告专章讨论开源模型在网络防御与 AAII Cyber Index 中的表现。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于提供的帖文 markdown，未引用报告外链以外的事实。"
+}

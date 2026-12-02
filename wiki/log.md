@@ -1,5 +1,83 @@
 ## 2026-12-02
 
+* **创建 / Creation**: 归档 [Lawrence 用刚揭牌的 Step 5 在 Pi 里从 0 写了一个 3D 陶艺工坊](./sources/articles/lawrence-writes-a-3d-pottery-workshop-from-scratch-in-pi-using-n.md)。 / Filed [Lawrence Writes a 3D Pottery Workshop from Scratch in Pi Using Newly Unveiled Step 5](./sources/articles/lawrence-writes-a-3d-pottery-workshop-from-scratch-in-pi-using-n.md).
+
+* **创建 / Creation**: 归档 [Claude 推出 Apple Watch 版应用，率先登陆手腕](./sources/articles/anthropic-launches-claude-app-for-apple-watch-beating-chatgpt-to.md)。 / Filed [Anthropic Launches Claude App for Apple Watch, Beating ChatGPT to the Wrist](./sources/articles/anthropic-launches-claude-app-for-apple-watch-beating-chatgpt-to.md).
+
+* **创建 / Creation**: 归档 [CellGemma：单张显卡模拟细胞药物反应的开源生物基础模型](./sources/articles/cellgemma-open-biological-foundation-model-for-single-gpu-cell-d.md)。 / Filed [CellGemma: Open biological foundation model for single-GPU cell drug-response simulation](./sources/articles/cellgemma-open-biological-foundation-model-for-single-gpu-cell-d.md).
+
+* **创建 / Creation**: 归档 [帖文称MBZUAI开源世界模型PAN2：让AI行动前先模拟后果](./sources/articles/mbzuai-open-sources-world-model-pan2-letting-ai-simulate-consequ.md)。 / Filed [MBZUAI Open-Sources World Model PAN2, Letting AI Simulate Consequences Before Acting, Post Claims](./sources/articles/mbzuai-open-sources-world-model-pan2-letting-ai-simulate-consequ.md).
+
+* **创建 / Creation**: 归档 [歸藏转发了用 Claude 和虚幻 5 重建的《银翼杀手》场景](./sources/articles/guizang-reposts-blade-runner-scene-rebuilt-with-claude-and-unrea.md)。 / Filed [Guizang reposts Blade Runner scene rebuilt with Claude and Unreal Engine 5](./sources/articles/guizang-reposts-blade-runner-scene-rebuilt-with-claude-and-unrea.md).
+
+* **创建 / Creation**: 归档 [Qwen4 开源三档型号被硬件厂商提前剧透](./sources/articles/qwen4-open-source-three-tier-models-leaked-early-by-hardware-ven.md)。 / Filed [Qwen4 Open-Source Three-Tier Models Leaked Early by Hardware Vendors](./sources/articles/qwen4-open-source-three-tier-models-leaked-early-by-hardware-ven.md).
+
+* **创建 / Creation**: 归档 [ESP32 跑起图形桌面：Claude 写代码的 Bevel OS、ESP32-OS 与 BMDS](./sources/articles/esp32-runs-desktop-systems-bevel-os-esp32-os-and-bmds-with-claud.md)。 / Filed [ESP32 Runs Desktop Systems: Bevel OS, ESP32-OS, and BMDS, with Claude Writing the Code](./sources/articles/esp32-runs-desktop-systems-bevel-os-esp32-os-and-bmds-with-claud.md).
+
+* **创建 / Creation**: 归档 [BOSS AI：面向团队的 AI 工作台账与目标管理系统](./sources/articles/boss-ai-team-ai-work-ledger-and-goal-management-system.md)。 / Filed [BOSS AI: Team AI Work Ledger and Goal Management System](./sources/articles/boss-ai-team-ai-work-ledger-and-goal-management-system.md).
+
+* **创建 / Creation**: 归档 [腾讯的买卡计划也有了新说法](./sources/articles/tencent-s-chip-buying-plan-has-a-new-version.md)。 / Filed [Tencent's chip-buying plan has a new version](./sources/articles/tencent-s-chip-buying-plan-has-a-new-version.md).
+
+* **创建 / Creation**: 归档 [办公 Agent 高额投放下的销售现实](./sources/articles/office-agents-in-china-heavy-ad-spend-slow-sales.md)。 / Filed [Office Agents in China: Heavy Ad Spend, Slow Sales](./sources/articles/office-agents-in-china-heavy-ad-spend-slow-sales.md).
+
+* **创建 / Creation**: 归档 [美国数据公司呼吁禁止向中国 AI 实验室出售专家训练数据](./sources/articles/us-data-firm-urges-ban-on-selling-expert-training-data-to-chines.md)。 / Filed [US data firm urges ban on selling expert training data to Chinese AI labs](./sources/articles/us-data-firm-urges-ban-on-selling-expert-training-data-to-chines.md).
+
+* **创建 / Creation**: 归档 [解说视频创作新范式：Agent 自动完成视频](./sources/articles/a-new-paradigm-for-commentary-videos-agents-auto-complete-the-vi.md)。 / Filed [A New Paradigm for Commentary Videos: Agents Auto-Complete the Video](./sources/articles/a-new-paradigm-for-commentary-videos-agents-auto-complete-the-vi.md).
+
+* **创建 / Creation**: 归档 [《明朝那些事儿》水墨风 AI 视频](./sources/articles/ink-wash-ai-video-of-stories-of-the-ming-dynasty.md)。 / Filed [Ink-wash AI video of "Stories of the Ming Dynasty"](./sources/articles/ink-wash-ai-video-of-stories-of-the-ming-dynasty.md).
+
+* **创建 / Creation**: 归档 [他用 Antigravity 加 Gemini 4 Neon 复刻了 HaileyAILabs 那条爆火的剪纸短片](./sources/articles/he-used-antigravity-and-gemini-4-neon-to-recreate-haileyailabs-v.md)。 / Filed [He used Antigravity and Gemini 4 Neon to recreate HaileyAILabs' viral paper-cut short film](./sources/articles/he-used-antigravity-and-gemini-4-neon-to-recreate-haileyailabs-v.md).
+
+* **创建 / Creation**: 归档 [X 长文一天半破百万阅读，作者复盘五条涨粉经验](./sources/articles/x-long-post-hits-1-million-views-in-1-5-days-author-reviews-five.md)。 / Filed [X long post hits 1 million views in 1.5 days, author reviews five follower-growth lessons](./sources/articles/x-long-post-hits-1-million-views-in-1-5-days-author-reviews-five.md).
+
+* **创建 / Creation**: 归档 [Ergo 在 Amp 中达到每秒 2200 token](./sources/articles/ergo-reaches-2200-tokens-per-second-in-amp.md)。 / Filed [Ergo reaches 2200 tokens per second in Amp](./sources/articles/ergo-reaches-2200-tokens-per-second-in-amp.md).
+
+* **创建 / Creation**: 归档 [阶跃星辰 Step 5 实测：办公场景稳定 94 分以上，价格比 GLM-5.4 便宜一半多](./sources/articles/stepfun-step-5-real-world-test-stable-94-in-office-scenarios-ove.md)。 / Filed [StepFun Step 5 Real-World Test: Stable 94+ in Office Scenarios, Over Half Cheaper Than GLM-5.4](./sources/articles/stepfun-step-5-real-world-test-stable-94-in-office-scenarios-ove.md).
+
+* **创建 / Creation**: 归档 [Mac Studio 桌面部署 1.1T 开源模型：Magnitude 估算 65–100 tok/s](./sources/articles/mac-studio-desktop-deployment-of-a-1-1t-open-model-magnitude-est.md)。 / Filed [Mac Studio Desktop Deployment of a 1.1T Open Model: Magnitude Estimates 65–100 tok/s](./sources/articles/mac-studio-desktop-deployment-of-a-1-1t-open-model-magnitude-est.md).
+
+* **创建 / Creation**: 归档 [亚马逊发布 1.1T 参数开源编程模型 Ergo，主打低成本高吞吐 Agent 工作负载](./sources/articles/amazon-releases-1-1t-parameter-open-source-coding-model-ergo-tar.md)。 / Filed [Amazon releases 1.1T-parameter open-source coding model Ergo, targeting low-cost high-throughput Agent workloads](./sources/articles/amazon-releases-1-1t-parameter-open-source-coding-model-ergo-tar.md).
+
+* **创建 / Creation**: 归档 [开源模型实测价格击穿闭源](./sources/articles/open-source-model-test-breaks-closed-source-pricing.md)。 / Filed [Open-source Model Test Breaks Closed-source Pricing](./sources/articles/open-source-model-test-breaks-closed-source-pricing.md).
+
+* **创建 / Creation**: 归档 [博杯测试名额增至 1 万人](./sources/articles/bo-cup-test-quota-increased-to-10-000-people.md)。 / Filed [Bo Cup test quota increased to 10,000 people](./sources/articles/bo-cup-test-quota-increased-to-10-000-people.md).
+
+* **创建 / Creation**: 归档 [yetone 用 AirPods 运动传感器做红木筊杯「双耳同掷」数字孪生](./sources/articles/yetone-uses-airpods-motion-sensors-for-a-two-earbud-simultaneous.md)。 / Filed [yetone uses AirPods motion sensors for a two-earbud simultaneous toss digital twin of redwood jiaobei](./sources/articles/yetone-uses-airpods-motion-sensors-for-a-two-earbud-simultaneous.md).
+
+* **创建 / Creation**: 归档 [Anthropic 工程师 Anmol Tukrel 讲 Agent Evals：五条最佳实践](./sources/articles/anthropic-engineer-anmol-tukrel-on-evals-for-ai-agents-five-best.md)。 / Filed [Anthropic engineer Anmol Tukrel on Evals for AI Agents: five best practices](./sources/articles/anthropic-engineer-anmol-tukrel-on-evals-for-ai-agents-five-best.md).
+
+* **创建 / Creation**: 归档 [花叔：你的野心就是 Agent 的瓶颈](./sources/articles/hua-shu-your-ambition-is-your-agent-s-bottleneck.md)。 / Filed [Hua Shu: Your Ambition Is Your Agent's Bottleneck](./sources/articles/hua-shu-your-ambition-is-your-agent-s-bottleneck.md).
+
+* **创建 / Creation**: 归档 [野心才是 Agent 真正的瓶颈：Claude Code 团队 Addy Osmani 提出 2x 到 100x 阶梯](./sources/articles/ambition-is-the-agent-s-true-bottleneck-claude-code-s-addy-osman.md)。 / Filed [Ambition Is the Agent's True Bottleneck: Claude Code's Addy Osmani Proposes 2x to 100x Ladder](./sources/articles/ambition-is-the-agent-s-true-bottleneck-claude-code-s-addy-osman.md).
+
+* **创建 / Creation**: 归档 [Hugging Face 2026 秋季开源生态报告：开源仅落后闭源数月、成本约十分之一](./sources/articles/hugging-face-fall-2026-open-source-ecosystem-report-open-source.md)。 / Filed [Hugging Face Fall 2026 Open Source Ecosystem Report: Open Source Trails Closed-Source Frontier by Months, Costs About One-Tenth](./sources/articles/hugging-face-fall-2026-open-source-ecosystem-report-open-source.md).
+
+* **创建 / Creation**: 归档 [DeepSeek 开源 DeepInfer 昇腾推理代码，单卡推理可盈利](./sources/articles/deepseek-open-sources-deepinfer-ascend-inference-code-single-car.md)。 / Filed [DeepSeek Open-Sources DeepInfer Ascend Inference Code, Single-Card Inference Turns Profitable](./sources/articles/deepseek-open-sources-deepinfer-ascend-inference-code-single-car.md).
+
+* **创建 / Creation**: 归档 [Inkling-2-Mini-pi-adapted：为 Pi 1.7.0 做强化学习适配的开源小模型](./sources/articles/inkling-2-mini-pi-adapted-an-open-small-model-rl-adapted-for-pi.md)。 / Filed [Inkling-2-Mini-pi-adapted: an open small model RL-adapted for Pi 1.7.0](./sources/articles/inkling-2-mini-pi-adapted-an-open-small-model-rl-adapted-for-pi.md).
+
+* **创建 / Creation**: 归档 [社区基于 Pi 推出 MIT 开源平替 Pots，本地运行对标 Grok Bot](./sources/articles/community-launches-mit-licensed-open-source-pots-based-on-pi-run.md)。 / Filed [Community launches MIT-licensed open-source Pots based on Pi, running locally as a Grok Bot alternative](./sources/articles/community-launches-mit-licensed-open-source-pots-based-on-pi-run.md).
+
+* **创建 / Creation**: 归档 [AGY 自带远程与 UU 远程的免费与会员体验对比](./sources/articles/agy-built-in-remote-vs-uu-remote-free-and-membership-experience.md)。 / Filed [AGY Built-in Remote vs UU Remote Free and Membership Experience](./sources/articles/agy-built-in-remote-vs-uu-remote-free-and-membership-experience.md).
+
+* **创建 / Creation**: 归档 [海内外优质 AI 资讯阅读器 iOS 版可测试](./sources/articles/high-quality-domestic-and-international-ai-information-reader-io.md)。 / Filed [High-quality domestic and international AI information reader iOS version available for testing](./sources/articles/high-quality-domestic-and-international-ai-information-reader-io.md).
+
+* **创建 / Creation**: 归档 [Apple 开发者账号回本](./sources/articles/apple-developer-account-payback.md)。 / Filed [Apple Developer Account Payback](./sources/articles/apple-developer-account-payback.md).
+
+* **创建 / Creation**: 归档 [他第一次用 Mygo，做了一个新的 Mac 应用](./sources/articles/he-used-mygo-for-the-first-time-to-build-a-new-mac-app.md)。 / Filed [He used Mygo for the first time to build a new Mac app](./sources/articles/he-used-mygo-for-the-first-time-to-build-a-new-mac-app.md).
+
+* **创建 / Creation**: 归档 [做 Mac 和 iOS 应用常用提示词的 AI 总结](./sources/articles/ai-summary-of-common-prompts-for-building-mac-and-ios-apps.md)。 / Filed [AI Summary of Common Prompts for Building Mac and iOS Apps](./sources/articles/ai-summary-of-common-prompts-for-building-mac-and-ios-apps.md).
+
+* **创建 / Creation**: 归档 [Claude Code 默认自动压缩窗口下调至 40 万](./sources/articles/claude-code-default-auto-compact-window-lowered-to-400k.md)。 / Filed [Claude Code default auto-compact window lowered to 400k](./sources/articles/claude-code-default-auto-compact-window-lowered-to-400k.md).
+
+* **创建 / Creation**: 归档 [亚马逊发布开放权重模型 Ergo：主打代码与 Agent，Bedrock 输入 1 美元/百万 token](./sources/articles/amazon-releases-open-weight-model-ergo-focused-on-coding-and-age.md)。 / Filed [Amazon releases open-weight model Ergo, focused on coding and agents, Bedrock input $1 per million tokens](./sources/articles/amazon-releases-open-weight-model-ergo-focused-on-coding-and-age.md).
+
+* **创建 / Creation**: 归档 [AI 逐渐接管老员工工作后的裁员困境](./sources/articles/layoff-dilemma-as-ai-gradually-takes-over-a-veteran-employee-s-w.md)。 / Filed [Layoff Dilemma as AI Gradually Takes Over a Veteran Employee's Work](./sources/articles/layoff-dilemma-as-ai-gradually-takes-over-a-veteran-employee-s-w.md).
+
+* **创建 / Creation**: 归档 [把完整大任务交给 Agent：目标清晰与反馈闭环](./sources/articles/hand-over-complete-tasks-to-agents-clear-goals-and-feedback-loop.md)。 / Filed [Hand Over Complete Tasks to Agents: Clear Goals and Feedback Loops](./sources/articles/hand-over-complete-tasks-to-agents-clear-goals-and-feedback-loop.md).
+
+* **创建 / Creation**: 归档 [Prompt和Skill之后，我们可能都得学一点「AI管理学」](./sources/articles/after-prompt-and-skill-we-may-all-need-to-learn-a-bit-of-ai-mana.md)。 / Filed [After Prompt and Skill, We May All Need to Learn a Bit of "AI Management"](./sources/articles/after-prompt-and-skill-we-may-all-need-to-learn-a-bit-of-ai-mana.md).
+
 * **创建 / Creation**: 归档 [AI 渗透测试 Agent 被 ArtexPot 蜜罐反向捕获](./sources/articles/ai-pentest-agents-caught-by-artexpot-honeypots.md)。 / Filed [AI Pentest Agents Caught by ArtexPot Honeypots](./sources/articles/ai-pentest-agents-caught-by-artexpot-honeypots.md).
 
 * **创建 / Creation**: 归档 [Orange AI 用 cola 与 neon 现场制作活动官网](./sources/articles/orange-ai-builds-an-event-website-live-with-cola-and-neon.md)。 / Filed [Orange AI Builds an Event Website Live with Cola and Neon](./sources/articles/orange-ai-builds-an-event-website-live-with-cola-and-neon.md).

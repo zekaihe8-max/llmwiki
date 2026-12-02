@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T13:07:32.935Z",
+  "url": "https://x.com/xiaomovps/status/2127957874844541009",
+  "slug": "7fab65d7984021de",
+  "content_hash": "ad2d1a0cac8bee06d439839ba2e191a6c56e4294d42a09ba6f8f2c48e5453090",
+  "source": {
+    "path": "sources/articles/esp32-runs-desktop-systems-bevel-os-esp32-os-and-bmds-with-claud.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-assisted-os-port-wave.md",
+    "topics/programmable-edge-compute.md",
+    "topics/claude-code-authorship-and-voice.md",
+    "topics/on-chip-agent-runtime.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-os-port-wave.md",
+      "action": "unchanged",
+      "reason": "帖文核心是玩家借助 Claude Code 给 ESP32 这类单片机移植、搓出图形桌面系统，与该话题最贴合。"
+    },
+    {
+      "path": "topics/claude-code-authorship-and-voice.md",
+      "action": "unchanged",
+      "reason": "帖文称 Bevel OS 的约 1.1 万行 C 代码由 Claude 在 Claude Code 中写成、人类只干焊线插拔等体力活，ESP32-OS 也由 Claude Code 完成，符合该话题。"
+    },
+    {
+      "path": "topics/on-chip-agent-runtime.md",
+      "action": "unchanged",
+      "reason": "帖子让单片机上跑起完整桌面环境，而不是 Agent runtime，关联较弱，因此排在最后并附保留说明。"
+    },
+    {
+      "path": "topics/programmable-edge-compute.md",
+      "action": "unchanged",
+      "reason": "主角是几十块钱的 ESP32 微控制器，通过刷入开源固件获得图形桌面、浏览器和小游戏，属于可编程边缘设备能力的展示。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-assisted-os-port-wave.md": "帖文核心是玩家借助 Claude Code 给 ESP32 这类单片机移植、搓出图形桌面系统，与该话题最贴合。",
+    "topics/programmable-edge-compute.md": "主角是几十块钱的 ESP32 微控制器，通过刷入开源固件获得图形桌面、浏览器和小游戏，属于可编程边缘设备能力的展示。",
+    "topics/claude-code-authorship-and-voice.md": "帖文称 Bevel OS 的约 1.1 万行 C 代码由 Claude 在 Claude Code 中写成、人类只干焊线插拔等体力活，ESP32-OS 也由 Claude Code 完成，符合该话题。",
+    "topics/on-chip-agent-runtime.md": "帖子让单片机上跑起完整桌面环境，而不是 Agent runtime，关联较弱，因此排在最后并附保留说明。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/esp32-runs-desktop-systems-bevel-os-esp32-os-and-bmds-with-claud.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-assisted-os-port-wave.md",
+      "topics/programmable-edge-compute.md",
+      "topics/claude-code-authorship-and-voice.md",
+      "topics/on-chip-agent-runtime.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-assisted-os-port-wave.md": "帖文核心是玩家借助 Claude Code 给 ESP32 这类单片机移植、搓出图形桌面系统，与该话题最贴合。",
+      "topics/programmable-edge-compute.md": "主角是几十块钱的 ESP32 微控制器，通过刷入开源固件获得图形桌面、浏览器和小游戏，属于可编程边缘设备能力的展示。",
+      "topics/claude-code-authorship-and-voice.md": "帖文称 Bevel OS 的约 1.1 万行 C 代码由 Claude 在 Claude Code 中写成、人类只干焊线插拔等体力活，ESP32-OS 也由 Claude Code 完成，符合该话题。",
+      "topics/on-chip-agent-runtime.md": "帖子让单片机上跑起完整桌面环境，而不是 Agent runtime，关联较弱，因此排在最后并附保留说明。"
+    },
+    "notes": "资源只用原文 URL。性能数字、0.7 秒开机、5.4MB 镜像、代码由 Claude 写成等均据帖文转述，未独立核实。'Claude Fable 5.2'为原文写法，原样保留。原文还链有一篇 ESP32 新手入门旧帖，未纳入 Source。所有话题均保持原样，未改标题、路径或内容。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/esp32-runs-desktop-systems-bevel-os-esp32-os-and-bmds-with-claud.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

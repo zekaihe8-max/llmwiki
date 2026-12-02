@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/agent-skill-authoring.md",
+    "topics/ai-native-companies.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-eval-work-record-gateway.md": "帖文涉及 AI 工作记录、产出证据与价值评估，与该主题的干活记录和评测入口高度相关",
+    "topics/agent-compute-and-governance.md": "系统追踪 Codex/Claude Code Token 用量并估算成本，涉及 AI 算力与治理",
+    "topics/agent-skill-authoring.md": "BOSS AI 支持登记 Skill 并通过 CLI/MCP/API 汇报，与 Agent Skill 编写相关",
+    "topics/ai-native-companies.md": "项目面向 AI Native 团队，契合 AI 原生公司与团队管理的语境"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 工作记录、产出证据与价值评估，与该主题的干活记录和评测入口高度相关"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "系统追踪 Codex/Claude Code Token 用量并估算成本，涉及 AI 算力与治理"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "BOSS AI 支持登记 Skill 并通过 CLI/MCP/API 汇报，与 Agent Skill 编写相关"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "项目面向 AI Native 团队，契合 AI 原生公司与团队管理的语境"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主题均复用且不作修改。"
+}

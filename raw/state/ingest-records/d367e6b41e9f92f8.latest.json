@@ -1,0 +1,65 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T13:24:37.556Z",
+  "url": "https://x.com/oran_ge/status/2127752200642560069",
+  "slug": "d367e6b41e9f92f8",
+  "content_hash": "3e7555e981e9897c08c9074972f744dab3947a43dbdb47ff42ada35f9ae05bac",
+  "source": {
+    "path": "sources/articles/ink-wash-ai-video-of-stories-of-the-ming-dynasty.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/open-source-in-ai-assistant-editing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 自动制作视频，与智能体视频剪辑主题最贴近。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "内容属于 AI 辅助媒体制作与剪藏，属于相邻主题。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "提及使用 AI 工具进行自然语言/媒体剪辑，与开源 AI 助手剪辑主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "帖文涉及 AI 自动制作视频，与智能体视频剪辑主题最贴近。",
+    "topics/ai-assisted-clipping-and-notes.md": "内容属于 AI 辅助媒体制作与剪藏，属于相邻主题。",
+    "topics/open-source-in-ai-assistant-editing.md": "提及使用 AI 工具进行自然语言/媒体剪辑，与开源 AI 助手剪辑主题相关。"
+  },
+  "files_changed": [
+    "sources/articles/ink-wash-ai-video-of-stories-of-the-ming-dynasty.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agentic-video-editing.md",
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/open-source-in-ai-assistant-editing.md"
+    ],
+    "selection_reasons": {
+      "topics/agentic-video-editing.md": "帖文涉及 AI 自动制作视频，与智能体视频剪辑主题最贴近。",
+      "topics/ai-assisted-clipping-and-notes.md": "内容属于 AI 辅助媒体制作与剪藏，属于相邻主题。",
+      "topics/open-source-in-ai-assistant-editing.md": "提及使用 AI 工具进行自然语言/媒体剪辑，与开源 AI 助手剪辑主题相关。"
+    },
+    "notes": "互动数字 18、7、66、77 的具体指标类型（回复/转发/点赞/收藏）在抓取的 Markdown 中未明确标注，故仅原文列出。",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/ink-wash-ai-video-of-stories-of-the-ming-dynasty.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

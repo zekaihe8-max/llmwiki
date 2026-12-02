@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:54:16.650Z",
+  "url": "https://x.com/vista8/status/2127993133325770885",
+  "slug": "ab2a73f9e383ed3c",
+  "content_hash": "f74fec600d9898610ecb1ecd6ee2a2bf87185682e996c3106aed39fd5838d233",
+  "source": {
+    "path": "sources/articles/high-quality-domestic-and-international-ai-information-reader-io.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/reading-app-iphone-duo-adaptation.md",
+    "topics/ai-app-iphone-duo-adaptation.md",
+    "topics/ai-assisted-clipping-and-notes.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-app-iphone-duo-adaptation.md",
+      "action": "unchanged",
+      "reason": "涉及 AI 应用在 iOS 设备上的适配与发布，与本帖 iOS 测试场景相近。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "与 AI 辅助信息阅读与剪藏相关，属内容消费类 AI 工具话题。"
+    },
+    {
+      "path": "topics/reading-app-iphone-duo-adaptation.md",
+      "action": "unchanged",
+      "reason": "与阅读器类产品最相关，虽未涉及 iPhone Duo，但属同类阅读应用话题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/reading-app-iphone-duo-adaptation.md": "与阅读器类产品最相关，虽未涉及 iPhone Duo，但属同类阅读应用话题。",
+    "topics/ai-app-iphone-duo-adaptation.md": "涉及 AI 应用在 iOS 设备上的适配与发布，与本帖 iOS 测试场景相近。",
+    "topics/ai-assisted-clipping-and-notes.md": "与 AI 辅助信息阅读与剪藏相关，属内容消费类 AI 工具话题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/high-quality-domestic-and-international-ai-information-reader-io.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/reading-app-iphone-duo-adaptation.md",
+      "topics/ai-app-iphone-duo-adaptation.md",
+      "topics/ai-assisted-clipping-and-notes.md"
+    ],
+    "selection_reasons": {
+      "topics/reading-app-iphone-duo-adaptation.md": "与阅读器类产品最相关，虽未涉及 iPhone Duo，但属同类阅读应用话题。",
+      "topics/ai-app-iphone-duo-adaptation.md": "涉及 AI 应用在 iOS 设备上的适配与发布，与本帖 iOS 测试场景相近。",
+      "topics/ai-assisted-clipping-and-notes.md": "与 AI 辅助信息阅读与剪藏相关，属内容消费类 AI 工具话题。"
+    },
+    "notes": "仅基于单条 X 帖文，未独立核实 TestFlight 链接或内测时间。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/high-quality-domestic-and-international-ai-information-reader-io.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

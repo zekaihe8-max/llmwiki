@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:50:53.277Z",
+  "url": "https://x.com/dotey/status/2127943411755839738",
+  "slug": "a99187ceddcfe527",
+  "content_hash": "8fb83dce4ac8de5868fd2016f940f7ed157811c529c753f2ee569af5653e4cb6",
+  "source": {
+    "path": "sources/articles/layoff-dilemma-as-ai-gradually-takes-over-a-veteran-employee-s-w.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/enterprise-ai-digital-employee-headcount.md",
+    "topics/ai-management-span-of-control.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-management-span-of-control.md",
+      "action": "unchanged",
+      "reason": "老板面对裁员、转岗与组织管理决策，属于 AI 时代管理跨度与组织调整话题。"
+    },
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "涉及 AI 自动化导致岗位需求消失与人力编制调整，可归入数字员工或编制影响。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文章核心在于员工职责被 AI 逐步接管，与哪些工作可交给 AI 的主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/tasks-confidently-handed-to-ai.md": "文章核心在于员工职责被 AI 逐步接管，与哪些工作可交给 AI 的主题最接近。",
+    "topics/enterprise-ai-digital-employee-headcount.md": "涉及 AI 自动化导致岗位需求消失与人力编制调整，可归入数字员工或编制影响。",
+    "topics/ai-management-span-of-control.md": "老板面对裁员、转岗与组织管理决策，属于 AI 时代管理跨度与组织调整话题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/layoff-dilemma-as-ai-gradually-takes-over-a-veteran-employee-s-w.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/tasks-confidently-handed-to-ai.md",
+      "topics/enterprise-ai-digital-employee-headcount.md",
+      "topics/ai-management-span-of-control.md"
+    ],
+    "selection_reasons": {
+      "topics/tasks-confidently-handed-to-ai.md": "文章核心在于员工职责被 AI 逐步接管，与哪些工作可交给 AI 的主题最接近。",
+      "topics/enterprise-ai-digital-employee-headcount.md": "涉及 AI 自动化导致岗位需求消失与人力编制调整，可归入数字员工或编制影响。",
+      "topics/ai-management-span-of-control.md": "老板面对裁员、转岗与组织管理决策，属于 AI 时代管理跨度与组织调整话题。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/layoff-dilemma-as-ai-gradually-takes-over-a-veteran-employee-s-w.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:50:29.295Z",
+  "url": "https://x.com/dotey/status/2127850035110912220",
+  "slug": "0c68d05fb555d09f",
+  "content_hash": "db68d2847424de3d3296dabdcce9dd6a7508599cec757f1cb1f4e82eb611b6c5",
+  "source": {
+    "path": "sources/articles/hand-over-complete-tasks-to-agents-clear-goals-and-feedback-loop.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/raise-ambition-until-ai-frontier.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/company-agent-harness.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "文章强调外部反馈闭环、Harness、校验环境和验收标准。"
+    },
+    {
+      "path": "topics/raise-ambition-until-ai-frontier.md",
+      "action": "unchanged",
+      "reason": "文章核心是 be more ambitious，把目标定高并大胆交给 Agent。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文章直接讨论哪些任务可放心交给 AI，以及完整任务与简单小任务的差别。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/raise-ambition-until-ai-frontier.md": "文章核心是 be more ambitious，把目标定高并大胆交给 Agent。",
+    "topics/tasks-confidently-handed-to-ai.md": "文章直接讨论哪些任务可放心交给 AI，以及完整任务与简单小任务的差别。",
+    "topics/company-agent-harness.md": "文章强调外部反馈闭环、Harness、校验环境和验收标准。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/hand-over-complete-tasks-to-agents-clear-goals-and-feedback-loop.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/raise-ambition-until-ai-frontier.md",
+      "topics/tasks-confidently-handed-to-ai.md",
+      "topics/company-agent-harness.md"
+    ],
+    "selection_reasons": {
+      "topics/raise-ambition-until-ai-frontier.md": "文章核心是 be more ambitious，把目标定高并大胆交给 Agent。",
+      "topics/tasks-confidently-handed-to-ai.md": "文章直接讨论哪些任务可放心交给 AI，以及完整任务与简单小任务的差别。",
+      "topics/company-agent-harness.md": "文章强调外部反馈闭环、Harness、校验环境和验收标准。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/hand-over-complete-tasks-to-agents-clear-goals-and-feedback-loop.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

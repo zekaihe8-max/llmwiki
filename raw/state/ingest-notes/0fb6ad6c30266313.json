@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/frontier-training-containment.md",
+    "topics/pacing-the-frontier-legislation.md"
+  ],
+  "selection_reasons": {
+    "topics/china-open-source-lead-us-compute.md": "文章讨论美国算力优势与中国 AI 追赶，与该主题的中美算力语境相近，无需修改。",
+    "topics/frontier-training-containment.md": "简报主张限制专家数据出口以遏制中国前沿 AI 训练，与前沿训练环境隔离主题相关，保持不变。",
+    "topics/pacing-the-frontier-legislation.md": "简报建议通过司法部规定和立法节奏化限制数据出口，与前沿 AI 立法节奏主题相关，保持不变。"
+  },
+  "topics": [
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "文章讨论美国算力优势与中国 AI 追赶，与该主题的中美算力语境相近，无需修改。"
+    },
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "简报主张限制专家数据出口以遏制中国前沿 AI 训练，与前沿训练环境隔离主题相关，保持不变。"
+    },
+    {
+      "path": "topics/pacing-the-frontier-legislation.md",
+      "action": "unchanged",
+      "reason": "简报建议通过司法部规定和立法节奏化限制数据出口，与前沿 AI 立法节奏主题相关，保持不变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均源自该 X 帖文转述的 micro1 简报，未独立核实。"
+}

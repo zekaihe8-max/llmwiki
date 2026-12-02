@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/agent-model-channel-tradeoffs.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章核心是 Amazon 开放模型 Ergo 的规格与可用场景，适合归入开放权重前沿模型。",
+    "topics/lab-inference-serving-cost-efficiency.md": "帖子强调 2200 tok/s 与便宜好用，涉及大厂推理效率与成本体验。",
+    "topics/agent-model-channel-tradeoffs.md": "Ergo 被用于 Amp，涉及 Agent/工具中的模型选择、性能与成本取舍。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Amazon 开放模型 Ergo 的规格与可用场景，适合归入开放权重前沿模型。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖子强调 2200 tok/s 与便宜好用，涉及大厂推理效率与成本体验。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "Ergo 被用于 Amp，涉及 Agent/工具中的模型选择、性能与成本取舍。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文与引用内容整理；2200 token/秒、便宜好用及模型规格均按帖文表述处理。"
+}

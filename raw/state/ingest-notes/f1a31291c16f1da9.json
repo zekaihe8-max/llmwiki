@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/laptop-light-battery-remote-ai-coding.md",
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "selection_reasons": {
+    "topics/laptop-light-battery-remote-ai-coding.md": "文章讨论出门时远程连回家中电脑继续跑 AGY 和派活，属于远程 AI coding 场景。",
+    "topics/account-and-asset-security-hygiene.md": "文末提醒远控风险、账号与密钥等敏感信息，以及避免使用安全性未知的远程方案，与资产安全卫生相关。",
+    "topics/premium-ai-subscription-value.md": "文章比较免费版与 VIP/SVIP 的权益、价格和适用人群，对应订阅价值判断。"
+  },
+  "topics": [
+    {
+      "path": "topics/laptop-light-battery-remote-ai-coding.md",
+      "action": "unchanged",
+      "reason": "文章讨论出门时远程连回家中电脑继续跑 AGY 和派活，属于远程 AI coding 场景。"
+    },
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文末提醒远控风险、账号与密钥等敏感信息，以及避免使用安全性未知的远程方案，与资产安全卫生相关。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章比较免费版与 VIP/SVIP 的权益、价格和适用人群，对应订阅价值判断。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据提供的帖文内容 filing，未引入外部事实；resource 使用用户给定文章 URL。"
+}

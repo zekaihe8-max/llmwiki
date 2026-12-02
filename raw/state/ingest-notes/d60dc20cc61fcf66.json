@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "帖文核心是 Amazon Ergo 这一 1.1T 开放权重前沿模型的开源与可用范围。",
+    "topics/gpu-ai-compute-unlock.md": "帖文重点是 Mac Studio、RTX 5090 等消费级/桌面硬件上运行大模型的速度估算与流式加载。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 Amazon Ergo 这一 1.1T 开放权重前沿模型的开源与可用范围。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "帖文重点是 Mac Studio、RTX 5090 等消费级/桌面硬件上运行大模型的速度估算与流式加载。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

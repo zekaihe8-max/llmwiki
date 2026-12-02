@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/interactive-world-models.md",
+    "topics/simulation-ready-open-3d-assets.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "selection_reasons": {
+    "topics/interactive-world-models.md": "PAN2是帖文所称的“世界模型”，用于生成模拟物理世界变化的视频，属于世界模型这一大类，故优先复用。",
+    "topics/simulation-ready-open-3d-assets.md": "PAN2生成物理世界变化视频，面向物理世界模拟，与仿真就绪资产主题相近，可作为补充入口。",
+    "topics/open-weight-frontier-models.md": "PAN2的模型权重与代码均已开源，涉及开放权重模型，归入此主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "PAN2是帖文所称的“世界模型”，用于生成模拟物理世界变化的视频，属于世界模型这一大类，故优先复用。"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "PAN2生成物理世界变化视频，面向物理世界模拟，与仿真就绪资产主题相近，可作为补充入口。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "PAN2的模型权重与代码均已开源，涉及开放权重模型，归入此主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章为X帖文的中译版（原文标注Show translation）。帖文给出的发布时间为2026年12月2日10:00 AM（时区未标注）。PAN2的能力、双层架构与开源范围均据帖文所述，未独立核实。"
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:59:30.933Z",
+  "url": "https://x.com/yetone/status/2128037096032195069",
+  "slug": "c6eabb144547766b",
+  "content_hash": "8eddbc18d48e04df49a0a241dbfaefe567466ce4983351dc3d2c03daf4e3e72c",
+  "source": {
+    "path": "sources/articles/yetone-uses-airpods-motion-sensors-for-a-two-earbud-simultaneous.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/computer-use.md",
+    "topics/interactive-world-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "文章涉及用 AirPods 传感器感知姿态并驱动数字孪生交互，和设备/传感器使用边界接近。"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "帖文强调实时感应、姿态复刻与拟真体验，和实时交互世界模型方向最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/computer-use.md": "文章涉及用 AirPods 传感器感知姿态并驱动数字孪生交互，和设备/传感器使用边界接近。",
+    "topics/interactive-world-models.md": "帖文强调实时感应、姿态复刻与拟真体验，和实时交互世界模型方向最接近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/yetone-uses-airpods-motion-sensors-for-a-two-earbud-simultaneous.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/computer-use.md",
+      "topics/interactive-world-models.md"
+    ],
+    "selection_reasons": {
+      "topics/computer-use.md": "文章涉及用 AirPods 传感器感知姿态并驱动数字孪生交互，和设备/传感器使用边界接近。",
+      "topics/interactive-world-models.md": "帖文强调实时感应、姿态复刻与拟真体验，和实时交互世界模型方向最接近。"
+    },
+    "notes": "仅依据提供的帖文 Markdown 与题面信息，未加入点赞数、收藏数等未在正文出现的数据。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/yetone-uses-airpods-motion-sensors-for-a-two-earbud-simultaneous.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

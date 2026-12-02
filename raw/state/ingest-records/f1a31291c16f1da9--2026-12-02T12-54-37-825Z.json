@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:54:37.825Z",
+  "url": "https://x.com/xiaomovps/status/2128024867702485346",
+  "slug": "f1a31291c16f1da9",
+  "content_hash": "73ccb81bfb5c6d3697490a368025a1fa7d0354141da98c7ce7c14c08313c5db7",
+  "source": {
+    "path": "sources/articles/agy-built-in-remote-vs-uu-remote-free-and-membership-experience.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/laptop-light-battery-remote-ai-coding.md",
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文末提醒远控风险、账号与密钥等敏感信息，以及避免使用安全性未知的远程方案，与资产安全卫生相关。"
+    },
+    {
+      "path": "topics/laptop-light-battery-remote-ai-coding.md",
+      "action": "unchanged",
+      "reason": "文章讨论出门时远程连回家中电脑继续跑 AGY 和派活，属于远程 AI coding 场景。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章比较免费版与 VIP/SVIP 的权益、价格和适用人群，对应订阅价值判断。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/laptop-light-battery-remote-ai-coding.md": "文章讨论出门时远程连回家中电脑继续跑 AGY 和派活，属于远程 AI coding 场景。",
+    "topics/account-and-asset-security-hygiene.md": "文末提醒远控风险、账号与密钥等敏感信息，以及避免使用安全性未知的远程方案，与资产安全卫生相关。",
+    "topics/premium-ai-subscription-value.md": "文章比较免费版与 VIP/SVIP 的权益、价格和适用人群，对应订阅价值判断。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/agy-built-in-remote-vs-uu-remote-free-and-membership-experience.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/laptop-light-battery-remote-ai-coding.md",
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/laptop-light-battery-remote-ai-coding.md": "文章讨论出门时远程连回家中电脑继续跑 AGY 和派活，属于远程 AI coding 场景。",
+      "topics/account-and-asset-security-hygiene.md": "文末提醒远控风险、账号与密钥等敏感信息，以及避免使用安全性未知的远程方案，与资产安全卫生相关。",
+      "topics/premium-ai-subscription-value.md": "文章比较免费版与 VIP/SVIP 的权益、价格和适用人群，对应订阅价值判断。"
+    },
+    "notes": "仅依据提供的帖文内容 filing，未引入外部事实；resource 使用用户给定文章 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/agy-built-in-remote-vs-uu-remote-free-and-membership-experience.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

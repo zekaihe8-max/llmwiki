@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T13:01:39.493Z",
+  "url": "https://x.com/servasyy_ai/status/2127987702247403944",
+  "slug": "d60dc20cc61fcf66",
+  "content_hash": "ac53ecf06cdeaf2b9f3e3b8c4230d4a4cae6f96dc65c5fb378eb9a46dfc1c895",
+  "source": {
+    "path": "sources/articles/mac-studio-desktop-deployment-of-a-1-1t-open-model-magnitude-est.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "帖文重点是 Mac Studio、RTX 5090 等消费级/桌面硬件上运行大模型的速度估算与流式加载。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 Amazon Ergo 这一 1.1T 开放权重前沿模型的开源与可用范围。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "帖文核心是 Amazon Ergo 这一 1.1T 开放权重前沿模型的开源与可用范围。",
+    "topics/gpu-ai-compute-unlock.md": "帖文重点是 Mac Studio、RTX 5090 等消费级/桌面硬件上运行大模型的速度估算与流式加载。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/mac-studio-desktop-deployment-of-a-1-1t-open-model-magnitude-est.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/gpu-ai-compute-unlock.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "帖文核心是 Amazon Ergo 这一 1.1T 开放权重前沿模型的开源与可用范围。",
+      "topics/gpu-ai-compute-unlock.md": "帖文重点是 Mac Studio、RTX 5090 等消费级/桌面硬件上运行大模型的速度估算与流式加载。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/mac-studio-desktop-deployment-of-a-1-1t-open-model-magnitude-est.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章核心是开放权重模型以更低价格完成高成本闭源任务，直接对应该 Topic。",
+    "topics/community-evals-vs-score-hype.md": "帖文以同题实测对比价格与产出，属于社区实测与评测讨论。",
+    "topics/public-benchmark-quality-scrutiny.md": "帖文引用多个编码榜排名，适合在 Wiki 中保留对榜单主张的谨慎语境。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章核心是开放权重模型以更低价格完成高成本闭源任务，直接对应该 Topic。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文以同题实测对比价格与产出，属于社区实测与评测讨论。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文引用多个编码榜排名，适合在 Wiki 中保留对榜单主张的谨慎语境。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "All model names, prices, parameters, throughput, and openness claims are from the post and treated as unverified."
+}

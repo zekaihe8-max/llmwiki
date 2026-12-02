@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T13:02:13.122Z",
+  "url": "https://x.com/servasyy_ai/status/2128087648019652767",
+  "slug": "ebb3a856769d64d2",
+  "content_hash": "315a49150b597e3be562d95ddaaaceffd8c90928d461f8470f7989ca339fe01b",
+  "source": {
+    "path": "sources/articles/stepfun-step-5-real-world-test-stable-94-in-office-scenarios-ove.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/community-evals-vs-score-hype.md",
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "文中提到闭卷题与办公题的评测入口及干活记录，属于 AI 评测与工作记录范畴。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文强调在日常办公场景实测而非仅看发布会参数，与社区实测对抗刷分碰瓷主题相关。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文对比 Step 5 与 GLM-5.4 的办公任务费用，涉及 AI 订阅与使用成本的价值判断。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "作者质疑光看参数难分高下，主张先审实测质量，与信任公开榜前先审质量主题一致。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/community-evals-vs-score-hype.md": "帖文强调在日常办公场景实测而非仅看发布会参数，与社区实测对抗刷分碰瓷主题相关。",
+    "topics/ai-eval-work-record-gateway.md": "文中提到闭卷题与办公题的评测入口及干活记录，属于 AI 评测与工作记录范畴。",
+    "topics/premium-ai-subscription-value.md": "帖文对比 Step 5 与 GLM-5.4 的办公任务费用，涉及 AI 订阅与使用成本的价值判断。",
+    "topics/public-benchmark-quality-scrutiny.md": "作者质疑光看参数难分高下，主张先审实测质量，与信任公开榜前先审质量主题一致。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/stepfun-step-5-real-world-test-stable-94-in-office-scenarios-ove.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/community-evals-vs-score-hype.md",
+      "topics/ai-eval-work-record-gateway.md",
+      "topics/premium-ai-subscription-value.md",
+      "topics/public-benchmark-quality-scrutiny.md"
+    ],
+    "selection_reasons": {
+      "topics/community-evals-vs-score-hype.md": "帖文强调在日常办公场景实测而非仅看发布会参数，与社区实测对抗刷分碰瓷主题相关。",
+      "topics/ai-eval-work-record-gateway.md": "文中提到闭卷题与办公题的评测入口及干活记录，属于 AI 评测与工作记录范畴。",
+      "topics/premium-ai-subscription-value.md": "帖文对比 Step 5 与 GLM-5.4 的办公任务费用，涉及 AI 订阅与使用成本的价值判断。",
+      "topics/public-benchmark-quality-scrutiny.md": "作者质疑光看参数难分高下，主张先审实测质量，与信任公开榜前先审质量主题一致。"
+    },
+    "notes": "来源仅为 X 帖文，未引入文章外事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/stepfun-step-5-real-world-test-stable-94-in-office-scenarios-ove.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
