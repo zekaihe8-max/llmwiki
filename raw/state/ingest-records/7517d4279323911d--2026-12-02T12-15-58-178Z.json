@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:15:58.178Z",
+  "url": "https://x.com/AlchainHust/status/2127675986342973887",
+  "slug": "7517d4279323911d",
+  "content_hash": "c7f624525652d55cbce37bd076e01a60ea9c46abd40d34f10e6e236c11bdf93d",
+  "source": {
+    "path": "sources/articles/silent-films-and-radio-plays-dubbing-with-bytedance-s-new-audio.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/pure-speech-full-duplex.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "该文核心是视频配音、拆轨、翻配等音视频工作流，与智能体视频剪辑主题最接近。"
+    },
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "该文重点讨论语音合成、情绪标签、音色、方言和可听表现，与纯语音及情绪可听主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "该文核心是视频配音、拆轨、翻配等音视频工作流，与智能体视频剪辑主题最接近。",
+    "topics/pure-speech-full-duplex.md": "该文重点讨论语音合成、情绪标签、音色、方言和可听表现，与纯语音及情绪可听主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/silent-films-and-radio-plays-dubbing-with-bytedance-s-new-audio.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agentic-video-editing.md",
+      "topics/pure-speech-full-duplex.md"
+    ],
+    "selection_reasons": {
+      "topics/agentic-video-editing.md": "该文核心是视频配音、拆轨、翻配等音视频工作流，与智能体视频剪辑主题最接近。",
+      "topics/pure-speech-full-duplex.md": "该文重点讨论语音合成、情绪标签、音色、方言和可听表现，与纯语音及情绪可听主题相关。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/silent-films-and-radio-plays-dubbing-with-bytedance-s-new-audio.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:01:58.140Z",
+  "url": "https://x.com/dotey/status/2127614521762074895",
+  "slug": "67bdcaf6222e9ea2",
+  "content_hash": "082672e8b63f71ae82b39b37a01f8a735f3655b3bc52d25fe5644eeede7f3966",
+  "source": {
+    "path": "sources/articles/google-rewrites-antigravity-terms-to-allow-claude-code-subagent.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/multi-harness-router-vs-personal-dispatch.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/claude-subscription-risk-control-weights.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "已查阅；本文证据不足以改写该主题，保持不变。"
+    },
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "已查阅；本文证据不足以改写该主题，保持不变。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "已查阅；本文证据不足以改写该主题，保持不变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/multi-harness-router-vs-personal-dispatch.md": "已查阅；本文证据不足以改写该主题，保持不变。",
+    "topics/agent-model-channel-tradeoffs.md": "已查阅；本文证据不足以改写该主题，保持不变。",
+    "topics/claude-subscription-risk-control-weights.md": "已查阅；本文证据不足以改写该主题，保持不变。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-rewrites-antigravity-terms-to-allow-claude-code-subagent.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/multi-harness-router-vs-personal-dispatch.md",
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/claude-subscription-risk-control-weights.md"
+    ],
+    "selection_reasons": {
+      "topics/multi-harness-router-vs-personal-dispatch.md": "已查阅；本文证据不足以改写该主题，保持不变。",
+      "topics/agent-model-channel-tradeoffs.md": "已查阅；本文证据不足以改写该主题，保持不变。",
+      "topics/claude-subscription-risk-control-weights.md": "已查阅；本文证据不足以改写该主题，保持不变。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-rewrites-antigravity-terms-to-allow-claude-code-subagent.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

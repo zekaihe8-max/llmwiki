@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-dedicated-phone-number.md",
+    "topics/pure-speech-full-duplex.md",
+    "topics/personal-agent-share-and-interbot-chat.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-dedicated-phone-number.md": "Tuwa 是电话产品并涉及电话号码识别与拨号，与该主题的 Agent 专用手机号与 eSIM 讨论最为贴近。",
+    "topics/pure-speech-full-duplex.md": "文中提到语音克隆与情感随对方声音自然起伏，与纯语音全双工及情绪可听主题相关。",
+    "topics/personal-agent-share-and-interbot-chat.md": "Tuwa 支持 Muse、Grok bot 等 Agent 并可主动拨号，涉及个人 Agent 与 Bot 互聊/分享场景。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-dedicated-phone-number.md",
+      "action": "unchanged",
+      "reason": "Tuwa 是电话产品并涉及电话号码识别与拨号，与该主题的 Agent 专用手机号与 eSIM 讨论最为贴近。"
+    },
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "文中提到语音克隆与情感随对方声音自然起伏，与纯语音全双工及情绪可听主题相关。"
+    },
+    {
+      "path": "topics/personal-agent-share-and-interbot-chat.md",
+      "action": "unchanged",
+      "reason": "Tuwa 支持 Muse、Grok bot 等 Agent 并可主动拨号，涉及个人 Agent 与 Bot 互聊/分享场景。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "日期显示为 2026 年 12 月 1 日，互动数未引用具体点赞/收藏数，以避免与提示或帖文底部显示冲突。"
+}

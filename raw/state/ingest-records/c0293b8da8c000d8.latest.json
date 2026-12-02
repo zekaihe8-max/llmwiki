@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:18:38.716Z",
+  "url": "https://x.com/lxfater/status/2127710157576544553",
+  "slug": "c0293b8da8c000d8",
+  "content_hash": "7076e91ce05212722d4ebdb1606dd91886cc3addb16a435ac525b2a44f4ba00d",
+  "source": {
+    "path": "sources/articles/antigravity-resets-all-users-gemini-quota-retires-3-8-flash-and.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/usage-limit-ab-tests.md",
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/cloud-auto-model-routing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "算力集中给 Neon 并简化模型选择器，涉及云平台模型编排与渠道取舍。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "文章核心涉及 Gemini 额度重置与用户体验，直接对应编程 Agent 体验与额度议题。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "文中提到 3.8 Flash 下架，涉及 Flash 模型策略调整。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "全员重置额度属于用量上限变更，与用量上限 A/B 测试主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/coding-agent-ux-vs-quota.md": "文章核心涉及 Gemini 额度重置与用户体验，直接对应编程 Agent 体验与额度议题。",
+    "topics/usage-limit-ab-tests.md": "全员重置额度属于用量上限变更，与用量上限 A/B 测试主题相关。",
+    "topics/pro-vs-flash-model-strategy.md": "文中提到 3.8 Flash 下架，涉及 Flash 模型策略调整。",
+    "topics/cloud-auto-model-routing.md": "算力集中给 Neon 并简化模型选择器，涉及云平台模型编排与渠道取舍。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/antigravity-resets-all-users-gemini-quota-retires-3-8-flash-and.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/usage-limit-ab-tests.md",
+      "topics/pro-vs-flash-model-strategy.md",
+      "topics/cloud-auto-model-routing.md"
+    ],
+    "selection_reasons": {
+      "topics/coding-agent-ux-vs-quota.md": "文章核心涉及 Gemini 额度重置与用户体验，直接对应编程 Agent 体验与额度议题。",
+      "topics/usage-limit-ab-tests.md": "全员重置额度属于用量上限变更，与用量上限 A/B 测试主题相关。",
+      "topics/pro-vs-flash-model-strategy.md": "文中提到 3.8 Flash 下架，涉及 Flash 模型策略调整。",
+      "topics/cloud-auto-model-routing.md": "算力集中给 Neon 并简化模型选择器，涉及云平台模型编排与渠道取舍。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/antigravity-resets-all-users-gemini-quota-retires-3-8-flash-and.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:25:07.544Z",
+  "url": "https://x.com/yetone/status/2127710199784042728",
+  "slug": "ed8ae62532fc9b6a",
+  "content_hash": "bd30110dd392720f7abf3f367eab52e18a02f148b7e7768c30adf63368e0bd4a",
+  "source": {
+    "path": "sources/articles/yetone-creates-an-airpods-posture-digital-twin-for-a-redwood-jue.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/simulation-ready-open-3d-assets.md",
+    "topics/interactive-world-models.md",
+    "topics/skills-stack-native-app-recreation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "实时姿态感应与数字映射属于交互世界模型范畴"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "数字孪生与实体器物的三维仿真表达最贴近该话题"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "将实体筊杯数字化复刻与原生感 App 复刻思路相近"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/simulation-ready-open-3d-assets.md": "数字孪生与实体器物的三维仿真表达最贴近该话题",
+    "topics/interactive-world-models.md": "实时姿态感应与数字映射属于交互世界模型范畴",
+    "topics/skills-stack-native-app-recreation.md": "将实体筊杯数字化复刻与原生感 App 复刻思路相近"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/yetone-creates-an-airpods-posture-digital-twin-for-a-redwood-jue.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/simulation-ready-open-3d-assets.md",
+      "topics/interactive-world-models.md",
+      "topics/skills-stack-native-app-recreation.md"
+    ],
+    "selection_reasons": {
+      "topics/simulation-ready-open-3d-assets.md": "数字孪生与实体器物的三维仿真表达最贴近该话题",
+      "topics/interactive-world-models.md": "实时姿态感应与数字映射属于交互世界模型范畴",
+      "topics/skills-stack-native-app-recreation.md": "将实体筊杯数字化复刻与原生感 App 复刻思路相近"
+    },
+    "notes": "所有事实仅来源于提供的 X 帖文摘要，未引入外部信息或编造 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/yetone-creates-an-airpods-posture-digital-twin-for-a-redwood-jue.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

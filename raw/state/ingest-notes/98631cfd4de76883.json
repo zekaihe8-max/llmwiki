@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-compute-and-governance.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/coding-agent-ux-vs-quota.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-compute-and-governance.md": "帖文核心是 Colab 算力分、显卡资源与 CLI 自动开卡出片的算力使用与治理。",
+    "topics/gpu-ai-compute-unlock.md": "内容涉及普通轻薄本通过免费 CPU 与 L4 显卡参与 AI 视频生成，属于消费级或云端 GPU 算力解锁。",
+    "topics/coding-agent-ux-vs-quota.md": "帖文提到 Codex / Claude Code 自动开卡以及套餐算力额度，属于编程智能体体验与额度议题。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 Colab 算力分、显卡资源与 CLI 自动开卡出片的算力使用与治理。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "内容涉及普通轻薄本通过免费 CPU 与 L4 显卡参与 AI 视频生成，属于消费级或云端 GPU 算力解锁。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "帖文提到 Codex / Claude Code 自动开卡以及套餐算力额度，属于编程智能体体验与额度议题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "按帖文原话保留“不到 1 分”表述，未补充其具体货币含义。"
+}

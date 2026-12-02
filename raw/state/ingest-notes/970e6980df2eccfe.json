@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/computer-use.md",
+    "topics/loose-web-agent-harness-plugins.md",
+    "topics/unified-agent-resource-library.md",
+    "topics/personal-agent-cloud-env-pitfalls.md"
+  ],
+  "selection_reasons": {
+    "topics/computer-use.md": "文章的电脑操控部分直接讨论通过屏幕截图识别界面并点击桌面软件，和 Computer Use 主题最贴近。",
+    "topics/loose-web-agent-harness-plugins.md": "浏览器操控依赖浏览器扩展和插件入口，体现网页环境下 Agent Harness 的插件化控制能力。",
+    "topics/unified-agent-resource-library.md": "Buddy One 将多个腾讯产品资料库关联到同一身份并跨库检索，对应统一资源库主题。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "文章涉及专用文件夹授权、权限开关、锁屏运行、防休眠和定时任务运行记录，贴近个人 Agent 环境隔离与定时检查。"
+  },
+  "topics": [
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "文章的电脑操控部分直接讨论通过屏幕截图识别界面并点击桌面软件，和 Computer Use 主题最贴近。"
+    },
+    {
+      "path": "topics/loose-web-agent-harness-plugins.md",
+      "action": "unchanged",
+      "reason": "浏览器操控依赖浏览器扩展和插件入口，体现网页环境下 Agent Harness 的插件化控制能力。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "Buddy One 将多个腾讯产品资料库关联到同一身份并跨库检索，对应统一资源库主题。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "文章涉及专用文件夹授权、权限开关、锁屏运行、防休眠和定时任务运行记录，贴近个人 Agent 环境隔离与定时检查。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/leaf_sanren/status/2127711989682295062; raw slug: 970e6980df2eccfe"
+}

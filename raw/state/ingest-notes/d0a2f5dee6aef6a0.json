@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agentic-video-editing.md",
+    "topics/ai-media-training-corpus-loop.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文的核心之一是用作者自己写的 Skill，把音频、图像、代码动效串成一键直出的制作流程，与 Agent Skill 编写主题最接近。",
+    "topics/agentic-video-editing.md": "广播漫剧同时涉及画面、动态与音频编排，与智能体视频剪辑主题同属 AI 视频/影像生产环节。",
+    "topics/ai-media-training-corpus-loop.md": "涉及音频、图像、代码动效等多模态生成模型的生成能力，与该主题下 AI 媒体生成的脉络相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文的核心之一是用作者自己写的 Skill，把音频、图像、代码动效串成一键直出的制作流程，与 Agent Skill 编写主题最接近。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "广播漫剧同时涉及画面、动态与音频编排，与智能体视频剪辑主题同属 AI 视频/影像生产环节。"
+    },
+    {
+      "path": "topics/ai-media-training-corpus-loop.md",
+      "action": "unchanged",
+      "reason": "涉及音频、图像、代码动效等多模态生成模型的生成能力，与该主题下 AI 媒体生成的脉络相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未独立核实帖文中的产品与效果表述，摘要以「帖文称」标明。 Neon 是否输出代码以外还有别的形式、Skill 具体做什么，原文没有展开。帖文中的引述属于作者转述，日期原文仅标注 Dec 1。"
+}

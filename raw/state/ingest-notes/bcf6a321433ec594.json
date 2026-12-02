@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "文章聚焦 0.5B 小模型及本地笔记本部署，与本地开放小模型主题最贴近",
+    "topics/open-weight-frontier-models.md": "帖文提及开源地址与模型权重开放，涉及开放权重模型发布",
+    "topics/gpu-ai-compute-unlock.md": "文中强调普通笔记本电脑即可部署，关联消费级算力运行 AI 模型"
+  },
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章聚焦 0.5B 小模型及本地笔记本部署，与本地开放小模型主题最贴近"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文提及开源地址与模型权重开放，涉及开放权重模型发布"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文中强调普通笔记本电脑即可部署，关联消费级算力运行 AI 模型"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未核实模型性能、参数规模及开源地址有效性，以上均基于帖文表述。"
+}

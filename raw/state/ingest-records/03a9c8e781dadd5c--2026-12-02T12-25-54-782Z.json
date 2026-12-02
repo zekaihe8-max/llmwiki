@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:25:54.782Z",
+  "url": "https://x.com/heydengai/status/2127704036098842679",
+  "slug": "03a9c8e781dadd5c",
+  "content_hash": "369cbd05493f5aab0b3f77693b7860f1bc80f1a5a1e3320112e995953c546943",
+  "source": {
+    "path": "sources/articles/ai-pentest-agents-caught-by-artexpot-honeypots.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-swarms-cyber-defense.md",
+    "topics/open-models-cyber-defense.md",
+    "topics/cyber-research-models-without-jailbreak.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-swarms-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "帖文核心是防守方利用蜜罐和诱饵围猎 AI 渗透 Agent，与网防 Agent Swarm 的攻防场景最接近。"
+    },
+    {
+      "path": "topics/cyber-research-models-without-jailbreak.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 渗透 Agent 的提示词、执行链路和被抓取案例，可用于讨论网安研究中的模型与 Harness 风险。"
+    },
+    {
+      "path": "topics/open-models-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "帖文提到开源的 ArtexPot 防御系统，可归入开源工具/模型与网络防御的现有话题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-swarms-cyber-defense.md": "帖文核心是防守方利用蜜罐和诱饵围猎 AI 渗透 Agent，与网防 Agent Swarm 的攻防场景最接近。",
+    "topics/open-models-cyber-defense.md": "帖文提到开源的 ArtexPot 防御系统，可归入开源工具/模型与网络防御的现有话题。",
+    "topics/cyber-research-models-without-jailbreak.md": "帖文涉及 AI 渗透 Agent 的提示词、执行链路和被抓取案例，可用于讨论网安研究中的模型与 Harness 风险。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/ai-pentest-agents-caught-by-artexpot-honeypots.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-swarms-cyber-defense.md",
+      "topics/open-models-cyber-defense.md",
+      "topics/cyber-research-models-without-jailbreak.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-swarms-cyber-defense.md": "帖文核心是防守方利用蜜罐和诱饵围猎 AI 渗透 Agent，与网防 Agent Swarm 的攻防场景最接近。",
+      "topics/open-models-cyber-defense.md": "帖文提到开源的 ArtexPot 防御系统，可归入开源工具/模型与网络防御的现有话题。",
+      "topics/cyber-research-models-without-jailbreak.md": "帖文涉及 AI 渗透 Agent 的提示词、执行链路和被抓取案例，可用于讨论网安研究中的模型与 Harness 风险。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/ai-pentest-agents-caught-by-artexpot-honeypots.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

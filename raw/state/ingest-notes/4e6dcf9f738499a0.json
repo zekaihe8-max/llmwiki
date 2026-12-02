@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "selection_reasons": {
+    "topics/harness-comparison-beyond-tokens.md": "文章核心就是比较不同 Agent Harness 的循环、上下文、会话与助理层差异，与该主题最接近。",
+    "topics/context-engineering-for-agents.md": "文中大量讨论系统提示、工具定义、压缩、记忆落盘和检索，属于 Agent 上下文工程。",
+    "topics/agent-skill-authoring.md": "Hermes 部分涉及技能的渐进加载、技能评审和把调用路径收成新技能，可复用该主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文章核心就是比较不同 Agent Harness 的循环、上下文、会话与助理层差异，与该主题最接近。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文中大量讨论系统提示、工具定义、压缩、记忆落盘和检索，属于 Agent 上下文工程。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "Hermes 部分涉及技能的渐进加载、技能评审和把调用路径收成新技能，可复用该主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未新建 Topic，沿用现有 Harness、上下文工程与 Agent Skill 相关主题。"
+}

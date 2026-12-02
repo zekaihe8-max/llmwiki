@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/multi-harness-router-vs-personal-dispatch.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/claude-subscription-risk-control-weights.md"
+  ],
+  "selection_reasons": {
+    "topics/multi-harness-router-vs-personal-dispatch.md": "已查阅；本文证据不足以改写该主题，保持不变。",
+    "topics/agent-model-channel-tradeoffs.md": "已查阅；本文证据不足以改写该主题，保持不变。",
+    "topics/claude-subscription-risk-control-weights.md": "已查阅；本文证据不足以改写该主题，保持不变。"
+  },
+  "topics": [
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "已查阅；本文证据不足以改写该主题，保持不变。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "已查阅；本文证据不足以改写该主题，保持不变。"
+    },
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "已查阅；本文证据不足以改写该主题，保持不变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

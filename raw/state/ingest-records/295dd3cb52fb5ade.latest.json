@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:24:14.027Z",
+  "url": "https://x.com/0xLogicrw/status/2127705823464091957",
+  "slug": "295dd3cb52fb5ade",
+  "content_hash": "ed752154db72de4f3de0e56af18b27b5ead8b9f2746cf522fb74912cf7484f7f",
+  "source": {
+    "path": "sources/articles/volcano-engine-launches-seed-tts-3-0-with-80-voice-tags-and-17-c.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/pure-speech-full-duplex.md",
+    "topics/voice-input-oral-vs-document-for-agents.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/in-app-model-partnerships.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/in-app-model-partnerships.md",
+      "action": "unchanged",
+      "reason": "文中提到模型在即梦、剪映等应用内上线，涉及应用内模型合作与集成"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文中包含 API 定价与竞品对比，涉及 AI 产品价值与定价"
+    },
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "涉及语音合成与情绪可听，与 Seed TTS 3.0 的语音标签和情绪表达最为贴近"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "属于语音交互类主题，与文中语音合成模型相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/pure-speech-full-duplex.md": "涉及语音合成与情绪可听，与 Seed TTS 3.0 的语音标签和情绪表达最为贴近",
+    "topics/voice-input-oral-vs-document-for-agents.md": "属于语音交互类主题，与文中语音合成模型相关",
+    "topics/premium-ai-subscription-value.md": "文中包含 API 定价与竞品对比，涉及 AI 产品价值与定价",
+    "topics/in-app-model-partnerships.md": "文中提到模型在即梦、剪映等应用内上线，涉及应用内模型合作与集成"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/volcano-engine-launches-seed-tts-3-0-with-80-voice-tags-and-17-c.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/pure-speech-full-duplex.md",
+      "topics/voice-input-oral-vs-document-for-agents.md",
+      "topics/premium-ai-subscription-value.md",
+      "topics/in-app-model-partnerships.md"
+    ],
+    "selection_reasons": {
+      "topics/pure-speech-full-duplex.md": "涉及语音合成与情绪可听，与 Seed TTS 3.0 的语音标签和情绪表达最为贴近",
+      "topics/voice-input-oral-vs-document-for-agents.md": "属于语音交互类主题，与文中语音合成模型相关",
+      "topics/premium-ai-subscription-value.md": "文中包含 API 定价与竞品对比，涉及 AI 产品价值与定价",
+      "topics/in-app-model-partnerships.md": "文中提到模型在即梦、剪映等应用内上线，涉及应用内模型合作与集成"
+    },
+    "notes": "所有主题均采用 unchanged，未创建新主题；未核实主张已用「帖文称」标注。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/volcano-engine-launches-seed-tts-3-0-with-80-voice-tags-and-17-c.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/pure-speech-full-duplex.md",
+    "topics/voice-input-oral-vs-document-for-agents.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/in-app-model-partnerships.md"
+  ],
+  "selection_reasons": {
+    "topics/pure-speech-full-duplex.md": "涉及语音合成与情绪可听，与 Seed TTS 3.0 的语音标签和情绪表达最为贴近",
+    "topics/voice-input-oral-vs-document-for-agents.md": "属于语音交互类主题，与文中语音合成模型相关",
+    "topics/premium-ai-subscription-value.md": "文中包含 API 定价与竞品对比，涉及 AI 产品价值与定价",
+    "topics/in-app-model-partnerships.md": "文中提到模型在即梦、剪映等应用内上线，涉及应用内模型合作与集成"
+  },
+  "topics": [
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "涉及语音合成与情绪可听，与 Seed TTS 3.0 的语音标签和情绪表达最为贴近"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "属于语音交互类主题，与文中语音合成模型相关"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文中包含 API 定价与竞品对比，涉及 AI 产品价值与定价"
+    },
+    {
+      "path": "topics/in-app-model-partnerships.md",
+      "action": "unchanged",
+      "reason": "文中提到模型在即梦、剪映等应用内上线，涉及应用内模型合作与集成"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主题均采用 unchanged，未创建新主题；未核实主张已用「帖文称」标注。"
+}

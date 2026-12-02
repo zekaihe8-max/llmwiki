@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:17:59.493Z",
+  "url": "https://x.com/lxfater/status/2127713067752632805",
+  "slug": "85c94a4020d44f39",
+  "content_hash": "4a43082ce5e99d9a983ee9c38f5ce1d3f4293aa43dd07e4e918407d3335c88c9",
+  "source": {
+    "path": "sources/articles/audio-rescues-a-yue-fei-shadow-puppet-ai-mini-game.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/casual-ai-minigame-first-try.md",
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/agentic-video-editing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "已查阅；本文证据不足以改写该主题，保持不变。"
+    },
+    {
+      "path": "topics/casual-ai-minigame-first-try.md",
+      "action": "unchanged",
+      "reason": "文章核心是作者随手用 AI 做出一个小游戏，并在初次尝试后通过声音补足体验，最贴近该主题。"
+    },
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "已查阅；本文证据不足以改写该主题，保持不变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/casual-ai-minigame-first-try.md": "文章核心是作者随手用 AI 做出一个小游戏，并在初次尝试后通过声音补足体验，最贴近该主题。",
+    "topics/vibe-gaming-model-inflection.md": "已查阅；本文证据不足以改写该主题，保持不变。",
+    "topics/agentic-video-editing.md": "已查阅；本文证据不足以改写该主题，保持不变。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/audio-rescues-a-yue-fei-shadow-puppet-ai-mini-game.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/casual-ai-minigame-first-try.md",
+      "topics/vibe-gaming-model-inflection.md",
+      "topics/agentic-video-editing.md"
+    ],
+    "selection_reasons": {
+      "topics/casual-ai-minigame-first-try.md": "文章核心是作者随手用 AI 做出一个小游戏，并在初次尝试后通过声音补足体验，最贴近该主题。",
+      "topics/vibe-gaming-model-inflection.md": "已查阅；本文证据不足以改写该主题，保持不变。",
+      "topics/agentic-video-editing.md": "已查阅；本文证据不足以改写该主题，保持不变。"
+    },
+    "notes": "Source.resource: https://x.com/lxfater/status/2127713067752632805",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/audio-rescues-a-yue-fei-shadow-puppet-ai-mini-game.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

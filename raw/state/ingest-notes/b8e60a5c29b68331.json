@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/raise-ambition-until-ai-frontier.md",
+    "topics/calibrating-ai-guidance.md",
+    "topics/divergent-tasks-human-design-gate.md"
+  ],
+  "selection_reasons": {
+    "topics/raise-ambition-until-ai-frontier.md": "帖文核心主张「要有想象力、敢想象」，与该主题鼓励抬升目标与胆识的方向最贴近。",
+    "topics/calibrating-ai-guidance.md": "分享的是一种具体的 Prompt 引导技巧，与如何给 AI 输入引导的思路相关。",
+    "topics/divergent-tasks-human-design-gate.md": "「神经病式 Prompt」与发散想象呼应发散任务与创意设计的主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/raise-ambition-until-ai-frontier.md",
+      "action": "unchanged",
+      "reason": "帖文核心主张「要有想象力、敢想象」，与该主题鼓励抬升目标与胆识的方向最贴近。"
+    },
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "分享的是一种具体的 Prompt 引导技巧，与如何给 AI 输入引导的思路相关。"
+    },
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "「神经病式 Prompt」与发散想象呼应发散任务与创意设计的主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "源为单条 X 帖，含一张图片；截图内 Prompt 的具体文本未在抓取 markdown 中给出，故未描述其内容。土豆姐身份未核实，按引用处理。"
+}

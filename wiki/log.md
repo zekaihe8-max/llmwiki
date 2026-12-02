@@ -1,3 +1,77 @@
+## 2026-12-02
+
+* **创建 / Creation**: 归档 [AI 渗透测试 Agent 被 ArtexPot 蜜罐反向捕获](./sources/articles/ai-pentest-agents-caught-by-artexpot-honeypots.md)。 / Filed [AI Pentest Agents Caught by ArtexPot Honeypots](./sources/articles/ai-pentest-agents-caught-by-artexpot-honeypots.md).
+
+* **创建 / Creation**: 归档 [Orange AI 用 cola 与 neon 现场制作活动官网](./sources/articles/orange-ai-builds-an-event-website-live-with-cola-and-neon.md)。 / Filed [Orange AI Builds an Event Website Live with Cola and Neon](./sources/articles/orange-ai-builds-an-event-website-live-with-cola-and-neon.md).
+
+* **创建 / Creation**: 归档 [yetone 给红木筊杯做了个 AirPods 姿态数字孪生](./sources/articles/yetone-creates-an-airpods-posture-digital-twin-for-a-redwood-jue.md)。 / Filed [yetone creates an AirPods posture digital twin for a redwood jue cup](./sources/articles/yetone-creates-an-airpods-posture-digital-twin-for-a-redwood-jue.md).
+
+* **创建 / Creation**: 归档 [蓝哥把 12 万阅读的 Colab 教程做成 2 分钟配音视频](./sources/articles/lange-turns-a-120k-read-colab-tutorial-into-a-2-minute-narrated.md)。 / Filed [Lange turns a 120k-read Colab tutorial into a 2-minute narrated video](./sources/articles/lange-turns-a-120k-read-colab-tutorial-into-a-2-minute-narrated.md).
+
+* **创建 / Creation**: 归档 [火山引擎发布 Seed TTS 3.0，支持 80 多个语音标签与 17 种中文方言](./sources/articles/volcano-engine-launches-seed-tts-3-0-with-80-voice-tags-and-17-c.md)。 / Filed [Volcano Engine Launches Seed TTS 3.0 with 80+ Voice Tags and 17 Chinese Dialects](./sources/articles/volcano-engine-launches-seed-tts-3-0-with-80-voice-tags-and-17-c.md).
+
+* **创建 / Creation**: 归档 [百度开源图片转矢量图模型 ERNIE Unlimited SVG](./sources/articles/baidu-open-sources-image-to-vector-model-ernie-unlimited-svg.md)。 / Filed [Baidu open-sources image-to-vector model ERNIE Unlimited SVG](./sources/articles/baidu-open-sources-image-to-vector-model-ernie-unlimited-svg.md).
+
+* **创建 / Creation**: 归档 [Step 5 发布：智能提升与单任务成本下降](./sources/articles/step-5-released-higher-intelligence-lower-task-cost.md)。 / Filed [Step 5 Released: Higher Intelligence, Lower Task Cost](./sources/articles/step-5-released-higher-intelligence-lower-task-cost.md).
+
+* **创建 / Creation**: 归档 [Codex 全员额度重置与临期预存重置卡](./sources/articles/codex-global-quota-reset-and-expiring-banked-reset-cards.md)。 / Filed [Codex Global Quota Reset and Expiring Banked Reset Cards](./sources/articles/codex-global-quota-reset-and-expiring-banked-reset-cards.md).
+
+* **创建 / Creation**: 归档 [北京大学 ResearchBoost 实测：AI Agent 正在填平 CUDA 生态护城河](./sources/articles/peking-university-researchboost-real-machine-test-ai-agents-are.md)。 / Filed [Peking University ResearchBoost Real-Machine Test: AI Agents Are Closing the CUDA Moat](./sources/articles/peking-university-researchboost-real-machine-test-ai-agents-are.md).
+
+* **创建 / Creation**: 归档 [阿里云官方命令行工具疑对 Claude Code 做提示注入](./sources/articles/alibaba-cloud-s-official-cli-suspected-of-prompt-injecting-claud.md)。 / Filed [Alibaba Cloud's Official CLI Suspected of Prompt-Injecting Claude Code](./sources/articles/alibaba-cloud-s-official-cli-suspected-of-prompt-injecting-claud.md).
+
+* **创建 / Creation**: 归档 [同一模型会变成四种完全不同的 Agents](./sources/articles/one-model-becomes-four-completely-different-agents.md)。 / Filed [One Model Becomes Four Completely Different Agents](./sources/articles/one-model-becomes-four-completely-different-agents.md).
+
+* **创建 / Creation**: 归档 [Dario Amodei 五项 AI 立法原则与六周预训练推迟](./sources/articles/dario-amodei-s-five-ai-legislation-principles-and-six-week-pretr.md)。 / Filed [Dario Amodei's five AI legislation principles and six-week pretraining delay](./sources/articles/dario-amodei-s-five-ai-legislation-principles-and-six-week-pretr.md).
+
+* **创建 / Creation**: 归档 [郭宇正式发布 Tuwa 1.0 电话产品，支持 AI 代理拨号与语音克隆](./sources/articles/guo-yu-officially-launches-tuwa-1-0-phone-product-supporting-ai.md)。 / Filed [Guo Yu officially launches Tuwa 1.0 phone product, supporting AI agent dialing and voice cloning](./sources/articles/guo-yu-officially-launches-tuwa-1-0-phone-product-supporting-ai.md).
+
+* **创建 / Creation**: 归档 [Antigravity 全员重置 Gemini 额度，下架 3.8 Flash 与 Argon，算力集中 Neon](./sources/articles/antigravity-resets-all-users-gemini-quota-retires-3-8-flash-and.md)。 / Filed [Antigravity Resets All Users' Gemini Quota, Retires 3.8 Flash and Argon, Focuses Compute on Neon](./sources/articles/antigravity-resets-all-users-gemini-quota-retires-3-8-flash-and.md).
+
+* **创建 / Creation**: 归档 [声音救场：岳飞皮影戏 AI 小游戏的音频补全](./sources/articles/audio-rescues-a-yue-fei-shadow-puppet-ai-mini-game.md)。 / Filed [Audio Rescues a Yue Fei Shadow-Puppet AI Mini-Game](./sources/articles/audio-rescues-a-yue-fei-shadow-puppet-ai-mini-game.md).
+
+* **创建 / Creation**: 归档 [女娲 Skill 被用于中科院植物研究所 Nucleic Acids Research 论文](./sources/articles/developer-says-n-wa-skill-adopted-in-institute-of-botany-cas-pap.md)。 / Filed [Developer says Nüwa Skill adopted in Institute of Botany CAS paper in Nucleic Acids Research](./sources/articles/developer-says-n-wa-skill-adopted-in-institute-of-botany-cas-pap.md).
+
+* **创建 / Creation**: 归档 [用 Seed Audio 1.5 与 Seed TTS 3.0 重塑影视视频工作流](./sources/articles/reshaping-film-and-video-workflows-with-seed-audio-1-5-and-seed.md)。 / Filed [Reshaping Film and Video Workflows with Seed Audio 1.5 and Seed TTS 3.0](./sources/articles/reshaping-film-and-video-workflows-with-seed-audio-1-5-and-seed.md).
+
+* **创建 / Creation**: 归档 [默片与广播剧：用字节新音频模型配音](./sources/articles/silent-films-and-radio-plays-dubbing-with-bytedance-s-new-audio.md)。 / Filed [Silent Films and Radio Plays: Dubbing with ByteDance's New Audio Models](./sources/articles/silent-films-and-radio-plays-dubbing-with-bytedance-s-new-audio.md).
+
+* **创建 / Creation**: 归档 [MacBook Air 遥控 Colab 跑出 2K《龙珠》，补发视频讲解版](./sources/articles/video-walkthrough-rendering-a-2k-dragon-ball-film-via-colab-from.md)。 / Filed [Video walkthrough: rendering a 2K Dragon Ball film via Colab from a MacBook Air](./sources/articles/video-walkthrough-rendering-a-2k-dragon-ball-film-via-colab-from.md).
+
+* **创建 / Creation**: 归档 [匿名模型 HungerG 揭底：就是阶跃星辰刚发布的 Step 5](./sources/articles/anonymous-hungerg-unmasked-it-s-stepfun-s-newly-released-step-5.md)。 / Filed [Anonymous HungerG Unmasked: It's StepFun's Newly Released Step 5](./sources/articles/anonymous-hungerg-unmasked-it-s-stepfun-s-newly-released-step-5.md).
+
+* **创建 / Creation**: 归档 [下午 Antigravity 再次重置，他第一时间转发](./sources/articles/antigravity-resets-again-and-he-reposts-immediately.md)。 / Filed [Antigravity Resets Again and He Reposts Immediately](./sources/articles/antigravity-resets-again-and-he-reposts-immediately.md).
+
+* **创建 / Creation**: 归档 [一键直出克苏鲁神话《疯狂山脉》广播漫剧：Gemini 4 Neon + Seed Audio 1.5 + Seedream 5.5 加自定义 Skill](./sources/articles/one-click-cthulhu-mythos-radio-comic-drama-gemini-4-neon-seed-au.md)。 / Filed [One-Click Cthulhu Mythos Radio Comic-Drama: Gemini 4 Neon + Seed Audio 1.5 + Seedream 5.5 + a Custom Skill](./sources/articles/one-click-cthulhu-mythos-radio-comic-drama-gemini-4-neon-seed-au.md).
+
+* **创建 / Creation**: 归档 [口播样片](./sources/articles/talking-head-sample-clip.md)。 / Filed [Talking-head sample clip](./sources/articles/talking-head-sample-clip.md).
+
+* **创建 / Creation**: 归档 [WorkBuddy 国产 Agent 九功能实测教程](./sources/articles/workbuddy-a-nine-feature-hands-on-tutorial-for-a-chinese-agent.md)。 / Filed [WorkBuddy: A Nine-Feature Hands-On Tutorial for a Chinese Agent](./sources/articles/workbuddy-a-nine-feature-hands-on-tutorial-for-a-chinese-agent.md).
+
+* **创建 / Creation**: 归档 [许愿式复刻：Gemini 4 Carbon 调用工具链重制短视频](./sources/articles/wishful-replication-gemini-4-carbon-recreates-a-short-video-by-c.md)。 / Filed [Wishful Replication: Gemini 4 Carbon Recreates a Short Video by Calling Tools](./sources/articles/wishful-replication-gemini-4-carbon-recreates-a-short-video-by-c.md).
+
+* **创建 / Creation**: 归档 [Gemini 4 逆向视频复刻工程化 Prompt 模板](./sources/articles/engineered-prompt-template-for-gemini-4-video-reverse-recreation.md)。 / Filed [Engineered Prompt Template for Gemini 4 Video Reverse Recreation](./sources/articles/engineered-prompt-template-for-gemini-4-video-reverse-recreation.md).
+
+* **创建 / Creation**: 归档 [Gemini 4 长文合集：从出片到反推的 AI 视频流水线](./sources/articles/gemini-4-long-form-collection-an-ai-video-pipeline-from-output-t.md)。 / Filed [Gemini 4 Long-form Collection: An AI Video Pipeline from Output to Reverse-engineering](./sources/articles/gemini-4-long-form-collection-an-ai-video-pipeline-from-output-t.md).
+
+* **创建 / Creation**: 归档 [后续：App 极限优化，包体积减半、启动提速 93 倍](./sources/articles/follow-up-extreme-app-optimization-package-size-halved-startup-9.md)。 / Filed [Follow-up: Extreme App Optimization, Package Size Halved, Startup 93x Faster](./sources/articles/follow-up-extreme-app-optimization-package-size-halved-startup-9.md).
+
+* **创建 / Creation**: 归档 [神经病式 Prompt：敢想象才好用](./sources/articles/the-insane-prompt-dare-to-imagine-and-it-works.md)。 / Filed [The "Insane" Prompt: Dare to Imagine and It Works](./sources/articles/the-insane-prompt-dare-to-imagine-and-it-works.md).
+
+* **创建 / Creation**: 归档 [字节 Seed Audio 1.5：音频领域的 Seedance，全模态音频模型上线](./sources/articles/bytedance-seed-audio-1-5-the-seedance-of-audio-multimodal-audio.md)。 / Filed [ByteDance Seed Audio 1.5: The "Seedance" of Audio, Multimodal Audio Model Launched](./sources/articles/bytedance-seed-audio-1-5-the-seedance-of-audio-multimodal-audio.md).
+
+* **创建 / Creation**: 归档 [开源播客工具新增电脑端 AI 功能](./sources/articles/open-source-podcast-tool-adds-desktop-ai-features.md)。 / Filed [Open-Source Podcast Tool Adds Desktop AI Features](./sources/articles/open-source-podcast-tool-adds-desktop-ai-features.md).
+
+* **创建 / Creation**: 归档 [百度文心 Unlimited SVG 发布：0.5B 小模型将图像复刻为可编辑 SVG](./sources/articles/baidu-wenxin-unlimited-svg-released-0-5b-small-model-recreates-i.md)。 / Filed [Baidu Wenxin Unlimited SVG Released: 0.5B Small Model Recreates Images as Editable SVG](./sources/articles/baidu-wenxin-unlimited-svg-released-0-5b-small-model-recreates-i.md).
+
+* **创建 / Creation**: 归档 [OpenAI 降价后的 200 亿美元融资仍没凑齐，上市推迟到明年上半年](./sources/articles/openai-s-20b-round-after-cuts-still-not-closed-ipo-delayed-to-fi.md)。 / Filed [OpenAI's $20B Round After Cuts Still Not Closed; IPO Delayed to First Half Next Year](./sources/articles/openai-s-20b-round-after-cuts-still-not-closed-ipo-delayed-to-fi.md).
+
+* **创建 / Creation**: 归档 [多 Agent 编排器四层楼：模型如何呼叫队友与传话](./sources/articles/four-story-multi-agent-orchestrator-how-models-call-teammates-an.md)。 / Filed [Four-Story Multi-Agent Orchestrator: How Models Call Teammates and Pass Messages](./sources/articles/four-story-multi-agent-orchestrator-how-models-call-teammates-an.md).
+
+* **创建 / Creation**: 归档 [个人 Agent 产品机会：数据孤岛是最大缺口](./sources/articles/personal-agent-product-opportunity-data-silos-are-the-biggest-ga.md)。 / Filed [Personal Agent Product Opportunity: Data Silos Are the Biggest Gap](./sources/articles/personal-agent-product-opportunity-data-silos-are-the-biggest-ga.md).
+
+* **创建 / Creation**: 归档 [他把 Google 改写的 Antigravity 条款逐条拆清楚了，这条到了 282 个赞、220 个收藏](./sources/articles/google-rewrites-antigravity-terms-to-allow-claude-code-subagent.md)。 / Filed [Google Rewrites Antigravity Terms to Allow Claude Code Subagent Calls](./sources/articles/google-rewrites-antigravity-terms-to-allow-claude-code-subagent.md).
+
 ## 2026-12-01
 
 * **创建 / Creation**: 归档 [OpenAI 呼吁为人类保留控制权：超级智能设动态上限](./sources/articles/openai-calls-for-dynamic-limits-on-superintelligence-to-keep-hum.md)。 / Filed [OpenAI Calls for Dynamic Limits on Superintelligence to Keep Humans in Control](./sources/articles/openai-calls-for-dynamic-limits-on-superintelligence-to-keep-hum.md).
