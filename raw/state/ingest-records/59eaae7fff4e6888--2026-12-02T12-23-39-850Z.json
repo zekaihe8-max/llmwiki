@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:23:39.850Z",
+  "url": "https://x.com/0xLogicrw/status/2127695867121705424",
+  "slug": "59eaae7fff4e6888",
+  "content_hash": "ea598c66de60d64605ad0f3b48b5766004cb7044a718f0fb5c10f820418f76aa",
+  "source": {
+    "path": "sources/articles/baidu-open-sources-image-to-vector-model-ernie-unlimited-svg.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章提到模型权重约 6.7GB、支持单卡本地运行，属于本地 GPU 算力解锁场景。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "文章强调压缩输入输出算力开销、降低重型云端调用成本，贴近推理服务与成本效率议题。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章核心是百度开源模型权重并允许免费商用与本地部署，适合归入开放权重模型议题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章核心是百度开源模型权重并允许免费商用与本地部署，适合归入开放权重模型议题。",
+    "topics/lab-inference-serving-cost-efficiency.md": "文章强调压缩输入输出算力开销、降低重型云端调用成本，贴近推理服务与成本效率议题。",
+    "topics/gpu-ai-compute-unlock.md": "文章提到模型权重约 6.7GB、支持单卡本地运行，属于本地 GPU 算力解锁场景。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/baidu-open-sources-image-to-vector-model-ernie-unlimited-svg.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/lab-inference-serving-cost-efficiency.md",
+      "topics/gpu-ai-compute-unlock.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "文章核心是百度开源模型权重并允许免费商用与本地部署，适合归入开放权重模型议题。",
+      "topics/lab-inference-serving-cost-efficiency.md": "文章强调压缩输入输出算力开销、降低重型云端调用成本，贴近推理服务与成本效率议题。",
+      "topics/gpu-ai-compute-unlock.md": "文章提到模型权重约 6.7GB、支持单卡本地运行，属于本地 GPU 算力解锁场景。"
+    },
+    "notes": "仅依据抓取文章，未补充外部事实或链接。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/baidu-open-sources-image-to-vector-model-ernie-unlimited-svg.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

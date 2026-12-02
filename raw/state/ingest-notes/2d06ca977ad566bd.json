@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/open-source-in-ai-assistant-editing.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章核心是智能体自动完成视频拆解、生成、抠像、合成与自检的剪辑流程。",
+    "topics/open-source-in-ai-assistant-editing.md": "文章展示 AI 助手/智能体组合多种外部工具完成由自然语言意图触发的编辑任务。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章核心是智能体自动完成视频拆解、生成、抠像、合成与自检的剪辑流程。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "文章展示 AI 助手/智能体组合多种外部工具完成由自然语言意图触发的编辑任务。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有事实均来自帖文，未验证实际生成效果。"
+}

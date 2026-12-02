@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:17:26.576Z",
+  "url": "https://x.com/AlchainHust/status/2127675579629813775",
+  "slug": "f407ceb526241866",
+  "content_hash": "10a173f02ca134147d277e0f0268233f64305af2211d009bb35504a01caa7e92",
+  "source": {
+    "path": "sources/articles/developer-says-n-wa-skill-adopted-in-institute-of-botany-cas-pap.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/reuse-before-write.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文核心是用户自制的 Agent Skill 被外部采用，与 Skill 编写主题直接相关。"
+    },
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 相关成果进入学术科研流程，与科研实践适配相关。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "现有 Skill 被直接复用于学术论文，体现“先复用再编写”的原则。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文核心是用户自制的 Agent Skill 被外部采用，与 Skill 编写主题直接相关。",
+    "topics/ai-peer-review-science-adaptation.md": "帖文涉及 AI 相关成果进入学术科研流程，与科研实践适配相关。",
+    "topics/reuse-before-write.md": "现有 Skill 被直接复用于学术论文，体现“先复用再编写”的原则。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/developer-says-n-wa-skill-adopted-in-institute-of-botany-cas-pap.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/ai-peer-review-science-adaptation.md",
+      "topics/reuse-before-write.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "帖文核心是用户自制的 Agent Skill 被外部采用，与 Skill 编写主题直接相关。",
+      "topics/ai-peer-review-science-adaptation.md": "帖文涉及 AI 相关成果进入学术科研流程，与科研实践适配相关。",
+      "topics/reuse-before-write.md": "现有 Skill 被直接复用于学术论文，体现“先复用再编写”的原则。"
+    },
+    "notes": "日期和论文期刊均按帖文显示内容引用，未独立核实论文标题或具体 Skill 实现细节。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/developer-says-n-wa-skill-adopted-in-institute-of-botany-cas-pap.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

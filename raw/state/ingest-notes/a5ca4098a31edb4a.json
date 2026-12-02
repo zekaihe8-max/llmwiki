@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/model-fingerprint-confidence-not-confirmation.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/china-open-source-lead-us-compute.md"
+  ],
+  "selection_reasons": {
+    "topics/model-fingerprint-confidence-not-confirmation.md": "帖文从评论区凭「手感有点 Opus 的味道」猜测匿名模型底层，到官方揭晓为 Step 5，正是行为指纹推断与身份确认的对照。",
+    "topics/community-evals-vs-score-hype.md": "作者用 300 道闭卷测试和匿名模型与头部模型同台过招，属于社区实测而非只看榜单分数。",
+    "topics/open-weight-frontier-models.md": "帖文强调 Step 5 开源、主打写代码和干活，并能与 Opus、Sol 同台过招。",
+    "topics/china-open-source-lead-us-compute.md": "帖文的核心对比是国产开源模型与 Opus、GPT-6.2 Sol 同台，以及在各家国产模型同桌间的胜负。"
+  },
+  "topics": [
+    {
+      "path": "topics/model-fingerprint-confidence-not-confirmation.md",
+      "action": "unchanged",
+      "reason": "帖文从评论区凭「手感有点 Opus 的味道」猜测匿名模型底层，到官方揭晓为 Step 5，正是行为指纹推断与身份确认的对照。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "作者用 300 道闭卷测试和匿名模型与头部模型同台过招，属于社区实测而非只看榜单分数。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文强调 Step 5 开源、主打写代码和干活，并能与 Opus、Sol 同台过招。"
+    },
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "帖文的核心对比是国产开源模型与 Opus、GPT-6.2 Sol 同台，以及在各家国产模型同桌间的胜负。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "摘要只对帖文作者自述的对比结果使用「帖文称」，并归因给作者 servasyy。帖文中的 Qoder、OpenCode、StepFun 开放平台等使用渠道与 Dec 1 日期保留在原始摘要中。引用块在原文末尾被截断。"
+}

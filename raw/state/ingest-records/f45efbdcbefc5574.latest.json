@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:15:14.564Z",
+  "url": "https://x.com/servasyy_ai/status/2127638918229377268",
+  "slug": "f45efbdcbefc5574",
+  "content_hash": "88798975e0922295a5d8b5959418791577426c91a4dcde5b467869c8e6f58a36",
+  "source": {
+    "path": "sources/articles/video-walkthrough-rendering-a-2k-dragon-ball-film-via-colab-from.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/laptop-light-battery-remote-ai-coding.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "没有独立显卡的 MacBook Air 通过遥控 Colab 显卡完成 2K 渲染，体现消费级设备借助云端 GPU 释放算力。"
+    },
+    {
+      "path": "topics/laptop-light-battery-remote-ai-coding.md",
+      "action": "unchanged",
+      "reason": "本地只用 MacBook Air 遥控、重活交给 Colab 显卡，与「本机只需轻、算力放在远端」的思路相近。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文围绕 Google AI 订阅每月附送的 Colab 算力展开，并强调「本来就送的算力，别浪费」，与订阅价值主题直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文围绕 Google AI 订阅每月附送的 Colab 算力展开，并强调「本来就送的算力，别浪费」，与订阅价值主题直接相关。",
+    "topics/gpu-ai-compute-unlock.md": "没有独立显卡的 MacBook Air 通过遥控 Colab 显卡完成 2K 渲染，体现消费级设备借助云端 GPU 释放算力。",
+    "topics/laptop-light-battery-remote-ai-coding.md": "本地只用 MacBook Air 遥控、重活交给 Colab 显卡，与「本机只需轻、算力放在远端」的思路相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/video-walkthrough-rendering-a-2k-dragon-ball-film-via-colab-from.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/premium-ai-subscription-value.md",
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/laptop-light-battery-remote-ai-coding.md"
+    ],
+    "selection_reasons": {
+      "topics/premium-ai-subscription-value.md": "帖文围绕 Google AI 订阅每月附送的 Colab 算力展开，并强调「本来就送的算力，别浪费」，与订阅价值主题直接相关。",
+      "topics/gpu-ai-compute-unlock.md": "没有独立显卡的 MacBook Air 通过遥控 Colab 显卡完成 2K 渲染，体现消费级设备借助云端 GPU 释放算力。",
+      "topics/laptop-light-battery-remote-ai-coding.md": "本地只用 MacBook Air 遥控、重活交给 Colab 显卡，与「本机只需轻、算力放在远端」的思路相近。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/video-walkthrough-rendering-a-2k-dragon-ball-film-via-colab-from.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

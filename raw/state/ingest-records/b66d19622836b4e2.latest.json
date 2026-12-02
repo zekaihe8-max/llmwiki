@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:06:37.287Z",
+  "url": "https://x.com/leaf_sanren/status/2127658969913008527",
+  "slug": "b66d19622836b4e2",
+  "content_hash": "408379223d277f507dc69c5e9610bd2efb532405836a235e4f2ebd183b1b4b41",
+  "source": {
+    "path": "sources/articles/gemini-4-long-form-collection-an-ai-video-pipeline-from-output-t.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章核心之一是 Antigravity 与 Gemini 4 的自动化剪辑和视频生成流程，与该主题最直接相关。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文中提到白嫖 Colab 200 点显卡并进行视频超分、渲染等算力玩法，对应该主题。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文强调榨干 Google 订阅权益并提到会员费回本，与高端订阅价值主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章核心之一是 Antigravity 与 Gemini 4 的自动化剪辑和视频生成流程，与该主题最直接相关。",
+    "topics/gpu-ai-compute-unlock.md": "文中提到白嫖 Colab 200 点显卡并进行视频超分、渲染等算力玩法，对应该主题。",
+    "topics/premium-ai-subscription-value.md": "帖文强调榨干 Google 订阅权益并提到会员费回本，与高端订阅价值主题相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/gemini-4-long-form-collection-an-ai-video-pipeline-from-output-t.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agentic-video-editing.md",
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/agentic-video-editing.md": "文章核心之一是 Antigravity 与 Gemini 4 的自动化剪辑和视频生成流程，与该主题最直接相关。",
+      "topics/gpu-ai-compute-unlock.md": "文中提到白嫖 Colab 200 点显卡并进行视频超分、渲染等算力玩法，对应该主题。",
+      "topics/premium-ai-subscription-value.md": "帖文强调榨干 Google 订阅权益并提到会员费回本，与高端订阅价值主题相近。"
+    },
+    "notes": "Source.resource: https://x.com/leaf_sanren/status/2127658969913008527",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/gemini-4-long-form-collection-an-ai-video-pipeline-from-output-t.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

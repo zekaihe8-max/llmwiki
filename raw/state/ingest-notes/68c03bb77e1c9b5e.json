@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/pure-speech-full-duplex.md",
+    "topics/voice-input-oral-vs-document-for-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章核心围绕 AI 音频对视频翻译、参考配音和长音频生成的辅助剪辑工作流，与智能体视频剪辑主题最贴近。",
+    "topics/podcast-ai-fine-transcription-close-reads.md": "文中涉及文生有声书、广播剧及深夜播客等音频内容生成，与播客 AI 转写与精读主题相关。",
+    "topics/pure-speech-full-duplex.md": "文章重点强调音色、情绪还原与对白语音生成，属于纯语音与情感可听范畴。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "文中提到通过文本提示词驱动音频生成与分轨，涉及语音输入与文书式指令的转换。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章核心围绕 AI 音频对视频翻译、参考配音和长音频生成的辅助剪辑工作流，与智能体视频剪辑主题最贴近。"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "文中涉及文生有声书、广播剧及深夜播客等音频内容生成，与播客 AI 转写与精读主题相关。"
+    },
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "文章重点强调音色、情绪还原与对白语音生成，属于纯语音与情感可听范畴。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "文中提到通过文本提示词驱动音频生成与分轨，涉及语音输入与文书式指令的转换。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有事实均来源于提供的 X 帖文正文，未引入外部 URL 或未经核实的信息。"
+}

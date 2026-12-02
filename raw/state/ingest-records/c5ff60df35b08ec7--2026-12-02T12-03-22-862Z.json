@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:03:22.862Z",
+  "url": "https://x.com/dotey/status/2127694846206861746",
+  "slug": "c5ff60df35b08ec7",
+  "content_hash": "b0a32b27c3b92af8a651e845f9d701428f9ace253a3a22037041fdc3ff28dfe6",
+  "source": {
+    "path": "sources/articles/four-story-multi-agent-orchestrator-how-models-call-teammates-an.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/multiagent-infra-four-problems.md",
+    "topics/company-agent-harness.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/harness-comparison-beyond-tokens.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "多 Agent 编排器属于智能体规模化工程范畴。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "帖文区分了编排工具与 Harness，涉及公司级 Agent Harness 相关讨论。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文中涉及编排工具与 Harness 的对比与取舍。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "文章核心就是多智能体编排的四层/四道基建题，与该主题标题高度契合。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/multiagent-infra-four-problems.md": "文章核心就是多智能体编排的四层/四道基建题，与该主题标题高度契合。",
+    "topics/company-agent-harness.md": "帖文区分了编排工具与 Harness，涉及公司级 Agent Harness 相关讨论。",
+    "topics/agent-scaled-engineering.md": "多 Agent 编排器属于智能体规模化工程范畴。",
+    "topics/harness-comparison-beyond-tokens.md": "文中涉及编排工具与 Harness 的对比与取舍。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/four-story-multi-agent-orchestrator-how-models-call-teammates-an.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/multiagent-infra-four-problems.md",
+      "topics/company-agent-harness.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/harness-comparison-beyond-tokens.md"
+    ],
+    "selection_reasons": {
+      "topics/multiagent-infra-four-problems.md": "文章核心就是多智能体编排的四层/四道基建题，与该主题标题高度契合。",
+      "topics/company-agent-harness.md": "帖文区分了编排工具与 Harness，涉及公司级 Agent Harness 相关讨论。",
+      "topics/agent-scaled-engineering.md": "多 Agent 编排器属于智能体规模化工程范畴。",
+      "topics/harness-comparison-beyond-tokens.md": "文中涉及编排工具与 Harness 的对比与取舍。"
+    },
+    "notes": "引用自 X 帖文，未核实 Erwin 原文细节，主张均基于 fetched markdown 陈述。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/four-story-multi-agent-orchestrator-how-models-call-teammates-an.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

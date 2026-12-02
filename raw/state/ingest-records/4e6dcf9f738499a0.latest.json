@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:21:00.998Z",
+  "url": "https://x.com/shao__meng/status/2127593142543388967",
+  "slug": "4e6dcf9f738499a0",
+  "content_hash": "a0f137840b4b9aefbd6243a44adb65fbfcdccc8bf2dbaaa1843b4ce132170e6e",
+  "source": {
+    "path": "sources/articles/one-model-becomes-four-completely-different-agents.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "Hermes 部分涉及技能的渐进加载、技能评审和把调用路径收成新技能，可复用该主题。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文中大量讨论系统提示、工具定义、压缩、记忆落盘和检索，属于 Agent 上下文工程。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文章核心就是比较不同 Agent Harness 的循环、上下文、会话与助理层差异，与该主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/harness-comparison-beyond-tokens.md": "文章核心就是比较不同 Agent Harness 的循环、上下文、会话与助理层差异，与该主题最接近。",
+    "topics/context-engineering-for-agents.md": "文中大量讨论系统提示、工具定义、压缩、记忆落盘和检索，属于 Agent 上下文工程。",
+    "topics/agent-skill-authoring.md": "Hermes 部分涉及技能的渐进加载、技能评审和把调用路径收成新技能，可复用该主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/one-model-becomes-four-completely-different-agents.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/harness-comparison-beyond-tokens.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/agent-skill-authoring.md"
+    ],
+    "selection_reasons": {
+      "topics/harness-comparison-beyond-tokens.md": "文章核心就是比较不同 Agent Harness 的循环、上下文、会话与助理层差异，与该主题最接近。",
+      "topics/context-engineering-for-agents.md": "文中大量讨论系统提示、工具定义、压缩、记忆落盘和检索，属于 Agent 上下文工程。",
+      "topics/agent-skill-authoring.md": "Hermes 部分涉及技能的渐进加载、技能评审和把调用路径收成新技能，可复用该主题。"
+    },
+    "notes": "未新建 Topic，沿用现有 Harness、上下文工程与 Agent Skill 相关主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/one-model-becomes-four-completely-different-agents.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

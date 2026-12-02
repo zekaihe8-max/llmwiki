@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章核心是百度开源模型权重并允许免费商用与本地部署，适合归入开放权重模型议题。",
+    "topics/lab-inference-serving-cost-efficiency.md": "文章强调压缩输入输出算力开销、降低重型云端调用成本，贴近推理服务与成本效率议题。",
+    "topics/gpu-ai-compute-unlock.md": "文章提到模型权重约 6.7GB、支持单卡本地运行，属于本地 GPU 算力解锁场景。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章核心是百度开源模型权重并允许免费商用与本地部署，适合归入开放权重模型议题。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "文章强调压缩输入输出算力开销、降低重型云端调用成本，贴近推理服务与成本效率议题。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章提到模型权重约 6.7GB、支持单卡本地运行，属于本地 GPU 算力解锁场景。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据抓取文章，未补充外部事实或链接。"
+}

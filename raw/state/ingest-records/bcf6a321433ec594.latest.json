@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:04:27.722Z",
+  "url": "https://x.com/vista8/status/2127607056085688816",
+  "slug": "bcf6a321433ec594",
+  "content_hash": "2dd34c23f8d54dc11907a9a10119dd5efb3bb50fd35b1e24436488a1f0bf32b0",
+  "source": {
+    "path": "sources/articles/baidu-wenxin-unlimited-svg-released-0-5b-small-model-recreates-i.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文中强调普通笔记本电脑即可部署，关联消费级算力运行 AI 模型"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章聚焦 0.5B 小模型及本地笔记本部署，与本地开放小模型主题最贴近"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文提及开源地址与模型权重开放，涉及开放权重模型发布"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "文章聚焦 0.5B 小模型及本地笔记本部署，与本地开放小模型主题最贴近",
+    "topics/open-weight-frontier-models.md": "帖文提及开源地址与模型权重开放，涉及开放权重模型发布",
+    "topics/gpu-ai-compute-unlock.md": "文中强调普通笔记本电脑即可部署，关联消费级算力运行 AI 模型"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/baidu-wenxin-unlimited-svg-released-0-5b-small-model-recreates-i.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/local-open-assistant-models.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/gpu-ai-compute-unlock.md"
+    ],
+    "selection_reasons": {
+      "topics/local-open-assistant-models.md": "文章聚焦 0.5B 小模型及本地笔记本部署，与本地开放小模型主题最贴近",
+      "topics/open-weight-frontier-models.md": "帖文提及开源地址与模型权重开放，涉及开放权重模型发布",
+      "topics/gpu-ai-compute-unlock.md": "文中强调普通笔记本电脑即可部署，关联消费级算力运行 AI 模型"
+    },
+    "notes": "未核实模型性能、参数规模及开源地址有效性，以上均基于帖文表述。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/baidu-wenxin-unlimited-svg-released-0-5b-small-model-recreates-i.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

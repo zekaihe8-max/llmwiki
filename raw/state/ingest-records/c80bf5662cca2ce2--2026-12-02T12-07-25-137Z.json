@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:07:25.137Z",
+  "url": "https://x.com/leaf_sanren/status/2127700121794359434",
+  "slug": "c80bf5662cca2ce2",
+  "content_hash": "4637920a6c7a6256a076742eb5df869edb15bee5fd28c055addf0b19746aa780",
+  "source": {
+    "path": "sources/articles/engineered-prompt-template-for-gemini-4-video-reverse-recreation.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "该模板可视为可复用的 Agent 技能编写模板，用于规范视频逆向复刻任务。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 AI Agent 辅助视频复刻与剪辑流程，直接对应智能体视频剪辑主题。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "作者给出详细 5 步 Prompt 模板，属于面向 Agent 的上下文/指令工程实践。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "帖文核心是 AI Agent 辅助视频复刻与剪辑流程，直接对应智能体视频剪辑主题。",
+    "topics/context-engineering-for-agents.md": "作者给出详细 5 步 Prompt 模板，属于面向 Agent 的上下文/指令工程实践。",
+    "topics/agent-skill-authoring.md": "该模板可视为可复用的 Agent 技能编写模板，用于规范视频逆向复刻任务。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/engineered-prompt-template-for-gemini-4-video-reverse-recreation.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agentic-video-editing.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/agent-skill-authoring.md"
+    ],
+    "selection_reasons": {
+      "topics/agentic-video-editing.md": "帖文核心是 AI Agent 辅助视频复刻与剪辑流程，直接对应智能体视频剪辑主题。",
+      "topics/context-engineering-for-agents.md": "作者给出详细 5 步 Prompt 模板，属于面向 Agent 的上下文/指令工程实践。",
+      "topics/agent-skill-authoring.md": "该模板可视为可复用的 Agent 技能编写模板，用于规范视频逆向复刻任务。"
+    },
+    "notes": "来源为 X 帖文，未核实主张已用「帖文称」限定。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/engineered-prompt-template-for-gemini-4-video-reverse-recreation.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

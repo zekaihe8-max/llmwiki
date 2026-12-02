@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:25:30.653Z",
+  "url": "https://x.com/oran_ge/status/2127706769648689244",
+  "slug": "84388d906272e697",
+  "content_hash": "5469180962efc85d5706446b72ed9283c7c1a4cb82442ca4a29c6df18fd5ea9e",
+  "source": {
+    "path": "sources/articles/orange-ai-builds-an-event-website-live-with-cola-and-neon.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/landing-page-site-clone-over-skill.md",
+    "topics/design-to-code-byo-subscriptions.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/design-to-code-byo-subscriptions.md",
+      "action": "unchanged",
+      "reason": "文章强调从审美与页面效果到可交付网站的 AI 设计与实现能力。"
+    },
+    {
+      "path": "topics/landing-page-site-clone-over-skill.md",
+      "action": "unchanged",
+      "reason": "文章核心是现场用 AI 快速生成并替换官网/落地页，与该主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/landing-page-site-clone-over-skill.md": "文章核心是现场用 AI 快速生成并替换官网/落地页，与该主题最接近。",
+    "topics/design-to-code-byo-subscriptions.md": "文章强调从审美与页面效果到可交付网站的 AI 设计与实现能力。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/orange-ai-builds-an-event-website-live-with-cola-and-neon.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/landing-page-site-clone-over-skill.md",
+      "topics/design-to-code-byo-subscriptions.md"
+    ],
+    "selection_reasons": {
+      "topics/landing-page-site-clone-over-skill.md": "文章核心是现场用 AI 快速生成并替换官网/落地页，与该主题最接近。",
+      "topics/design-to-code-byo-subscriptions.md": "文章强调从审美与页面效果到可交付网站的 AI 设计与实现能力。"
+    },
+    "notes": "仅依据帖文内容整理，包含帖文作者对产品效果与官网替换的自述。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/orange-ai-builds-an-event-website-live-with-cola-and-neon.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

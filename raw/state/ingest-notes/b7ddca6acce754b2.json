@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/open-source-in-ai-assistant-editing.md",
+    "topics/reuse-before-write.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "帖文核心是 AI 智能体自动完成视频剪辑、节奏把控与质检，直接对应智能体视频剪辑主题。",
+    "topics/open-source-in-ai-assistant-editing.md": "文中提到 faster-whisper、HyperFrames 等开源或辅助工具接入 AI 剪辑流程，与 AI 助手做自然语言剪辑相关。",
+    "topics/reuse-before-write.md": "作者以一条参考视频替代手写几千字剪辑规则，体现先复用再编写的思路。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 AI 智能体自动完成视频剪辑、节奏把控与质检，直接对应智能体视频剪辑主题。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "文中提到 faster-whisper、HyperFrames 等开源或辅助工具接入 AI 剪辑流程，与 AI 助手做自然语言剪辑相关。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "作者以一条参考视频替代手写几千字剪辑规则，体现先复用再编写的思路。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于提供的推文内容，未引入外部事实或链接。"
+}

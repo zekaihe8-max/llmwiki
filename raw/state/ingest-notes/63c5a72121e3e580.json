@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/pacing-the-frontier-legislation.md",
+    "topics/embedded-third-party-evals.md",
+    "topics/frontier-training-containment.md"
+  ],
+  "selection_reasons": {
+    "topics/pacing-the-frontier-legislation.md": "文章主体正是 Dario Amodei 关于“为前沿踩下节奏”的五项立法原则。",
+    "topics/embedded-third-party-evals.md": "其中第三项原则提出向前沿公司开放接近员工权限的嵌入式评估者，与驻场第三方评估高度相关。",
+    "topics/frontier-training-containment.md": "文章涉及推迟下一代模型预训练、训练部署风险评估与前沿能力管控，可与前沿训练环境隔离主题复用。"
+  },
+  "topics": [
+    {
+      "path": "topics/pacing-the-frontier-legislation.md",
+      "action": "unchanged",
+      "reason": "文章主体正是 Dario Amodei 关于“为前沿踩下节奏”的五项立法原则。"
+    },
+    {
+      "path": "topics/embedded-third-party-evals.md",
+      "action": "unchanged",
+      "reason": "其中第三项原则提出向前沿公司开放接近员工权限的嵌入式评估者，与驻场第三方评估高度相关。"
+    },
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "文章涉及推迟下一代模型预训练、训练部署风险评估与前沿能力管控，可与前沿训练环境隔离主题复用。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:02:42.796Z",
+  "url": "https://x.com/dotey/status/2127649137634021661",
+  "slug": "41813e2e85577bc7",
+  "content_hash": "1c746e1f05efb5312dbffeeec0261305068727a8162741015b44f662f8b8b326",
+  "source": {
+    "path": "sources/articles/personal-agent-product-opportunity-data-silos-are-the-biggest-ga.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/personal-agent-hype-familiarity-gap.md",
+    "topics/company-agent-harness.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "文中明确指出个人 Agent 做 Harness 没必要，难以胜过 AI 厂商，与公司级 Harness 形成对比。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "文章讨论个人 Agent 与个人数据掌控，与云环境备份、隔离相关。"
+    },
+    {
+      "path": "topics/personal-agent-hype-familiarity-gap.md",
+      "action": "unchanged",
+      "reason": "文章聚焦个人 Agent 产品机会与现状认知。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "文中提及未来软件从为人设计 GUI 转向给 Agent 用、给人验收，涉及 AX（Agent Experience）与 UX/DX 的转变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/personal-agent-cloud-env-pitfalls.md": "文章讨论个人 Agent 与个人数据掌控，与云环境备份、隔离相关。",
+    "topics/personal-agent-hype-familiarity-gap.md": "文章聚焦个人 Agent 产品机会与现状认知。",
+    "topics/company-agent-harness.md": "文中明确指出个人 Agent 做 Harness 没必要，难以胜过 AI 厂商，与公司级 Harness 形成对比。",
+    "topics/ux-dx-and-ax.md": "文中提及未来软件从为人设计 GUI 转向给 Agent 用、给人验收，涉及 AX（Agent Experience）与 UX/DX 的转变。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/personal-agent-product-opportunity-data-silos-are-the-biggest-ga.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/personal-agent-cloud-env-pitfalls.md",
+      "topics/personal-agent-hype-familiarity-gap.md",
+      "topics/company-agent-harness.md",
+      "topics/ux-dx-and-ax.md"
+    ],
+    "selection_reasons": {
+      "topics/personal-agent-cloud-env-pitfalls.md": "文章讨论个人 Agent 与个人数据掌控，与云环境备份、隔离相关。",
+      "topics/personal-agent-hype-familiarity-gap.md": "文章聚焦个人 Agent 产品机会与现状认知。",
+      "topics/company-agent-harness.md": "文中明确指出个人 Agent 做 Harness 没必要，难以胜过 AI 厂商，与公司级 Harness 形成对比。",
+      "topics/ux-dx-and-ax.md": "文中提及未来软件从为人设计 GUI 转向给 Agent 用、给人验收，涉及 AX（Agent Experience）与 UX/DX 的转变。"
+    },
+    "notes": "来源为 X 上 @dotey（宝玉）的帖文，并包含 @lifesinger（Frank Wang 玉伯）的回复；未引用文章外事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/personal-agent-product-opportunity-data-silos-are-the-biggest-ga.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

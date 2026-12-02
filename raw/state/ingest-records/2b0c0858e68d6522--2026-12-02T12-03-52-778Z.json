@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-02T12:03:52.778Z",
+  "url": "https://x.com/dotey/status/2127653287243432038",
+  "slug": "2b0c0858e68d6522",
+  "content_hash": "df55efdb66301ab0fcd48f869e56e0f3e86d6e004ac50ef21ebea8333461d0a2",
+  "source": {
+    "path": "sources/articles/openai-s-20b-round-after-cuts-still-not-closed-ipo-delayed-to-fi.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/sustaining-lab-organizational-excellence.md",
+    "topics/pre-ipo-talent-departure-motives.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "文章核心是 OpenAI 与 Anthropic 这类 AI 原生公司的融资、估值和上市表现。"
+    },
+    {
+      "path": "topics/pre-ipo-talent-departure-motives.md",
+      "action": "unchanged",
+      "reason": "文章涉及上市前夕阶段，但焦点不是人才离职；为复用已有主题而保持不改。"
+    },
+    {
+      "path": "topics/sustaining-lab-organizational-excellence.md",
+      "action": "unchanged",
+      "reason": "文章比较两家实验室的烧钱速度、经营亏损和投资人评价，可归入实验室组织表现相关主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "文章核心是 OpenAI 与 Anthropic 这类 AI 原生公司的融资、估值和上市表现。",
+    "topics/sustaining-lab-organizational-excellence.md": "文章比较两家实验室的烧钱速度、经营亏损和投资人评价，可归入实验室组织表现相关主题。",
+    "topics/pre-ipo-talent-departure-motives.md": "文章涉及上市前夕阶段，但焦点不是人才离职；为复用已有主题而保持不改。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/openai-s-20b-round-after-cuts-still-not-closed-ipo-delayed-to-fi.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-native-companies.md",
+      "topics/sustaining-lab-organizational-excellence.md",
+      "topics/pre-ipo-talent-departure-motives.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-native-companies.md": "文章核心是 OpenAI 与 Anthropic 这类 AI 原生公司的融资、估值和上市表现。",
+      "topics/sustaining-lab-organizational-excellence.md": "文章比较两家实验室的烧钱速度、经营亏损和投资人评价，可归入实验室组织表现相关主题。",
+      "topics/pre-ipo-talent-departure-motives.md": "文章涉及上市前夕阶段，但焦点不是人才离职；为复用已有主题而保持不改。"
+    },
+    "notes": "仅依据帖文与所给文章内容整理；未补充文章外的 URL 或事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/openai-s-20b-round-after-cuts-still-not-closed-ipo-delayed-to-fi.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

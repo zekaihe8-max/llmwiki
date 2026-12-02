@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/reuse-before-write.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文核心是用户自制的 Agent Skill 被外部采用，与 Skill 编写主题直接相关。",
+    "topics/ai-peer-review-science-adaptation.md": "帖文涉及 AI 相关成果进入学术科研流程，与科研实践适配相关。",
+    "topics/reuse-before-write.md": "现有 Skill 被直接复用于学术论文，体现“先复用再编写”的原则。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文核心是用户自制的 Agent Skill 被外部采用，与 Skill 编写主题直接相关。"
+    },
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 相关成果进入学术科研流程，与科研实践适配相关。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "现有 Skill 被直接复用于学术论文，体现“先复用再编写”的原则。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "日期和论文期刊均按帖文显示内容引用，未独立核实论文标题或具体 Skill 实现细节。"
+}

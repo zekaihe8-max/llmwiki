@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/languages-for-agents.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文中提到团队整理 ascend-opt 技能包，供开源模型使用，与 Agent Skill 编写直接相关。",
+    "topics/agent-scaled-engineering.md": "文中涉及 Agent 在多类任务、多芯片平台上的规模化底层优化工程实践。",
+    "topics/languages-for-agents.md": "文中讨论 CUDA 专用语言与 AI Agent 免受特定芯片语言限制的对比。",
+    "topics/gpu-ai-compute-unlock.md": "文中涉及昇腾与 GPU 的算力利用率对比及底层性能释放。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文中提到团队整理 ascend-opt 技能包，供开源模型使用，与 Agent Skill 编写直接相关。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文中涉及 Agent 在多类任务、多芯片平台上的规模化底层优化工程实践。"
+    },
+    {
+      "path": "topics/languages-for-agents.md",
+      "action": "unchanged",
+      "reason": "文中讨论 CUDA 专用语言与 AI Agent 免受特定芯片语言限制的对比。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文中涉及昇腾与 GPU 的算力利用率对比及底层性能释放。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}
