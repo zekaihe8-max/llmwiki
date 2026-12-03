@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:14:32.297Z",
+  "url": "https://x.com/0xLogicrw/status/2128439059756593621",
+  "slug": "90844e57089115f2",
+  "content_hash": "e93b0fd3809f9dcca9b22dda209b308a2aa0ca329333db2d8530a30dfe6ae51e",
+  "source": {
+    "path": "sources/articles/subq-savant-public-preview-api-opens-to-all-developers-and-lists.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "文章围绕模型 API 的价格、上下文窗口与推理策略取舍，属于面向 Agent 的模型渠道选型。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "官方仅披露自测 DeepSWE 分数且缺乏第三方独立评测，符合社区实测对抗刷分碰瓷的语境。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "文中涉及推理平台 Baseten 上架及每百万 token 定价，与推理服务成本效率相关。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文章质疑自报基准可信度，提示在信任公开榜或官方声明前先审质量。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-model-channel-tradeoffs.md": "文章围绕模型 API 的价格、上下文窗口与推理策略取舍，属于面向 Agent 的模型渠道选型。",
+    "topics/lab-inference-serving-cost-efficiency.md": "文中涉及推理平台 Baseten 上架及每百万 token 定价，与推理服务成本效率相关。",
+    "topics/community-evals-vs-score-hype.md": "官方仅披露自测 DeepSWE 分数且缺乏第三方独立评测，符合社区实测对抗刷分碰瓷的语境。",
+    "topics/public-benchmark-quality-scrutiny.md": "文章质疑自报基准可信度，提示在信任公开榜或官方声明前先审质量。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/subq-savant-public-preview-api-opens-to-all-developers-and-lists.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/lab-inference-serving-cost-efficiency.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/public-benchmark-quality-scrutiny.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-model-channel-tradeoffs.md": "文章围绕模型 API 的价格、上下文窗口与推理策略取舍，属于面向 Agent 的模型渠道选型。",
+      "topics/lab-inference-serving-cost-efficiency.md": "文中涉及推理平台 Baseten 上架及每百万 token 定价，与推理服务成本效率相关。",
+      "topics/community-evals-vs-score-hype.md": "官方仅披露自测 DeepSWE 分数且缺乏第三方独立评测，符合社区实测对抗刷分碰瓷的语境。",
+      "topics/public-benchmark-quality-scrutiny.md": "文章质疑自报基准可信度，提示在信任公开榜或官方声明前先审质量。"
+    },
+    "notes": "来源为 X 平台 @0xLogicrw 帖文，其中引用了 @alex_whedon 的产品介绍帖；未独立核实定价、基准分数及用户实测细节。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/subq-savant-public-preview-api-opens-to-all-developers-and-lists.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

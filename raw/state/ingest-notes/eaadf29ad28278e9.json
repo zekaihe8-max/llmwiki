@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ux-dx-and-ax.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/desktop-outfit-character-companions.md"
+  ],
+  "selection_reasons": {
+    "topics/ux-dx-and-ax.md": "文章讨论官网交互与情绪化体验设计，与 UX/AX 主题相关。",
+    "topics/coding-agent-ux-vs-quota.md": "AMP 被描述为 AI Coding 软件，涉及编程工具的产品体验；该帖不涉及额度，因此仅复用不变。",
+    "topics/desktop-outfit-character-companions.md": "左下角会演奏吉他小人类似角色化情绪元素，但该帖只是官网细节，不改主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "文章讨论官网交互与情绪化体验设计，与 UX/AX 主题相关。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "AMP 被描述为 AI Coding 软件，涉及编程工具的产品体验；该帖不涉及额度，因此仅复用不变。"
+    },
+    {
+      "path": "topics/desktop-outfit-character-companions.md",
+      "action": "unchanged",
+      "reason": "左下角会演奏吉他小人类似角色化情绪元素，但该帖只是官网细节，不改主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "内容仅基于帖文，不补充 AMP 产品细节或官网链接。"
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T11:59:50.853Z",
+  "url": "https://x.com/Khazix0918/status/2128337495473766754",
+  "slug": "51ebb30271d6efba",
+  "content_hash": "8fb43dcd611ca93da93575d3ed28afca2f34e23a380b9e8ef9fe8f5d23e950e9",
+  "source": {
+    "path": "sources/articles/ai-will-make-vr-great-again-pico-space-pro-and-ai-made-worlds.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/simulation-ready-open-3d-assets.md",
+    "topics/interactive-world-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "PICO World的可步入3D世界涉及实时交互内容，与该选题有一定关联。"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "文章核心关注Agent低成本生成3D资产与场景，与该三维资产选题相邻。"
+    },
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "文章提出「Vibe Worlding」，用自然语言让Agent生成3D世界，与Vibe Gaming 模型拐点最为接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/vibe-gaming-model-inflection.md": "文章提出「Vibe Worlding」，用自然语言让Agent生成3D世界，与Vibe Gaming 模型拐点最为接近。",
+    "topics/simulation-ready-open-3d-assets.md": "文章核心关注Agent低成本生成3D资产与场景，与该三维资产选题相邻。",
+    "topics/interactive-world-models.md": "PICO World的可步入3D世界涉及实时交互内容，与该选题有一定关联。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/ai-will-make-vr-great-again-pico-space-pro-and-ai-made-worlds.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/vibe-gaming-model-inflection.md",
+      "topics/simulation-ready-open-3d-assets.md",
+      "topics/interactive-world-models.md"
+    ],
+    "selection_reasons": {
+      "topics/vibe-gaming-model-inflection.md": "文章提出「Vibe Worlding」，用自然语言让Agent生成3D世界，与Vibe Gaming 模型拐点最为接近。",
+      "topics/simulation-ready-open-3d-assets.md": "文章核心关注Agent低成本生成3D资产与场景，与该三维资产选题相邻。",
+      "topics/interactive-world-models.md": "PICO World的可步入3D世界涉及实时交互内容，与该选题有一定关联。"
+    },
+    "notes": "产品参数、模型与Agent表现、售价均为帖文未核实主张，摘要与要点已用「帖文称」或「作者认为」标注。只复用了现有选题，未新建。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/ai-will-make-vr-great-again-pico-space-pro-and-ai-made-worlds.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

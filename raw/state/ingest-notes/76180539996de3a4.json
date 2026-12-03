@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/open-source-in-ai-assistant-editing.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章核心是 AI 视频生成与批量动画内容生产，最接近智能体视频剪辑主题。",
+    "topics/open-source-in-ai-assistant-editing.md": "涉及 AI 辅助视频制作与编辑工具，但文章并未强调开源或自然语言剪辑。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章核心是 AI 视频生成与批量动画内容生产，最接近智能体视频剪辑主题。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "涉及 AI 辅助视频制作与编辑工具，但文章并未强调开源或自然语言剪辑。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/dingyi/status/2128166004887105731"
+}

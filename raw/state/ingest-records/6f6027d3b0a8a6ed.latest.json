@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:06:48.562Z",
+  "url": "https://x.com/0xLogicrw/status/2128404648956760221",
+  "slug": "6f6027d3b0a8a6ed",
+  "content_hash": "392c5005afc2b19014a175a45b0f41943a2a73d453edfcc76ac7b58f5ea03023",
+  "source": {
+    "path": "sources/articles/minimax-m4-test-leaks-drive-hong-kong-stock-surge.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/community-evals-vs-score-hype.md",
+    "topics/vibe-gaming-model-inflection.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文围绕 KOL 提前晒出的实测、市场关注与股价反应，最接近社区实测对抗评分炒作的主题。"
+    },
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "文中一条提示词生成完整 3D 堆雪人游戏的案例，契合模型推动轻量游戏生成体验变化的主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/community-evals-vs-score-hype.md": "帖文围绕 KOL 提前晒出的实测、市场关注与股价反应，最接近社区实测对抗评分炒作的主题。",
+    "topics/vibe-gaming-model-inflection.md": "文中一条提示词生成完整 3D 堆雪人游戏的案例，契合模型推动轻量游戏生成体验变化的主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/minimax-m4-test-leaks-drive-hong-kong-stock-surge.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/community-evals-vs-score-hype.md",
+      "topics/vibe-gaming-model-inflection.md"
+    ],
+    "selection_reasons": {
+      "topics/community-evals-vs-score-hype.md": "帖文围绕 KOL 提前晒出的实测、市场关注与股价反应，最接近社区实测对抗评分炒作的主题。",
+      "topics/vibe-gaming-model-inflection.md": "文中一条提示词生成完整 3D 堆雪人游戏的案例，契合模型推动轻量游戏生成体验变化的主题。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/minimax-m4-test-leaks-drive-hong-kong-stock-surge.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

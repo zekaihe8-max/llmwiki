@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:07:51.529Z",
+  "url": "https://x.com/xiaomovps/status/2128324144102310318",
+  "slug": "9afed6a20c6847b7",
+  "content_hash": "edf528fc990532647c3b7164bae8d10ca1ec67b93f82340a1fff4080e3e4f08f",
+  "source": {
+    "path": "sources/articles/gpt-dots-cloud-pc-clean-home-broadband-exit-and-lightweight-spec.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/managed-over-selfhosted-proxy-nodes.md",
+    "topics/claude-subscription-risk-control-weights.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "帖文提到该出口可用于注册 Claude 等 IP 敏感服务，与 Claude 风控权重主题相关。"
+    },
+    {
+      "path": "topics/managed-over-selfhosted-proxy-nodes.md",
+      "action": "unchanged",
+      "reason": "帖文重点是托管云电脑出口 IP 的纯净度与风险，接近托管服务与自建节点出口的取舍视角。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "帖文讨论云电脑环境、配置与自动化用途，最贴近个人 Agent 云环境实践主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/personal-agent-cloud-env-pitfalls.md": "帖文讨论云电脑环境、配置与自动化用途，最贴近个人 Agent 云环境实践主题。",
+    "topics/managed-over-selfhosted-proxy-nodes.md": "帖文重点是托管云电脑出口 IP 的纯净度与风险，接近托管服务与自建节点出口的取舍视角。",
+    "topics/claude-subscription-risk-control-weights.md": "帖文提到该出口可用于注册 Claude 等 IP 敏感服务，与 Claude 风控权重主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/gpt-dots-cloud-pc-clean-home-broadband-exit-and-lightweight-spec.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/personal-agent-cloud-env-pitfalls.md",
+      "topics/managed-over-selfhosted-proxy-nodes.md",
+      "topics/claude-subscription-risk-control-weights.md"
+    ],
+    "selection_reasons": {
+      "topics/personal-agent-cloud-env-pitfalls.md": "帖文讨论云电脑环境、配置与自动化用途，最贴近个人 Agent 云环境实践主题。",
+      "topics/managed-over-selfhosted-proxy-nodes.md": "帖文重点是托管云电脑出口 IP 的纯净度与风险，接近托管服务与自建节点出口的取舍视角。",
+      "topics/claude-subscription-risk-control-weights.md": "帖文提到该出口可用于注册 Claude 等 IP 敏感服务，与 Claude 风控权重主题相关。"
+    },
+    "notes": "Article URL: https://x.com/xiaomovps/status/2128324144102310318",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/gpt-dots-cloud-pc-clean-home-broadband-exit-and-lightweight-spec.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:16:46.239Z",
+  "url": "https://x.com/cgnot996/status/2128409313366462625",
+  "slug": "b0e1db1d0deadf9c",
+  "content_hash": "855abd678e2f3f34b8a0ac259636781d63335c639ed9d42976bb88849ff1a892",
+  "source": {
+    "path": "sources/articles/antigravity-skin-plugin-obsidian-prism.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/desktop-outfit-character-companions.md",
+    "topics/harness-plugin-style-fragmentation.md",
+    "topics/model-mascot-merch-harness-coheat.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/desktop-outfit-character-companions.md",
+      "action": "unchanged",
+      "reason": "帖子核心是皮肤插件与像素角色伴侣，和桌面换装角色伴侣主题最接近。"
+    },
+    {
+      "path": "topics/harness-plugin-style-fragmentation.md",
+      "action": "unchanged",
+      "reason": "文章涉及给 Antigravity 安装插件式皮肤，属于插件外观与界面风格话题。"
+    },
+    {
+      "path": "topics/model-mascot-merch-harness-coheat.md",
+      "action": "unchanged",
+      "reason": "像素小伙伴强调情绪价值，与吉祥物或角色化围绕 Harness 的话题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/desktop-outfit-character-companions.md": "帖子核心是皮肤插件与像素角色伴侣，和桌面换装角色伴侣主题最接近。",
+    "topics/harness-plugin-style-fragmentation.md": "文章涉及给 Antigravity 安装插件式皮肤，属于插件外观与界面风格话题。",
+    "topics/model-mascot-merch-harness-coheat.md": "像素小伙伴强调情绪价值，与吉祥物或角色化围绕 Harness 的话题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/antigravity-skin-plugin-obsidian-prism.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/desktop-outfit-character-companions.md",
+      "topics/harness-plugin-style-fragmentation.md",
+      "topics/model-mascot-merch-harness-coheat.md"
+    ],
+    "selection_reasons": {
+      "topics/desktop-outfit-character-companions.md": "帖子核心是皮肤插件与像素角色伴侣，和桌面换装角色伴侣主题最接近。",
+      "topics/harness-plugin-style-fragmentation.md": "文章涉及给 Antigravity 安装插件式皮肤，属于插件外观与界面风格话题。",
+      "topics/model-mascot-merch-harness-coheat.md": "像素小伙伴强调情绪价值，与吉祥物或角色化围绕 Harness 的话题相关。"
+    },
+    "notes": "原文中的 GitHub 链接以 t.co 短链呈现且目标仓库名被截断，未补造完整 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/antigravity-skin-plugin-obsidian-prism.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

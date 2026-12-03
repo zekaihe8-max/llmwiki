@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/design-to-code-byo-subscriptions.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/account-and-asset-security-hygiene.md"
+  ],
+  "selection_reasons": {
+    "topics/design-to-code-byo-subscriptions.md": "文章核心是自带 Claude/Codex 订阅并让编码 Agent 调用本地 CLI，与该主题直接相关。",
+    "topics/premium-ai-subscription-value.md": "文章涉及 Pro/Ultra 订阅能否用于第三方编码 Agent 的条款边界与订阅价值。",
+    "topics/account-and-asset-security-hygiene.md": "文章提到清理 OpenCode/OpenClaw 授权，属于账号授权与资产卫生问题。"
+  },
+  "topics": [
+    {
+      "path": "topics/design-to-code-byo-subscriptions.md",
+      "action": "unchanged",
+      "reason": "文章核心是自带 Claude/Codex 订阅并让编码 Agent 调用本地 CLI，与该主题直接相关。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章涉及 Pro/Ultra 订阅能否用于第三方编码 Agent 的条款边界与订阅价值。"
+    },
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章提到清理 OpenCode/OpenClaw 授权，属于账号授权与资产卫生问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

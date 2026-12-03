@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T11:56:42.810Z",
+  "url": "https://x.com/leaf_sanren/status/2128365798414766387",
+  "slug": "2d8a5edae4d47480",
+  "content_hash": "06b1ff2b046df90a9ee0cfd5ea17858780c3a9221b91a4a5ccc1adf7c4c96468",
+  "source": {
+    "path": "sources/articles/four-step-playbook-for-ai-video-replication.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/open-source-in-ai-assistant-editing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文核心是借助 AI 工具与提示词完成视频复刻和细节修正，最接近智能体视频剪辑主题。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "帖文涉及将视频生成、提示词和剪辑工具串成可执行流程，与 AI 助手辅助编辑工作流相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "帖文核心是借助 AI 工具与提示词完成视频复刻和细节修正，最接近智能体视频剪辑主题。",
+    "topics/open-source-in-ai-assistant-editing.md": "帖文涉及将视频生成、提示词和剪辑工具串成可执行流程，与 AI 助手辅助编辑工作流相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/four-step-playbook-for-ai-video-replication.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agentic-video-editing.md",
+      "topics/open-source-in-ai-assistant-editing.md"
+    ],
+    "selection_reasons": {
+      "topics/agentic-video-editing.md": "帖文核心是借助 AI 工具与提示词完成视频复刻和细节修正，最接近智能体视频剪辑主题。",
+      "topics/open-source-in-ai-assistant-editing.md": "帖文涉及将视频生成、提示词和剪辑工具串成可执行流程，与 AI 助手辅助编辑工作流相关。"
+    },
+    "notes": "内容主要来自 leaf_sanren 的转述，涉及第三方作者分享的 SOP；部分模型与工具名称保留帖文原表述。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/four-step-playbook-for-ai-video-replication.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

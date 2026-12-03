@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/local-open-assistant-models.md",
+    "topics/agent-model-channel-tradeoffs.md"
+  ],
+  "selection_reasons": {
+    "topics/pro-vs-flash-model-strategy.md": "帖文明写模型名称中含 Flash，与本主题最贴近。",
+    "topics/open-weight-frontier-models.md": "帖文聚焦“开放模型”，属于同类选题。",
+    "topics/local-open-assistant-models.md": "涉及小模型与“质量还能接受”的够用取向，但帖文未提本地部署。",
+    "topics/agent-model-channel-tradeoffs.md": "涉及渠道取舍，但帖文不涉及 Agent 或调用渠道。"
+  },
+  "topics": [
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "帖文明写模型名称中含 Flash，与本主题最贴近。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文聚焦“开放模型”，属于同类选题。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "涉及小模型与“质量还能接受”的够用取向，但帖文未提本地部署。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "涉及渠道取舍，但帖文不涉及 Agent 或调用渠道。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "帖文只有一句话，模型名称按原文转写，未作核对；点赞、收藏数已核对一致；“23、2”两组数字含义未在存档中标注，未假定标签；帖文日期按存档页面所示。按“通常是 Port”的要求，直接复用最贴近的 topics/pro-vs-flash-model-strategy.md。"
+}

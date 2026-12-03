@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/open-source-in-ai-assistant-editing.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "帖文核心是借助 AI 工具与提示词完成视频复刻和细节修正，最接近智能体视频剪辑主题。",
+    "topics/open-source-in-ai-assistant-editing.md": "帖文涉及将视频生成、提示词和剪辑工具串成可执行流程，与 AI 助手辅助编辑工作流相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文核心是借助 AI 工具与提示词完成视频复刻和细节修正，最接近智能体视频剪辑主题。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "帖文涉及将视频生成、提示词和剪辑工具串成可执行流程，与 AI 助手辅助编辑工作流相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "内容主要来自 leaf_sanren 的转述，涉及第三方作者分享的 SOP；部分模型与工具名称保留帖文原表述。"
+}

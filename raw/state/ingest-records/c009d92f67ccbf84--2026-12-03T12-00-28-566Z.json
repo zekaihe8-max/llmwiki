@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:00:28.566Z",
+  "url": "https://x.com/AlchainHust/status/2128390417855168627",
+  "slug": "c009d92f67ccbf84",
+  "content_hash": "441875bae3f3457eeecc2d43274df8464edcc44443b402b8974727abe0fbc9d7",
+  "source": {
+    "path": "sources/articles/hua-shu-ai-game-development-may-break-pico-vr-content-supply-vic.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/casual-ai-minigame-first-try.md",
+    "topics/interactive-world-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/casual-ai-minigame-first-try.md",
+      "action": "unchanged",
+      "reason": "帖文提到 VR 设备适合 demo 类纯炫技术或视觉游戏，与随手 AI 小游戏创作场景相近"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 MR/VR 游戏开发与交互式三维内容，与实时交互世界模型主题相关"
+    },
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "帖文提及 vibe coding 与 AI 游戏开发能力爆发，与该主题的游戏模型拐点讨论相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/vibe-gaming-model-inflection.md": "帖文提及 vibe coding 与 AI 游戏开发能力爆发，与该主题的游戏模型拐点讨论相关",
+    "topics/casual-ai-minigame-first-try.md": "帖文提到 VR 设备适合 demo 类纯炫技术或视觉游戏，与随手 AI 小游戏创作场景相近",
+    "topics/interactive-world-models.md": "帖文涉及 MR/VR 游戏开发与交互式三维内容，与实时交互世界模型主题相关"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/hua-shu-ai-game-development-may-break-pico-vr-content-supply-vic.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/vibe-gaming-model-inflection.md",
+      "topics/casual-ai-minigame-first-try.md",
+      "topics/interactive-world-models.md"
+    ],
+    "selection_reasons": {
+      "topics/vibe-gaming-model-inflection.md": "帖文提及 vibe coding 与 AI 游戏开发能力爆发，与该主题的游戏模型拐点讨论相关",
+      "topics/casual-ai-minigame-first-try.md": "帖文提到 VR 设备适合 demo 类纯炫技术或视觉游戏，与随手 AI 小游戏创作场景相近",
+      "topics/interactive-world-models.md": "帖文涉及 MR/VR 游戏开发与交互式三维内容，与实时交互世界模型主题相关"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/hua-shu-ai-game-development-may-break-pico-vr-content-supply-vic.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/mobile-agent-dev-full-chain.md",
+    "topics/laptop-light-battery-remote-ai-coding.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/mobile-agent-dev-full-chain.md": "帖文核心是手机端开发提升代码提交频次，与手机端全链路开发主题直接相关。",
+    "topics/laptop-light-battery-remote-ai-coding.md": "作者对比传统需携带电脑的工作环境，涉及轻量化/远程编程设备的使用场景。",
+    "topics/workflows-before-agents.md": "随手处理反馈并立即修复，体现轻量工作流优先于复杂流程的观点。"
+  },
+  "topics": [
+    {
+      "path": "topics/mobile-agent-dev-full-chain.md",
+      "action": "unchanged",
+      "reason": "帖文核心是手机端开发提升代码提交频次，与手机端全链路开发主题直接相关。"
+    },
+    {
+      "path": "topics/laptop-light-battery-remote-ai-coding.md",
+      "action": "unchanged",
+      "reason": "作者对比传统需携带电脑的工作环境，涉及轻量化/远程编程设备的使用场景。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "随手处理反馈并立即修复，体现轻量工作流优先于复杂流程的观点。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有数据均来自该 X 帖文，未引入外部事实。"
+}

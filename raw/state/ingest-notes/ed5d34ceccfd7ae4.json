@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "帖文直接以 AI 原生组织与旧公司竞争为核心，复用现有主题最合适。",
+    "topics/workflows-before-agents.md": "原英文帖提到拆解前智能体官僚制，涉及组织工作流在智能体时代的调整，可归入该主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "帖文直接以 AI 原生组织与旧公司竞争为核心，复用现有主题最合适。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "原英文帖提到拆解前智能体官僚制，涉及组织工作流在智能体时代的调整，可归入该主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据提供的帖文内容与元数据整理，未补充外部事实。"
+}

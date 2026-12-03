@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:16:19.465Z",
+  "url": "https://x.com/cgnot996/status/2128396949892345964",
+  "slug": "aca496201353920a",
+  "content_hash": "90d415d630bdc57a1668e8ef09592ed19740a75caa6faf1b8821131278cf398b",
+  "source": {
+    "path": "sources/articles/subscribing-to-google-ai-ultra-20x-at-full-price.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/claude-subscription-risk-control-weights.md",
+    "topics/agent-model-channel-tradeoffs.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "用户在不同区域渠道间比价并寻求可用渠道，属于模型渠道取舍范畴。"
+    },
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "土区订阅失效涉及订阅风控与区域限制，与该主题的风控权重讨论相近。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章讨论高端 AI 订阅的付费决策与价值，与正价开通 Google AI Ultra 20x 直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "文章讨论高端 AI 订阅的付费决策与价值，与正价开通 Google AI Ultra 20x 直接相关。",
+    "topics/claude-subscription-risk-control-weights.md": "土区订阅失效涉及订阅风控与区域限制，与该主题的风控权重讨论相近。",
+    "topics/agent-model-channel-tradeoffs.md": "用户在不同区域渠道间比价并寻求可用渠道，属于模型渠道取舍范畴。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/subscribing-to-google-ai-ultra-20x-at-full-price.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/premium-ai-subscription-value.md",
+      "topics/claude-subscription-risk-control-weights.md",
+      "topics/agent-model-channel-tradeoffs.md"
+    ],
+    "selection_reasons": {
+      "topics/premium-ai-subscription-value.md": "文章讨论高端 AI 订阅的付费决策与价值，与正价开通 Google AI Ultra 20x 直接相关。",
+      "topics/claude-subscription-risk-control-weights.md": "土区订阅失效涉及订阅风控与区域限制，与该主题的风控权重讨论相近。",
+      "topics/agent-model-channel-tradeoffs.md": "用户在不同区域渠道间比价并寻求可用渠道，属于模型渠道取舍范畴。"
+    },
+    "notes": "所有主张均基于帖文内容，未独立核实区域价格或跑通情况。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/subscribing-to-google-ai-ultra-20x-at-full-price.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

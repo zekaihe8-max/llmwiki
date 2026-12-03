@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/community-evals-vs-score-hype.md",
+    "topics/vibe-gaming-model-inflection.md"
+  ],
+  "selection_reasons": {
+    "topics/community-evals-vs-score-hype.md": "帖文围绕 KOL 提前晒出的实测、市场关注与股价反应，最接近社区实测对抗评分炒作的主题。",
+    "topics/vibe-gaming-model-inflection.md": "文中一条提示词生成完整 3D 堆雪人游戏的案例，契合模型推动轻量游戏生成体验变化的主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文围绕 KOL 提前晒出的实测、市场关注与股价反应，最接近社区实测对抗评分炒作的主题。"
+    },
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "文中一条提示词生成完整 3D 堆雪人游戏的案例，契合模型推动轻量游戏生成体验变化的主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:17:41.154Z",
+  "url": "https://x.com/yaojingang/status/2128427526745911592",
+  "slug": "b02fba9037187fd5",
+  "content_hash": "89f038b7ba18afb6a1d844f9994397b76931280876c31c42c1626f118e0e265d",
+  "source": {
+    "path": "sources/articles/yaojingang-open-sources-ai-search-workbench.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-native-web-search.md",
+    "topics/geo-personal-website-first-step.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-native-web-search.md",
+      "action": "unchanged",
+      "reason": "文章核心是 AI 搜索过程可视化、联网搜索结果拆解和信源引用追踪，与面向 Agent 的联网搜索主题最接近。"
+    },
+    {
+      "path": "topics/geo-personal-website-first-step.md",
+      "action": "unchanged",
+      "reason": "文章明确讨论 AI 搜索与 GEO 原理、网页得分与引用变化，与 GEO 主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-native-web-search.md": "文章核心是 AI 搜索过程可视化、联网搜索结果拆解和信源引用追踪，与面向 Agent 的联网搜索主题最接近。",
+    "topics/geo-personal-website-first-step.md": "文章明确讨论 AI 搜索与 GEO 原理、网页得分与引用变化，与 GEO 主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/yaojingang-open-sources-ai-search-workbench.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-native-web-search.md",
+      "topics/geo-personal-website-first-step.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-native-web-search.md": "文章核心是 AI 搜索过程可视化、联网搜索结果拆解和信源引用追踪，与面向 Agent 的联网搜索主题最接近。",
+      "topics/geo-personal-website-first-step.md": "文章明确讨论 AI 搜索与 GEO 原理、网页得分与引用变化，与 GEO 主题相关。"
+    },
+    "notes": "沿用现有主题，不新建主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/yaojingang-open-sources-ai-search-workbench.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

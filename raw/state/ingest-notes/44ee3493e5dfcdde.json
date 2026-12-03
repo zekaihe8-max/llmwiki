@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/local-open-assistant-models.md",
+    "topics/lab-inference-serving-cost-efficiency.md"
+  ],
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "文章核心是消费级 16GB GPU 通过专家缓存与分层存储运行大模型，直接对应消费级 GPU 算力解锁。",
+    "topics/local-open-assistant-models.md": "帖文强调在自有硬件上运行大模型与 MoE 模型，贴近本地开放助手与本地模型部署主题。",
+    "topics/lab-inference-serving-cost-efficiency.md": "内容涉及推理服务中的显存、内存、NVMe 分层与生成吞吐，属于推理服务效率相关话题。"
+  },
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章核心是消费级 16GB GPU 通过专家缓存与分层存储运行大模型，直接对应消费级 GPU 算力解锁。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "帖文强调在自有硬件上运行大模型与 MoE 模型，贴近本地开放助手与本地模型部署主题。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "内容涉及推理服务中的显存、内存、NVMe 分层与生成吞吐，属于推理服务效率相关话题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

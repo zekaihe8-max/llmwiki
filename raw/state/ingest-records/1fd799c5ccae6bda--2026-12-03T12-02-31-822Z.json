@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:02:31.822Z",
+  "url": "https://x.com/op7418/status/2128403912172753192",
+  "slug": "1fd799c5ccae6bda",
+  "content_hash": "709cf06c904e9c0c5176464bb864bb2c1517c11d4c603db209c2766a95af6891",
+  "source": {
+    "path": "sources/articles/cloudflare-ceo-hints-rsa-2048-and-ecc-may-be-unsafe-industry-urg.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/confidential-computing-cloud-ai.md",
+    "topics/ai-cybersecurity-jobs.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-cybersecurity-jobs.md",
+      "action": "unchanged",
+      "reason": "属于网络安全领域，与帖文讨论的加密安全属于同一安全范畴"
+    },
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "涉及云端与机密计算的安全基础，与加密算法迁移主题相近"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文对 CEO 半说不说引发公众恐慌的批评，与技术滥用关切相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/confidential-computing-cloud-ai.md": "涉及云端与机密计算的安全基础，与加密算法迁移主题相近",
+    "topics/ai-cybersecurity-jobs.md": "属于网络安全领域，与帖文讨论的加密安全属于同一安全范畴",
+    "topics/tech-misuse-concern-continuity.md": "帖文对 CEO 半说不说引发公众恐慌的批评，与技术滥用关切相关"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/cloudflare-ceo-hints-rsa-2048-and-ecc-may-be-unsafe-industry-urg.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/confidential-computing-cloud-ai.md",
+      "topics/ai-cybersecurity-jobs.md",
+      "topics/tech-misuse-concern-continuity.md"
+    ],
+    "selection_reasons": {
+      "topics/confidential-computing-cloud-ai.md": "涉及云端与机密计算的安全基础，与加密算法迁移主题相近",
+      "topics/ai-cybersecurity-jobs.md": "属于网络安全领域，与帖文讨论的加密安全属于同一安全范畴",
+      "topics/tech-misuse-concern-continuity.md": "帖文对 CEO 半说不说引发公众恐慌的批评，与技术滥用关切相关"
+    },
+    "notes": "所有事实均源自提供的帖文正文，未引入外部信息。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/cloudflare-ceo-hints-rsa-2048-and-ecc-may-be-unsafe-industry-urg.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

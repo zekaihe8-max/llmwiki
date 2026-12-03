@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:08:46.379Z",
+  "url": "https://x.com/shao__meng/status/2128393948716757441",
+  "slug": "dd88cba9541e607f",
+  "content_hash": "9ed312162e1c76fffd17e10468f71c347721c16a16067129d640b388e739de68",
+  "source": {
+    "path": "sources/articles/dan-fein-s-van-dyck-loop-for-teaching-claude-projects-taste.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/calibrating-ai-guidance.md",
+    "topics/context-engineering-for-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文核心之一是把反复反馈验证后写成可复用的 Skill，并配合 Memory 和样例。"
+    },
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "帖文强调原则应是引导而非死板步骤，也讨论冲突批注如何取舍，属于对 AI 引导尺度的校准。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "方法依赖 Projects 历史对话、批注、Memory 与 Skill 形成持续上下文和反馈闭环。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文核心之一是把反复反馈验证后写成可复用的 Skill，并配合 Memory 和样例。",
+    "topics/calibrating-ai-guidance.md": "帖文强调原则应是引导而非死板步骤，也讨论冲突批注如何取舍，属于对 AI 引导尺度的校准。",
+    "topics/context-engineering-for-agents.md": "方法依赖 Projects 历史对话、批注、Memory 与 Skill 形成持续上下文和反馈闭环。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/dan-fein-s-van-dyck-loop-for-teaching-claude-projects-taste.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/calibrating-ai-guidance.md",
+      "topics/context-engineering-for-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "帖文核心之一是把反复反馈验证后写成可复用的 Skill，并配合 Memory 和样例。",
+      "topics/calibrating-ai-guidance.md": "帖文强调原则应是引导而非死板步骤，也讨论冲突批注如何取舍，属于对 AI 引导尺度的校准。",
+      "topics/context-engineering-for-agents.md": "方法依赖 Projects 历史对话、批注、Memory 与 Skill 形成持续上下文和反馈闭环。"
+    },
+    "notes": "仅依据提供文章与 X 帖文内容；未补充文章外事实或链接。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/dan-fein-s-van-dyck-loop-for-teaching-claude-projects-taste.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

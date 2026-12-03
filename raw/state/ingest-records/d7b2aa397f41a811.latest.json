@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T11:59:24.920Z",
+  "url": "https://x.com/dotey/status/2128282486488567912",
+  "slug": "d7b2aa397f41a811",
+  "content_hash": "9153f2b904b4f741ea2b6ece58106907ba46eb8518f2fb23011345803802ae7b",
+  "source": {
+    "path": "sources/articles/aws-ai-factories-bring-claude-on-premises-to-enterprise-data-cen.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/claude-on-google-cloud.md",
+    "topics/confidential-computing-cloud-ai.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "涉及企业 AI 算力基建与合规治理，与本文本地部署模型相近。"
+    },
+    {
+      "path": "topics/claude-on-google-cloud.md",
+      "action": "unchanged",
+      "reason": "同为 Claude 在云厂商基础设施上的部署话题，可复用对比。"
+    },
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "涉及数据留在本地、机密计算与云端 AI 的治理边界。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "本地运行模型的主题与文中企业机房部署 Claude 相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/claude-on-google-cloud.md": "同为 Claude 在云厂商基础设施上的部署话题，可复用对比。",
+    "topics/confidential-computing-cloud-ai.md": "涉及数据留在本地、机密计算与云端 AI 的治理边界。",
+    "topics/agent-compute-and-governance.md": "涉及企业 AI 算力基建与合规治理，与本文本地部署模型相近。",
+    "topics/local-open-assistant-models.md": "本地运行模型的主题与文中企业机房部署 Claude 相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/aws-ai-factories-bring-claude-on-premises-to-enterprise-data-cen.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/claude-on-google-cloud.md",
+      "topics/confidential-computing-cloud-ai.md",
+      "topics/agent-compute-and-governance.md",
+      "topics/local-open-assistant-models.md"
+    ],
+    "selection_reasons": {
+      "topics/claude-on-google-cloud.md": "同为 Claude 在云厂商基础设施上的部署话题，可复用对比。",
+      "topics/confidential-computing-cloud-ai.md": "涉及数据留在本地、机密计算与云端 AI 的治理边界。",
+      "topics/agent-compute-and-governance.md": "涉及企业 AI 算力基建与合规治理，与本文本地部署模型相近。",
+      "topics/local-open-assistant-models.md": "本地运行模型的主题与文中企业机房部署 Claude 相关。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/aws-ai-factories-bring-claude-on-premises-to-enterprise-data-cen.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/claude-on-google-cloud.md",
+    "topics/in-app-model-partnerships.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "selection_reasons": {
+    "topics/claude-on-google-cloud.md": "因为帖文涉及 Antigravity 在 Google 产品体系中提供 Claude 模型，并引发谷歌条款与 Anthropic 条款的适用冲突。",
+    "topics/in-app-model-partnerships.md": "因为帖文核心是应用内集成第三方模型后，模型提供方合规责任与用户条款问题。",
+    "topics/premium-ai-subscription-value.md": "因为帖文提到 Google AI Pro 与 Ultra 订阅在港澳区可直接用于 Antigravity，涉及付费订阅能力与地区可用性。"
+  },
+  "topics": [
+    {
+      "path": "topics/claude-on-google-cloud.md",
+      "action": "unchanged",
+      "reason": "因为帖文涉及 Antigravity 在 Google 产品体系中提供 Claude 模型，并引发谷歌条款与 Anthropic 条款的适用冲突。"
+    },
+    {
+      "path": "topics/in-app-model-partnerships.md",
+      "action": "unchanged",
+      "reason": "因为帖文核心是应用内集成第三方模型后，模型提供方合规责任与用户条款问题。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "因为帖文提到 Google AI Pro 与 Ultra 订阅在港澳区可直接用于 Antigravity，涉及付费订阅能力与地区可用性。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未新增主题；港澳支持与 Claude 条款冲突被归入现有平台模型合作与订阅主题。"
+}

@@ -1,5 +1,99 @@
 ## 2026-12-03
 
+* **创建 / Creation**: 归档 [Joka：本机文字海报工作室](./sources/articles/joka-local-first-text-poster-studio.md)。 / Filed [Joka: Local-First Text Poster Studio](./sources/articles/joka-local-first-text-poster-studio.md).
+
+* **创建 / Creation**: 归档 [Magpie 贡献卡片支持发牌](./sources/articles/magpie-contribution-cards-support-dealing.md)。 / Filed [Magpie Contribution Cards Support Dealing](./sources/articles/magpie-contribution-cards-support-dealing.md).
+
+* **创建 / Creation**: 归档 [姚金刚开源 AI 搜索实验台](./sources/articles/yaojingang-open-sources-ai-search-workbench.md)。 / Filed [Yaojingang Open-Sources AI Search Workbench](./sources/articles/yaojingang-open-sources-ai-search-workbench.md).
+
+* **创建 / Creation**: 归档 [SGLang Paged Experts](./sources/articles/sglang-paged-experts.md)。 / Filed [SGLang Paged Experts](./sources/articles/sglang-paged-experts.md).
+
+* **创建 / Creation**: 归档 [h3-ncnn-vulkan：无需 CUDA 即可本地运行 MiniMax-H3 生成带声视频](./sources/articles/h3-ncnn-vulkan-run-minimax-h3-video-generation-locally-without-c.md)。 / Filed [h3-ncnn-vulkan: Run MiniMax-H3 Video Generation Locally Without CUDA](./sources/articles/h3-ncnn-vulkan-run-minimax-h3-video-generation-locally-without-c.md).
+
+* **创建 / Creation**: 归档 [Antigravity 皮肤插件：Obsidian Prism](./sources/articles/antigravity-skin-plugin-obsidian-prism.md)。 / Filed [Antigravity Skin Plugin: Obsidian Prism](./sources/articles/antigravity-skin-plugin-obsidian-prism.md).
+
+* **创建 / Creation**: 归档 [正价开通 Google AI Ultra 20x 订阅](./sources/articles/subscribing-to-google-ai-ultra-20x-at-full-price.md)。 / Filed [Subscribing to Google AI Ultra 20x at Full Price](./sources/articles/subscribing-to-google-ai-ultra-20x-at-full-price.md).
+
+* **创建 / Creation**: 归档 [土区 400+ 开的 20X 订阅掉了](./sources/articles/400-turkey-region-20x-subscription-dropped.md)。 / Filed [400+ Turkey-Region 20X Subscription Dropped](./sources/articles/400-turkey-region-20x-subscription-dropped.md).
+
+* **创建 / Creation**: 归档 [他觉得阿里刚发的 QBot 定位很怪](./sources/articles/he-thinks-alibaba-s-newly-released-qbot-has-strange-positioning.md)。 / Filed [He thinks Alibaba's newly released QBot has strange positioning](./sources/articles/he-thinks-alibaba-s-newly-released-qbot-has-strange-positioning.md).
+
+* **创建 / Creation**: 归档 [SubQ Savant 的公开预览 API 今天向所有开发者开放，也同步上了 Baseten](./sources/articles/subq-savant-public-preview-api-opens-to-all-developers-and-lists.md)。 / Filed [SubQ Savant public preview API opens to all developers and lists on Baseten](./sources/articles/subq-savant-public-preview-api-opens-to-all-developers-and-lists.md).
+
+* **创建 / Creation**: 归档 [Ora 结束隐身：为 AI Agent 改造网站，合计融资 7,500 万美元，投后估值 4.35 亿美元](./sources/articles/ora-exits-stealth-to-make-websites-ai-agent-ready-with-75m-raise.md)。 / Filed [Ora Exits Stealth to Make Websites AI-Agent-Ready with $75M Raised at a $435M Post-Money Valuation](./sources/articles/ora-exits-stealth-to-make-websites-ai-agent-ready-with-75m-raise.md).
+
+* **创建 / Creation**: 归档 [Antigravity 支持港澳与 Claude 条款冲突](./sources/articles/antigravity-adds-hong-kong-and-macao-while-claude-terms-conflict.md)。 / Filed [Antigravity adds Hong Kong and Macao while Claude terms conflict](./sources/articles/antigravity-adds-hong-kong-and-macao-while-claude-terms-conflict.md).
+
+* **创建 / Creation**: 归档 [便宜够用的开放模型：赛博美食小吃街](./sources/articles/cheap-good-enough-open-models-as-a-cyber-snack-street.md)。 / Filed [Cheap, Good-Enough Open Models as a “Cyber Snack Street”](./sources/articles/cheap-good-enough-open-models-as-a-cyber-snack-street.md).
+
+* **创建 / Creation**: 归档 [滤镜售46万，非AI账号似乎更赚钱](./sources/articles/filter-sells-for-460k-non-ai-accounts-seem-to-earn-more.md)。 / Filed [Filter sells for 460k; non-AI accounts seem to earn more](./sources/articles/filter-sells-for-460k-non-ai-accounts-seem-to-earn-more.md).
+
+* **创建 / Creation**: 归档 [新号两周 90 万播放：Gemini 4 Neon 批量生产动画视频](./sources/articles/new-account-reaches-900k-views-in-two-weeks-with-gemini-4-neon-a.md)。 / Filed [New Account Reaches 900K Views in Two Weeks with Gemini 4 Neon Animated Videos](./sources/articles/new-account-reaches-900k-views-in-two-weeks-with-gemini-4-neon-a.md).
+
+* **创建 / Creation**: 归档 [手机开发让代码提交更频繁，过去24小时构建超1300分钟](./sources/articles/mobile-development-makes-code-commits-more-frequent-over-1-300-b.md)。 / Filed [Mobile development makes code commits more frequent, over 1,300 build minutes in past 24 hours](./sources/articles/mobile-development-makes-code-commits-more-frequent-over-1-300-b.md).
+
+* **创建 / Creation**: 归档 [他转了一句很重的话：组织变革跑不过 AI 原生组织就是血腥屠杀](./sources/articles/he-quoted-a-heavy-line-organizations-that-cannot-outpace-ai-nati.md)。 / Filed [He quoted a heavy line: organizations that cannot outpace AI-native organizations face a bloody slaughter](./sources/articles/he-quoted-a-heavy-line-organizations-that-cannot-outpace-ai-nati.md).
+
+* **创建 / Creation**: 归档 [团队 Bot 五条最佳实践](./sources/articles/five-best-practices-for-building-team-bots.md)。 / Filed [Five Best Practices for Building Team Bots](./sources/articles/five-best-practices-for-building-team-bots.md).
+
+* **创建 / Creation**: 归档 [吴恩达与 Rohit Prsad 的 Agent Harness Engineering 免费课程](./sources/articles/andrew-ng-and-rohit-prsad-s-free-agent-harness-engineering-cours.md)。 / Filed [Andrew Ng and Rohit Prsad's Free Agent Harness Engineering Course](./sources/articles/andrew-ng-and-rohit-prsad-s-free-agent-harness-engineering-cours.md).
+
+* **创建 / Creation**: 归档 [Airbnb 真实任务评测：编码模型单任务成本持平，上线后人均花费升至 9 倍](./sources/articles/airbnb-real-task-eval-coding-model-per-task-cost-flat-per-user-s.md)。 / Filed [Airbnb real-task eval: coding model per-task cost flat, per-user spend rises to 9x after launch](./sources/articles/airbnb-real-task-eval-coding-model-per-task-cost-flat-per-user-s.md).
+
+* **创建 / Creation**: 归档 [Dan Fein 的 Van Dyck 循环：让 Claude Projects 学会品味](./sources/articles/dan-fein-s-van-dyck-loop-for-teaching-claude-projects-taste.md)。 / Filed [Dan Fein's Van Dyck Loop for Teaching Claude Projects Taste](./sources/articles/dan-fein-s-van-dyck-loop-for-teaching-claude-projects-taste.md).
+
+* **创建 / Creation**: 归档 [GPT Plus 现已可用 Dots 智能体](./sources/articles/gpt-plus-now-includes-dots-agent.md)。 / Filed [GPT Plus Now Includes Dots Agent](./sources/articles/gpt-plus-now-includes-dots-agent.md).
+
+* **创建 / Creation**: 归档 [GPT Dots 云电脑：纯净家宽出口与轻量配置](./sources/articles/gpt-dots-cloud-pc-clean-home-broadband-exit-and-lightweight-spec.md)。 / Filed [GPT Dots Cloud PC: Clean Home Broadband Exit and Lightweight Specs](./sources/articles/gpt-dots-cloud-pc-clean-home-broadband-exit-and-lightweight-spec.md).
+
+* **创建 / Creation**: 归档 [他把一条 30 秒一镜到底的视频，翻拍成了赛博朋克夜城版](./sources/articles/he-remade-a-30-second-one-take-video-into-a-cyberpunk-night-city.md)。 / Filed [He remade a 30-second one-take video into a cyberpunk night-city version](./sources/articles/he-remade-a-30-second-one-take-video-into-a-cyberpunk-night-city.md).
+
+* **创建 / Creation**: 归档 [MiniMax M4 实测流出带动港股股价拉升](./sources/articles/minimax-m4-test-leaks-drive-hong-kong-stock-surge.md)。 / Filed [MiniMax M4 test leaks drive Hong Kong stock surge](./sources/articles/minimax-m4-test-leaks-drive-hong-kong-stock-surge.md).
+
+* **创建 / Creation**: 归档 [小墨实测 MiniMax M4：单提示词生成 Three.js 3D 岛屿，近 900 行代码零人工修改](./sources/articles/xiao-mo-hands-on-minimax-m4-single-prompt-generates-three-js-3d.md)。 / Filed [Xiao Mo Hands-On MiniMax M4: Single Prompt Generates Three.js 3D Island, Nearly 900 Lines of Code with Zero Manual Edits](./sources/articles/xiao-mo-hands-on-minimax-m4-single-prompt-generates-three-js-3d.md).
+
+* **创建 / Creation**: 归档 [AMP 官网左下角吉他小人](./sources/articles/amp-website-s-guitar-playing-little-character.md)。 / Filed [AMP Website's Guitar-Playing Little Character](./sources/articles/amp-website-s-guitar-playing-little-character.md).
+
+* **创建 / Creation**: 归档 [YorollAI 互动游戏与短剧平台获前字节好友社媒宣传](./sources/articles/yorollai-interactive-game-and-short-drama-platform-promoted-by-f.md)。 / Filed [YorollAI Interactive Game and Short Drama Platform Promoted by Former ByteDance Friend on Social Media](./sources/articles/yorollai-interactive-game-and-short-drama-platform-promoted-by-f.md).
+
+* **创建 / Creation**: 归档 [Joka：官网与开源地址](./sources/articles/joka-official-site-and-open-source-address.md)。 / Filed [Joka: Official Site and Open-Source Address](./sources/articles/joka-official-site-and-open-source-address.md).
+
+* **创建 / Creation**: 归档 [「选中文本生成海报」工具 Joka 开源，支持 Mac/Windows/Linux](./sources/articles/text-to-poster-tool-joka-open-sourced-supports-mac-windows-linux.md)。 / Filed [Text-to-poster tool Joka open-sourced, supports Mac/Windows/Linux](./sources/articles/text-to-poster-tool-joka-open-sourced-supports-mac-windows-linux.md).
+
+* **创建 / Creation**: 归档 [Devin 加装 T4 卡切入游戏开发](./sources/articles/devin-adds-a-t4-gpu-for-game-development.md)。 / Filed [Devin Adds a T4 GPU for Game Development](./sources/articles/devin-adds-a-t4-gpu-for-game-development.md).
+
+* **创建 / Creation**: 归档 [SubQ Savant：400 万上下文的稀疏注意力模型](./sources/articles/subq-savant-sparse-attention-model-with-4m-context.md)。 / Filed [SubQ Savant: Sparse Attention Model with 4M Context](./sources/articles/subq-savant-sparse-attention-model-with-4m-context.md).
+
+* **创建 / Creation**: 归档 [美国政府与八家科技巨头要求加快后量子加密迁移](./sources/articles/us-government-and-eight-tech-giants-urge-post-quantum-crypto-mig.md)。 / Filed [US Government and Eight Tech Giants Urge Post-Quantum Crypto Migration](./sources/articles/us-government-and-eight-tech-giants-urge-post-quantum-crypto-mig.md).
+
+* **创建 / Creation**: 归档 [Cloudflare CEO 暗示 RSA-2048 与 ECC 或不安全，业界呼吁迁移后量子密码学](./sources/articles/cloudflare-ceo-hints-rsa-2048-and-ecc-may-be-unsafe-industry-urg.md)。 / Filed [Cloudflare CEO hints RSA-2048 and ECC may be unsafe, industry urged to migrate to post-quantum cryptography](./sources/articles/cloudflare-ceo-hints-rsa-2048-and-ecc-may-be-unsafe-industry-urg.md).
+
+* **创建 / Creation**: 归档 [陶哲轩警告硅谷：AI 在数学界像工业革命，但现实部署不能只求快](./sources/articles/terence-tao-warns-silicon-valley-ai-resembles-an-industrial-revo.md)。 / Filed [Terence Tao Warns Silicon Valley: AI Resembles an Industrial Revolution in Math, but Deployment Must Not Rush](./sources/articles/terence-tao-warns-silicon-valley-ai-resembles-an-industrial-revo.md).
+
+* **创建 / Creation**: 归档 [他用一天一夜在浏览器里复刻了《大航海时代》](./sources/articles/he-recreated-uncharted-waters-in-a-browser-in-a-day-and-night-us.md)。 / Filed [He recreated Uncharted Waters in a browser in a day and night using AI](./sources/articles/he-recreated-uncharted-waters-in-a-browser-in-a-day-and-night-us.md).
+
+* **创建 / Creation**: 归档 [Forma：给 Agent 用的无头 3D 引擎](./sources/articles/forma-a-headless-3d-engine-for-agents.md)。 / Filed [Forma: A Headless 3D Engine for Agents](./sources/articles/forma-a-headless-3d-engine-for-agents.md).
+
+* **创建 / Creation**: 归档 [花叔：AI 游戏开发或打破 Pico VR 内容供给死循环](./sources/articles/hua-shu-ai-game-development-may-break-pico-vr-content-supply-vic.md)。 / Filed [Hua Shu: AI Game Development May Break Pico VR Content Supply Vicious Circle](./sources/articles/hua-shu-ai-game-development-may-break-pico-vr-content-supply-vic.md).
+
+* **创建 / Creation**: 归档 [AI让VR再次伟大：PICO Space Pro 与 AI 创造世界](./sources/articles/ai-will-make-vr-great-again-pico-space-pro-and-ai-made-worlds.md)。 / Filed [AI Will Make VR Great Again: PICO Space Pro and AI-Made Worlds](./sources/articles/ai-will-make-vr-great-again-pico-space-pro-and-ai-made-worlds.md).
+
+* **创建 / Creation**: 归档 [AWS AI Factories 让 Claude 进驻企业自有数据中心](./sources/articles/aws-ai-factories-bring-claude-on-premises-to-enterprise-data-cen.md)。 / Filed [AWS AI Factories Bring Claude On-Premises to Enterprise Data Centers](./sources/articles/aws-ai-factories-bring-claude-on-premises-to-enterprise-data-cen.md).
+
+* **创建 / Creation**: 归档 [为 Orca 编写插件以改进设计与文档](./sources/articles/orca-plugin-for-better-design-and-documentation.md)。 / Filed [Orca Plugin for Better Design and Documentation](./sources/articles/orca-plugin-for-better-design-and-documentation.md).
+
+* **创建 / Creation**: 归档 [SemiAnalysis 测算：200 美元 AI 订阅按 API 价格折算价值可达上万美元](./sources/articles/semianalysis-200-ai-subscriptions-worth-over-10-000-at-api-price.md)。 / Filed [SemiAnalysis: $200 AI subscriptions worth over $10,000 at API prices](./sources/articles/semianalysis-200-ai-subscriptions-worth-over-10-000-at-api-price.md).
+
+* **创建 / Creation**: 归档 [晚上他把自己上午的封号提醒当场认错了](./sources/articles/by-night-he-admitted-his-morning-ban-warning-was-wrong.md)。 / Filed [By Night, He Admitted His Morning Ban Warning Was Wrong](./sources/articles/by-night-he-admitted-his-morning-ban-warning-was-wrong.md).
+
+* **创建 / Creation**: 归档 [Colab 顶配显卡被强制回收，未保存成片与模型全丢](./sources/articles/colab-top-tier-gpus-forcibly-reclaimed-unsaved-videos-and-models.md)。 / Filed [Colab Top-Tier GPUs Forcibly Reclaimed, Unsaved Videos and Models Lost](./sources/articles/colab-top-tier-gpus-forcibly-reclaimed-unsaved-videos-and-models.md).
+
+* **创建 / Creation**: 归档 [AI 视频复刻四步秘籍](./sources/articles/four-step-playbook-for-ai-video-replication.md)。 / Filed [Four-step playbook for AI video replication](./sources/articles/four-step-playbook-for-ai-video-replication.md).
+
+* **创建 / Creation**: 归档 [V2V 提示词：3D 灰模视频二次重绘为赛博雨夜电影画面](./sources/articles/v2v-prompt-repainting-3d-gray-box-video-into-cyberpunk-rainy-nig.md)。 / Filed [V2V Prompt: Repainting 3D Gray-Box Video into Cyberpunk Rainy-Night Cinema Footage](./sources/articles/v2v-prompt-repainting-3d-gray-box-video-into-cyberpunk-rainy-nig.md).
+
+* **创建 / Creation**: 归档 [704 赞 1036 收藏的自动出片流水线：Antigravity 调度 Colab、Flow 与 Editroom](./sources/articles/the-most-saved-automated-video-pipeline-antigravity-orchestrates.md)。 / Filed [The most-saved automated video pipeline: Antigravity orchestrates Colab, Flow, and Editroom](./sources/articles/the-most-saved-automated-video-pipeline-antigravity-orchestrates.md).
+
 * **创建 / Creation**: 归档 [Hamel Husain：基准应披露利益冲突](./sources/articles/hamel-husain-benchmarks-should-disclose-conflicts-of-interest.md)。 / Filed [Hamel Husain: Benchmarks Should Disclose Conflicts of Interest](./sources/articles/hamel-husain-benchmarks-should-disclose-conflicts-of-interest.md).
 
 * **创建 / Creation**: 归档 [Advent of Claude 2026：31 天 93 则技巧，首日三则把编排搬出模型上下文](./sources/articles/advent-of-claude-2026-31-days-93-tips-day-1-moves-orchestration.md)。 / Filed [Advent of Claude 2026: 31 Days, 93 Tips, Day 1 Moves Orchestration Out of the Model's Context](./sources/articles/advent-of-claude-2026-31-days-93-tips-day-1-moves-orchestration.md).

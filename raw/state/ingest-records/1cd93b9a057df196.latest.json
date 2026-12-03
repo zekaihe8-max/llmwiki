@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:12:37.377Z",
+  "url": "https://x.com/dingyi/status/2128429139782971465",
+  "slug": "1cd93b9a057df196",
+  "content_hash": "08ecd374c52282899f4c5da1e3f2533a5a9b17d149c04ec3ced3435f484510d8",
+  "source": {
+    "path": "sources/articles/filter-sells-for-460k-non-ai-accounts-seem-to-earn-more.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/peer-economics-before-vibe-coding.md",
+    "topics/workflows-before-agents.md",
+    "topics/ai-assisted-local-businesses.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-local-businesses.md",
+      "action": "unchanged",
+      "reason": "内容涉及个人利用AI工具进行低成本内容变现，属于AI助力小规模生意的范畴。"
+    },
+    {
+      "path": "topics/peer-economics-before-vibe-coding.md",
+      "action": "unchanged",
+      "reason": "帖文对比AI与非AI账号收益，强调先观察哪些同行在赚钱，与该主题一致。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "文中描述用Gemini与本地脚本构建简单工作流批量生产视频，而非复杂智能体，符合工作流优先。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/peer-economics-before-vibe-coding.md": "帖文对比AI与非AI账号收益，强调先观察哪些同行在赚钱，与该主题一致。",
+    "topics/workflows-before-agents.md": "文中描述用Gemini与本地脚本构建简单工作流批量生产视频，而非复杂智能体，符合工作流优先。",
+    "topics/ai-assisted-local-businesses.md": "内容涉及个人利用AI工具进行低成本内容变现，属于AI助力小规模生意的范畴。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/filter-sells-for-460k-non-ai-accounts-seem-to-earn-more.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/peer-economics-before-vibe-coding.md",
+      "topics/workflows-before-agents.md",
+      "topics/ai-assisted-local-businesses.md"
+    ],
+    "selection_reasons": {
+      "topics/peer-economics-before-vibe-coding.md": "帖文对比AI与非AI账号收益，强调先观察哪些同行在赚钱，与该主题一致。",
+      "topics/workflows-before-agents.md": "文中描述用Gemini与本地脚本构建简单工作流批量生产视频，而非复杂智能体，符合工作流优先。",
+      "topics/ai-assisted-local-businesses.md": "内容涉及个人利用AI工具进行低成本内容变现，属于AI助力小规模生意的范畴。"
+    },
+    "notes": "Source: X post by @dingyi, https://x.com/dingyi/status/2128429139782971465",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/filter-sells-for-460k-non-ai-accounts-seem-to-earn-more.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

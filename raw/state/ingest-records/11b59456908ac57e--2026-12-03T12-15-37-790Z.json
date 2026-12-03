@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:15:37.790Z",
+  "url": "https://x.com/cgnot996/status/2128384756887007372",
+  "slug": "11b59456908ac57e",
+  "content_hash": "44b3bffac6962bb6e754f51e75f4939cf6b16a7ea1d4ff7208089bbd26c97e20",
+  "source": {
+    "path": "sources/articles/400-turkey-region-20x-subscription-dropped.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/claude-subscription-risk-control-weights.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "低价区订阅掉档、需要正价开通与赠金保留，接近订阅风控与权重主题。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文讨论付费 AI 订阅的价格与开通方式，和高端 AI 订阅价值主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文讨论付费 AI 订阅的价格与开通方式，和高端 AI 订阅价值主题最接近。",
+    "topics/claude-subscription-risk-control-weights.md": "低价区订阅掉档、需要正价开通与赠金保留，接近订阅风控与权重主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/400-turkey-region-20x-subscription-dropped.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/premium-ai-subscription-value.md",
+      "topics/claude-subscription-risk-control-weights.md"
+    ],
+    "selection_reasons": {
+      "topics/premium-ai-subscription-value.md": "帖文讨论付费 AI 订阅的价格与开通方式，和高端 AI 订阅价值主题最接近。",
+      "topics/claude-subscription-risk-control-weights.md": "低价区订阅掉档、需要正价开通与赠金保留，接近订阅风控与权重主题。"
+    },
+    "notes": "未使用文章未提及的具体产品名；以帖文表述为准。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/400-turkey-region-20x-subscription-dropped.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

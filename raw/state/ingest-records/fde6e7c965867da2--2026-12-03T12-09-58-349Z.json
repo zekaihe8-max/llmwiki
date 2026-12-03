@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:09:58.349Z",
+  "url": "https://x.com/shao__meng/status/2128398670156673493",
+  "slug": "fde6e7c965867da2",
+  "content_hash": "e38e144a731c667aedd79fa7f112892471f1a4649a533fd65c19b745504479dd",
+  "source": {
+    "path": "sources/articles/andrew-ng-and-rohit-prsad-s-free-agent-harness-engineering-cours.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/company-agent-harness.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/local-desensitization-before-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "课程强调从原型到护栏、记忆与完整 Agent 的规模化构建。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "帖文围绕 Agent Harness 的定义与工程实践，与既有公司级 Harness 主题最贴近。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "课程涉及 Agent 记忆、上下文压缩与复用整理偏好。"
+    },
+    {
+      "path": "topics/local-desensitization-before-models.md",
+      "action": "unchanged",
+      "reason": "课程安全部分提到在进入 LLM 前脱敏 API key，和本地脱敏主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/company-agent-harness.md": "帖文围绕 Agent Harness 的定义与工程实践，与既有公司级 Harness 主题最贴近。",
+    "topics/agent-scaled-engineering.md": "课程强调从原型到护栏、记忆与完整 Agent 的规模化构建。",
+    "topics/context-engineering-for-agents.md": "课程涉及 Agent 记忆、上下文压缩与复用整理偏好。",
+    "topics/local-desensitization-before-models.md": "课程安全部分提到在进入 LLM 前脱敏 API key，和本地脱敏主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/andrew-ng-and-rohit-prsad-s-free-agent-harness-engineering-cours.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/company-agent-harness.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/local-desensitization-before-models.md"
+    ],
+    "selection_reasons": {
+      "topics/company-agent-harness.md": "帖文围绕 Agent Harness 的定义与工程实践，与既有公司级 Harness 主题最贴近。",
+      "topics/agent-scaled-engineering.md": "课程强调从原型到护栏、记忆与完整 Agent 的规模化构建。",
+      "topics/context-engineering-for-agents.md": "课程涉及 Agent 记忆、上下文压缩与复用整理偏好。",
+      "topics/local-desensitization-before-models.md": "课程安全部分提到在进入 LLM 前脱敏 API key，和本地脱敏主题相关。"
+    },
+    "notes": "Source.resource: https://x.com/shao__meng/status/2128398670156673493",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/andrew-ng-and-rohit-prsad-s-free-agent-harness-engineering-cours.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

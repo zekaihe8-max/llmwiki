@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/claude-subscription-risk-control-weights.md"
+  ],
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文讨论付费 AI 订阅的价格与开通方式，和高端 AI 订阅价值主题最接近。",
+    "topics/claude-subscription-risk-control-weights.md": "低价区订阅掉档、需要正价开通与赠金保留，接近订阅风控与权重主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文讨论付费 AI 订阅的价格与开通方式，和高端 AI 订阅价值主题最接近。"
+    },
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "低价区订阅掉档、需要正价开通与赠金保留，接近订阅风控与权重主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未使用文章未提及的具体产品名；以帖文表述为准。"
+}

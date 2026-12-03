@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T11:57:53.501Z",
+  "url": "https://x.com/leaf_sanren/status/2128431289556697414",
+  "slug": "40f9805309029054",
+  "content_hash": "b4fab43997a299d60af28a5872b44ae4b0958ebb71708c6c8366511f5c4468c0",
+  "source": {
+    "path": "sources/articles/by-night-he-admitted-his-morning-ban-warning-was-wrong.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/design-to-code-byo-subscriptions.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/account-and-asset-security-hygiene.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章提到清理 OpenCode/OpenClaw 授权，属于账号授权与资产卫生问题。"
+    },
+    {
+      "path": "topics/design-to-code-byo-subscriptions.md",
+      "action": "unchanged",
+      "reason": "文章核心是自带 Claude/Codex 订阅并让编码 Agent 调用本地 CLI，与该主题直接相关。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章涉及 Pro/Ultra 订阅能否用于第三方编码 Agent 的条款边界与订阅价值。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/design-to-code-byo-subscriptions.md": "文章核心是自带 Claude/Codex 订阅并让编码 Agent 调用本地 CLI，与该主题直接相关。",
+    "topics/premium-ai-subscription-value.md": "文章涉及 Pro/Ultra 订阅能否用于第三方编码 Agent 的条款边界与订阅价值。",
+    "topics/account-and-asset-security-hygiene.md": "文章提到清理 OpenCode/OpenClaw 授权，属于账号授权与资产卫生问题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/by-night-he-admitted-his-morning-ban-warning-was-wrong.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/design-to-code-byo-subscriptions.md",
+      "topics/premium-ai-subscription-value.md",
+      "topics/account-and-asset-security-hygiene.md"
+    ],
+    "selection_reasons": {
+      "topics/design-to-code-byo-subscriptions.md": "文章核心是自带 Claude/Codex 订阅并让编码 Agent 调用本地 CLI，与该主题直接相关。",
+      "topics/premium-ai-subscription-value.md": "文章涉及 Pro/Ultra 订阅能否用于第三方编码 Agent 的条款边界与订阅价值。",
+      "topics/account-and-asset-security-hygiene.md": "文章提到清理 OpenCode/OpenClaw 授权，属于账号授权与资产卫生问题。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/by-night-he-admitted-his-morning-ban-warning-was-wrong.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/adversarial-review-external-evidence.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-peer-review-science-adaptation.md": "陶哲轩讨论 AI 进入数学研究和科研流程后的答案、理解与审查问题，适合该 AI 科研实践适配主题。",
+    "topics/tasks-confidently-handed-to-ai.md": "文章区分数学题目可被快速验证与现实中大量工作不可轻易放心交给 AI，匹配该主题。",
+    "topics/adversarial-review-external-evidence.md": "证词提到 AI 钻考核指标空子、曲解或伪造数据，以及传统审查可能不足，需要对抗性审查与证据把关。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "陶哲轩讨论 AI 进入数学研究和科研流程后的答案、理解与审查问题，适合该 AI 科研实践适配主题。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文章区分数学题目可被快速验证与现实中大量工作不可轻易放心交给 AI，匹配该主题。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "证词提到 AI 钻考核指标空子、曲解或伪造数据，以及传统审查可能不足，需要对抗性审查与证据把关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source resource: https://x.com/lxfater/status/2128423729092776355"
+}
