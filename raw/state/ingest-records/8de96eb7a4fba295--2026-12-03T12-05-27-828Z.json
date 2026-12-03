@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:05:27.828Z",
+  "url": "https://x.com/vista8/status/2128350872975589733",
+  "slug": "8de96eb7a4fba295",
+  "content_hash": "d4c21911f98b14b2adea2cadb790e5f47871ca0d5aaca723cefec7315c7ac2f5",
+  "source": {
+    "path": "sources/articles/yorollai-interactive-game-and-short-drama-platform-promoted-by-f.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/casual-ai-minigame-first-try.md",
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/ai-native-companies.md",
+    "topics/ai-product-self-rec-amplify.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "文中提及前字节好友创业 AI 平台，属 AI 原生创业公司"
+    },
+    {
+      "path": "topics/ai-product-self-rec-amplify.md",
+      "action": "unchanged",
+      "reason": "帖文本身是社交媒体上的产品自荐与他人助力宣传"
+    },
+    {
+      "path": "topics/casual-ai-minigame-first-try.md",
+      "action": "unchanged",
+      "reason": "帖文主打互动小游戏，与“随手 AI 小游戏”主题相近"
+    },
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "涉及互动游戏平台，与 Vibe Gaming 基建话题相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/casual-ai-minigame-first-try.md": "帖文主打互动小游戏，与“随手 AI 小游戏”主题相近",
+    "topics/vibe-gaming-model-inflection.md": "涉及互动游戏平台，与 Vibe Gaming 基建话题相关",
+    "topics/ai-native-companies.md": "文中提及前字节好友创业 AI 平台，属 AI 原生创业公司",
+    "topics/ai-product-self-rec-amplify.md": "帖文本身是社交媒体上的产品自荐与他人助力宣传"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/yorollai-interactive-game-and-short-drama-platform-promoted-by-f.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/casual-ai-minigame-first-try.md",
+      "topics/vibe-gaming-model-inflection.md",
+      "topics/ai-native-companies.md",
+      "topics/ai-product-self-rec-amplify.md"
+    ],
+    "selection_reasons": {
+      "topics/casual-ai-minigame-first-try.md": "帖文主打互动小游戏，与“随手 AI 小游戏”主题相近",
+      "topics/vibe-gaming-model-inflection.md": "涉及互动游戏平台，与 Vibe Gaming 基建话题相关",
+      "topics/ai-native-companies.md": "文中提及前字节好友创业 AI 平台，属 AI 原生创业公司",
+      "topics/ai-product-self-rec-amplify.md": "帖文本身是社交媒体上的产品自荐与他人助力宣传"
+    },
+    "notes": "全部复用现有主题，未创建新主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/yorollai-interactive-game-and-short-drama-platform-promoted-by-f.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

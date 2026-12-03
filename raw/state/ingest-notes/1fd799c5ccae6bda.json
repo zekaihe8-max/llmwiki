@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/confidential-computing-cloud-ai.md",
+    "topics/ai-cybersecurity-jobs.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "selection_reasons": {
+    "topics/confidential-computing-cloud-ai.md": "涉及云端与机密计算的安全基础，与加密算法迁移主题相近",
+    "topics/ai-cybersecurity-jobs.md": "属于网络安全领域，与帖文讨论的加密安全属于同一安全范畴",
+    "topics/tech-misuse-concern-continuity.md": "帖文对 CEO 半说不说引发公众恐慌的批评，与技术滥用关切相关"
+  },
+  "topics": [
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "涉及云端与机密计算的安全基础，与加密算法迁移主题相近"
+    },
+    {
+      "path": "topics/ai-cybersecurity-jobs.md",
+      "action": "unchanged",
+      "reason": "属于网络安全领域，与帖文讨论的加密安全属于同一安全范畴"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文对 CEO 半说不说引发公众恐慌的批评，与技术滥用关切相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有事实均源自提供的帖文正文，未引入外部信息。"
+}

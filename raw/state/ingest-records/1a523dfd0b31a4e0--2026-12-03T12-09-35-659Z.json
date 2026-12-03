@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:09:35.659Z",
+  "url": "https://x.com/shao__meng/status/2128339226815263104",
+  "slug": "1a523dfd0b31a4e0",
+  "content_hash": "a2754f65798ccacd2a62e6cab3b20b15c65128ae92201ac19c5b69b46a8c2137",
+  "source": {
+    "path": "sources/articles/airbnb-real-task-eval-coding-model-per-task-cost-flat-per-user-s.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/ai-task-horizon-growth.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中详细讨论单任务成本、人均花费 9 倍及合并 PR 成本，属智能体算力与治理范畴。"
+    },
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Airbnb 用真实工程会话和干活记录构建评测入口，与该主题直接相关。"
+    },
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "文中提到工程师交出更长、更自主的工作，涉及 AI 任务时界增长。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "文中强调公开发布图表预测不了真实上线花费，呼应社区实测对抗刷分碰瓷的主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-eval-work-record-gateway.md": "文章核心是 Airbnb 用真实工程会话和干活记录构建评测入口，与该主题直接相关。",
+    "topics/community-evals-vs-score-hype.md": "文中强调公开发布图表预测不了真实上线花费，呼应社区实测对抗刷分碰瓷的主题。",
+    "topics/agent-compute-and-governance.md": "文中详细讨论单任务成本、人均花费 9 倍及合并 PR 成本，属智能体算力与治理范畴。",
+    "topics/ai-task-horizon-growth.md": "文中提到工程师交出更长、更自主的工作，涉及 AI 任务时界增长。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/airbnb-real-task-eval-coding-model-per-task-cost-flat-per-user-s.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-eval-work-record-gateway.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/agent-compute-and-governance.md",
+      "topics/ai-task-horizon-growth.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-eval-work-record-gateway.md": "文章核心是 Airbnb 用真实工程会话和干活记录构建评测入口，与该主题直接相关。",
+      "topics/community-evals-vs-score-hype.md": "文中强调公开发布图表预测不了真实上线花费，呼应社区实测对抗刷分碰瓷的主题。",
+      "topics/agent-compute-and-governance.md": "文中详细讨论单任务成本、人均花费 9 倍及合并 PR 成本，属智能体算力与治理范畴。",
+      "topics/ai-task-horizon-growth.md": "文中提到工程师交出更长、更自主的工作，涉及 AI 任务时界增长。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/airbnb-real-task-eval-coding-model-per-task-cost-flat-per-user-s.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

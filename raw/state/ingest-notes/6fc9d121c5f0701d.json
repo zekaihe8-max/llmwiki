@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/company-agent-harness.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/agent-in-chat-bug-feedback.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章重点讲把上手、行为与文风写成 Skills，直接对应该主题。",
+    "topics/company-agent-harness.md": "文章讲述公司级内部团队 Bot 的构建与落地，属于公司级 Agent Harness 范畴。",
+    "topics/agent-compute-and-governance.md": "文中提到在 MCP 写入限额、域名和审批等硬约束，属于智能体治理与约束。",
+    "topics/agent-in-chat-bug-feedback.md": "文中在 Slack 开设支持频道、Bot 优先作答并升级人工，属于对话内问题反馈与支持。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章重点讲把上手、行为与文风写成 Skills，直接对应该主题。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "文章讲述公司级内部团队 Bot 的构建与落地，属于公司级 Agent Harness 范畴。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中提到在 MCP 写入限额、域名和审批等硬约束，属于智能体治理与约束。"
+    },
+    {
+      "path": "topics/agent-in-chat-bug-feedback.md",
+      "action": "unchanged",
+      "reason": "文中在 Slack 开设支持频道、Bot 优先作答并升级人工，属于对话内问题反馈与支持。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有内容仅基于提供的帖文摘录，未引用文中未出现的外部链接或事实。"
+}

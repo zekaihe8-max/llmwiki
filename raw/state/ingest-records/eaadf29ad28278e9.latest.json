@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:05:41.208Z",
+  "url": "https://x.com/vista8/status/2128391279692452265",
+  "slug": "eaadf29ad28278e9",
+  "content_hash": "28c953172f806879f80a9e0170e22cddccb0590feebac02dd9833b58ddce2e15",
+  "source": {
+    "path": "sources/articles/amp-website-s-guitar-playing-little-character.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ux-dx-and-ax.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/desktop-outfit-character-companions.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "AMP 被描述为 AI Coding 软件，涉及编程工具的产品体验；该帖不涉及额度，因此仅复用不变。"
+    },
+    {
+      "path": "topics/desktop-outfit-character-companions.md",
+      "action": "unchanged",
+      "reason": "左下角会演奏吉他小人类似角色化情绪元素，但该帖只是官网细节，不改主题。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "文章讨论官网交互与情绪化体验设计，与 UX/AX 主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ux-dx-and-ax.md": "文章讨论官网交互与情绪化体验设计，与 UX/AX 主题相关。",
+    "topics/coding-agent-ux-vs-quota.md": "AMP 被描述为 AI Coding 软件，涉及编程工具的产品体验；该帖不涉及额度，因此仅复用不变。",
+    "topics/desktop-outfit-character-companions.md": "左下角会演奏吉他小人类似角色化情绪元素，但该帖只是官网细节，不改主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/amp-website-s-guitar-playing-little-character.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ux-dx-and-ax.md",
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/desktop-outfit-character-companions.md"
+    ],
+    "selection_reasons": {
+      "topics/ux-dx-and-ax.md": "文章讨论官网交互与情绪化体验设计，与 UX/AX 主题相关。",
+      "topics/coding-agent-ux-vs-quota.md": "AMP 被描述为 AI Coding 软件，涉及编程工具的产品体验；该帖不涉及额度，因此仅复用不变。",
+      "topics/desktop-outfit-character-companions.md": "左下角会演奏吉他小人类似角色化情绪元素，但该帖只是官网细节，不改主题。"
+    },
+    "notes": "内容仅基于帖文，不补充 AMP 产品细节或官网链接。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/amp-website-s-guitar-playing-little-character.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

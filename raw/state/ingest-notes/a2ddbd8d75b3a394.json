@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ux-dx-and-ax.md",
+    "topics/minimal-core-community-extensions.md",
+    "topics/loose-web-agent-harness-plugins.md"
+  ],
+  "selection_reasons": {
+    "topics/ux-dx-and-ax.md": "文章涉及 Orca 的设计、文档和 UI 改进，属于 UX、DX 与 AX 主题。",
+    "topics/minimal-core-community-extensions.md": "插件作为扩展能力增强 Orca 的设计与文档体验，与核心产品加社区/插件扩展相关。",
+    "topics/loose-web-agent-harness-plugins.md": "文章提到为 Orca 写插件以及 Orca 的构建与 UI 改进，可归入 Agent/Harness 插件生态相关内容。"
+  },
+  "topics": [
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "文章涉及 Orca 的设计、文档和 UI 改进，属于 UX、DX 与 AX 主题。"
+    },
+    {
+      "path": "topics/minimal-core-community-extensions.md",
+      "action": "unchanged",
+      "reason": "插件作为扩展能力增强 Orca 的设计与文档体验，与核心产品加社区/插件扩展相关。"
+    },
+    {
+      "path": "topics/loose-web-agent-harness-plugins.md",
+      "action": "unchanged",
+      "reason": "文章提到为 Orca 写插件以及 Orca 的构建与 UI 改进，可归入 Agent/Harness 插件生态相关内容。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文中 GitHub 链接在抓取内容中不完整，因此未补全或推断仓库地址；关于 Neon 改进 UI 的内容来自引用帖文，属于未独立核实主张。"
+}

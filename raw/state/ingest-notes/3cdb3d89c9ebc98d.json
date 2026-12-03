@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/launcher-shortcut-ai-over-agent.md",
+    "topics/menubar-management-tool-gap.md",
+    "topics/reuse-before-write.md"
+  ],
+  "selection_reasons": {
+    "topics/launcher-shortcut-ai-over-agent.md": "Joka 以全局 ⌥⌘P 快捷键从任意应用唤起海报生成，贴近“快捷键优先于打开完整 Agent”的主题。",
+    "topics/menubar-management-tool-gap.md": "Joka 常驻菜单栏并等待热键，涉及菜单栏常驻工具的产品形态。",
+    "topics/reuse-before-write.md": "帖文说明 Joka 基于 MyGo、系统 WebView，并移植既有海报引擎，体现先复用再编写。"
+  },
+  "topics": [
+    {
+      "path": "topics/launcher-shortcut-ai-over-agent.md",
+      "action": "unchanged",
+      "reason": "Joka 以全局 ⌥⌘P 快捷键从任意应用唤起海报生成，贴近“快捷键优先于打开完整 Agent”的主题。"
+    },
+    {
+      "path": "topics/menubar-management-tool-gap.md",
+      "action": "unchanged",
+      "reason": "Joka 常驻菜单栏并等待热键，涉及菜单栏常驻工具的产品形态。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "帖文说明 Joka 基于 MyGo、系统 WebView，并移植既有海报引擎，体现先复用再编写。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

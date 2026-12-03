@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/claude-on-google-cloud.md",
+    "topics/confidential-computing-cloud-ai.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "selection_reasons": {
+    "topics/claude-on-google-cloud.md": "同为 Claude 在云厂商基础设施上的部署话题，可复用对比。",
+    "topics/confidential-computing-cloud-ai.md": "涉及数据留在本地、机密计算与云端 AI 的治理边界。",
+    "topics/agent-compute-and-governance.md": "涉及企业 AI 算力基建与合规治理，与本文本地部署模型相近。",
+    "topics/local-open-assistant-models.md": "本地运行模型的主题与文中企业机房部署 Claude 相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/claude-on-google-cloud.md",
+      "action": "unchanged",
+      "reason": "同为 Claude 在云厂商基础设施上的部署话题，可复用对比。"
+    },
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "涉及数据留在本地、机密计算与云端 AI 的治理边界。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "涉及企业 AI 算力基建与合规治理，与本文本地部署模型相近。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "本地运行模型的主题与文中企业机房部署 Claude 相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

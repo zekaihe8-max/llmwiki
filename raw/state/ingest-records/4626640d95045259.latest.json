@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:04:15.725Z",
+  "url": "https://x.com/vista8/status/2128421586776817743",
+  "slug": "4626640d95045259",
+  "content_hash": "f9e78b61c23782ef63125ee8cf96d2289ceeabad9d7505b568191f876daa4891",
+  "source": {
+    "path": "sources/articles/text-to-poster-tool-joka-open-sourced-supports-mac-windows-linux.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/html-image-fun-knowledge-learning.md",
+    "topics/launcher-shortcut-ai-over-agent.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "帖文核心是选中文本并处理，与剪藏与笔记主题相近"
+    },
+    {
+      "path": "topics/html-image-fun-knowledge-learning.md",
+      "action": "unchanged",
+      "reason": "涉及根据文本生成图片/海报，与生图类知识学习产品相关"
+    },
+    {
+      "path": "topics/launcher-shortcut-ai-over-agent.md",
+      "action": "unchanged",
+      "reason": "依赖快捷键触发，与启动器快捷键主题相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-assisted-clipping-and-notes.md": "帖文核心是选中文本并处理，与剪藏与笔记主题相近",
+    "topics/html-image-fun-knowledge-learning.md": "涉及根据文本生成图片/海报，与生图类知识学习产品相关",
+    "topics/launcher-shortcut-ai-over-agent.md": "依赖快捷键触发，与启动器快捷键主题相关"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/text-to-poster-tool-joka-open-sourced-supports-mac-windows-linux.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/html-image-fun-knowledge-learning.md",
+      "topics/launcher-shortcut-ai-over-agent.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-assisted-clipping-and-notes.md": "帖文核心是选中文本并处理，与剪藏与笔记主题相近",
+      "topics/html-image-fun-knowledge-learning.md": "涉及根据文本生成图片/海报，与生图类知识学习产品相关",
+      "topics/launcher-shortcut-ai-over-agent.md": "依赖快捷键触发，与启动器快捷键主题相关"
+    },
+    "notes": "所有主张均基于 X 帖文，未独立验证下载链接或开源仓库内容。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/text-to-poster-tool-joka-open-sourced-supports-mac-windows-linux.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

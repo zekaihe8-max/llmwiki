@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/agent-auto-mode.md",
+    "topics/multi-harness-router-vs-personal-dispatch.md"
+  ],
+  "selection_reasons": {
+    "topics/personal-agent-cloud-env-pitfalls.md": "QBot 强调云电脑与关机后仍运行，涉及个人 Agent 云环境的备份、隔离与定时检查议题。",
+    "topics/personal-agent-foreman-over-coding-agents.md": "帖文认为 QBot 应当作为个人 Agent 调度任务，而非仅服务于编程 Agent 平台。",
+    "topics/agent-auto-mode.md": "QBot 主打 7×24 自动在线与主动跟进，属于智能体自动模式范畴。",
+    "topics/multi-harness-router-vs-personal-dispatch.md": "阿里将 QBot 塞进 Qoder 编程平台，而非作为独立个人助手派活，体现基建路由与个人助手派活的张力。"
+  },
+  "topics": [
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "QBot 强调云电脑与关机后仍运行，涉及个人 Agent 云环境的备份、隔离与定时检查议题。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "帖文认为 QBot 应当作为个人 Agent 调度任务，而非仅服务于编程 Agent 平台。"
+    },
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "QBot 主打 7×24 自动在线与主动跟进，属于智能体自动模式范畴。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "阿里将 QBot 塞进 Qoder 编程平台，而非作为独立个人助手派活，体现基建路由与个人助手派活的张力。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于提供的帖文与 Qoder 官方推文，未引入外部事实。"
+}

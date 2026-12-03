@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-identity-platform-keys.md",
+    "topics/agent-in-chat-bug-feedback.md",
+    "topics/llm-maintained-wiki.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-identity-platform-keys.md": "贡献卡片与防伪标识涉及身份凭证与平台标识，最接近该主题。",
+    "topics/agent-in-chat-bug-feedback.md": "“望周知”的平台公告语境与对话内通知/反馈相近。",
+    "topics/llm-maintained-wiki.md": "本条目为中文 X wiki 归档来源，与 wiki 维护语境相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-identity-platform-keys.md",
+      "action": "unchanged",
+      "reason": "贡献卡片与防伪标识涉及身份凭证与平台标识，最接近该主题。"
+    },
+    {
+      "path": "topics/agent-in-chat-bug-feedback.md",
+      "action": "unchanged",
+      "reason": "“望周知”的平台公告语境与对话内通知/反馈相近。"
+    },
+    {
+      "path": "topics/llm-maintained-wiki.md",
+      "action": "unchanged",
+      "reason": "本条目为中文 X wiki 归档来源，与 wiki 维护语境相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有事实仅来自所获 X 帖文 markdown，未核实 Magpie 产品细节。"
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:17:10.115Z",
+  "url": "https://x.com/lxfater/status/2128359839717785677",
+  "slug": "c0d4ccdd2450535d",
+  "content_hash": "49a3e11cb82fb5cfec1f7f397d928ab0d54ac32550e4ba98da31066fbd66d1f9",
+  "source": {
+    "path": "sources/articles/h3-ncnn-vulkan-run-minimax-h3-video-generation-locally-without-c.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章核心是通过 Vulkan 在消费级 GPU 上运行 AI 视频生成，与消费级算力解锁主题直接相关。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章强调在本地运行开源模型，无需云端服务，符合本地开放模型主题。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "MiniMax-H3 基础权重可开放下载，属于开放权重前沿模型范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "文章核心是通过 Vulkan 在消费级 GPU 上运行 AI 视频生成，与消费级算力解锁主题直接相关。",
+    "topics/local-open-assistant-models.md": "文章强调在本地运行开源模型，无需云端服务，符合本地开放模型主题。",
+    "topics/open-weight-frontier-models.md": "MiniMax-H3 基础权重可开放下载，属于开放权重前沿模型范畴。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/h3-ncnn-vulkan-run-minimax-h3-video-generation-locally-without-c.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/local-open-assistant-models.md",
+      "topics/open-weight-frontier-models.md"
+    ],
+    "selection_reasons": {
+      "topics/gpu-ai-compute-unlock.md": "文章核心是通过 Vulkan 在消费级 GPU 上运行 AI 视频生成，与消费级算力解锁主题直接相关。",
+      "topics/local-open-assistant-models.md": "文章强调在本地运行开源模型，无需云端服务，符合本地开放模型主题。",
+      "topics/open-weight-frontier-models.md": "MiniMax-H3 基础权重可开放下载，属于开放权重前沿模型范畴。"
+    },
+    "notes": "所有主张均基于提供的帖文内容，未引入文章外事实或 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/h3-ncnn-vulkan-run-minimax-h3-video-generation-locally-without-c.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

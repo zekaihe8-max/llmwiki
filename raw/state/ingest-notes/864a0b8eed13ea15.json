@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-native-web-search.md",
+    "topics/loose-web-agent-harness-plugins.md",
+    "topics/geo-personal-website-first-step.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-native-web-search.md": "文章核心是改造网站以适配 Agent 执行任务，与面向 Agent 的搜索和网页交互主题最接近。",
+    "topics/loose-web-agent-harness-plugins.md": "文章涉及 Agent 在网站完成注册、结账和交互，接近网页 Agent Harness 插件与网页管控主题。",
+    "topics/geo-personal-website-first-step.md": "文章比较 AEO 与传统网站优化，提及品牌在 AI 回答中的曝光，相关但重点转向企业网站适配。",
+    "topics/ux-dx-and-ax.md": "文章讨论网站从面向人类点击转向面向 Agent 完成任务，贴近 UX、DX 与 AX 的体验维度。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-native-web-search.md",
+      "action": "unchanged",
+      "reason": "文章核心是改造网站以适配 Agent 执行任务，与面向 Agent 的搜索和网页交互主题最接近。"
+    },
+    {
+      "path": "topics/loose-web-agent-harness-plugins.md",
+      "action": "unchanged",
+      "reason": "文章涉及 Agent 在网站完成注册、结账和交互，接近网页 Agent Harness 插件与网页管控主题。"
+    },
+    {
+      "path": "topics/geo-personal-website-first-step.md",
+      "action": "unchanged",
+      "reason": "文章比较 AEO 与传统网站优化，提及品牌在 AI 回答中的曝光，相关但重点转向企业网站适配。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "文章讨论网站从面向人类点击转向面向 Agent 完成任务，贴近 UX、DX 与 AX 的体验维度。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/0xLogicrw/status/2128444329048060247"
+}

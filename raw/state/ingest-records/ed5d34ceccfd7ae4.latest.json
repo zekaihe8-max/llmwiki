@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:10:54.910Z",
+  "url": "https://x.com/turingou/status/2128390666598375675",
+  "slug": "ed5d34ceccfd7ae4",
+  "content_hash": "93a0da221579bac6e8f27ffe1b84fc63f13ce25c7023066f025c8e8730d16b18",
+  "source": {
+    "path": "sources/articles/he-quoted-a-heavy-line-organizations-that-cannot-outpace-ai-nati.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "帖文直接以 AI 原生组织与旧公司竞争为核心，复用现有主题最合适。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "原英文帖提到拆解前智能体官僚制，涉及组织工作流在智能体时代的调整，可归入该主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "帖文直接以 AI 原生组织与旧公司竞争为核心，复用现有主题最合适。",
+    "topics/workflows-before-agents.md": "原英文帖提到拆解前智能体官僚制，涉及组织工作流在智能体时代的调整，可归入该主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/he-quoted-a-heavy-line-organizations-that-cannot-outpace-ai-nati.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-native-companies.md",
+      "topics/workflows-before-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-native-companies.md": "帖文直接以 AI 原生组织与旧公司竞争为核心，复用现有主题最合适。",
+      "topics/workflows-before-agents.md": "原英文帖提到拆解前智能体官僚制，涉及组织工作流在智能体时代的调整，可归入该主题。"
+    },
+    "notes": "仅依据提供的帖文内容与元数据整理，未补充外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/he-quoted-a-heavy-line-organizations-that-cannot-outpace-ai-nati.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "文章核心是通过 Vulkan 在消费级 GPU 上运行 AI 视频生成，与消费级算力解锁主题直接相关。",
+    "topics/local-open-assistant-models.md": "文章强调在本地运行开源模型，无需云端服务，符合本地开放模型主题。",
+    "topics/open-weight-frontier-models.md": "MiniMax-H3 基础权重可开放下载，属于开放权重前沿模型范畴。"
+  },
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章核心是通过 Vulkan 在消费级 GPU 上运行 AI 视频生成，与消费级算力解锁主题直接相关。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章强调在本地运行开源模型，无需云端服务，符合本地开放模型主题。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "MiniMax-H3 基础权重可开放下载，属于开放权重前沿模型范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于提供的帖文内容，未引入文章外事实或 URL。"
+}

@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/usage-limit-ab-tests.md",
+    "topics/agent-model-channel-tradeoffs.md"
+  ],
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "文章核心就是高端 AI 订阅的折算价值与补贴，直接相关。",
+    "topics/coding-agent-ux-vs-quota.md": "文中反复提及智能体编程、额度重置与用量上限，与编程 Agent 体验和额度密切相关。",
+    "topics/usage-limit-ab-tests.md": "SemiAnalysis 的测算基于每周额度全部用满，涉及用量上限与订阅档位差异。",
+    "topics/agent-model-channel-tradeoffs.md": "文中对比不同模型档次（旗舰 vs 次一档）及其 API 价格与额度消耗，属于模型渠道取舍。"
+  },
+  "topics": [
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章核心就是高端 AI 订阅的折算价值与补贴，直接相关。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "文中反复提及智能体编程、额度重置与用量上限，与编程 Agent 体验和额度密切相关。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "SemiAnalysis 的测算基于每周额度全部用满，涉及用量上限与订阅档位差异。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "文中对比不同模型档次（旗舰 vs 次一档）及其 API 价格与额度消耗，属于模型渠道取舍。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有数字均源自所提供的帖文正文，未引用外部事实。"
+}

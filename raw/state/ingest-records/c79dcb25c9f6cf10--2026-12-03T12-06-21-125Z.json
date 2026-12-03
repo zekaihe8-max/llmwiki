@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:06:21.125Z",
+  "url": "https://x.com/xiaomovps/status/2128409351773929977",
+  "slug": "c79dcb25c9f6cf10",
+  "content_hash": "b605f997aa0c83d6a2fdf5bffd82cf729eb0ff650f33ef2b6a8307fd765cc8c1",
+  "source": {
+    "path": "sources/articles/xiao-mo-hands-on-minimax-m4-single-prompt-generates-three-js-3d.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/casual-ai-minigame-first-try.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/casual-ai-minigame-first-try.md",
+      "action": "unchanged",
+      "reason": "单提示词、零人工修改即可运行的 3D 小岛，符合“随手 AI 小游戏一次成功”的情形。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "作者及引用的前端哥Liam进行盲测与实测对比，属于社区实测而非刷分。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文中讨论 M4 是否开放权重及 MiniMax 此前 M3.1 Flash、H3 的开源路线。"
+    },
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "帖文展示单提示词即生成可交互 Three.js 3D 场景，体现 AI 驱动的游戏/交互内容生成拐点。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/vibe-gaming-model-inflection.md": "帖文展示单提示词即生成可交互 Three.js 3D 场景，体现 AI 驱动的游戏/交互内容生成拐点。",
+    "topics/open-weight-frontier-models.md": "文中讨论 M4 是否开放权重及 MiniMax 此前 M3.1 Flash、H3 的开源路线。",
+    "topics/casual-ai-minigame-first-try.md": "单提示词、零人工修改即可运行的 3D 小岛，符合“随手 AI 小游戏一次成功”的情形。",
+    "topics/community-evals-vs-score-hype.md": "作者及引用的前端哥Liam进行盲测与实测对比，属于社区实测而非刷分。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/xiao-mo-hands-on-minimax-m4-single-prompt-generates-three-js-3d.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/vibe-gaming-model-inflection.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/casual-ai-minigame-first-try.md",
+      "topics/community-evals-vs-score-hype.md"
+    ],
+    "selection_reasons": {
+      "topics/vibe-gaming-model-inflection.md": "帖文展示单提示词即生成可交互 Three.js 3D 场景，体现 AI 驱动的游戏/交互内容生成拐点。",
+      "topics/open-weight-frontier-models.md": "文中讨论 M4 是否开放权重及 MiniMax 此前 M3.1 Flash、H3 的开源路线。",
+      "topics/casual-ai-minigame-first-try.md": "单提示词、零人工修改即可运行的 3D 小岛，符合“随手 AI 小游戏一次成功”的情形。",
+      "topics/community-evals-vs-score-hype.md": "作者及引用的前端哥Liam进行盲测与实测对比，属于社区实测而非刷分。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/xiao-mo-hands-on-minimax-m4-single-prompt-generates-three-js-3d.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

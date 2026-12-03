@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:03:45.661Z",
+  "url": "https://x.com/op7418/status/2128328625082810721",
+  "slug": "08660c9674b39ffe",
+  "content_hash": "a8224cc4ee76fcf80eca2ee7e50f4f8ffba503e2da69cdc599815f4a9e8c719e",
+  "source": {
+    "path": "sources/articles/devin-adds-a-t4-gpu-for-game-development.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "展示编程 Agent 对云端算力与 GPU 资源的新需求。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "内容核心是云端虚拟机通过 GPU 解锁游戏渲染与图形任务。"
+    },
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "帖文把编程 Agent 与游戏开发结合，贴近 Vibe Gaming 主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/vibe-gaming-model-inflection.md": "帖文把编程 Agent 与游戏开发结合，贴近 Vibe Gaming 主题。",
+    "topics/gpu-ai-compute-unlock.md": "内容核心是云端虚拟机通过 GPU 解锁游戏渲染与图形任务。",
+    "topics/agent-compute-and-governance.md": "展示编程 Agent 对云端算力与 GPU 资源的新需求。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/devin-adds-a-t4-gpu-for-game-development.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/vibe-gaming-model-inflection.md",
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/agent-compute-and-governance.md"
+    ],
+    "selection_reasons": {
+      "topics/vibe-gaming-model-inflection.md": "帖文把编程 Agent 与游戏开发结合，贴近 Vibe Gaming 主题。",
+      "topics/gpu-ai-compute-unlock.md": "内容核心是云端虚拟机通过 GPU 解锁游戏渲染与图形任务。",
+      "topics/agent-compute-and-governance.md": "展示编程 Agent 对云端算力与 GPU 资源的新需求。"
+    },
+    "notes": "Article URL included as resource.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/devin-adds-a-t4-gpu-for-game-development.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

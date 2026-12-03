@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/launcher-shortcut-ai-over-agent.md",
+    "topics/open-source-in-ai-assistant-editing.md"
+  ],
+  "selection_reasons": {
+    "topics/launcher-shortcut-ai-over-agent.md": "该主题关注通过快捷键直接触发工具而非打开平台，与帖文中选中文字后按快捷键生成海报的做法最接近。",
+    "topics/open-source-in-ai-assistant-editing.md": "该主题涉及开源工具进入创作或编辑流程，与帖文提供开源地址并面向图文创作场景相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/launcher-shortcut-ai-over-agent.md",
+      "action": "unchanged",
+      "reason": "该主题关注通过快捷键直接触发工具而非打开平台，与帖文中选中文字后按快捷键生成海报的做法最接近。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "该主题涉及开源工具进入创作或编辑流程，与帖文提供开源地址并面向图文创作场景相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

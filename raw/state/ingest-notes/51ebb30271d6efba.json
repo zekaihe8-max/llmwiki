@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/simulation-ready-open-3d-assets.md",
+    "topics/interactive-world-models.md"
+  ],
+  "selection_reasons": {
+    "topics/vibe-gaming-model-inflection.md": "文章提出「Vibe Worlding」，用自然语言让Agent生成3D世界，与Vibe Gaming 模型拐点最为接近。",
+    "topics/simulation-ready-open-3d-assets.md": "文章核心关注Agent低成本生成3D资产与场景，与该三维资产选题相邻。",
+    "topics/interactive-world-models.md": "PICO World的可步入3D世界涉及实时交互内容，与该选题有一定关联。"
+  },
+  "topics": [
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "文章提出「Vibe Worlding」，用自然语言让Agent生成3D世界，与Vibe Gaming 模型拐点最为接近。"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "文章核心关注Agent低成本生成3D资产与场景，与该三维资产选题相邻。"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "PICO World的可步入3D世界涉及实时交互内容，与该选题有一定关联。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "产品参数、模型与Agent表现、售价均为帖文未核实主张，摘要与要点已用「帖文称」或「作者认为」标注。只复用了现有选题，未新建。"
+}

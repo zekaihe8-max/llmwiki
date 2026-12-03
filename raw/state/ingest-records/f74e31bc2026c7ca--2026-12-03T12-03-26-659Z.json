@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T12:03:26.659Z",
+  "url": "https://x.com/op7418/status/2128333256882065771",
+  "slug": "f74e31bc2026c7ca",
+  "content_hash": "7b705ab8d013d955807d9f52f7bdc836ff1ecb8bd190b2d890c6913886ffb8a8",
+  "source": {
+    "path": "sources/articles/subq-savant-sparse-attention-model-with-4m-context.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/context-engineering-for-agents.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/deepseek-inference-vs-aggregators.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "涉及模型选型与成本取舍，帖文给出了 SubQ Savant 的定价与性能对比。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "长上下文与上下文工程直接相关，SubQ Savant 主打 400 万 token 窗口。"
+    },
+    {
+      "path": "topics/deepseek-inference-vs-aggregators.md",
+      "action": "unchanged",
+      "reason": "关注推理成本与效率，帖文强调推理计算量与价格优势。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/context-engineering-for-agents.md": "长上下文与上下文工程直接相关，SubQ Savant 主打 400 万 token 窗口。",
+    "topics/agent-model-channel-tradeoffs.md": "涉及模型选型与成本取舍，帖文给出了 SubQ Savant 的定价与性能对比。",
+    "topics/deepseek-inference-vs-aggregators.md": "关注推理成本与效率，帖文强调推理计算量与价格优势。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/subq-savant-sparse-attention-model-with-4m-context.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/context-engineering-for-agents.md",
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/deepseek-inference-vs-aggregators.md"
+    ],
+    "selection_reasons": {
+      "topics/context-engineering-for-agents.md": "长上下文与上下文工程直接相关，SubQ Savant 主打 400 万 token 窗口。",
+      "topics/agent-model-channel-tradeoffs.md": "涉及模型选型与成本取舍，帖文给出了 SubQ Savant 的定价与性能对比。",
+      "topics/deepseek-inference-vs-aggregators.md": "关注推理成本与效率，帖文强调推理计算量与价格优势。"
+    },
+    "notes": "所有主张均来源于 X 帖文，未经第三方验证，摘要中已用「帖文称」标注。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/subq-savant-sparse-attention-model-with-4m-context.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

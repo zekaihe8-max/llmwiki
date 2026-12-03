@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T11:57:35.910Z",
+  "url": "https://x.com/leaf_sanren/status/2128419635842404736",
+  "slug": "d22ef0e92b1b71c2",
+  "content_hash": "cd95d7caae9db922e3485bf7a941efc614fff6fa51e5e4ac9d4bb0010e11f9b7",
+  "source": {
+    "path": "sources/articles/colab-top-tier-gpus-forcibly-reclaimed-unsaved-videos-and-models.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/cloud-auto-model-routing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "涉及云平台算力资源的自动调度与回收行为，与云平台编排主题相关。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "涉及 Colab 顶配 GPU 算力被回收，与 GPU AI 算力主题相关。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "文章核心是云端环境的备份、隔离与定时检查坑点，与该主题高度相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/personal-agent-cloud-env-pitfalls.md": "文章核心是云端环境的备份、隔离与定时检查坑点，与该主题高度相关。",
+    "topics/gpu-ai-compute-unlock.md": "涉及 Colab 顶配 GPU 算力被回收，与 GPU AI 算力主题相关。",
+    "topics/cloud-auto-model-routing.md": "涉及云平台算力资源的自动调度与回收行为，与云平台编排主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/colab-top-tier-gpus-forcibly-reclaimed-unsaved-videos-and-models.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/personal-agent-cloud-env-pitfalls.md",
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/cloud-auto-model-routing.md"
+    ],
+    "selection_reasons": {
+      "topics/personal-agent-cloud-env-pitfalls.md": "文章核心是云端环境的备份、隔离与定时检查坑点，与该主题高度相关。",
+      "topics/gpu-ai-compute-unlock.md": "涉及 Colab 顶配 GPU 算力被回收，与 GPU AI 算力主题相关。",
+      "topics/cloud-auto-model-routing.md": "涉及云平台算力资源的自动调度与回收行为，与云平台编排主题相关。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/colab-top-tier-gpus-forcibly-reclaimed-unsaved-videos-and-models.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

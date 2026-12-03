@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/languages-for-agents.md",
+    "topics/context-engineering-for-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "文章核心是 Forma 作为面向 Agent 的省 Token 工具，并给出工具 Token 开销和输出效率数据。",
+    "topics/languages-for-agents.md": "Forma-Pipe 声明式语法可视为面向 Agent 的任务表达方式，替代冗长 Python 脚本。",
+    "topics/context-engineering-for-agents.md": "紧凑 MCP 工具、声明式描述和快速预览都指向减少 Agent 上下文与输出负担。"
+  },
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Forma 作为面向 Agent 的省 Token 工具，并给出工具 Token 开销和输出效率数据。"
+    },
+    {
+      "path": "topics/languages-for-agents.md",
+      "action": "unchanged",
+      "reason": "Forma-Pipe 声明式语法可视为面向 Agent 的任务表达方式，替代冗长 Python 脚本。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "紧凑 MCP 工具、声明式描述和快速预览都指向减少 Agent 上下文与输出负担。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "帖文中的星标、体积、速度、Token 节省和通过率等均为帖文主张，未独立核实。"
+}

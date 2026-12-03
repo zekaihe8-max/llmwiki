@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "selection_reasons": {
+    "topics/vibe-gaming-model-inflection.md": "帖文把编程 Agent 与游戏开发结合，贴近 Vibe Gaming 主题。",
+    "topics/gpu-ai-compute-unlock.md": "内容核心是云端虚拟机通过 GPU 解锁游戏渲染与图形任务。",
+    "topics/agent-compute-and-governance.md": "展示编程 Agent 对云端算力与 GPU 资源的新需求。"
+  },
+  "topics": [
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "帖文把编程 Agent 与游戏开发结合，贴近 Vibe Gaming 主题。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "内容核心是云端虚拟机通过 GPU 解锁游戏渲染与图形任务。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "展示编程 Agent 对云端算力与 GPU 资源的新需求。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Article URL included as resource."
+}
