@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/pure-speech-full-duplex.md",
+    "topics/voice-input-oral-vs-document-for-agents.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "selection_reasons": {
+    "topics/pure-speech-full-duplex.md": "主题贴近实时语音交互与语音模型体验，可用于理解 Gemini 4 Live 的语音能力。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "主题涉及语音输入形态，与 Live Translate 的口语化翻译和语音交互相关。",
+    "topics/public-benchmark-quality-scrutiny.md": "帖文引用 Tau Voice v2 分数，需要结合公开评测质量审慎看待。"
+  },
+  "topics": [
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "主题贴近实时语音交互与语音模型体验，可用于理解 Gemini 4 Live 的语音能力。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "主题涉及语音输入形态，与 Live Translate 的口语化翻译和语音交互相关。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文引用 Tau Voice v2 分数，需要结合公开评测质量审慎看待。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Article date: Dec 2, 2026. Metrics and claims are from the post."
+}

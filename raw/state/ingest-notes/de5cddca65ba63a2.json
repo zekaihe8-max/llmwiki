@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/software-factory.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/deterministic-refactor-automerge.md",
+    "topics/tasks-confidently-handed-to-ai.md"
+  ],
+  "selection_reasons": {
+    "topics/software-factory.md": "文章核心是智能体参与软件生产与交付流程。",
+    "topics/agent-scaled-engineering.md": "Devin 承担工程工作并由工程师把关，贴合智能体规模化工程主题。",
+    "topics/deterministic-refactor-automerge.md": "遗留代码现代化、变更审查与发布决策与该主题相关。",
+    "topics/tasks-confidently-handed-to-ai.md": "工程师审查变更并决定发布，体现 AI 任务交付的人工把关边界。"
+  },
+  "topics": [
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "文章核心是智能体参与软件生产与交付流程。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "Devin 承担工程工作并由工程师把关，贴合智能体规模化工程主题。"
+    },
+    {
+      "path": "topics/deterministic-refactor-automerge.md",
+      "action": "unchanged",
+      "reason": "遗留代码现代化、变更审查与发布决策与该主题相关。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "工程师审查变更并决定发布，体现 AI 任务交付的人工把关边界。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据抓取的 Markdown 内容整理；未展开或补造推文外事实。"
+}

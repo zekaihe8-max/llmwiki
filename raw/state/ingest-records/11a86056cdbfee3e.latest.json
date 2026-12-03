@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:23:43.219Z",
+  "url": "https://x.com/cognition/status/2128179682491486613",
+  "slug": "11a86056cdbfee3e",
+  "content_hash": "07048ec824cb7a6d04394107fb28017ed9c440eee070796bf6afbd23d2edd7a0",
+  "source": {
+    "path": "sources/articles/devin-just-got-a-gpu-build-playtest-and-ship-games-anywhere.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/vibe-gaming-model-inflection.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "Devin 作为 Agent 获得 GPU 能力，涉及智能体算力配置。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "帖文核心围绕 Devin 获得 GPU，与 GPU 算力解锁主题最接近。"
+    },
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "帖文强调用 Devin 构建、试玩、发布游戏，贴近 AI 游戏开发主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "帖文核心围绕 Devin 获得 GPU，与 GPU 算力解锁主题最接近。",
+    "topics/agent-compute-and-governance.md": "Devin 作为 Agent 获得 GPU 能力，涉及智能体算力配置。",
+    "topics/vibe-gaming-model-inflection.md": "帖文强调用 Devin 构建、试玩、发布游戏，贴近 AI 游戏开发主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/devin-just-got-a-gpu-build-playtest-and-ship-games-anywhere.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/agent-compute-and-governance.md",
+      "topics/vibe-gaming-model-inflection.md"
+    ],
+    "selection_reasons": {
+      "topics/gpu-ai-compute-unlock.md": "帖文核心围绕 Devin 获得 GPU，与 GPU 算力解锁主题最接近。",
+      "topics/agent-compute-and-governance.md": "Devin 作为 Agent 获得 GPU 能力，涉及智能体算力配置。",
+      "topics/vibe-gaming-model-inflection.md": "帖文强调用 Devin 构建、试玩、发布游戏，贴近 AI 游戏开发主题。"
+    },
+    "notes": "Content is based only on the fetched X post; claims are attributed to the post.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/devin-just-got-a-gpu-build-playtest-and-ship-games-anywhere.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

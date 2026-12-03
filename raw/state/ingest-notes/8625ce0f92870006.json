@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/pure-speech-full-duplex.md",
+    "topics/voice-input-oral-vs-document-for-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/pure-speech-full-duplex.md": "该主题与帖文强调的自然语音对话能力最接近。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "该主题涉及语音口语输入与转写，可承接口语翻译与语音交互场景。"
+  },
+  "topics": [
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "该主题与帖文强调的自然语音对话能力最接近。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "该主题涉及语音口语输入与转写，可承接口语翻译与语音交互场景。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅复用既有语音相关主题，不创建新主题。"
+}

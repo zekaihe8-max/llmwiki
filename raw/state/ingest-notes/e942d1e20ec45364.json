@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/unified-agent-resource-library.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/coding-agent-ux-vs-quota.md"
+  ],
+  "selection_reasons": {
+    "topics/unified-agent-resource-library.md": "文章核心是用外部仓库在多个智能体之间同步项目与任务，贴近跨 Agent 统一资源库。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "帖文提到长期不用的 MCP 需要主动重连，属于个人 Agent 云环境使用中的实际坑。",
+    "topics/coding-agent-ux-vs-quota.md": "帖文提到通过同步方案利用 Gemini 与 Antigravity 两边额度，贴近体验与额度的权衡。"
+  },
+  "topics": [
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "文章核心是用外部仓库在多个智能体之间同步项目与任务，贴近跨 Agent 统一资源库。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "帖文提到长期不用的 MCP 需要主动重连，属于个人 Agent 云环境使用中的实际坑。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "帖文提到通过同步方案利用 Gemini 与 Antigravity 两边额度，贴近体验与额度的权衡。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

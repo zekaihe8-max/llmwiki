@@ -1,3 +1,73 @@
+## 2026-12-03
+
+* **创建 / Creation**: 归档 [Hamel Husain：基准应披露利益冲突](./sources/articles/hamel-husain-benchmarks-should-disclose-conflicts-of-interest.md)。 / Filed [Hamel Husain: Benchmarks Should Disclose Conflicts of Interest](./sources/articles/hamel-husain-benchmarks-should-disclose-conflicts-of-interest.md).
+
+* **创建 / Creation**: 归档 [Advent of Claude 2026：31 天 93 则技巧，首日三则把编排搬出模型上下文](./sources/articles/advent-of-claude-2026-31-days-93-tips-day-1-moves-orchestration.md)。 / Filed [Advent of Claude 2026: 31 Days, 93 Tips, Day 1 Moves Orchestration Out of the Model's Context](./sources/articles/advent-of-claude-2026-31-days-93-tips-day-1-moves-orchestration.md).
+
+* **创建 / Creation**: 归档 [用 GitHub MCP 同步 Gemini 与 Antigravity](./sources/articles/syncing-gemini-and-antigravity-via-github-mcp.md)。 / Filed [Syncing Gemini and Antigravity via GitHub MCP](./sources/articles/syncing-gemini-and-antigravity-via-github-mcp.md).
+
+* **创建 / Creation**: 归档 [多 Agent 同改一个仓库的工程化编排](./sources/articles/engineering-multi-agent-orchestrators-for-concurrent-repository.md)。 / Filed [Engineering Multi-Agent Orchestrators for Concurrent Repository Work](./sources/articles/engineering-multi-agent-orchestrators-for-concurrent-repository.md).
+
+* **创建 / Creation**: 归档 [提示词：按“构建成本降 10 倍”重写产品路线图](./sources/articles/prompt-rewrite-product-roadmap-assuming-10x-lower-build-cost.md)。 / Filed [Prompt: Rewrite product roadmap assuming 10x lower build cost](./sources/articles/prompt-rewrite-product-roadmap-assuming-10x-lower-build-cost.md).
+
+* **创建 / Creation**: 归档 [Claude Code 七个日常使用者也不知道的功能](./sources/articles/7-claude-code-features-even-daily-users-don-t-know-about.md)。 / Filed [7 Claude Code features even daily users don't know about](./sources/articles/7-claude-code-features-even-daily-users-don-t-know-about.md).
+
+* **创建 / Creation**: 归档 [Voxyz 谈无头 E2E 与数字孪生](./sources/articles/voxyz-on-headless-e2e-and-digital-twins.md)。 / Filed [Voxyz on Headless E2E and Digital Twins](./sources/articles/voxyz-on-headless-e2e-and-digital-twins.md).
+
+* **创建 / Creation**: 归档 [宝玉：AI 代码审查应拆分为设计审查与运行验证](./sources/articles/bao-yu-ai-code-review-should-split-into-design-review-and-runtim.md)。 / Filed [Bao Yu: AI Code Review Should Split into Design Review and Runtime Verification](./sources/articles/bao-yu-ai-code-review-should-split-into-design-review-and-runtim.md).
+
+* **创建 / Creation**: 归档 [AI 大型机时代终结：智能体转向横向规模化](./sources/articles/the-mainframe-era-of-ai-is-ending.md)。 / Filed [The Mainframe Era of AI Is Ending](./sources/articles/the-mainframe-era-of-ai-is-ending.md).
+
+* **创建 / Creation**: 归档 [克劳德用户幸福感与 AI 使用研究](./sources/articles/wellbeing-and-ai-use-a-study-of-2-000-claude-users.md)。 / Filed [Wellbeing and AI Use: A Study of 2,000 Claude Users](./sources/articles/wellbeing-and-ai-use-a-study-of-2-000-claude-users.md).
+
+* **创建 / Creation**: 归档 [AI 使用与幸福感观察研究](./sources/articles/wellbeing-and-ai-use-observational-study.md)。 / Filed [Wellbeing and AI use observational study](./sources/articles/wellbeing-and-ai-use-observational-study.md).
+
+* **创建 / Creation**: 归档 [Aaron Levie 发布 Box Q3 财报并展望企业 AI 智能体](./sources/articles/aaron-levie-shares-box-q3-earnings-and-enterprise-ai-agent-outlo.md)。 / Filed [Aaron Levie Shares Box Q3 Earnings and Enterprise AI Agent Outlook](./sources/articles/aaron-levie-shares-box-q3-earnings-and-enterprise-ai-agent-outlo.md).
+
+* **创建 / Creation**: 归档 [AI 落后与末日论循环](./sources/articles/the-recurring-ai-doom-cycle.md)。 / Filed [The Recurring AI Doom Cycle](./sources/articles/the-recurring-ai-doom-cycle.md).
+
+* **创建 / Creation**: 归档 [Noam Brown：人类表现不是 AI 上限，数学已见超越](./sources/articles/noam-brown-human-performance-is-not-the-ai-ceiling-math-shows-th.md)。 / Filed [Noam Brown: Human Performance Is Not the AI Ceiling, Math Shows the Way](./sources/articles/noam-brown-human-performance-is-not-the-ai-ceiling-math-shows-th.md).
+
+* **创建 / Creation**: 归档 [AI 系统是工具，不是解题主体](./sources/articles/ai-systems-are-tools-not-autonomous-problem-solvers.md)。 / Filed [AI systems are tools, not autonomous problem solvers](./sources/articles/ai-systems-are-tools-not-autonomous-problem-solvers.md).
+
+* **创建 / Creation**: 归档 [弗朗索瓦·乔勒：AI 时代的核心分野是主动权](./sources/articles/fran-ois-chollet-the-core-divide-in-the-ai-era-is-agency.md)。 / Filed [François Chollet: The Core Divide in the AI Era Is Agency](./sources/articles/fran-ois-chollet-the-core-divide-in-the-ai-era-is-agency.md).
+
+* **创建 / Creation**: 归档 [OpenAIDevs：关闭当前 issue，让 ChatGPT 里的 dot 接手下一个](./sources/articles/openaidevs-close-the-current-issue-and-let-your-chatgpt-dot-pick.md)。 / Filed [OpenAIDevs: Close the current issue and let your ChatGPT dot pick up the next one](./sources/articles/openaidevs-close-the-current-issue-and-let-your-chatgpt-dot-pick.md).
+
+* **创建 / Creation**: 归档 [NVIDIAAI 宣布 Nemotron 4 Super 等开放模型，预计 2027 年初发布](./sources/articles/nvidiaai-announces-nemotron-4-super-and-open-models-expected-in.md)。 / Filed [NVIDIAAI Announces Nemotron 4 Super and Open Models, Expected in Early 2027](./sources/articles/nvidiaai-announces-nemotron-4-super-and-open-models-expected-in.md).
+
+* **创建 / Creation**: 归档 [NVIDIA Nemotron 4 支持长时间编码智能体](./sources/articles/nvidia-nemotron-4-for-long-running-coding-agents.md)。 / Filed [NVIDIA Nemotron 4 for Long-Running Coding Agents](./sources/articles/nvidia-nemotron-4-for-long-running-coding-agents.md).
+
+* **创建 / Creation**: 归档 [Devin 加入 AWS Transform](./sources/articles/devin-in-aws-transform.md)。 / Filed [Devin in AWS Transform](./sources/articles/devin-in-aws-transform.md).
+
+* **创建 / Creation**: 归档 [Cognition 面向独立游戏开发者推出 Devin for Indie Devs 计划](./sources/articles/cognition-launches-devin-for-indie-devs-program-for-game-develop.md)。 / Filed [Cognition Launches Devin for Indie Devs Program for Game Developers](./sources/articles/cognition-launches-devin-for-indie-devs-program-for-game-develop.md).
+
+* **创建 / Creation**: 归档 [Devin 获得 GPU：随时随地构建、试玩与发布游戏](./sources/articles/devin-just-got-a-gpu-build-playtest-and-ship-games-anywhere.md)。 / Filed [Devin Just Got a GPU: Build, Playtest, and Ship Games Anywhere](./sources/articles/devin-just-got-a-gpu-build-playtest-and-ship-games-anywhere.md).
+
+* **创建 / Creation**: 归档 [OpenAI 与 AWS 在 re:Invent 扩大合作](./sources/articles/openai-and-aws-expand-partnership-at-re-invent.md)。 / Filed [OpenAI and AWS expand partnership at re:Invent](./sources/articles/openai-and-aws-expand-partnership-at-re-invent.md).
+
+* **创建 / Creation**: 归档 [AWS AI Factories：模型跑进客户自有数据中心](./sources/articles/aws-ai-factories-models-inside-customer-data-centers.md)。 / Filed [AWS AI Factories: Models Inside Customer Data Centers](./sources/articles/aws-ai-factories-models-inside-customer-data-centers.md).
+
+* **创建 / Creation**: 归档 [GPT-6.2 Cyber 与 AWS 网络安全积分合作](./sources/articles/gpt-6-2-cyber-and-aws-cyber-credits-partnership.md)。 / Filed [GPT-6.2 Cyber and AWS Cyber Credits Partnership](./sources/articles/gpt-6-2-cyber-and-aws-cyber-credits-partnership.md).
+
+* **创建 / Creation**: 归档 [OpenAI 与 SpaceX 达成协议，将模型带入 Build（原 Cursor）](./sources/articles/openai-and-spacex-reach-agreement-to-bring-models-to-build-forme.md)。 / Filed [OpenAI and SpaceX reach agreement to bring models to Build (formerly Cursor)](./sources/articles/openai-and-spacex-reach-agreement-to-bring-models-to-build-forme.md).
+
+* **创建 / Creation**: 归档 [CellGemma：预测细胞反应，助力加速癌症研究](./sources/articles/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-re.md)。 / Filed [CellGemma: Predicting cell responses to help accelerate cancer research](./sources/articles/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-re.md).
+
+* **创建 / Creation**: 归档 [Demis Hassabis：CellGemma 以 Apache 许可向研究社区开放](./sources/articles/demis-hassabis-on-open-sourcing-cellgemma-to-the-research-commun.md)。 / Filed [Demis Hassabis on Open-Sourcing CellGemma to the Research Community](./sources/articles/demis-hassabis-on-open-sourcing-cellgemma-to-the-research-commun.md).
+
+* **创建 / Creation**: 归档 [Sundar Pichai 发布 CellGemma：面向生物医学的开放基础模型](./sources/articles/sundar-pichai-announces-cellgemma-an-open-foundation-model-for-b.md)。 / Filed [Sundar Pichai Announces CellGemma, an Open Foundation Model for Biomedical AI](./sources/articles/sundar-pichai-announces-cellgemma-an-open-foundation-model-for-b.md).
+
+* **创建 / Creation**: 归档 [Google DeepMind 发布 CellGemma：药物反应预测开放模型](./sources/articles/google-deepmind-releases-cellgemma-open-model-for-drug-response.md)。 / Filed [Google DeepMind releases CellGemma: open model for drug response prediction](./sources/articles/google-deepmind-releases-cellgemma-open-model-for-drug-response.md).
+
+* **创建 / Creation**: 归档 [Gemini 4 Live 与 Gemini 4 Live Translate 发布](./sources/articles/introducing-gemini-4-live-and-gemini-4-live-translate.md)。 / Filed [Introducing Gemini 4 Live and Gemini 4 Live Translate](./sources/articles/introducing-gemini-4-live-and-gemini-4-live-translate.md).
+
+* **创建 / Creation**: 归档 [Google DeepMind 为 Gemini Live 引入超 2000 种 expressive 声音与主动视频翻译](./sources/articles/google-deepmind-brings-2-000-expressive-voices-and-proactive-vid.md)。 / Filed [Google DeepMind Brings 2,000+ Expressive Voices and Proactive Video to Gemini Live](./sources/articles/google-deepmind-brings-2-000-expressive-voices-and-proactive-vid.md).
+
+* **创建 / Creation**: 归档 [DeepMind 发布 Gemini 4 Live 语音模型](./sources/articles/deepmind-releases-gemini-4-live-audio-models.md)。 / Filed [DeepMind Releases Gemini 4 Live Audio Models](./sources/articles/deepmind-releases-gemini-4-live-audio-models.md).
+
+* **创建 / Creation**: 归档 [Gemini 4 Live 与 Gemini 4 Live Translate 发布](./sources/articles/gemini-4-live-and-gemini-4-live-translate-launch.md)。 / Filed [Gemini 4 Live and Gemini 4 Live Translate Launch](./sources/articles/gemini-4-live-and-gemini-4-live-translate-launch.md).
+
 ## 2026-12-02
 
 * **创建 / Creation**: 归档 [Lawrence 用刚揭牌的 Step 5 在 Pi 里从 0 写了一个 3D 陶艺工坊](./sources/articles/lawrence-writes-a-3d-pottery-workshop-from-scratch-in-pi-using-n.md)。 / Filed [Lawrence Writes a 3D Pottery Workshop from Scratch in Pi Using Newly Unveiled Step 5](./sources/articles/lawrence-writes-a-3d-pottery-workshop-from-scratch-in-pi-using-n.md).

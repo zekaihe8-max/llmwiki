@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-swarms-cyber-defense.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/agentic-ai-foundation.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-swarms-cyber-defense.md": "帖文明确提到“智能体群”（agent swarms）针对复杂目标，与该话题聚焦的智能体群品类相关。",
+    "topics/agent-compute-and-governance.md": "帖文强调智能体需要安全访问企业信息，并涉及内容治理，与该话题的算力与治理维度相关。",
+    "topics/agentic-ai-foundation.md": "帖文阐述从 AI 助手到企业智能体的范式转变，与该话题的智能体 AI 基础相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-swarms-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "帖文明确提到“智能体群”（agent swarms）针对复杂目标，与该话题聚焦的智能体群品类相关。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文强调智能体需要安全访问企业信息，并涉及内容治理，与该话题的算力与治理维度相关。"
+    },
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "帖文阐述从 AI 助手到企业智能体的范式转变，与该话题的智能体 AI 基础相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "发帖时间显示为 2026 年 12 月 2 日，所有数据均引用自该帖文，未进行外部核实。"
+}

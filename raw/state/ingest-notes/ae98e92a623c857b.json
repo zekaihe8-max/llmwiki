@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/software-factory.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "selection_reasons": {
+    "topics/software-factory.md": "帖文关注以 Agent 和自动化测试支撑软件交付流水线。",
+    "topics/agent-scaled-engineering.md": "帖文讨论 Agent 规模化工程中的高频提交、验证瓶颈与测试策略。"
+  },
+  "topics": [
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "帖文关注以 Agent 和自动化测试支撑软件交付流水线。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖文讨论 Agent 规模化工程中的高频提交、验证瓶颈与测试策略。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "已复用现有主题，未新建主题。"
+}

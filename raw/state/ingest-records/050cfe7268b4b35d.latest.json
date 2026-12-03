@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:32:23.621Z",
+  "url": "https://x.com/HamelHusain/status/2128186312390042003",
+  "slug": "050cfe7268b4b35d",
+  "content_hash": "4de34510b4800ed76503dc8da7dcf3ec1ee95b4ca7bb0c0a0f1f594b3e48df1a",
+  "source": {
+    "path": "sources/articles/hamel-husain-benchmarks-should-disclose-conflicts-of-interest.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/embedded-third-party-evals.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文提到帮助人们在相同基准上提分，贴近社区实测对抗刷分碰瓷的主题。"
+    },
+    {
+      "path": "topics/embedded-third-party-evals.md",
+      "action": "unchanged",
+      "reason": "帖文推荐审核过大量基准和智能体轨迹的第三方 xeophon，贴近第三方评估议题。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文核心关注基准质量、利益冲突披露与审核，与信任公开榜前先审质量高度相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/public-benchmark-quality-scrutiny.md": "帖文核心关注基准质量、利益冲突披露与审核，与信任公开榜前先审质量高度相关。",
+    "topics/community-evals-vs-score-hype.md": "帖文提到帮助人们在相同基准上提分，贴近社区实测对抗刷分碰瓷的主题。",
+    "topics/embedded-third-party-evals.md": "帖文推荐审核过大量基准和智能体轨迹的第三方 xeophon，贴近第三方评估议题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/hamel-husain-benchmarks-should-disclose-conflicts-of-interest.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/embedded-third-party-evals.md"
+    ],
+    "selection_reasons": {
+      "topics/public-benchmark-quality-scrutiny.md": "帖文核心关注基准质量、利益冲突披露与审核，与信任公开榜前先审质量高度相关。",
+      "topics/community-evals-vs-score-hype.md": "帖文提到帮助人们在相同基准上提分，贴近社区实测对抗刷分碰瓷的主题。",
+      "topics/embedded-third-party-evals.md": "帖文推荐审核过大量基准和智能体轨迹的第三方 xeophon，贴近第三方评估议题。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/hamel-husain-benchmarks-should-disclose-conflicts-of-interest.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

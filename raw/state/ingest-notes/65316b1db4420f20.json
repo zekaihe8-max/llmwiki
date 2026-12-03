@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ai-task-horizon-growth.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-task-horizon-growth.md": "帖子核心关注编码智能体可连续运行的任务时界增长。",
+    "topics/agent-scaled-engineering.md": "长时间编码智能体涉及智能体规模化工程与持续运行。",
+    "topics/software-factory.md": "支持长任务编码智能体与软件工厂式的自动化开发相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "帖子核心关注编码智能体可连续运行的任务时界增长。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "长时间编码智能体涉及智能体规模化工程与持续运行。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "支持长任务编码智能体与软件工厂式的自动化开发相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Raw slug: 65316b1db4420f20"
+}

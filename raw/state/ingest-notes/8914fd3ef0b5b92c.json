@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/pure-speech-full-duplex.md",
+    "topics/near-real-time-decisions-api.md",
+    "topics/voice-input-oral-vs-document-for-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/pure-speech-full-duplex.md": "文章核心是实时语音交互、自然语音输出和语音模型体验。",
+    "topics/near-real-time-decisions-api.md": "文章重点包括降低首音延迟和实时翻译启动时间，属于近实时交互能力。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "语音输入、口头表达与实时翻译的可用性相关，可作为语音交互场景的参考。"
+  },
+  "topics": [
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "文章核心是实时语音交互、自然语音输出和语音模型体验。"
+    },
+    {
+      "path": "topics/near-real-time-decisions-api.md",
+      "action": "unchanged",
+      "reason": "文章重点包括降低首音延迟和实时翻译启动时间，属于近实时交互能力。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "语音输入、口头表达与实时翻译的可用性相关，可作为语音交互场景的参考。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "内容基于文章中的发布说明与摘要，未引入文章外事实。"
+}

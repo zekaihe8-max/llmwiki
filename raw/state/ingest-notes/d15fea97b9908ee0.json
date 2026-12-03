@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/local-open-assistant-models.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/agentic-ai-foundation.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "帖文核心是“开放模型”与可定制权重，直接对应开放权重前沿模型主题。",
+    "topics/local-open-assistant-models.md": "强调在自有基础设施运行，与本地开放助手模型主题相关。",
+    "topics/agent-compute-and-governance.md": "涉及企业智能体，与智能体算力与治理主题相关。",
+    "topics/agentic-ai-foundation.md": "Nemotron 4 Super 面向智能体，属于 Agentic AI 基础设施范畴。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文核心是“开放模型”与可定制权重，直接对应开放权重前沿模型主题。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "强调在自有基础设施运行，与本地开放助手模型主题相关。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "涉及企业智能体，与智能体算力与治理主题相关。"
+    },
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "Nemotron 4 Super 面向智能体，属于 Agentic AI 基础设施范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均源于该 X 帖文，未独立核实未来发布日期等内容。"
+}

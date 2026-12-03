@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/ai-pharma-opc-lab-acquisition.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章核心是 Apache 2.0 开放权重的前沿模型 CellGemma，与该主题直接相关。",
+    "topics/ai-pharma-opc-lab-acquisition.md": "CellGemma 用于药物筛选和癌症研究，属于 AI 与医药/生物医学交叉领域。",
+    "topics/gpu-ai-compute-unlock.md": "帖文强调模型可在单台工作站 GPU 上本地运行，涉及 GPU AI 算力。",
+    "topics/local-open-assistant-models.md": "模型支持本地运行且权重开放，符合本地开放模型主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Apache 2.0 开放权重的前沿模型 CellGemma，与该主题直接相关。"
+    },
+    {
+      "path": "topics/ai-pharma-opc-lab-acquisition.md",
+      "action": "unchanged",
+      "reason": "CellGemma 用于药物筛选和癌症研究，属于 AI 与医药/生物医学交叉领域。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "帖文强调模型可在单台工作站 GPU 上本地运行，涉及 GPU AI 算力。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "模型支持本地运行且权重开放，符合本地开放模型主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source is an X post by @sundarpichai dated Dec 1, 2026; all claims are attributed to the post."
+}

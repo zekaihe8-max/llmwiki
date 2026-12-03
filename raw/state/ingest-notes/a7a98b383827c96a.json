@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/calibrating-ai-guidance.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "selection_reasons": {
+    "topics/calibrating-ai-guidance.md": "帖文强调“如何使用 AI”比“使用多少”更重要，与校准 AI 使用方式和引导的主题最接近。",
+    "topics/tech-misuse-concern-continuity.md": "帖文讨论 AI 使用与幸福感的早期证据和谨慎解释，与技术影响关切的连续性主题相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "帖文强调“如何使用 AI”比“使用多少”更重要，与校准 AI 使用方式和引导的主题最接近。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文讨论 AI 使用与幸福感的早期证据和谨慎解释，与技术影响关切的连续性主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/AnthropicAI/status/2128191064435802542"
+}

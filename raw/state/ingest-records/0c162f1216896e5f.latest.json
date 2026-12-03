@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:30:42.740Z",
+  "url": "https://x.com/Voxyz_ai/status/2128232759021674605",
+  "slug": "0c162f1216896e5f",
+  "content_hash": "4800ae666b894bd4336ace45ea3963502acc8c303a2f59939c0bc2bffec90a04",
+  "source": {
+    "path": "sources/articles/7-claude-code-features-even-daily-users-don-t-know-about.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/long-conversation-default-compression.md",
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/claude-code-authorship-and-voice.md",
+    "topics/coding-agent-ux-vs-quota.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/claude-code-authorship-and-voice.md",
+      "action": "unchanged",
+      "reason": "该主题讲 Claude Code 的作者与社区话筒，本条来源是 Vox 在 X 上发布 Claude Code 使用技巧的帖子。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "该主题涉及编程 Agent 的省 Token 工具与开销，与帖文称 /autocompact 200k 每轮消耗 token 大幅减少相呼应。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "该主题涉及编程 Agent 的体验与额度，/schedule、/btw、/loop 与快捷键都围绕使用体验展开。"
+    },
+    {
+      "path": "topics/long-conversation-default-compression.md",
+      "action": "unchanged",
+      "reason": "该主题讲长对话默认压缩点低于模型窗口，正好对应 /autocompact 200k 在 1M 上下文模型默认约 400k 压缩点之前提前压缩的说法。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/long-conversation-default-compression.md": "该主题讲长对话默认压缩点低于模型窗口，正好对应 /autocompact 200k 在 1M 上下文模型默认约 400k 压缩点之前提前压缩的说法。",
+    "topics/coding-agent-token-saving-tooling.md": "该主题涉及编程 Agent 的省 Token 工具与开销，与帖文称 /autocompact 200k 每轮消耗 token 大幅减少相呼应。",
+    "topics/claude-code-authorship-and-voice.md": "该主题讲 Claude Code 的作者与社区话筒，本条来源是 Vox 在 X 上发布 Claude Code 使用技巧的帖子。",
+    "topics/coding-agent-ux-vs-quota.md": "该主题涉及编程 Agent 的体验与额度，/schedule、/btw、/loop 与快捷键都围绕使用体验展开。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/7-claude-code-features-even-daily-users-don-t-know-about.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/long-conversation-default-compression.md",
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/claude-code-authorship-and-voice.md",
+      "topics/coding-agent-ux-vs-quota.md"
+    ],
+    "selection_reasons": {
+      "topics/long-conversation-default-compression.md": "该主题讲长对话默认压缩点低于模型窗口，正好对应 /autocompact 200k 在 1M 上下文模型默认约 400k 压缩点之前提前压缩的说法。",
+      "topics/coding-agent-token-saving-tooling.md": "该主题涉及编程 Agent 的省 Token 工具与开销，与帖文称 /autocompact 200k 每轮消耗 token 大幅减少相呼应。",
+      "topics/claude-code-authorship-and-voice.md": "该主题讲 Claude Code 的作者与社区话筒，本条来源是 Vox 在 X 上发布 Claude Code 使用技巧的帖子。",
+      "topics/coding-agent-ux-vs-quota.md": "该主题涉及编程 Agent 的体验与额度，/schedule、/btw、/loop 与快捷键都围绕使用体验展开。"
+    },
+    "notes": "所有功能描述均来自帖文原文，尚未核实。帖文发布日期标注为 2026 年 12 月 2 日，按原文保留。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/7-claude-code-features-even-daily-users-don-t-know-about.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

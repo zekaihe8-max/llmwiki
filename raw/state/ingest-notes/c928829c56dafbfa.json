@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/raise-ambition-until-ai-frontier.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/workflows-before-agents.md",
+    "topics/agentic-ai-foundation.md"
+  ],
+  "selection_reasons": {
+    "topics/raise-ambition-until-ai-frontier.md": "帖文核心是“野心是智能体瓶颈”，与提示词中按更低成本重写路线图、提升雄心直接相关。",
+    "topics/agent-scaled-engineering.md": "涉及 Claude Code/Codex 等编程智能体的规模化使用与路线图规划。",
+    "topics/workflows-before-agents.md": "提示词强调在按更快节奏交付前审视工作流、停止做什么，符合工作流优先于智能体。",
+    "topics/agentic-ai-foundation.md": "帖文围绕围绕智能体做规划，属于智能体基础方法论范畴。"
+  },
+  "topics": [
+    {
+      "path": "topics/raise-ambition-until-ai-frontier.md",
+      "action": "unchanged",
+      "reason": "帖文核心是“野心是智能体瓶颈”，与提示词中按更低成本重写路线图、提升雄心直接相关。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "涉及 Claude Code/Codex 等编程智能体的规模化使用与路线图规划。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "提示词强调在按更快节奏交付前审视工作流、停止做什么，符合工作流优先于智能体。"
+    },
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "帖文围绕围绕智能体做规划，属于智能体基础方法论范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 平台 Voxyz_ai 帖文，未引用外部链接内容外的未核实事实。"
+}

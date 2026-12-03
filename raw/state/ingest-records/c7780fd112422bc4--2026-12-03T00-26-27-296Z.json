@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:26:27.296Z",
+  "url": "https://x.com/fchollet/status/2127844083020509326",
+  "slug": "c7780fd112422bc4",
+  "content_hash": "7645eaee8af2c8bd506f60d71fa687592b9ec19b95a4f6f8efda230a164f17b7",
+  "source": {
+    "path": "sources/articles/fran-ois-chollet-the-core-divide-in-the-ai-era-is-agency.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/calibrating-ai-guidance.md",
+    "topics/agentic-ai-foundation.md",
+    "topics/intelligence-as-anthropocentric-benchmark.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "文章聚焦人类主动权与 AI 协作的关系，属于智能体基础议题。"
+    },
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "文章警示对 AI 过度依赖会削弱人类主动权，属于对 AI 引导的校准议题。"
+    },
+    {
+      "path": "topics/intelligence-as-anthropocentric-benchmark.md",
+      "action": "unchanged",
+      "reason": "文章强调过程价值与人类主体性，符合以人为中心的智能观。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文章讨论哪些任务应亲自完成、哪些可交给 AI，与该主题直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/tasks-confidently-handed-to-ai.md": "文章讨论哪些任务应亲自完成、哪些可交给 AI，与该主题直接相关。",
+    "topics/calibrating-ai-guidance.md": "文章警示对 AI 过度依赖会削弱人类主动权，属于对 AI 引导的校准议题。",
+    "topics/agentic-ai-foundation.md": "文章聚焦人类主动权与 AI 协作的关系，属于智能体基础议题。",
+    "topics/intelligence-as-anthropocentric-benchmark.md": "文章强调过程价值与人类主体性，符合以人为中心的智能观。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/fran-ois-chollet-the-core-divide-in-the-ai-era-is-agency.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/tasks-confidently-handed-to-ai.md",
+      "topics/calibrating-ai-guidance.md",
+      "topics/agentic-ai-foundation.md",
+      "topics/intelligence-as-anthropocentric-benchmark.md"
+    ],
+    "selection_reasons": {
+      "topics/tasks-confidently-handed-to-ai.md": "文章讨论哪些任务应亲自完成、哪些可交给 AI，与该主题直接相关。",
+      "topics/calibrating-ai-guidance.md": "文章警示对 AI 过度依赖会削弱人类主动权，属于对 AI 引导的校准议题。",
+      "topics/agentic-ai-foundation.md": "文章聚焦人类主动权与 AI 协作的关系，属于智能体基础议题。",
+      "topics/intelligence-as-anthropocentric-benchmark.md": "文章强调过程价值与人类主体性，符合以人为中心的智能观。"
+    },
+    "notes": "来源为 X 帖文，未引用外部链接或未在文中核实的事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/fran-ois-chollet-the-core-divide-in-the-ai-era-is-agency.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

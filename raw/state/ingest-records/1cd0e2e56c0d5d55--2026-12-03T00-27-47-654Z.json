@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:27:47.654Z",
+  "url": "https://x.com/emollick/status/2128043088002122089",
+  "slug": "1cd0e2e56c0d5d55",
+  "content_hash": "b167320a20ee73ca1c7a934dec4c048912dbd0e2edb273431d0b6b0c0b289a62",
+  "source": {
+    "path": "sources/articles/the-recurring-ai-doom-cycle.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/millenarian-apocalypse-discourse.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "内容源自 X 上的氛围与社区判断，而非严谨评测，可与社区舆论和刷分式讨论复用。"
+    },
+    {
+      "path": "topics/millenarian-apocalypse-discourse.md",
+      "action": "unchanged",
+      "reason": "帖文核心是以“落后/完蛋”为标志的循环末日式判断，与该主题的叙事结构最接近。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "涉及把公开讨论、榜单或传闻当成公司或模型优劣依据的问题，需要审慎审查证据质量。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/millenarian-apocalypse-discourse.md": "帖文核心是以“落后/完蛋”为标志的循环末日式判断，与该主题的叙事结构最接近。",
+    "topics/community-evals-vs-score-hype.md": "内容源自 X 上的氛围与社区判断，而非严谨评测，可与社区舆论和刷分式讨论复用。",
+    "topics/public-benchmark-quality-scrutiny.md": "涉及把公开讨论、榜单或传闻当成公司或模型优劣依据的问题，需要审慎审查证据质量。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/the-recurring-ai-doom-cycle.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/millenarian-apocalypse-discourse.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/public-benchmark-quality-scrutiny.md"
+    ],
+    "selection_reasons": {
+      "topics/millenarian-apocalypse-discourse.md": "帖文核心是以“落后/完蛋”为标志的循环末日式判断，与该主题的叙事结构最接近。",
+      "topics/community-evals-vs-score-hype.md": "内容源自 X 上的氛围与社区判断，而非严谨评测，可与社区舆论和刷分式讨论复用。",
+      "topics/public-benchmark-quality-scrutiny.md": "涉及把公开讨论、榜单或传闻当成公司或模型优劣依据的问题，需要审慎审查证据质量。"
+    },
+    "notes": "Source.resource: https://x.com/emollick/status/2128043088002122089",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/the-recurring-ai-doom-cycle.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

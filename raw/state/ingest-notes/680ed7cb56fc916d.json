@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/in-app-model-partnerships.md",
+    "topics/tools-building-own-models.md",
+    "topics/cloud-auto-model-routing.md"
+  ],
+  "selection_reasons": {
+    "topics/in-app-model-partnerships.md": "文章核心是模型与开发者工具的合作落地，与应用内模型合作伙伴主题直接相关。",
+    "topics/tools-building-own-models.md": "涉及工具产品（Build/Cursor）与模型供应的关系，属于邻近主题。",
+    "topics/cloud-auto-model-routing.md": "模型在开发者工具中的可用性与编排相关，可作参考。"
+  },
+  "topics": [
+    {
+      "path": "topics/in-app-model-partnerships.md",
+      "action": "unchanged",
+      "reason": "文章核心是模型与开发者工具的合作落地，与应用内模型合作伙伴主题直接相关。"
+    },
+    {
+      "path": "topics/tools-building-own-models.md",
+      "action": "unchanged",
+      "reason": "涉及工具产品（Build/Cursor）与模型供应的关系，属于邻近主题。"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "模型在开发者工具中的可用性与编排相关，可作参考。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "「Astra」等未独立核实的主张已按帖文原文引用，未擅自断言其归属或技术细节。"
+}

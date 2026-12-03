@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:20:13.293Z",
+  "url": "https://x.com/GoogleDeepMind/status/2128176062198661539",
+  "slug": "f74c4e0b1b3558e9",
+  "content_hash": "6c3c0347813bc21d53746e8441b2f969c7706fdf000aafeff100829edc9a0657",
+  "source": {
+    "path": "sources/articles/google-deepmind-brings-2-000-expressive-voices-and-proactive-vid.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/pure-speech-full-duplex.md",
+    "topics/computer-use.md",
+    "topics/voice-input-oral-vs-document-for-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "主动视频观看摄像头或屏幕涉及计算机使用与环境感知。"
+    },
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "帖文聚焦 expressive 声音与 Gemini Live API 的语音交互，与纯语音全双工主题相关。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "实时翻译与口语 Hindi 属于语音输入与口头转述场景。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/pure-speech-full-duplex.md": "帖文聚焦 expressive 声音与 Gemini Live API 的语音交互，与纯语音全双工主题相关。",
+    "topics/computer-use.md": "主动视频观看摄像头或屏幕涉及计算机使用与环境感知。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "实时翻译与口语 Hindi 属于语音输入与口头转述场景。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-deepmind-brings-2-000-expressive-voices-and-proactive-vid.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/pure-speech-full-duplex.md",
+      "topics/computer-use.md",
+      "topics/voice-input-oral-vs-document-for-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/pure-speech-full-duplex.md": "帖文聚焦 expressive 声音与 Gemini Live API 的语音交互，与纯语音全双工主题相关。",
+      "topics/computer-use.md": "主动视频观看摄像头或屏幕涉及计算机使用与环境感知。",
+      "topics/voice-input-oral-vs-document-for-agents.md": "实时翻译与口语 Hindi 属于语音输入与口头转述场景。"
+    },
+    "notes": "所有主张均基于 X 帖文内容，未独立核实；帖文显示发布于 2026 年 12 月 2 日。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-deepmind-brings-2-000-expressive-voices-and-proactive-vid.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

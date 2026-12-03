@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:22:34.686Z",
+  "url": "https://x.com/OpenAI/status/2128275305320399293",
+  "slug": "680ed7cb56fc916d",
+  "content_hash": "a1a00f6a852e1018bbf1b740350ec184237c8602c2ed3cc48451037d6a5d98ba",
+  "source": {
+    "path": "sources/articles/openai-and-spacex-reach-agreement-to-bring-models-to-build-forme.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/in-app-model-partnerships.md",
+    "topics/tools-building-own-models.md",
+    "topics/cloud-auto-model-routing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "模型在开发者工具中的可用性与编排相关，可作参考。"
+    },
+    {
+      "path": "topics/in-app-model-partnerships.md",
+      "action": "unchanged",
+      "reason": "文章核心是模型与开发者工具的合作落地，与应用内模型合作伙伴主题直接相关。"
+    },
+    {
+      "path": "topics/tools-building-own-models.md",
+      "action": "unchanged",
+      "reason": "涉及工具产品（Build/Cursor）与模型供应的关系，属于邻近主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/in-app-model-partnerships.md": "文章核心是模型与开发者工具的合作落地，与应用内模型合作伙伴主题直接相关。",
+    "topics/tools-building-own-models.md": "涉及工具产品（Build/Cursor）与模型供应的关系，属于邻近主题。",
+    "topics/cloud-auto-model-routing.md": "模型在开发者工具中的可用性与编排相关，可作参考。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/openai-and-spacex-reach-agreement-to-bring-models-to-build-forme.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/in-app-model-partnerships.md",
+      "topics/tools-building-own-models.md",
+      "topics/cloud-auto-model-routing.md"
+    ],
+    "selection_reasons": {
+      "topics/in-app-model-partnerships.md": "文章核心是模型与开发者工具的合作落地，与应用内模型合作伙伴主题直接相关。",
+      "topics/tools-building-own-models.md": "涉及工具产品（Build/Cursor）与模型供应的关系，属于邻近主题。",
+      "topics/cloud-auto-model-routing.md": "模型在开发者工具中的可用性与编排相关，可作参考。"
+    },
+    "notes": "「Astra」等未独立核实的主张已按帖文原文引用，未擅自断言其归属或技术细节。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/openai-and-spacex-reach-agreement-to-bring-models-to-build-forme.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

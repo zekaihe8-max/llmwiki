@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:24:51.567Z",
+  "url": "https://x.com/nvidia/status/2127886337613427117",
+  "slug": "65316b1db4420f20",
+  "content_hash": "6027880ec35a7ff16d18bace91a5b830c37ea12c3f71099033b2a2d696e49457",
+  "source": {
+    "path": "sources/articles/nvidia-nemotron-4-for-long-running-coding-agents.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-task-horizon-growth.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "长时间编码智能体涉及智能体规模化工程与持续运行。"
+    },
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "帖子核心关注编码智能体可连续运行的任务时界增长。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "支持长任务编码智能体与软件工厂式的自动化开发相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-task-horizon-growth.md": "帖子核心关注编码智能体可连续运行的任务时界增长。",
+    "topics/agent-scaled-engineering.md": "长时间编码智能体涉及智能体规模化工程与持续运行。",
+    "topics/software-factory.md": "支持长任务编码智能体与软件工厂式的自动化开发相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/nvidia-nemotron-4-for-long-running-coding-agents.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-task-horizon-growth.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-task-horizon-growth.md": "帖子核心关注编码智能体可连续运行的任务时界增长。",
+      "topics/agent-scaled-engineering.md": "长时间编码智能体涉及智能体规模化工程与持续运行。",
+      "topics/software-factory.md": "支持长任务编码智能体与软件工厂式的自动化开发相关。"
+    },
+    "notes": "Raw slug: 65316b1db4420f20",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/nvidia-nemotron-4-for-long-running-coding-agents.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
