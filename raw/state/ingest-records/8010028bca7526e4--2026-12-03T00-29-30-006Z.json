@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:29:30.006Z",
+  "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+  "slug": "8010028bca7526e4",
+  "content_hash": "71d501360bfde9faada25c2c9063fccb1e8a237026bea9c3e0bb55ee5a0d57bb",
+  "source": {
+    "path": "sources/articles/wellbeing-and-ai-use-a-study-of-2-000-claude-users.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/claude-code-authorship-and-voice.md",
+    "topics/tech-misuse-concern-continuity.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/claude-code-authorship-and-voice.md",
+      "action": "unchanged",
+      "reason": "文中提及 Claude Code 使用与能力感、生活满意度存在轻微正相关，与该话题涉及 Claude Code 相关。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "研究对象为 Claude 用户，涉及 AI 产品使用模式与订阅服务的使用价值语境。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "文章探讨 AI 对人类能力、关系与幸福感的潜在影响，属技术影响关切的连续性讨论。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/claude-code-authorship-and-voice.md": "文中提及 Claude Code 使用与能力感、生活满意度存在轻微正相关，与该话题涉及 Claude Code 相关。",
+    "topics/tech-misuse-concern-continuity.md": "文章探讨 AI 对人类能力、关系与幸福感的潜在影响，属技术影响关切的连续性讨论。",
+    "topics/premium-ai-subscription-value.md": "研究对象为 Claude 用户，涉及 AI 产品使用模式与订阅服务的使用价值语境。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/wellbeing-and-ai-use-a-study-of-2-000-claude-users.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/claude-code-authorship-and-voice.md",
+      "topics/tech-misuse-concern-continuity.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/claude-code-authorship-and-voice.md": "文中提及 Claude Code 使用与能力感、生活满意度存在轻微正相关，与该话题涉及 Claude Code 相关。",
+      "topics/tech-misuse-concern-continuity.md": "文章探讨 AI 对人类能力、关系与幸福感的潜在影响，属技术影响关切的连续性讨论。",
+      "topics/premium-ai-subscription-value.md": "研究对象为 Claude 用户，涉及 AI 产品使用模式与订阅服务的使用价值语境。"
+    },
+    "notes": "所有数据均源自提供的 Anthropic 文章，未引入外部事实或编造 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/wellbeing-and-ai-use-a-study-of-2-000-claude-users.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:20:42.541Z",
+  "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+  "slug": "b68004fbb59c6730",
+  "content_hash": "f0bb96f784dc3197db5df1378300772e79fdacf34a36c75601b66959381d4519",
+  "source": {
+    "path": "sources/articles/google-deepmind-releases-cellgemma-open-model-for-drug-response.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/ai-pharma-opc-lab-acquisition.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-pharma-opc-lab-acquisition.md",
+      "action": "unchanged",
+      "reason": "内容涉及药物反应预测与药物筛选，与 AI 医药主题相关，但无需新建主题，复用现有条目。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "CellGemma 被描述为开放模型，与开放模型/开放权重模型主题最接近，沿用现有条目即可。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "CellGemma 被描述为开放模型，与开放模型/开放权重模型主题最接近，沿用现有条目即可。",
+    "topics/ai-pharma-opc-lab-acquisition.md": "内容涉及药物反应预测与药物筛选，与 AI 医药主题相关，但无需新建主题，复用现有条目。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-deepmind-releases-cellgemma-open-model-for-drug-response.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/ai-pharma-opc-lab-acquisition.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "CellGemma 被描述为开放模型，与开放模型/开放权重模型主题最接近，沿用现有条目即可。",
+      "topics/ai-pharma-opc-lab-acquisition.md": "内容涉及药物反应预测与药物筛选，与 AI 医药主题相关，但无需新建主题，复用现有条目。"
+    },
+    "notes": "内容仅基于提供的 X 帖文，未补充外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-deepmind-releases-cellgemma-open-model-for-drug-response.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:29:41.807Z",
+  "url": "https://x.com/rauchg/status/2127907745345229302",
+  "slug": "a7d5333d3e44f08b",
+  "content_hash": "754b2a6e707f24e660a5fa84b0e2948590cb1d71c64cd21d7d70b11f908eafad",
+  "source": {
+    "path": "sources/articles/the-mainframe-era-of-ai-is-ending.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/multiagent-infra-four-problems.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文提出需要可审计、治理、成本控制，以及自带后端的可控协调层。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章核心是智能体从 1:1 垂直关系转向组织内横向规模化。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "帖文强调消息总线、全局状态、冲突协调与容错，属于多智能体基建问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "文章核心是智能体从 1:1 垂直关系转向组织内横向规模化。",
+    "topics/multiagent-infra-four-problems.md": "帖文强调消息总线、全局状态、冲突协调与容错，属于多智能体基建问题。",
+    "topics/agent-compute-and-governance.md": "帖文提出需要可审计、治理、成本控制，以及自带后端的可控协调层。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/the-mainframe-era-of-ai-is-ending.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-scaled-engineering.md",
+      "topics/multiagent-infra-four-problems.md",
+      "topics/agent-compute-and-governance.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-scaled-engineering.md": "文章核心是智能体从 1:1 垂直关系转向组织内横向规模化。",
+      "topics/multiagent-infra-four-problems.md": "帖文强调消息总线、全局状态、冲突协调与容错，属于多智能体基建问题。",
+      "topics/agent-compute-and-governance.md": "帖文提出需要可审计、治理、成本控制，以及自带后端的可控协调层。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/the-mainframe-era-of-ai-is-ending.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章强调 CellGemma 以 Apache 2.0 开放发布，与开放权重或开放模型议题一致。",
+    "topics/gpu-ai-compute-unlock.md": "文章称 CellGemma 小型化，可在单台现代工作站 GPU 上运行大规模虚拟筛选，贴近本地 GPU 算力解锁。",
+    "topics/local-open-assistant-models.md": "文章突出轻量开放模型可本地运行，虽不是助手模型，但属于本地小模型能力范围。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章强调 CellGemma 以 Apache 2.0 开放发布，与开放权重或开放模型议题一致。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章称 CellGemma 小型化，可在单台现代工作站 GPU 上运行大规模虚拟筛选，贴近本地 GPU 算力解锁。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章突出轻量开放模型可本地运行，虽不是助手模型，但属于本地小模型能力范围。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma; raw slug: aefb1c9234289f7f"
+}

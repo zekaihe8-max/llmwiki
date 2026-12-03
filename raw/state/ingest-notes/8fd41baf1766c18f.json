@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/open-models-cyber-defense.md",
+    "topics/agent-swarms-cyber-defense.md",
+    "topics/cyber-research-models-without-jailbreak.md"
+  ],
+  "selection_reasons": {
+    "topics/open-models-cyber-defense.md": "帖子讨论网络安全能力模型与防御用例，虽非开源模型，但主题仍是网络安全模型应用，可沿用该主题。",
+    "topics/agent-swarms-cyber-defense.md": "帖子涉及网络安全用例与防御能力建设，与该网防 Agent Swarm 品类主题相关，保持复用。",
+    "topics/cyber-research-models-without-jailbreak.md": "帖子围绕网络安全场景下的模型能力与部署渠道，涉及网安研究或应用选型，复用不改。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-models-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "帖子讨论网络安全能力模型与防御用例，虽非开源模型，但主题仍是网络安全模型应用，可沿用该主题。"
+    },
+    {
+      "path": "topics/agent-swarms-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "帖子涉及网络安全用例与防御能力建设，与该网防 Agent Swarm 品类主题相关，保持复用。"
+    },
+    {
+      "path": "topics/cyber-research-models-without-jailbreak.md",
+      "action": "unchanged",
+      "reason": "帖子围绕网络安全场景下的模型能力与部署渠道，涉及网安研究或应用选型，复用不改。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

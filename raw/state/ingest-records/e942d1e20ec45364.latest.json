@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:31:32.354Z",
+  "url": "https://x.com/xiaomovps/status/2128118234775769425",
+  "slug": "e942d1e20ec45364",
+  "content_hash": "493b8d3ee756c98ccee4c440b605d06c57031cf9cf33da8002eb99713e29fb11",
+  "source": {
+    "path": "sources/articles/syncing-gemini-and-antigravity-via-github-mcp.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/unified-agent-resource-library.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/coding-agent-ux-vs-quota.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "帖文提到通过同步方案利用 Gemini 与 Antigravity 两边额度，贴近体验与额度的权衡。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "帖文提到长期不用的 MCP 需要主动重连，属于个人 Agent 云环境使用中的实际坑。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "文章核心是用外部仓库在多个智能体之间同步项目与任务，贴近跨 Agent 统一资源库。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/unified-agent-resource-library.md": "文章核心是用外部仓库在多个智能体之间同步项目与任务，贴近跨 Agent 统一资源库。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "帖文提到长期不用的 MCP 需要主动重连，属于个人 Agent 云环境使用中的实际坑。",
+    "topics/coding-agent-ux-vs-quota.md": "帖文提到通过同步方案利用 Gemini 与 Antigravity 两边额度，贴近体验与额度的权衡。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/syncing-gemini-and-antigravity-via-github-mcp.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/unified-agent-resource-library.md",
+      "topics/personal-agent-cloud-env-pitfalls.md",
+      "topics/coding-agent-ux-vs-quota.md"
+    ],
+    "selection_reasons": {
+      "topics/unified-agent-resource-library.md": "文章核心是用外部仓库在多个智能体之间同步项目与任务，贴近跨 Agent 统一资源库。",
+      "topics/personal-agent-cloud-env-pitfalls.md": "帖文提到长期不用的 MCP 需要主动重连，属于个人 Agent 云环境使用中的实际坑。",
+      "topics/coding-agent-ux-vs-quota.md": "帖文提到通过同步方案利用 Gemini 与 Antigravity 两边额度，贴近体验与额度的权衡。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/syncing-gemini-and-antigravity-via-github-mcp.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

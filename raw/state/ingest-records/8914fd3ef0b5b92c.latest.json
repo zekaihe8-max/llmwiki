@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:20:26.361Z",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+  "slug": "8914fd3ef0b5b92c",
+  "content_hash": "542bd09a3c19b048e4e3c87838e450b994f8d7ff217266073fe96ca9bdc90635",
+  "source": {
+    "path": "sources/articles/introducing-gemini-4-live-and-gemini-4-live-translate.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/pure-speech-full-duplex.md",
+    "topics/near-real-time-decisions-api.md",
+    "topics/voice-input-oral-vs-document-for-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/near-real-time-decisions-api.md",
+      "action": "unchanged",
+      "reason": "文章重点包括降低首音延迟和实时翻译启动时间，属于近实时交互能力。"
+    },
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "文章核心是实时语音交互、自然语音输出和语音模型体验。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "语音输入、口头表达与实时翻译的可用性相关，可作为语音交互场景的参考。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/pure-speech-full-duplex.md": "文章核心是实时语音交互、自然语音输出和语音模型体验。",
+    "topics/near-real-time-decisions-api.md": "文章重点包括降低首音延迟和实时翻译启动时间，属于近实时交互能力。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "语音输入、口头表达与实时翻译的可用性相关，可作为语音交互场景的参考。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/introducing-gemini-4-live-and-gemini-4-live-translate.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/pure-speech-full-duplex.md",
+      "topics/near-real-time-decisions-api.md",
+      "topics/voice-input-oral-vs-document-for-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/pure-speech-full-duplex.md": "文章核心是实时语音交互、自然语音输出和语音模型体验。",
+      "topics/near-real-time-decisions-api.md": "文章重点包括降低首音延迟和实时翻译启动时间，属于近实时交互能力。",
+      "topics/voice-input-oral-vs-document-for-agents.md": "语音输入、口头表达与实时翻译的可用性相关，可作为语音交互场景的参考。"
+    },
+    "notes": "内容基于文章中的发布说明与摘要，未引入文章外事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/introducing-gemini-4-live-and-gemini-4-live-translate.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

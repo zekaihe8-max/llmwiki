@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/confidential-computing-cloud-ai.md",
+    "topics/cloud-auto-model-routing.md",
+    "topics/programmable-edge-compute.md",
+    "topics/frontier-training-containment.md"
+  ],
+  "selection_reasons": {
+    "topics/confidential-computing-cloud-ai.md": "最接近：帖文的核心卖点是在云端推理同时把算力留在客户安全边界内。",
+    "topics/cloud-auto-model-routing.md": "次接近：强调 Bedrock 这一云平台对模型调用的统一入口与跨环境一致性。",
+    "topics/programmable-edge-compute.md": "相关：客户自有数据中心属于本地化/边缘侧基础设施承载。",
+    "topics/frontier-training-containment.md": "弱相关：同讲前沿实验室的环境隔离，但帖文讲的是推理而非训练，仅作边界对照。"
+  },
+  "topics": [
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "最接近：帖文的核心卖点是在云端推理同时把算力留在客户安全边界内。"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "次接近：强调 Bedrock 这一云平台对模型调用的统一入口与跨环境一致性。"
+    },
+    {
+      "path": "topics/programmable-edge-compute.md",
+      "action": "unchanged",
+      "reason": "相关：客户自有数据中心属于本地化/边缘侧基础设施承载。"
+    },
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "弱相关：同讲前沿实验室的环境隔离，但帖文讲的是推理而非训练，仅作边界对照。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "标题按 Digest 提示取 Factories 相关；resource 为原推文 URL。帖文仅两条，第二条 GPT-6.2 Cyber 与 AWS 额度属同账号另一帖，仅作附注，未纳入主题核心。所有主张均按帖文口径表述，未做外部核实。"
+}

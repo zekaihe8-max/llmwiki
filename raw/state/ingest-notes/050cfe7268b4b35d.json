@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/embedded-third-party-evals.md"
+  ],
+  "selection_reasons": {
+    "topics/public-benchmark-quality-scrutiny.md": "帖文核心关注基准质量、利益冲突披露与审核，与信任公开榜前先审质量高度相关。",
+    "topics/community-evals-vs-score-hype.md": "帖文提到帮助人们在相同基准上提分，贴近社区实测对抗刷分碰瓷的主题。",
+    "topics/embedded-third-party-evals.md": "帖文推荐审核过大量基准和智能体轨迹的第三方 xeophon，贴近第三方评估议题。"
+  },
+  "topics": [
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文核心关注基准质量、利益冲突披露与审核，与信任公开榜前先审质量高度相关。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文提到帮助人们在相同基准上提分，贴近社区实测对抗刷分碰瓷的主题。"
+    },
+    {
+      "path": "topics/embedded-third-party-evals.md",
+      "action": "unchanged",
+      "reason": "帖文推荐审核过大量基准和智能体轨迹的第三方 xeophon，贴近第三方评估议题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

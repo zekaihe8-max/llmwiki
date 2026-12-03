@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/multiagent-infra-four-problems.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/personal-agent-foreman-over-coding-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/multiagent-infra-four-problems.md": "该主题贴近文章中的多 Agent 编排、隔离、流程与权限四道基础工程问题。",
+    "topics/agent-scaled-engineering.md": "文章强调从样板走向真实生产，属于智能体规模化工程主题。",
+    "topics/personal-agent-foreman-over-coding-agents.md": "帖文描述上层 Agent 指挥 Claude Code 与 Codex 协同，类似包工头式调度编程 Agent。"
+  },
+  "topics": [
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "该主题贴近文章中的多 Agent 编排、隔离、流程与权限四道基础工程问题。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章强调从样板走向真实生产，属于智能体规模化工程主题。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "帖文描述上层 Agent 指挥 Claude Code 与 Codex 协同，类似包工头式调度编程 Agent。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "保留源 URL 为 resource 字段；正文使用“帖文称”标注未独立核实的转述主张。"
+}

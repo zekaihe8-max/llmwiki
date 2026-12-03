@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/intelligence-as-anthropocentric-benchmark.md",
+    "topics/divergent-tasks-human-design-gate.md",
+    "topics/tasks-confidently-handed-to-ai.md"
+  ],
+  "selection_reasons": {
+    "topics/intelligence-as-anthropocentric-benchmark.md": "帖文讨论认知自主性与人类在问题设定中的地位，与人类中心视角相关。",
+    "topics/divergent-tasks-human-design-gate.md": "帖文强调人类掌握目标、动机和前提，与先由人设计或把关的任务结构相近。",
+    "topics/tasks-confidently-handed-to-ai.md": "帖文区分可由脚本或优化流程承担的具体求解与仍由人负责的题设，接近任务委派边界。"
+  },
+  "topics": [
+    {
+      "path": "topics/intelligence-as-anthropocentric-benchmark.md",
+      "action": "unchanged",
+      "reason": "帖文讨论认知自主性与人类在问题设定中的地位，与人类中心视角相关。"
+    },
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "帖文强调人类掌握目标、动机和前提，与先由人设计或把关的任务结构相近。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "帖文区分可由脚本或优化流程承担的具体求解与仍由人负责的题设，接近任务委派边界。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource=https://x.com/fchollet/status/2127878358855999952"
+}

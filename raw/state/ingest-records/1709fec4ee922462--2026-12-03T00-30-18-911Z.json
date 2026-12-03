@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:30:18.911Z",
+  "url": "https://x.com/dotey/status/2128204210994925990",
+  "slug": "1709fec4ee922462",
+  "content_hash": "bc90285694254c98945ac9bfb0a1b62198915954cdda3d660aa266374881d536",
+  "source": {
+    "path": "sources/articles/bao-yu-ai-code-review-should-split-into-design-review-and-runtim.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/divergent-tasks-human-design-gate.md",
+    "topics/computer-use.md",
+    "topics/agents-md-token-efficiency.md",
+    "topics/vibe-coding-memory-paradox.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文批评传统 AI 代码审查浪费 Token，与 Token 效率主题相关。"
+    },
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "帖文明确提到使用 Computer Use/Browser Use 在本机实际运行并验证代码。"
+    },
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "帖文主张实现前先审查设计，与“发散任务先人审设计”主题高度相关。"
+    },
+    {
+      "path": "topics/vibe-coding-memory-paradox.md",
+      "action": "unchanged",
+      "reason": "帖文提到按 AI 建议“vibe”实现可能导致臃肿无用代码，与 Vibe Coding 主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/divergent-tasks-human-design-gate.md": "帖文主张实现前先审查设计，与“发散任务先人审设计”主题高度相关。",
+    "topics/computer-use.md": "帖文明确提到使用 Computer Use/Browser Use 在本机实际运行并验证代码。",
+    "topics/agents-md-token-efficiency.md": "帖文批评传统 AI 代码审查浪费 Token，与 Token 效率主题相关。",
+    "topics/vibe-coding-memory-paradox.md": "帖文提到按 AI 建议“vibe”实现可能导致臃肿无用代码，与 Vibe Coding 主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/bao-yu-ai-code-review-should-split-into-design-review-and-runtim.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/divergent-tasks-human-design-gate.md",
+      "topics/computer-use.md",
+      "topics/agents-md-token-efficiency.md",
+      "topics/vibe-coding-memory-paradox.md"
+    ],
+    "selection_reasons": {
+      "topics/divergent-tasks-human-design-gate.md": "帖文主张实现前先审查设计，与“发散任务先人审设计”主题高度相关。",
+      "topics/computer-use.md": "帖文明确提到使用 Computer Use/Browser Use 在本机实际运行并验证代码。",
+      "topics/agents-md-token-efficiency.md": "帖文批评传统 AI 代码审查浪费 Token，与 Token 效率主题相关。",
+      "topics/vibe-coding-memory-paradox.md": "帖文提到按 AI 建议“vibe”实现可能导致臃肿无用代码，与 Vibe Coding 主题相关。"
+    },
+    "notes": "所有主张均源自所提供帖文，未引入外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/bao-yu-ai-code-review-should-split-into-design-review-and-runtim.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

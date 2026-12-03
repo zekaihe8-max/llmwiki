@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/workflows-before-agents.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/multiagent-infra-four-problems.md"
+  ],
+  "selection_reasons": {
+    "topics/workflows-before-agents.md": "首日 Claude Code 一则的核心正是让 Claude 写出运行时执行的工作流脚本，用 agent()、pipeline()、parallel() 调度整组 subagent，把编排从模型上下文移到脚本层，与该主题直接对应。",
+    "topics/context-engineering-for-agents.md": "动态工作流只有最终答案回到主上下文，程序化工具调用则过滤中间结果、只把最终打印内容送回模型，两则都在做上下文取舍，与该主题贴合。",
+    "topics/multiagent-infra-four-problems.md": "文章涉及并行子 Agent 的调度与独立上下文（默认最多同时运行 16 个 Agent），属于多智能体基建层面，但文章未涉及该主题所讨论的四道问题，仅部分相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "首日 Claude Code 一则的核心正是让 Claude 写出运行时执行的工作流脚本，用 agent()、pipeline()、parallel() 调度整组 subagent，把编排从模型上下文移到脚本层，与该主题直接对应。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "动态工作流只有最终答案回到主上下文，程序化工具调用则过滤中间结果、只把最终打印内容送回模型，两则都在做上下文取舍，与该主题贴合。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "文章涉及并行子 Agent 的调度与独立上下文（默认最多同时运行 16 个 Agent），属于多智能体基建层面，但文章未涉及该主题所讨论的四道问题，仅部分相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "原文含一条 @adocomplete 的 11 月 30 日预告帖，称今年要做得更大、31 天次日开始；功能行为、版本要求与计划说明均来自帖文及其引用，未做额外核实。原 digest 标题写作「Advent of Claude」，本文件写作「Advent of Claude 2026」，以免被当成 2026 年推出的新产品。"
+}

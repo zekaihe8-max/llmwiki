@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:21:55.957Z",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+  "slug": "aefb1c9234289f7f",
+  "content_hash": "790d81ffdd2593cc495160767c635676f402533cdeab84dfbb72726d4c59f478",
+  "source": {
+    "path": "sources/articles/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-re.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章称 CellGemma 小型化，可在单台现代工作站 GPU 上运行大规模虚拟筛选，贴近本地 GPU 算力解锁。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章突出轻量开放模型可本地运行，虽不是助手模型，但属于本地小模型能力范围。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章强调 CellGemma 以 Apache 2.0 开放发布，与开放权重或开放模型议题一致。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章强调 CellGemma 以 Apache 2.0 开放发布，与开放权重或开放模型议题一致。",
+    "topics/gpu-ai-compute-unlock.md": "文章称 CellGemma 小型化，可在单台现代工作站 GPU 上运行大规模虚拟筛选，贴近本地 GPU 算力解锁。",
+    "topics/local-open-assistant-models.md": "文章突出轻量开放模型可本地运行，虽不是助手模型，但属于本地小模型能力范围。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-re.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/local-open-assistant-models.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "文章强调 CellGemma 以 Apache 2.0 开放发布，与开放权重或开放模型议题一致。",
+      "topics/gpu-ai-compute-unlock.md": "文章称 CellGemma 小型化，可在单台现代工作站 GPU 上运行大规模虚拟筛选，贴近本地 GPU 算力解锁。",
+      "topics/local-open-assistant-models.md": "文章突出轻量开放模型可本地运行，虽不是助手模型，但属于本地小模型能力范围。"
+    },
+    "notes": "Source.resource: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma; raw slug: aefb1c9234289f7f",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-re.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

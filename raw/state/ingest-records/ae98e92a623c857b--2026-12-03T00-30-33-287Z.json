@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:30:33.287Z",
+  "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
+  "slug": "ae98e92a623c857b",
+  "content_hash": "a1dd1e8f018b908db2c0e14c5b43bb0d57c0553144d32b666ffa129f80468ec7",
+  "source": {
+    "path": "sources/articles/voxyz-on-headless-e2e-and-digital-twins.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/software-factory.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖文讨论 Agent 规模化工程中的高频提交、验证瓶颈与测试策略。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "帖文关注以 Agent 和自动化测试支撑软件交付流水线。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/software-factory.md": "帖文关注以 Agent 和自动化测试支撑软件交付流水线。",
+    "topics/agent-scaled-engineering.md": "帖文讨论 Agent 规模化工程中的高频提交、验证瓶颈与测试策略。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/voxyz-on-headless-e2e-and-digital-twins.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/software-factory.md",
+      "topics/agent-scaled-engineering.md"
+    ],
+    "selection_reasons": {
+      "topics/software-factory.md": "帖文关注以 Agent 和自动化测试支撑软件交付流水线。",
+      "topics/agent-scaled-engineering.md": "帖文讨论 Agent 规模化工程中的高频提交、验证瓶颈与测试策略。"
+    },
+    "notes": "已复用现有主题，未新建主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/voxyz-on-headless-e2e-and-digital-twins.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

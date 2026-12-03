@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-03T00:23:32.908Z",
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "slug": "0578a492dd719d53",
+  "content_hash": "3fa01dcbb34ad93faa3ef2f88fcfc6b30d0c6883789f1260bd083506a841666a",
+  "source": {
+    "path": "sources/articles/openai-and-aws-expand-partnership-at-re-invent.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/software-factory.md",
+    "topics/confidential-computing-cloud-ai.md",
+    "topics/cyber-research-models-without-jailbreak.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "AWS AI Factories 让客户在自己的数据中心内运行前沿模型，并强调安全边界，符合该主题的云与机密场景。"
+    },
+    {
+      "path": "topics/cyber-research-models-without-jailbreak.md",
+      "action": "unchanged",
+      "reason": "文章重点包括用于红队、渗透测试和漏洞修复验证的 Cyber 模型与 Daybreak 工具链。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "帖文强调把企业 AI 项目投入生产、联合工程支持与自有数据中心部署，与该主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/software-factory.md": "帖文强调把企业 AI 项目投入生产、联合工程支持与自有数据中心部署，与该主题最接近。",
+    "topics/confidential-computing-cloud-ai.md": "AWS AI Factories 让客户在自己的数据中心内运行前沿模型，并强调安全边界，符合该主题的云与机密场景。",
+    "topics/cyber-research-models-without-jailbreak.md": "文章重点包括用于红队、渗透测试和漏洞修复验证的 Cyber 模型与 Daybreak 工具链。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/openai-and-aws-expand-partnership-at-re-invent.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/software-factory.md",
+      "topics/confidential-computing-cloud-ai.md",
+      "topics/cyber-research-models-without-jailbreak.md"
+    ],
+    "selection_reasons": {
+      "topics/software-factory.md": "帖文强调把企业 AI 项目投入生产、联合工程支持与自有数据中心部署，与该主题最接近。",
+      "topics/confidential-computing-cloud-ai.md": "AWS AI Factories 让客户在自己的数据中心内运行前沿模型，并强调安全边界，符合该主题的云与机密场景。",
+      "topics/cyber-research-models-without-jailbreak.md": "文章重点包括用于红队、渗透测试和漏洞修复验证的 Cyber 模型与 Daybreak 工具链。"
+    },
+    "notes": "Source.resource: https://openai.com/index/openai-aws-reinvent-2026",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/openai-and-aws-expand-partnership-at-re-invent.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
