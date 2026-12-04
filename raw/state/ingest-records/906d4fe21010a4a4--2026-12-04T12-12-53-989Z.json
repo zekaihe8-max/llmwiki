@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:12:53.989Z",
+  "url": "https://github.com/wespreadjam/openaeo",
+  "slug": "906d4fe21010a4a4",
+  "content_hash": "cace331d92a2e3ad42af8dbf67499c7453a520b041a160bac1ddf475798d1813",
+  "source": {
+    "path": "sources/articles/openaeo-free-open-source-aeo-audit-skill-and-knowledge-base.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/geo-personal-website-first-step.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "OpenAEO 以编程代理技能/插件形式分发，和 Agent Skill 编写主题直接相关。"
+    },
+    {
+      "path": "topics/geo-personal-website-first-step.md",
+      "action": "unchanged",
+      "reason": "该文涉及 GEO/答案引擎优化的早期基础步骤，与 OpenAEO 的 AEO 审计主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/geo-personal-website-first-step.md": "该文涉及 GEO/答案引擎优化的早期基础步骤，与 OpenAEO 的 AEO 审计主题最接近。",
+    "topics/agent-skill-authoring.md": "OpenAEO 以编程代理技能/插件形式分发，和 Agent Skill 编写主题直接相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/openaeo-free-open-source-aeo-audit-skill-and-knowledge-base.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/geo-personal-website-first-step.md",
+      "topics/agent-skill-authoring.md"
+    ],
+    "selection_reasons": {
+      "topics/geo-personal-website-first-step.md": "该文涉及 GEO/答案引擎优化的早期基础步骤，与 OpenAEO 的 AEO 审计主题最接近。",
+      "topics/agent-skill-authoring.md": "OpenAEO 以编程代理技能/插件形式分发，和 Agent Skill 编写主题直接相关。"
+    },
+    "notes": "Article claims are attributed with ‘帖文称’ where appropriate; no new topic created.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/openaeo-free-open-source-aeo-audit-skill-and-knowledge-base.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

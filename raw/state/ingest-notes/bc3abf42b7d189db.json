@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ux-dx-and-ax.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/image-generation-pose-reference-libraries.md"
+  ],
+  "selection_reasons": {
+    "topics/ux-dx-and-ax.md": "CLI 的终端与 Agent 调用体验属于开发者体验和 AX 议题。",
+    "topics/open-weight-frontier-models.md": "帖文提到图片模型可能开源，与开放权重前沿模型话题相关。",
+    "topics/image-generation-pose-reference-libraries.md": "内容涉及 Ideogram 的图像生成能力与质量，但本帖重点在 CLI。"
+  },
+  "topics": [
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "CLI 的终端与 Agent 调用体验属于开发者体验和 AX 议题。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文提到图片模型可能开源，与开放权重前沿模型话题相关。"
+    },
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "内容涉及 Ideogram 的图像生成能力与质量，但本帖重点在 CLI。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Article includes an embedded Ideogram post; subscription and open-source claims are presented as post or rumor."
+}

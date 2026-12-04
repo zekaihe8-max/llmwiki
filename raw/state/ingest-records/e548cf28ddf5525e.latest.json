@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:10:13.419Z",
+  "url": "https://x.com/shao__meng/status/2128687306794283366",
+  "slug": "e548cf28ddf5525e",
+  "content_hash": "cc973a8cc66b1bbaddc1c5a633913d0cc1aec4546ec4ef4b44ba3bc5219d8e52",
+  "source": {
+    "path": "sources/articles/alibaba-tongyi-qianwen-open-sources-qwen4-35b-a3b-under-apache-2.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/local-open-assistant-models.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "单卡运行与消费级部署涉及消费级 GPU AI 算力解锁。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文中提到量化后可在单卡运行，并列出 llama.cpp、Ollama 等本地推理栈，属于本地开放助手模型范畴。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "本文核心是 Apache 2.0 开放权重前沿模型 Qwen4-35B-A3B 的发布与规格，直接命中该主题。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "文中将 Qwen4-35B-A3B 与 Qwen3.8-Flash-Next 及 Qwen4-Max 做体量与性能对比，涉及 Pro 与 Flash 模型策略。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "本文核心是 Apache 2.0 开放权重前沿模型 Qwen4-35B-A3B 的发布与规格，直接命中该主题。",
+    "topics/pro-vs-flash-model-strategy.md": "文中将 Qwen4-35B-A3B 与 Qwen3.8-Flash-Next 及 Qwen4-Max 做体量与性能对比，涉及 Pro 与 Flash 模型策略。",
+    "topics/local-open-assistant-models.md": "文中提到量化后可在单卡运行，并列出 llama.cpp、Ollama 等本地推理栈，属于本地开放助手模型范畴。",
+    "topics/gpu-ai-compute-unlock.md": "单卡运行与消费级部署涉及消费级 GPU AI 算力解锁。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/alibaba-tongyi-qianwen-open-sources-qwen4-35b-a3b-under-apache-2.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/pro-vs-flash-model-strategy.md",
+      "topics/local-open-assistant-models.md",
+      "topics/gpu-ai-compute-unlock.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "本文核心是 Apache 2.0 开放权重前沿模型 Qwen4-35B-A3B 的发布与规格，直接命中该主题。",
+      "topics/pro-vs-flash-model-strategy.md": "文中将 Qwen4-35B-A3B 与 Qwen3.8-Flash-Next 及 Qwen4-Max 做体量与性能对比，涉及 Pro 与 Flash 模型策略。",
+      "topics/local-open-assistant-models.md": "文中提到量化后可在单卡运行，并列出 llama.cpp、Ollama 等本地推理栈，属于本地开放助手模型范畴。",
+      "topics/gpu-ai-compute-unlock.md": "单卡运行与消费级部署涉及消费级 GPU AI 算力解锁。"
+    },
+    "notes": "所有主题均保持 unchanged，未创建新主题；所有事实仅来源于所提供的帖文内容。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/alibaba-tongyi-qianwen-open-sources-qwen4-35b-a3b-under-apache-2.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

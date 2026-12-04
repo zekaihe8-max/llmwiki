@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T11:59:42.941Z",
+  "url": "https://x.com/vista8/status/2128718219104195037",
+  "slug": "13960c7b3932a4bd",
+  "content_hash": "2801788de78d56d82e35b5a5ad76fd32f65227c6ce8fc796d8556c56a6bef1d3",
+  "source": {
+    "path": "sources/articles/vista8-plans-screenshot-tool-rockshot.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/reuse-before-write.md",
+    "topics/ai-assisted-clipping-and-notes.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "截图、录屏生成 GIF 和剪贴板应用 ClipMark 与媒体捕获、剪藏和笔记场景最接近。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "帖文明确以开源项目 Snapzy 为底并计划融合 ClipMark，符合先复用再编写的思路。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/reuse-before-write.md": "帖文明确以开源项目 Snapzy 为底并计划融合 ClipMark，符合先复用再编写的思路。",
+    "topics/ai-assisted-clipping-and-notes.md": "截图、录屏生成 GIF 和剪贴板应用 ClipMark 与媒体捕获、剪藏和笔记场景最接近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/vista8-plans-screenshot-tool-rockshot.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/reuse-before-write.md",
+      "topics/ai-assisted-clipping-and-notes.md"
+    ],
+    "selection_reasons": {
+      "topics/reuse-before-write.md": "帖文明确以开源项目 Snapzy 为底并计划融合 ClipMark，符合先复用再编写的思路。",
+      "topics/ai-assisted-clipping-and-notes.md": "截图、录屏生成 GIF 和剪贴板应用 ClipMark 与媒体捕获、剪藏和笔记场景最接近。"
+    },
+    "notes": "未引入文章外事实；对计划性内容使用“帖文称”。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/vista8-plans-screenshot-tool-rockshot.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

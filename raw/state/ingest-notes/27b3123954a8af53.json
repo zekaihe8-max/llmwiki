@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-auto-mode.md",
+    "topics/agent-identity-platform-keys.md",
+    "topics/computer-use.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-auto-mode.md": "帖文核心是 Agent 自动发布与评论，与“智能体自动模式”主题直接相关，现有主题已覆盖，无需新建。",
+    "topics/agent-identity-platform-keys.md": "涉及平台 CLI 与 Agent 身份/握钥，属于现有“Agent 身份与平台握钥”范畴，无需新建。",
+    "topics/computer-use.md": "Agent 通过 CLI 操作平台属于 Computer Use 范畴，现有主题已覆盖。",
+    "topics/agent-scaled-engineering.md": "文中提到大量 AI 评论和自动化机器人上线，涉及智能体规模化部署，现有主题已覆盖。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 Agent 自动发布与评论，与“智能体自动模式”主题直接相关，现有主题已覆盖，无需新建。"
+    },
+    {
+      "path": "topics/agent-identity-platform-keys.md",
+      "action": "unchanged",
+      "reason": "涉及平台 CLI 与 Agent 身份/握钥，属于现有“Agent 身份与平台握钥”范畴，无需新建。"
+    },
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "Agent 通过 CLI 操作平台属于 Computer Use 范畴，现有主题已覆盖。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文中提到大量 AI 评论和自动化机器人上线，涉及智能体规模化部署，现有主题已覆盖。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均标注为帖文称，未独立核实抖音 CLI 是否真实开放及其是否为国内首个。"
+}

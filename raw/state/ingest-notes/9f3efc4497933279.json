@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/multi-harness-router-vs-personal-dispatch.md"
+  ],
+  "selection_reasons": {
+    "topics/harness-comparison-beyond-tokens.md": "文章核心是不同 Harness 与思考档位如何影响同一模型的实际表现，与该主题最接近。",
+    "topics/multi-harness-router-vs-personal-dispatch.md": "文章提到在同一工作台中切换 Claude Code、DSH、Codex 等 Harness，涉及多 Harness 使用方式。"
+  },
+  "topics": [
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文章核心是不同 Harness 与思考档位如何影响同一模型的实际表现，与该主题最接近。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "文章提到在同一工作台中切换 Claude Code、DSH、Codex 等 Harness，涉及多 Harness 使用方式。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未新增主题；仅复用既有主题。"
+}

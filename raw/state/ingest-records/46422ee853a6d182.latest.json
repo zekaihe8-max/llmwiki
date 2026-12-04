@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:03:44.377Z",
+  "url": "https://x.com/xiaomovps/status/2128753487165239440",
+  "slug": "46422ee853a6d182",
+  "content_hash": "35d3a6fdd0f4497ba170405825f808eb1fd895e84ac2fde501e95867e24ef9b7",
+  "source": {
+    "path": "sources/articles/google-ai-pro-quota-not-enough-gemini-pool-splitting-dual-end-sy.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/usage-limit-ab-tests.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "文章重点讲 Antigravity 的上下文清理、模型选型和省额设置，属于编程 Agent 的 Token 与额度节省主题。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "文章围绕 5 小时窗口、周额度和不同额度池的使用体验展开，贴合编程 Agent 体验与额度主题。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章讨论如何把 Google AI Pro 会员用得更耐用、更回本，属于高端 AI 订阅价值主题。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "文章涉及 Gemini/App、Antigravity 等使用上限与刷新机制，可作为用量上限相关主题参考。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "文章重点讲 Antigravity 的上下文清理、模型选型和省额设置，属于编程 Agent 的 Token 与额度节省主题。",
+    "topics/coding-agent-ux-vs-quota.md": "文章围绕 5 小时窗口、周额度和不同额度池的使用体验展开，贴合编程 Agent 体验与额度主题。",
+    "topics/usage-limit-ab-tests.md": "文章涉及 Gemini/App、Antigravity 等使用上限与刷新机制，可作为用量上限相关主题参考。",
+    "topics/premium-ai-subscription-value.md": "文章讨论如何把 Google AI Pro 会员用得更耐用、更回本，属于高端 AI 订阅价值主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-ai-pro-quota-not-enough-gemini-pool-splitting-dual-end-sy.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/usage-limit-ab-tests.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/coding-agent-token-saving-tooling.md": "文章重点讲 Antigravity 的上下文清理、模型选型和省额设置，属于编程 Agent 的 Token 与额度节省主题。",
+      "topics/coding-agent-ux-vs-quota.md": "文章围绕 5 小时窗口、周额度和不同额度池的使用体验展开，贴合编程 Agent 体验与额度主题。",
+      "topics/usage-limit-ab-tests.md": "文章涉及 Gemini/App、Antigravity 等使用上限与刷新机制，可作为用量上限相关主题参考。",
+      "topics/premium-ai-subscription-value.md": "文章讨论如何把 Google AI Pro 会员用得更耐用、更回本，属于高端 AI 订阅价值主题。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-ai-pro-quota-not-enough-gemini-pool-splitting-dual-end-sy.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

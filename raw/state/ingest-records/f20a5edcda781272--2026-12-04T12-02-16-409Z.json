@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:02:16.409Z",
+  "url": "https://x.com/op7418/status/2128659015597252760",
+  "slug": "f20a5edcda781272",
+  "content_hash": "0e8bc589bb151f1a59a9a3deab177277542787174cfa677fee092d08c77f67dd",
+  "source": {
+    "path": "sources/articles/rex-goes-live-without-invite-making-any-machine-feel-like-localh.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/phone-own-server-agent-workbench.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/managed-over-selfhosted-proxy-nodes.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/managed-over-selfhosted-proxy-nodes.md",
+      "action": "unchanged",
+      "reason": "Rex 由 superlogical 公开托管、无需邀请，契合托管服务优于自建自运维的取舍思路。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "Rex 连接跨平台远程机器，与讨论云/远程环境隔离、备份、连通性问题的主题相关。"
+    },
+    {
+      "path": "topics/phone-own-server-agent-workbench.md",
+      "action": "unchanged",
+      "reason": "两者都涉及用手机/客户端连接自有服务器，把远端机器当作本地工作台来操控。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/phone-own-server-agent-workbench.md": "两者都涉及用手机/客户端连接自有服务器，把远端机器当作本地工作台来操控。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "Rex 连接跨平台远程机器，与讨论云/远程环境隔离、备份、连通性问题的主题相关。",
+    "topics/managed-over-selfhosted-proxy-nodes.md": "Rex 由 superlogical 公开托管、无需邀请，契合托管服务优于自建自运维的取舍思路。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/rex-goes-live-without-invite-making-any-machine-feel-like-localh.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/phone-own-server-agent-workbench.md",
+      "topics/personal-agent-cloud-env-pitfalls.md",
+      "topics/managed-over-selfhosted-proxy-nodes.md"
+    ],
+    "selection_reasons": {
+      "topics/phone-own-server-agent-workbench.md": "两者都涉及用手机/客户端连接自有服务器，把远端机器当作本地工作台来操控。",
+      "topics/personal-agent-cloud-env-pitfalls.md": "Rex 连接跨平台远程机器，与讨论云/远程环境隔离、备份、连通性问题的主题相关。",
+      "topics/managed-over-selfhosted-proxy-nodes.md": "Rex 由 superlogical 公开托管、无需邀请，契合托管服务优于自建自运维的取舍思路。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/rex-goes-live-without-invite-making-any-machine-feel-like-localh.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

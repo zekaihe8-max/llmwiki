@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:14:39.858Z",
+  "url": "https://x.com/Gorden_Sun/status/2128760787955241152",
+  "slug": "bc3abf42b7d189db",
+  "content_hash": "9005d784f7d601c0077d8331a7fb7026bdc1f435f09aedee414dd5099699b42a",
+  "source": {
+    "path": "sources/articles/ideogram-launches-an-agent-oriented-cli.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ux-dx-and-ax.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/image-generation-pose-reference-libraries.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "内容涉及 Ideogram 的图像生成能力与质量，但本帖重点在 CLI。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文提到图片模型可能开源，与开放权重前沿模型话题相关。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "CLI 的终端与 Agent 调用体验属于开发者体验和 AX 议题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ux-dx-and-ax.md": "CLI 的终端与 Agent 调用体验属于开发者体验和 AX 议题。",
+    "topics/open-weight-frontier-models.md": "帖文提到图片模型可能开源，与开放权重前沿模型话题相关。",
+    "topics/image-generation-pose-reference-libraries.md": "内容涉及 Ideogram 的图像生成能力与质量，但本帖重点在 CLI。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/ideogram-launches-an-agent-oriented-cli.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ux-dx-and-ax.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/image-generation-pose-reference-libraries.md"
+    ],
+    "selection_reasons": {
+      "topics/ux-dx-and-ax.md": "CLI 的终端与 Agent 调用体验属于开发者体验和 AX 议题。",
+      "topics/open-weight-frontier-models.md": "帖文提到图片模型可能开源，与开放权重前沿模型话题相关。",
+      "topics/image-generation-pose-reference-libraries.md": "内容涉及 Ideogram 的图像生成能力与质量，但本帖重点在 CLI。"
+    },
+    "notes": "Article includes an embedded Ideogram post; subscription and open-source claims are presented as post or rumor.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/ideogram-launches-an-agent-oriented-cli.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

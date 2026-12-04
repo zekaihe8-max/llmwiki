@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:13:41.712Z",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "slug": "1ceec18528e49475",
+  "content_hash": "bd6e8125b17958d95bbbe2862440150643e36303462eff7330b665653ad73a25",
+  "source": {
+    "path": "sources/articles/unsloth-s-dynamic-3-quants-qwen4-35b-a3b-gguf-and-the-sota-claim.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "“SOTA”是在 Terminal Bench、DeepSWE 上“表现最佳”的自我宣称，缺少数据与第三方复现，正对应该话题强调审视官方分数的立场。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "消费级 GPU 运行模型离不开量化版本。帖子发布的是 GGUF 格式的 Dynamic 量化，直接属于这一话题。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "Unsloth 量化的是 Qwen4-35B-A3B 的开放权重模型，属于开源生态围绕开放权重模型做格式适配。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "消费级 GPU 运行模型离不开量化版本。帖子发布的是 GGUF 格式的 Dynamic 量化，直接属于这一话题。",
+    "topics/open-weight-frontier-models.md": "Unsloth 量化的是 Qwen4-35B-A3B 的开放权重模型，属于开源生态围绕开放权重模型做格式适配。",
+    "topics/community-evals-vs-score-hype.md": "“SOTA”是在 Terminal Bench、DeepSWE 上“表现最佳”的自我宣称，缺少数据与第三方复现，正对应该话题强调审视官方分数的立场。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/unsloth-s-dynamic-3-quants-qwen4-35b-a3b-gguf-and-the-sota-claim.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/community-evals-vs-score-hype.md"
+    ],
+    "selection_reasons": {
+      "topics/gpu-ai-compute-unlock.md": "消费级 GPU 运行模型离不开量化版本。帖子发布的是 GGUF 格式的 Dynamic 量化，直接属于这一话题。",
+      "topics/open-weight-frontier-models.md": "Unsloth 量化的是 Qwen4-35B-A3B 的开放权重模型，属于开源生态围绕开放权重模型做格式适配。",
+      "topics/community-evals-vs-score-hype.md": "“SOTA”是在 Terminal Bench、DeepSWE 上“表现最佳”的自我宣称，缺少数据与第三方复现，正对应该话题强调审视官方分数的立场。"
+    },
+    "notes": "来源抓取内容仅为集合条目的说明文字与集合链接，帖子本身没有技术细节或实测数据。SOTA、Terminal Bench、DeepSWE 和 512K 上下文等说法都是 Unsloth 自述，未核实。集合页面另有数字 153，没有标签，含义不明，故未使用。摘要与 bullet 只使用来源中出现的 “Dynamic 3 / v3.1 / v3.0 / SOTA / Terminal Bench / DeepSWE / 512K context / 15 items / Updated about 10 hours ago”，以及 URL 标题中的仓库名。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/unsloth-s-dynamic-3-quants-qwen4-35b-a3b-gguf-and-the-sota-claim.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

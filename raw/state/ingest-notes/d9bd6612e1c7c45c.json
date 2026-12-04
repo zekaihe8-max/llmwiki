@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/enterprise-ai-digital-employee-headcount.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "文章讨论 Claude Code 在企业开发团队中的规模化工程收益与生命周期影响，与该主题最接近。",
+    "topics/software-factory.md": "报告以软件开发生命周期、交付吞吐和现代化为背景，属于软件生产工程化议题。",
+    "topics/tasks-confidently-handed-to-ai.md": "文章区分 Claude Code 可承担的常规、边界清晰任务与人类需保留的判断，与该主题相关。",
+    "topics/enterprise-ai-digital-employee-headcount.md": "文章涉及企业开发人员、DevOps 人员规模、工时价值与编制未裁减，可用于企业 AI 采用与编制讨论。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章讨论 Claude Code 在企业开发团队中的规模化工程收益与生命周期影响，与该主题最接近。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "报告以软件开发生命周期、交付吞吐和现代化为背景，属于软件生产工程化议题。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文章区分 Claude Code 可承担的常规、边界清晰任务与人类需保留的判断，与该主题相关。"
+    },
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "文章涉及企业开发人员、DevOps 人员规模、工时价值与编制未裁减，可用于企业 AI 采用与编制讨论。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

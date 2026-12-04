@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/local-open-assistant-models.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章核心是 Apache 2.0 开放权重的前沿模型 Qwen4-35B-A3B，直接对应该主题。",
+    "topics/local-open-assistant-models.md": "帖文重点介绍 18GB 显存本地部署与 Unsloth 指南，属于本地开放助手模型范畴。",
+    "topics/gpu-ai-compute-unlock.md": "涉及消费级 RTX 5090 与 18GB 显存运行大模型，属于消费级 GPU AI 算力解锁。",
+    "topics/public-benchmark-quality-scrutiny.md": "文中引用 Artificial Analysis 25 分等排名主张，需审慎看待公开榜单质量。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Apache 2.0 开放权重的前沿模型 Qwen4-35B-A3B，直接对应该主题。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "帖文重点介绍 18GB 显存本地部署与 Unsloth 指南，属于本地开放助手模型范畴。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "涉及消费级 RTX 5090 与 18GB 显存运行大模型，属于消费级 GPU AI 算力解锁。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文中引用 Artificial Analysis 25 分等排名主张，需审慎看待公开榜单质量。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有未经独立核实的性能与排名主张均已用「帖文称」标注。"
+}

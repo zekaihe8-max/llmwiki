@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:13:16.633Z",
+  "url": "https://x.com/dingyi/status/2128699583324995934",
+  "slug": "5ccb5375a47dd3d5",
+  "content_hash": "3fa0d89d0c1e89c721e97134572d95fb7e61de4195ce1d9bda4ce1884b8fe9cd",
+  "source": {
+    "path": "sources/articles/aeo-skill-customer-acquisition-via-ai-app-directories.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skills-open-standard.md",
+    "topics/geo-personal-website-first-step.md",
+    "topics/agent-skill-authoring.md",
+    "topics/ai-product-self-rec-amplify.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "涉及 Agent Skill 的编写与分发，与 AEO skill 推荐相关。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 AEO skill 与 Agent Skills 安装使用，直接相关。"
+    },
+    {
+      "path": "topics/ai-product-self-rec-amplify.md",
+      "action": "unchanged",
+      "reason": "通过 AI 应用目录自我推荐获客，与 AI 产品自荐放大相关。"
+    },
+    {
+      "path": "topics/geo-personal-website-first-step.md",
+      "action": "unchanged",
+      "reason": "AEO/GEO 属于面向 AI 引擎的优化获客，与该主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skills-open-standard.md": "帖文核心是 AEO skill 与 Agent Skills 安装使用，直接相关。",
+    "topics/geo-personal-website-first-step.md": "AEO/GEO 属于面向 AI 引擎的优化获客，与该主题相近。",
+    "topics/agent-skill-authoring.md": "涉及 Agent Skill 的编写与分发，与 AEO skill 推荐相关。",
+    "topics/ai-product-self-rec-amplify.md": "通过 AI 应用目录自我推荐获客，与 AI 产品自荐放大相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/aeo-skill-customer-acquisition-via-ai-app-directories.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skills-open-standard.md",
+      "topics/geo-personal-website-first-step.md",
+      "topics/agent-skill-authoring.md",
+      "topics/ai-product-self-rec-amplify.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skills-open-standard.md": "帖文核心是 AEO skill 与 Agent Skills 安装使用，直接相关。",
+      "topics/geo-personal-website-first-step.md": "AEO/GEO 属于面向 AI 引擎的优化获客，与该主题相近。",
+      "topics/agent-skill-authoring.md": "涉及 Agent Skill 的编写与分发，与 AEO skill 推荐相关。",
+      "topics/ai-product-self-rec-amplify.md": "通过 AI 应用目录自我推荐获客，与 AI 产品自荐放大相关。"
+    },
+    "notes": "营收 600 万美元 ARR 及获客效果为帖文未经独立核实的主张，已在摘要中用「帖文称/声称」限定。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/aeo-skill-customer-acquisition-via-ai-app-directories.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

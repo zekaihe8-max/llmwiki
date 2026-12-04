@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/on-chip-agent-runtime.md",
+    "topics/china-open-source-lead-us-compute.md"
+  ],
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "MiniCPM5 主打手机本地运行的开放小模型，直接对应该主题。",
+    "topics/open-weight-frontier-models.md": "权重以 Apache 2.0 开放并强调能力密度，契合开放权重模型的主题。",
+    "topics/on-chip-agent-runtime.md": "端侧智能体运行、内存/闪存读取与 tokens/s 表现属于芯片上的 Agent Runtime 范畴。",
+    "topics/china-open-source-lead-us-compute.md": "面壁为中国开源方，帖文以能力对比 Meta、Google、Qwen 呈现，契合中国开源领先主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "MiniCPM5 主打手机本地运行的开放小模型，直接对应该主题。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "权重以 Apache 2.0 开放并强调能力密度，契合开放权重模型的主题。"
+    },
+    {
+      "path": "topics/on-chip-agent-runtime.md",
+      "action": "unchanged",
+      "reason": "端侧智能体运行、内存/闪存读取与 tokens/s 表现属于芯片上的 Agent Runtime 范畴。"
+    },
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "面壁为中国开源方，帖文以能力对比 Meta、Google、Qwen 呈现，契合中国开源领先主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "多数排名与分数为 Artificial Analysis 引用及面壁自测/帖文自述，未在源文之外独立核实；已在摘要中以「帖文称」标注。"
+}

@@ -1,5 +1,81 @@
 ## 2026-12-04
 
+* **创建 / Creation**: 归档 [Magpie 贡献墙动画：贡献者组成喜鹊](./sources/articles/magpie-contribution-wall-animation-contributors-form-a-magpie.md)。 / Filed [Magpie Contribution Wall Animation: Contributors Form a Magpie](./sources/articles/magpie-contribution-wall-animation-contributors-form-a-magpie.md).
+
+* **创建 / Creation**: 归档 [Mira.pro：本地运行的 100x 吞吐量智能体工作区](./sources/articles/mira-pro-local-first-agent-workspace-at-100x-throughput.md)。 / Filed [Mira.pro: Local-First Agent Workspace at 100x Throughput](./sources/articles/mira-pro-local-first-agent-workspace-at-100x-throughput.md).
+
+* **创建 / Creation**: 归档 [Ideogram 推出面向 Agent 的 CLI](./sources/articles/ideogram-launches-an-agent-oriented-cli.md)。 / Filed [Ideogram Launches an Agent-Oriented CLI](./sources/articles/ideogram-launches-an-agent-oriented-cli.md).
+
+* **创建 / Creation**: 归档 [Qwen4-35B-A3B 本地档](./sources/articles/qwen4-35b-a3b-local-archive.md)。 / Filed [Qwen4-35B-A3B Local Archive](./sources/articles/qwen4-35b-a3b-local-archive.md).
+
+* **创建 / Creation**: 归档 [Unsloth Dynamic 3 量化：Qwen4-35B-A3B-GGUF 与 SOTA 宣称](./sources/articles/unsloth-s-dynamic-3-quants-qwen4-35b-a3b-gguf-and-the-sota-claim.md)。 / Filed [Unsloth's Dynamic 3 quants: Qwen4-35B-A3B-GGUF and the SOTA claim](./sources/articles/unsloth-s-dynamic-3-quants-qwen4-35b-a3b-gguf-and-the-sota-claim.md).
+
+* **创建 / Creation**: 归档 [AEO 技能：通过 AI 应用目录获客](./sources/articles/aeo-skill-customer-acquisition-via-ai-app-directories.md)。 / Filed [AEO Skill: Customer Acquisition via AI App Directories](./sources/articles/aeo-skill-customer-acquisition-via-ai-app-directories.md).
+
+* **创建 / Creation**: 归档 [OpenAEO：免费开源的 AEO 审计技能与知识库](./sources/articles/openaeo-free-open-source-aeo-audit-skill-and-knowledge-base.md)。 / Filed [OpenAEO: Free Open-Source AEO Audit Skill and Knowledge Base](./sources/articles/openaeo-free-open-source-aeo-audit-skill-and-knowledge-base.md).
+
+* **创建 / Creation**: 归档 [提示词该有点“狂”：对 AI 下达大胆指令](./sources/articles/prompts-should-feel-a-little-delusional-giving-ai-bold-instructi.md)。 / Filed [Prompts should feel a little delusional: giving AI bold instructions](./sources/articles/prompts-should-feel-a-little-delusional-giving-ai-bold-instructi.md).
+
+* **创建 / Creation**: 归档 [富士通 PHOTON 架构到底有多猛？](./sources/articles/how-strong-is-fujitsu-s-photon-architecture.md)。 / Filed [How Strong Is Fujitsu's PHOTON Architecture?](./sources/articles/how-strong-is-fujitsu-s-photon-architecture.md).
+
+* **创建 / Creation**: 归档 [面壁开源端侧智能体模型 MiniCPM5-15B-A2.5B](./sources/articles/openbmb-open-sources-on-device-agent-model-minicpm5-15b-a2-5b.md)。 / Filed [OpenBMB Open-Sources On-Device Agent Model MiniCPM5-15B-A2.5B](./sources/articles/openbmb-open-sources-on-device-agent-model-minicpm5-15b-a2-5b.md).
+
+* **创建 / Creation**: 归档 [MiniMax M4 登顶 Vals Index 开放权重模型榜首](./sources/articles/minimax-m4-tops-vals-index-open-weight-model-leaderboard.md)。 / Filed [MiniMax M4 Tops Vals Index Open-Weight Model Leaderboard](./sources/articles/minimax-m4-tops-vals-index-open-weight-model-leaderboard.md).
+
+* **创建 / Creation**: 归档 [带动态工作流的知识 wiki](./sources/articles/knowledge-wiki-with-a-dynamic-workflow.md)。 / Filed [Knowledge wiki with a dynamic workflow](./sources/articles/knowledge-wiki-with-a-dynamic-workflow.md).
+
+* **创建 / Creation**: 归档 [Anthropic 开源 Knowledge Wiki：先编后查的纯 Markdown 知识库](./sources/articles/anthropic-open-sources-knowledge-wiki-compile-then-query-markdow.md)。 / Filed [Anthropic Open-Sources Knowledge Wiki: Compile-Then-Query Markdown KB](./sources/articles/anthropic-open-sources-knowledge-wiki-compile-then-query-markdow.md).
+
+* **创建 / Creation**: 归档 [阿里通义千问开源 Qwen4-35B-A3B，Apache 2.0 权重与 1M 原生上下文](./sources/articles/alibaba-tongyi-qianwen-open-sources-qwen4-35b-a3b-under-apache-2.md)。 / Filed [Alibaba Tongyi Qianwen Open-Sources Qwen4-35B-A3B Under Apache 2.0 With 1M Native Context](./sources/articles/alibaba-tongyi-qianwen-open-sources-qwen4-35b-a3b-under-apache-2.md).
+
+* **创建 / Creation**: 归档 [Anthropic 委托 IDC 评估 Claude Code：开发团队平均省 46.7% 时间](./sources/articles/anthropic-commissioned-idc-report-claude-code-saves-development.md)。 / Filed [Anthropic-commissioned IDC report: Claude Code saves development teams 46.7% of time on average](./sources/articles/anthropic-commissioned-idc-report-claude-code-saves-development.md).
+
+* **创建 / Creation**: 归档 [代码重于文字：poteto 团队主张删掉代码库非结构化指令并用盲评消融验证](./sources/articles/code-over-text-poteto-team-advocates-deleting-unstructured-codeb.md)。 / Filed [Code over text: poteto team advocates deleting unstructured codebase instructions and validating with blinded ablation evals](./sources/articles/code-over-text-poteto-team-advocates-deleting-unstructured-codeb.md).
+
+* **创建 / Creation**: 归档 [星月写作 × Cola 联名网文小说 Skill](./sources/articles/xingyue-writing-cola-web-fiction-novel-skill.md)。 / Filed [Xingyue Writing × Cola Web Fiction Novel Skill](./sources/articles/xingyue-writing-cola-web-fiction-novel-skill.md).
+
+* **创建 / Creation**: 归档 [星月写作 × Cola 联名网文小说 Skill 发布](./sources/articles/xingyue-writing-cola-joint-web-novel-skill-released.md)。 / Filed [Xingyue Writing × Cola Joint Web Novel Skill Released](./sources/articles/xingyue-writing-cola-joint-web-novel-skill-released.md).
+
+* **创建 / Creation**: 归档 [创业第二年，我们的 2026](./sources/articles/year-two-of-the-startup-our-2026.md)。 / Filed [Year Two of the Startup: Our 2026](./sources/articles/year-two-of-the-startup-our-2026.md).
+
+* **创建 / Creation**: 归档 [马斯克得州股东大会发布「加速走向极度富足（AAA）」新愿景，特斯拉押注机器人与无人车](./sources/articles/musk-unveils-accelerate-toward-extreme-abundance-aaa-vision-at-t.md)。 / Filed [Musk Unveils "Accelerate Toward Extreme Abundance (AAA)" Vision at Texas Shareholder Meeting, Betting Tesla on Robots and Robotaxis](./sources/articles/musk-unveils-accelerate-toward-extreme-abundance-aaa-vision-at-t.md).
+
+* **创建 / Creation**: 归档 [不搞互关、不追热点，一个月涨粉 9000：Write in Public 涨粉工作流](./sources/articles/growing-9-000-followers-in-a-month-without-follow-backs-or-trend.md)。 / Filed [Growing 9,000 Followers in a Month Without Follow-Backs or Trend-Chasing via Write in Public](./sources/articles/growing-9-000-followers-in-a-month-without-follow-backs-or-trend.md).
+
+* **创建 / Creation**: 归档 [Cine Director：AI 视频提示词导演 Skill](./sources/articles/cine-director-ai-video-prompt-director-agent-skill.md)。 / Filed [Cine Director: AI Video Prompt Director Agent Skill](./sources/articles/cine-director-ai-video-prompt-director-agent-skill.md).
+
+* **创建 / Creation**: 归档 [驯服视频 Agent：顶级创意工作者的 SKILL](./sources/articles/taming-the-video-agent-a-cine-director-skill-for-top-creative-wo.md)。 / Filed [Taming the Video Agent: A cine-director SKILL for Top Creative Work](./sources/articles/taming-the-video-agent-a-cine-director-skill-for-top-creative-wo.md).
+
+* **创建 / Creation**: 归档 [MiniMax M4 的上限取决于 Harness 与思考档位](./sources/articles/minimax-m4-s-ceiling-depends-on-the-harness-and-thinking-level.md)。 / Filed [MiniMax M4's Ceiling Depends on the Harness and Thinking Level](./sources/articles/minimax-m4-s-ceiling-depends-on-the-harness-and-thinking-level.md).
+
+* **创建 / Creation**: 归档 [千问 4 开源当天：24GB L4 接入 Pi Agent 实测](./sources/articles/qwen4-open-source-day-testing-on-a-24gb-l4-via-pi-agent.md)。 / Filed [Qwen4 open-source day: testing on a 24GB L4 via Pi Agent](./sources/articles/qwen4-open-source-day-testing-on-a-24gb-l4-via-pi-agent.md).
+
+* **创建 / Creation**: 归档 [Google AI Pro 额度不够用？Gemini 多池分流、双端同步与 Antigravity 省额实战指南](./sources/articles/google-ai-pro-quota-not-enough-gemini-pool-splitting-dual-end-sy.md)。 / Filed [Google AI Pro quota not enough? Gemini pool splitting, dual-end sync, and Antigravity quota-saving practical guide](./sources/articles/google-ai-pro-quota-not-enough-gemini-pool-splitting-dual-end-sy.md).
+
+* **创建 / Creation**: 归档 [实测MiniMax的2.7万亿大模型M4：至暗之后，终见曙光](./sources/articles/hands-on-minimax-s-2-7-trillion-parameter-model-m4-light-after-d.md)。 / Filed [Hands-on MiniMax's 2.7-Trillion-Parameter Model M4: Light After Darkness](./sources/articles/hands-on-minimax-s-2-7-trillion-parameter-model-m4-light-after-d.md).
+
+* **创建 / Creation**: 归档 [抖音百宝箱 huashu-douyin-kit：装进 AI 助手的抖音 Agent Skill](./sources/articles/douyin-treasure-box-huashu-douyin-kit-a-douyin-agent-skill-for-a.md)。 / Filed [Douyin Treasure Box huashu-douyin-kit: a Douyin Agent Skill for AI Assistants](./sources/articles/douyin-treasure-box-huashu-douyin-kit-a-douyin-agent-skill-for-a.md).
+
+* **创建 / Creation**: 归档 [抖音Cli发布！疯狂实测后，我给你做了个开源skill！](./sources/articles/douyin-cli-released-after-intense-testing-i-made-you-an-open-sou.md)。 / Filed [Douyin CLI Released! After Intense Testing, I Made You an Open-Source Skill!](./sources/articles/douyin-cli-released-after-intense-testing-i-made-you-an-open-sou.md).
+
+* **创建 / Creation**: 归档 [MiniMax M4 制作的飞行小游戏](./sources/articles/flying-mini-game-made-with-minimax-m4.md)。 / Filed [Flying Mini-Game Made with MiniMax M4](./sources/articles/flying-mini-game-made-with-minimax-m4.md).
+
+* **创建 / Creation**: 归档 [Rex 正式上线：无需邀请，让任意机器如同本地](./sources/articles/rex-goes-live-without-invite-making-any-machine-feel-like-localh.md)。 / Filed [Rex Goes Live Without Invite: Making Any Machine Feel Like Localhost](./sources/articles/rex-goes-live-without-invite-making-any-machine-feel-like-localh.md).
+
+* **创建 / Creation**: 归档 [Qwen4-35B-A3B 本地开放模型](./sources/articles/qwen4-35b-a3b-local-open-model.md)。 / Filed [Qwen4-35B-A3B Local Open Model](./sources/articles/qwen4-35b-a3b-local-open-model.md).
+
+* **创建 / Creation**: 归档 [他转了 poteto 的建议：删掉代码库里的非结构化文本](./sources/articles/poteto-suggests-deleting-unstructured-text-from-codebases.md)。 / Filed [Poteto suggests deleting unstructured text from codebases](./sources/articles/poteto-suggests-deleting-unstructured-text-from-codebases.md).
+
+* **创建 / Creation**: 归档 [给 Neon 装上抖音官方 CLI 的试用](./sources/articles/trying-douyin-s-official-cli-with-neon.md)。 / Filed [Trying Douyin's Official CLI with Neon](./sources/articles/trying-douyin-s-official-cli-with-neon.md).
+
+* **创建 / Creation**: 归档 [抖音开放 CLI，允许 Agent 自动发布与评论](./sources/articles/douyin-opens-cli-allowing-agents-to-auto-publish-and-comment.md)。 / Filed [Douyin Opens CLI, Allowing Agents to Auto-Publish and Comment](./sources/articles/douyin-opens-cli-allowing-agents-to-auto-publish-and-comment.md).
+
+* **创建 / Creation**: 归档 [向阳乔木拟做截图工具 rockshot](./sources/articles/vista8-plans-screenshot-tool-rockshot.md)。 / Filed [Vista8 Plans Screenshot Tool Rockshot](./sources/articles/vista8-plans-screenshot-tool-rockshot.md).
+
+* **创建 / Creation**: 归档 [抖音开放 CLI 安装指南](./sources/articles/douyin-open-cli-installation-guide.md)。 / Filed [Douyin Open CLI Installation Guide](./sources/articles/douyin-open-cli-installation-guide.md).
+
+* **创建 / Creation**: 归档 [抖音官方面向 Agent 的 CLI 发布：JSON 输出与 AI 分身回复](./sources/articles/douyin-launches-official-agent-oriented-cli-with-json-output-and.md)。 / Filed [Douyin Launches Official Agent-Oriented CLI with JSON Output and AI Avatar Replies](./sources/articles/douyin-launches-official-agent-oriented-cli-with-json-output-and.md).
+
 * **创建 / Creation**: 归档 [张立行：Minimax-M4 真实历史 Bug 盲测初评](./sources/articles/zhang-lixing-initial-blind-test-notes-on-minimax-m4.md)。 / Filed [Zhang Lixing: Initial blind-test notes on Minimax-M4](./sources/articles/zhang-lixing-initial-blind-test-notes-on-minimax-m4.md).
 
 * **创建 / Creation**: 归档 [向阳乔木：Opus 5.5 干活快于 Gemini 4 Neon，后者需更多微操](./sources/articles/xiangyang-qiaomu-opus-5-5-gets-work-done-faster-than-gemini-4-ne.md)。 / Filed [Xiangyang Qiaomu: Opus 5.5 Gets Work Done Faster Than Gemini 4 Neon, Latter Needs More Micro-management](./sources/articles/xiangyang-qiaomu-opus-5-5-gets-work-done-faster-than-gemini-4-ne.md).

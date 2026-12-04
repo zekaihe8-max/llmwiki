@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/lab-inference-serving-cost-efficiency.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "帖文核心是开放权重旗舰模型 M4 的发布、参数与实测表现。",
+    "topics/china-open-source-lead-us-compute.md": "帖文强调中国模型在算力约束下追赶前沿，并展示国产芯片推理成果。",
+    "topics/lab-inference-serving-cost-efficiency.md": "帖文重点讨论 M4 的价格、订阅额度、推理吞吐与国产卡服务效率。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文核心是开放权重旗舰模型 M4 的发布、参数与实测表现。"
+    },
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "帖文强调中国模型在算力约束下追赶前沿，并展示国产芯片推理成果。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文重点讨论 M4 的价格、订阅额度、推理吞吐与国产卡服务效率。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

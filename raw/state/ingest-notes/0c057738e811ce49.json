@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-identity-platform-keys.md",
+    "topics/agent-native-web-search.md",
+    "topics/agentic-video-editing.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-identity-platform-keys.md": "帖文涉及扫码登录与平台身份握钥，对应 Agent 与平台的身份与凭证管理。",
+    "topics/agent-native-web-search.md": "CLI 提供视频、图文、用户及以图搜图，属于面向 Agent 的联网搜索能力。",
+    "topics/agentic-video-editing.md": "工具可直接上传视频、设封面与话题，涉及智能体视频投稿与编辑相关工作流。",
+    "topics/ux-dx-and-ax.md": "输出全是 JSON、完全为 Agent 设计，体现面向 Agent 的体验（AX）与开发者体验（DX）。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-identity-platform-keys.md",
+      "action": "unchanged",
+      "reason": "帖文涉及扫码登录与平台身份握钥，对应 Agent 与平台的身份与凭证管理。"
+    },
+    {
+      "path": "topics/agent-native-web-search.md",
+      "action": "unchanged",
+      "reason": "CLI 提供视频、图文、用户及以图搜图，属于面向 Agent 的联网搜索能力。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "工具可直接上传视频、设封面与话题，涉及智能体视频投稿与编辑相关工作流。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "输出全是 JSON、完全为 Agent 设计，体现面向 Agent 的体验（AX）与开发者体验（DX）。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "互动数据取自获取的 Markdown（约 364 赞、434 收藏），与消息提示中的四舍五入数字略有出入。"
+}

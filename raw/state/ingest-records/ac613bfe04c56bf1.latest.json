@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T11:59:23.017Z",
+  "url": "https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md",
+  "slug": "ac613bfe04c56bf1",
+  "content_hash": "856f68113eded61997e7340ac8a67fd35b69b5ff646b5eb506e11ae28c69b6a4",
+  "source": {
+    "path": "sources/articles/douyin-open-cli-installation-guide.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/computer-use.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章多次涉及将 Skill 安装到 Agent Skill 目录，与该主题直接相关。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "文中引用 Agent Skill 目录与开放标准，属于同一技术范畴。"
+    },
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "抖音开放 CLI 是面向 Agent 的命令行工具，与 Computer Use 类别相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章多次涉及将 Skill 安装到 Agent Skill 目录，与该主题直接相关。",
+    "topics/agent-skills-open-standard.md": "文中引用 Agent Skill 目录与开放标准，属于同一技术范畴。",
+    "topics/computer-use.md": "抖音开放 CLI 是面向 Agent 的命令行工具，与 Computer Use 类别相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/douyin-open-cli-installation-guide.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/agent-skills-open-standard.md",
+      "topics/computer-use.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "文章多次涉及将 Skill 安装到 Agent Skill 目录，与该主题直接相关。",
+      "topics/agent-skills-open-standard.md": "文中引用 Agent Skill 目录与开放标准，属于同一技术范畴。",
+      "topics/computer-use.md": "抖音开放 CLI 是面向 Agent 的命令行工具，与 Computer Use 类别相近。"
+    },
+    "notes": "仅基于提供的 Markdown 文章生成，未引入外部事实或 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/douyin-open-cli-installation-guide.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
