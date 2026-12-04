@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:26:49.499Z",
+  "url": "https://x.com/mitchellh/status/2128542537535365125",
+  "slug": "239669d9b1bce7b5",
+  "content_hash": "9ffca8b299bccca61fdba9f65ec36e12a28cc00fdf30821eccd53faf89cbdb00",
+  "source": {
+    "path": "sources/articles/rex-is-publicly-available-make-any-machine-feel-like-localhost.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/phone-own-server-agent-workbench.md",
+    "topics/programmable-edge-compute.md",
+    "topics/agent-home-platform-control.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-home-platform-control.md",
+      "action": "unchanged",
+      "reason": "该主题涉及通过平台直接控制设备，与“让机器如同 localhost”的设备可达性相关。"
+    },
+    {
+      "path": "topics/phone-own-server-agent-workbench.md",
+      "action": "unchanged",
+      "reason": "该主题最接近“连接自有服务器并像本地工作台一样操控”的远程可达性场景。"
+    },
+    {
+      "path": "topics/programmable-edge-compute.md",
+      "action": "unchanged",
+      "reason": "该主题涉及跨机器与边缘设备的可编程接入，和 Rex 的多平台机器连接定位相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/phone-own-server-agent-workbench.md": "该主题最接近“连接自有服务器并像本地工作台一样操控”的远程可达性场景。",
+    "topics/programmable-edge-compute.md": "该主题涉及跨机器与边缘设备的可编程接入，和 Rex 的多平台机器连接定位相近。",
+    "topics/agent-home-platform-control.md": "该主题涉及通过平台直接控制设备，与“让机器如同 localhost”的设备可达性相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/rex-is-publicly-available-make-any-machine-feel-like-localhost.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/phone-own-server-agent-workbench.md",
+      "topics/programmable-edge-compute.md",
+      "topics/agent-home-platform-control.md"
+    ],
+    "selection_reasons": {
+      "topics/phone-own-server-agent-workbench.md": "该主题最接近“连接自有服务器并像本地工作台一样操控”的远程可达性场景。",
+      "topics/programmable-edge-compute.md": "该主题涉及跨机器与边缘设备的可编程接入，和 Rex 的多平台机器连接定位相近。",
+      "topics/agent-home-platform-control.md": "该主题涉及通过平台直接控制设备，与“让机器如同 localhost”的设备可达性相关。"
+    },
+    "notes": "未新增主题；所有事实仅来自帖文内容。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/rex-is-publicly-available-make-any-machine-feel-like-localhost.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

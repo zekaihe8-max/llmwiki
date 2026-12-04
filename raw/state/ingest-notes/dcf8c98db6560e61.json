@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/confidential-computing-cloud-ai.md",
+    "topics/open-models-cyber-defense.md"
+  ],
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "后量子密码迁移属于安全基础设施与资产保护卫生的延伸主题。",
+    "topics/confidential-computing-cloud-ai.md": "声明涉及组织、互联网基础设施与云厂商语境下的安全迁移。",
+    "topics/open-models-cyber-defense.md": "后量子密码迁移可归入更广义的网络防御与安全生态议题。"
+  },
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "后量子密码迁移属于安全基础设施与资产保护卫生的延伸主题。"
+    },
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "声明涉及组织、互联网基础设施与云厂商语境下的安全迁移。"
+    },
+    {
+      "path": "topics/open-models-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "后量子密码迁移可归入更广义的网络防御与安全生态议题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅复用既有主题，未创建新主题。"
+}

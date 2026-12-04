@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "selection_reasons": {
+    "topics/china-open-source-lead-us-compute.md": "文章强调在 HBM 与异构芯片约束下释放中国芯片算力，并比较国产芯片与国际 GPU 的吞吐表现。",
+    "topics/open-weight-frontier-models.md": "文章将 M4 定位为中国与开源模型中的智能前沿，属于开放权重前沿模型动态。",
+    "topics/agent-scaled-engineering.md": "文章展示 M4 在浏览器、游戏、3D 与视频等复杂任务中持续调用工具并完成工程交付。"
+  },
+  "topics": [
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "文章强调在 HBM 与异构芯片约束下释放中国芯片算力，并比较国产芯片与国际 GPU 的吞吐表现。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章将 M4 定位为中国与开源模型中的智能前沿，属于开放权重前沿模型动态。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章展示 M4 在浏览器、游戏、3D 与视频等复杂任务中持续调用工具并完成工程交付。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "原文末段在抓取内容中被截断，本摘要仅基于可见部分。"
+}

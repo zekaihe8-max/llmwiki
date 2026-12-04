@@ -1,0 +1,65 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:33:09.542Z",
+  "url": "https://x.com/fchollet/status/2128435582850457855",
+  "slug": "6641d973de56ac75",
+  "content_hash": "85ba06d97039d4cfa27d037a467d873e4f6adfe40d630625bdcc958f40cb09c8",
+  "source": {
+    "path": "sources/articles/fran-ois-chollet-btc-probably-over-live-by-computation-die-by-co.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/millenarian-apocalypse-discourse.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文引用“以计算为生，以计算为亡”，强调计算与生死存亡的关联，与智能体算力与治理主题相关。"
+    },
+    {
+      "path": "topics/millenarian-apocalypse-discourse.md",
+      "action": "unchanged",
+      "reason": "帖文宣称 BTC “大概率已完”，属于对技术资产终结的末日式话语，与千禧年末日话语主题相近。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文表达对比特币命运的担忧，体现技术相关关切的连续性讨论。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/millenarian-apocalypse-discourse.md": "帖文宣称 BTC “大概率已完”，属于对技术资产终结的末日式话语，与千禧年末日话语主题相近。",
+    "topics/agent-compute-and-governance.md": "帖文引用“以计算为生，以计算为亡”，强调计算与生死存亡的关联，与智能体算力与治理主题相关。",
+    "topics/tech-misuse-concern-continuity.md": "帖文表达对比特币命运的担忧，体现技术相关关切的连续性讨论。"
+  },
+  "files_changed": [
+    "sources/articles/fran-ois-chollet-btc-probably-over-live-by-computation-die-by-co.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/millenarian-apocalypse-discourse.md",
+      "topics/agent-compute-and-governance.md",
+      "topics/tech-misuse-concern-continuity.md"
+    ],
+    "selection_reasons": {
+      "topics/millenarian-apocalypse-discourse.md": "帖文宣称 BTC “大概率已完”，属于对技术资产终结的末日式话语，与千禧年末日话语主题相近。",
+      "topics/agent-compute-and-governance.md": "帖文引用“以计算为生，以计算为亡”，强调计算与生死存亡的关联，与智能体算力与治理主题相关。",
+      "topics/tech-misuse-concern-continuity.md": "帖文表达对比特币命运的担忧，体现技术相关关切的连续性讨论。"
+    },
+    "notes": "未创建新话题，全部复用现有目录并标记为 unchanged。",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/fran-ois-chollet-btc-probably-over-live-by-computation-die-by-co.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/adversarial-review-external-evidence.md"
+  ],
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文章核心是资产与凭据安全卫生：长静态凭据、短生命周期令牌、证书轮换与信任锚点迁移。",
+    "topics/adversarial-review-external-evidence.md": "文章用 CISA、NSA、NIST 等外部权威材料来校准密码学风险，而不是仅凭市场恐慌。"
+  },
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章核心是资产与凭据安全卫生：长静态凭据、短生命周期令牌、证书轮换与信任锚点迁移。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "文章用 CISA、NSA、NIST 等外部权威材料来校准密码学风险，而不是仅凭市场恐慌。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:22:05.243Z",
+  "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+  "slug": "852ae66f47e66952",
+  "content_hash": "0f05248991a4603fbb39e8f1af68f9e5656d7daf8a29fd5896938370b6eccb88",
+  "source": {
+    "path": "sources/articles/introducing-medgemma-2-our-most-capable-open-model-for-health-ai.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/local-open-assistant-models.md",
+    "topics/programmable-edge-compute.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "MedGemma 2 强调本地服务器、工作站和移动设备部署，贴近本地开放模型与助手小模型主题。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章核心是面向开发者的开放模型发布，与开放权重前沿模型主题最接近。"
+    },
+    {
+      "path": "topics/programmable-edge-compute.md",
+      "action": "unchanged",
+      "reason": "E4B、4-bit 构建和 LiteRT-LM 涉及手机、桌面与边缘算力，和可编程边缘计算主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章核心是面向开发者的开放模型发布，与开放权重前沿模型主题最接近。",
+    "topics/local-open-assistant-models.md": "MedGemma 2 强调本地服务器、工作站和移动设备部署，贴近本地开放模型与助手小模型主题。",
+    "topics/programmable-edge-compute.md": "E4B、4-bit 构建和 LiteRT-LM 涉及手机、桌面与边缘算力，和可编程边缘计算主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/introducing-medgemma-2-our-most-capable-open-model-for-health-ai.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/local-open-assistant-models.md",
+      "topics/programmable-edge-compute.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "文章核心是面向开发者的开放模型发布，与开放权重前沿模型主题最接近。",
+      "topics/local-open-assistant-models.md": "MedGemma 2 强调本地服务器、工作站和移动设备部署，贴近本地开放模型与助手小模型主题。",
+      "topics/programmable-edge-compute.md": "E4B、4-bit 构建和 LiteRT-LM 涉及手机、桌面与边缘算力，和可编程边缘计算主题相关。"
+    },
+    "notes": "Digest title hint: 研究博客",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/introducing-medgemma-2-our-most-capable-open-model-for-health-ai.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

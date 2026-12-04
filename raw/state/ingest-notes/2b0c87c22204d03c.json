@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/design-to-code-byo-subscriptions.md",
+    "topics/landing-page-site-clone-over-skill.md",
+    "topics/skills-stack-native-app-recreation.md"
+  ],
+  "selection_reasons": {
+    "topics/design-to-code-byo-subscriptions.md": "帖文核心是设计规则如何转化为 Claude Code/Codex 的代码生成提示，与设计到代码的主题最直接相关。",
+    "topics/landing-page-site-clone-over-skill.md": "帖文围绕一次生成好看网站展开，和落地页、网站生成与复刻的实践相关。",
+    "topics/skills-stack-native-app-recreation.md": "帖文强调通过提示与技能组合提升生成产品的完成度和原生感，与该主题有关。"
+  },
+  "topics": [
+    {
+      "path": "topics/design-to-code-byo-subscriptions.md",
+      "action": "unchanged",
+      "reason": "帖文核心是设计规则如何转化为 Claude Code/Codex 的代码生成提示，与设计到代码的主题最直接相关。"
+    },
+    {
+      "path": "topics/landing-page-site-clone-over-skill.md",
+      "action": "unchanged",
+      "reason": "帖文围绕一次生成好看网站展开，和落地页、网站生成与复刻的实践相关。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "帖文强调通过提示与技能组合提升生成产品的完成度和原生感，与该主题有关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/Voxyz_ai/status/2128595139673145759"
+}

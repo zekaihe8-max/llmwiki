@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/community-evals-vs-score-hype.md",
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/agent-model-channel-tradeoffs.md"
+  ],
+  "selection_reasons": {
+    "topics/community-evals-vs-score-hype.md": "该帖是个人社区成员的实测反馈，属于社区评测与经验判断，而非单纯公开榜分数讨论。",
+    "topics/pro-vs-flash-model-strategy.md": "帖文直接比较 Minimax-M4 与 M3.1-Flash，并讨论是否切换日常用量，涉及模型档位选择策略。",
+    "topics/agent-model-channel-tradeoffs.md": "帖文关注不同模型在实际编码与审查场景中的体验差异，可纳入模型渠道与选型取舍的讨论。"
+  },
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "该帖是个人社区成员的实测反馈，属于社区评测与经验判断，而非单纯公开榜分数讨论。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "帖文直接比较 Minimax-M4 与 M3.1-Flash，并讨论是否切换日常用量，涉及模型档位选择策略。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "帖文关注不同模型在实际编码与审查场景中的体验差异，可纳入模型渠道与选型取舍的讨论。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据抓取的 X 帖文内容归档，不补充文章外事实。"
+}

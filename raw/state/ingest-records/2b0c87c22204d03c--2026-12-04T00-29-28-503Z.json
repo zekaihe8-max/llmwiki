@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:29:28.503Z",
+  "url": "https://x.com/Voxyz_ai/status/2128595139673145759",
+  "slug": "2b0c87c22204d03c",
+  "content_hash": "bad4c230180240c339ce825483f8bd3d037aec4b609e684aa237584103c9eaa9",
+  "source": {
+    "path": "sources/articles/11-prompt-rules-to-make-claude-code-or-codex-build-a-good-lookin.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/design-to-code-byo-subscriptions.md",
+    "topics/landing-page-site-clone-over-skill.md",
+    "topics/skills-stack-native-app-recreation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/design-to-code-byo-subscriptions.md",
+      "action": "unchanged",
+      "reason": "帖文核心是设计规则如何转化为 Claude Code/Codex 的代码生成提示，与设计到代码的主题最直接相关。"
+    },
+    {
+      "path": "topics/landing-page-site-clone-over-skill.md",
+      "action": "unchanged",
+      "reason": "帖文围绕一次生成好看网站展开，和落地页、网站生成与复刻的实践相关。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "帖文强调通过提示与技能组合提升生成产品的完成度和原生感，与该主题有关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/design-to-code-byo-subscriptions.md": "帖文核心是设计规则如何转化为 Claude Code/Codex 的代码生成提示，与设计到代码的主题最直接相关。",
+    "topics/landing-page-site-clone-over-skill.md": "帖文围绕一次生成好看网站展开，和落地页、网站生成与复刻的实践相关。",
+    "topics/skills-stack-native-app-recreation.md": "帖文强调通过提示与技能组合提升生成产品的完成度和原生感，与该主题有关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/11-prompt-rules-to-make-claude-code-or-codex-build-a-good-lookin.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/design-to-code-byo-subscriptions.md",
+      "topics/landing-page-site-clone-over-skill.md",
+      "topics/skills-stack-native-app-recreation.md"
+    ],
+    "selection_reasons": {
+      "topics/design-to-code-byo-subscriptions.md": "帖文核心是设计规则如何转化为 Claude Code/Codex 的代码生成提示，与设计到代码的主题最直接相关。",
+      "topics/landing-page-site-clone-over-skill.md": "帖文围绕一次生成好看网站展开，和落地页、网站生成与复刻的实践相关。",
+      "topics/skills-stack-native-app-recreation.md": "帖文强调通过提示与技能组合提升生成产品的完成度和原生感，与该主题有关。"
+    },
+    "notes": "Source.resource: https://x.com/Voxyz_ai/status/2128595139673145759",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/11-prompt-rules-to-make-claude-code-or-codex-build-a-good-lookin.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

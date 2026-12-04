@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/adversarial-review-external-evidence.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "MedGemma 2 被描述为开放模型，且基于 Gemma 4，最贴近开放权重/开放模型主题。",
+    "topics/adversarial-review-external-evidence.md": "帖文强调临床监督、授权患者记录与可核验护理指南引用，接近外部证据与核验主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "MedGemma 2 被描述为开放模型，且基于 Gemma 4，最贴近开放权重/开放模型主题。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "帖文强调临床监督、授权患者记录与可核验护理指南引用，接近外部证据与核验主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文内容，未补充 MedGemma 2 的能力细节。"
+}

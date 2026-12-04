@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "selection_reasons": {
+    "topics/pro-vs-flash-model-strategy.md": "帖文对比两款 AI 模型的干活速度与错误率，属模型选型与策略讨论。",
+    "topics/ai-eval-work-record-gateway.md": "帖文涉及 AI 模型实际干活表现与评测印象。",
+    "topics/tasks-confidently-handed-to-ai.md": "帖文提及哪类工作更适合交给哪个模型，涉及任务交付给 AI 的信心。",
+    "topics/premium-ai-subscription-value.md": "Opus 与 Gemini 均为高端 AI 订阅模型，帖文隐含订阅价值比较。"
+  },
+  "topics": [
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "帖文对比两款 AI 模型的干活速度与错误率，属模型选型与策略讨论。"
+    },
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 模型实际干活表现与评测印象。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "帖文提及哪类工作更适合交给哪个模型，涉及任务交付给 AI 的信心。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "Opus 与 Gemini 均为高端 AI 订阅模型，帖文隐含订阅价值比较。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均标注为帖文称，未独立核实；未创建新主题，所有 consulted 主题 action 均为 unchanged。"
+}

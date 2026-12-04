@@ -25,6 +25,70 @@ The visitor entry is rendered by the site home component. The OKF knowledge dire
 
 ### Source 与 Topic / Sources and topics
 
+- [张立行：Minimax-M4 真实历史 Bug 盲测初评 / Zhang Lixing: Initial blind-test notes on Minimax-M4](./sources/articles/zhang-lixing-initial-blind-test-notes-on-minimax-m4.md) — 张立行用 Minimax-M4 盲测真实历史 Bug，称代码深度较 M3.1-Flash 质变，但风格严谨且易过度设计。 / Zhang Lixing blind-tests real historical bugs with Minimax-M4, saying its coding depth is a qualitative jump over M3.1-Flash but its style is rigorous and prone to over-engineering.
+
+- [向阳乔木：Opus 5.5 干活快于 Gemini 4 Neon，后者需更多微操 / Xiangyang Qiaomu: Opus 5.5 Gets Work Done Faster Than Gemini 4 Neon, Latter Needs More Micro-management](./sources/articles/xiangyang-qiaomu-opus-5-5-gets-work-done-faster-than-gemini-4-ne.md) — 向阳乔木在 X 上对比 Opus 5.5 与 Gemini 4 Neon，称前者干活更快、后者常犯低级错误并需更多微操，并引用“卡比”的自动挡与手动挡比喻。 / On X, Xiangyang Qiaomu compares Opus 5.5 with Gemini 4 Neon, saying the former gets work done faster while the latter often makes low-level errors and needs more micro-management, citing Kabi's automatic vs manual transmission analogy.
+
+- [Gemini 4 Carbon 与 Claude Opus 5.5 复刻视频对比 / Gemini 4 Carbon vs Claude Opus 5.5 in Video Recreation](./sources/articles/gemini-4-carbon-vs-claude-opus-5-5-in-video-recreation.md) — 帖文称同一视频复刻任务中，Claude 主动调用外部工具与模型 API，Google 模型主要在 Harness 内硬生成，成片差异明显。 / The post claims that Claude proactively uses external tools and model APIs while Google mostly generates within its Harness, producing noticeably different video results.
+
+- [宝玉 (@dotey) 拆解 12 个 UX 与系统术语，教你如何向 AI 提需求 / Bao Yu (@dotey) Breaks Down 12 UX and System Terms to Teach AI Requests](./sources/articles/bao-yu-dotey-breaks-down-12-ux-and-system-terms-to-teach-ai-requ.md) — 宝玉将游戏手感、界面体验和系统可靠性的 12 个术语逐一拆解，并给出可直接对 AI 说的需求句。 / Bao Yu breaks down 12 terms in game feel, interface experience, and system reliability, and provides sentences that can be said directly to AI.
+
+- [AI 基准测试常见错误：评分器沙箱、Harness 与联网限制 / Common AI Benchmark Errors: Grader Sandboxing, Harness, and Internet Restrictions](./sources/articles/common-ai-benchmark-errors-grader-sandboxing-harness-and-interne.md) — 帖文称 @xeophon 审计逾万小时，发现热门 AI 基准常见评分器未隔离、Harness 削弱或不当、联网受限三类错误。 / The post says @xeophon found three common benchmark errors after 10k+ hours of auditing: unsandboxed graders, inappropriate or neutered harnesses, and restricted internet access.
+
+- [让 Claude Code 或 Codex 一次做出好看网站的 11 条提示规则 / 11 Prompt Rules to Make Claude Code or Codex Build a Good-Looking Website in One Shot](./sources/articles/11-prompt-rules-to-make-claude-code-or-codex-build-a-good-lookin.md) — 帖文给出 11 条提示规则，用于让 Claude Code 或 Codex 一次生成更好看的网站。 / The post shares 11 prompt rules to help Claude Code or Codex build a better-looking website in one shot.
+
+- [八家公司罕见联手呼吁迁移抗量子加密 / Eight Companies Rarely Unite Behind Post-Quantum Crypto Migration](./sources/articles/eight-companies-rarely-unite-behind-post-quantum-crypto-migratio.md) — Vox 称亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文八家公司罕见地联合声明，支持美国政府敦促各组织迁移至抗量子算法的指导，并建议用一段提示词让 Claude Code 梳理代码库中的 RSA、ECC 与 Diffie-Hellman 依赖并规划替换。 / Vox says eight major companies rarely united in a joint statement backing U.S. guidance to migrate to post-quantum algorithms, and suggests a prompt to have Claude Code map RSA, ECC and Diffie-Hellman use and plan replacements.
+
+- [MiniMax M4 发布与基准刷分质疑 / MiniMax M4 Launch and Benchmark-Maxxing Scrutiny](./sources/articles/minimax-m4-launch-and-benchmark-maxxing-scrutiny.md) — Nathan Lambert 评论 MiniMax 的刷分声誉，并转发 MiniMax M4 的开放模型参数与硬件效率主张。 / Nathan Lambert comments on MiniMax's benchmark-maxxing reputation while sharing MiniMax M4's open-model parameters and hardware-efficiency claims.
+
+- [弗朗索瓦·肖莱：比特币可能已完，“以计算为生，以计算为亡” / François Chollet: BTC probably over, “live by computation, die by computation”](./sources/articles/fran-ois-chollet-btc-probably-over-live-by-computation-die-by-co.md) — 弗朗索瓦·肖莱在 X 上发帖称，听到多方消息说比特币（BTC）大概率已经完蛋，并引用“以计算为生，以计算为亡”。 / François Chollet posts on X that he has heard from several people that Bitcoin (BTC) is probably over, citing “live by computation, die by computation.”
+
+- [Aaron Levie：企业是时候转向后量子 / Aaron Levie: It is time to move to post-quantum](./sources/articles/aaron-levie-it-is-time-to-move-to-post-quantum.md) — Aaron Levie 转引 Matthew Prince 与多家科技公司联合声明，称企业应紧迫迁移到后量子加密标准。 / Aaron Levie amplifies Matthew Prince and a multi-company statement urging enterprises to urgently migrate to post-quantum cryptographic standards.
+
+- [秩序 / Order](./sources/articles/order.md) — 帖文称 AI 网络安全形势比噩梦情景更有序，闭源模型工作和早期公告暂时稳住了风险。 / The post says AI cyber conditions have been more orderly than nightmare scenarios, with closed-model work and early announcements mitigating risk for now.
+
+- [传闻中的 AI 密码分析突破与后量子加密迁移紧迫性 / Rumored AI Cryptanalysis Breakthrough and the Urgency of Post-Quantum Migration](./sources/articles/rumored-ai-cryptanalysis-breakthrough-and-the-urgency-of-post-qu.md) — 帖文称重大 AI 密码分析突破传闻可能成真，并呼吁紧急迁移至后量子或“后 AI”加密标准。 / The post says a rumored major AI cryptanalysis breakthrough may be real and urges urgent migration to post-quantum or post-AI encryption standards.
+
+- [逢山开路，遇水架桥：让 Agent 接管没有接口的老系统 / Paving the Way: How Agents Take Over Legacy Systems Without APIs](./sources/articles/paving-the-way-how-agents-take-over-legacy-systems-without-apis.md) — 文章讨论用浏览器、电脑与手机操控、远程调度、脚本和请求重放、Key Proxy 等方式，让 Agent 逐步接管没有接口的老系统。 / The article discusses how agents can progressively take over legacy systems without APIs through browser, computer, and phone control, remote scheduling, scripting, request replay, and key proxying.
+
+- [Rex 公开发布：让任意机器如同 localhost / Rex Is Publicly Available: Make Any Machine Feel Like localhost](./sources/articles/rex-is-publicly-available-make-any-machine-feel-like-localhost.md) — Mitchell Hashimoto 称 Rex 已公开可用，目标是让远程机器像本地主机一样可访问。 / Mitchell Hashimoto says Rex is publicly available and aims to make remote machines feel like localhost.
+
+- [Vercel CDN 灰度推送 P-384 证书 / Vercel Testing P-384 Certificate Rollout on Its CDN](./sources/articles/vercel-testing-p-384-certificate-rollout-on-its-cdn.md) — 帖文称 Vercel 正在 CDN 上灰度推送 P-384 证书，与 X25519MLKEM768 加密搭配，rauch.com 在 ismywebsitepostquantum.com 上得 96/100 分。 / Per the post, Vercel is testing a P-384 certificate rollout on its CDN, paired with X25519MLKEM768 encryption, scoring rauch.com 96/100 on ismywebsitepostquantum.com.
+
+- [后量子密码风暴之眼 / The Eye of a Cryptographic Storm](./sources/articles/the-eye-of-a-cryptographic-storm.md) — 文章梳理后量子密码风险对 Web、数据、认证与加密资产的实际影响，并给出迁移优先级。 / The article outlines the practical post-quantum cryptography risks for the web, data, authentication, and crypto assets, and suggests migration priorities.
+
+- [ShellBench 新增 7 个模型：日常任务仍难 / ShellBench Adds 7 Models: Everyday Tasks Remain Hard](./sources/articles/shellbench-adds-7-models-everyday-tasks-remain-hard.md) — 帖文称 ShellBench 在新增 7 个模型后覆盖 19 个模型、5 个 agent harness 与 84,600 次尝试，GPT-6 Astra 以 62.5% 领先。 / The post says ShellBench, after adding 7 models, covers 19 models, five agent harnesses, and 84,600 attempts, with GPT-6 Astra leading at 62.5%.
+
+- [Gemini API 推出会话中系统指令与工具更新 / Gemini API adds mid-conversation instruction and tool updates](./sources/articles/gemini-api-adds-mid-conversation-instruction-and-tool-updates.md) — 帖文称 Gemini API 新增 system_input 步骤，可在会话中更新系统指令或工具且保持提示缓存有效。 / Google for Developers says Gemini API adds a system_input step for mid-conversation instruction or tool updates without invalidating prompt cache.
+
+- [OpenAI：如何测量模型对齐 / OpenAI: How We Measure Alignment](./sources/articles/openai-how-we-measure-alignment.md) — OpenAI 称通过固定任务评测、训练与部署监控及对抗性审计组合评估模型不对齐风险。 / OpenAI says it combines fixed-task evaluations, training and deployment monitoring, and adversarial auditing to assess model misalignment risk.
+
+- [Frontier for All：OpenAI Foundation 的 1 亿美元承诺 / Frontier for All: OpenAI Foundation’s $100M Commitment](./sources/articles/frontier-for-all-openai-foundation-s-100m-commitment.md) — 帖文称 OpenAI Foundation 推出 Frontier for All，以 1 亿美元帮助使命驱动组织建立持久 AI 能力。 / The post announces Frontier for All, a $100M OpenAI Foundation commitment to help mission-driven organizations build lasting AI capabilities.
+
+- [OpenAI 基金会承诺 1 亿美元推进“面向所有人的前沿”，助力非营利组织落地 AI / OpenAI Foundation Commits $100 Million to Frontier for All to Help Nonprofits Adopt AI](./sources/articles/openai-foundation-commits-100-million-to-frontier-for-all-to-hel.md) — OpenAI 基金会宣布投入 1 亿美元，通过“面向所有人的前沿”计划帮助全球非营利组织构建持久的人工智能能力。 / OpenAI Foundation has pledged $100 million to Frontier for All to help mission-driven organizations worldwide build lasting AI capabilities.
+
+- [Claude 个人财务测试版在美国向 Pro、Max、Ultra 用户开放 / Claude Personal Finance rolls out in beta to Pro, Max, and Ultra users in the US](./sources/articles/claude-personal-finance-rolls-out-in-beta-to-pro-max-and-ultra-u.md) — 帖文称 Claude 的个人财务功能已在美国向全部 Pro、Max 和 Ultra 用户开放测试，采用只读方式连接账户并回答财务问题。 / The post says Personal Finance in Claude is rolling out in beta to all Pro, Max, and Ultra users in the US, using read-only account connections to answer money questions.
+
+- [Claude 登陆 Apple Watch / Claude arrives on Apple Watch](./sources/articles/claude-arrives-on-apple-watch.md) — 帖文称 Claude 现已登陆 Apple Watch，可在所有方案中用语音发起或接续对话，并需更新 iPhone 上的 Claude 应用。 / The post says Claude is now on Apple Watch for voice conversations across all plans, requiring an updated Claude iPhone app.
+
+- [Cloudflare 将于 2027 年实现全面后量子安全 / Cloudflare Will Be Fully Post-Quantum in 2027](./sources/articles/cloudflare-will-be-fully-post-quantum-in-2027.md) — Cloudflare 宣布将后量子迁移计划提前至 2027 年完成，涵盖 TLS、证书、SSH 及所有产品基础设施。 / Cloudflare accelerates its post-quantum migration to complete by 2027, covering TLS, certificates, SSH, and all product infrastructure.
+
+- [Cloudflare 后量子加密期限提前至2027 / Cloudflare Moves Its Post-Quantum Encryption Deadline Up to 2027](./sources/articles/cloudflare-moves-its-post-quantum-encryption-deadline-up-to-2027.md) — Cloudflare 称已提前投入后量子加密迁移，现将完成期限从2029年提前到2027年，目标是第一季度末覆盖大多数关键系统。 / Cloudflare says it invested early in post-quantum encryption and is moving its deadline up from 2029 to 2027, targeting most critical systems by the end of Q1.
+
+- [Matthew Prince：加密系统需紧急转向后量子/后 AI 标准 / Matthew Prince: Encrypted Systems Must Urgently Move to Post-Quantum/Post-AI Standards](./sources/articles/matthew-prince-encrypted-systems-must-urgently-move-to-post-quan.md) — 帖文称 Matthew Prince 警告某项重大事项需紧急将加密系统迁移到后量子标准，甚至可能更恰当地称为后 AI 标准。 / The post says Matthew Prince warns that a major matter requires urgently moving encrypted systems to post-quantum standards, perhaps more appropriately called post-AI standards.
+
+- [多家科技公司联合支持后量子密码迁移 / Tech Companies Jointly Support Post-Quantum Cryptography Migration](./sources/articles/tech-companies-jointly-support-post-quantum-cryptography-migrati.md) — 亚马逊、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 联合支持美国政府指引，呼吁尽快迁移到 NIST 后量子密码标准。 / Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly support U.S. government guidance to migrate quickly to NIST post-quantum cryptography standards.
+
+- [研究博客：MedGemma 2，面向健康 AI 开发者的开放模型 / Introducing MedGemma 2: Our most capable open model for health AI developers](./sources/articles/introducing-medgemma-2-our-most-capable-open-model-for-health-ai.md) — 帖文称 Google 发布 MedGemma 2，基于 Gemma 4，面向健康 AI 开发者提供原生医疗工具调用、引用落地与服务器及边缘设备两种规格的开放模型。 / The post announces MedGemma 2, an open health AI model built on Gemma 4 with native medical tool calling, grounding, and server- and edge-oriented sizes.
+
+- [Pichai：MedGemma 2 医疗开放模型 / Pichai on MedGemma 2 Open Healthcare Model](./sources/articles/pichai-on-medgemma-2-open-healthcare-model.md) — 帖文称，MedGemma 2 是面向医疗领域、基于 Gemma 4 的先进开放模型。 / The post claims MedGemma 2 is an advanced open model for healthcare built on Gemma 4.
+
+- [MedGemma 2：面向健康 AI 开发者的多模态开放模型 / MedGemma 2: Multimodal Open Model for Health AI Developers](./sources/articles/medgemma-2-multimodal-open-model-for-health-ai-developers.md) — 帖文称 MedGemma 2 是 DeepMind 基于 Gemma 4 的多模态开放健康 AI 模型。 / The post says MedGemma 2 is DeepMind's multimodal open health AI model built on Gemma 4.
+
+- [MiniMax M4：算力约束下的智能前沿 / MiniMax M4: The Intelligence Frontier Under Compute Constraints](./sources/articles/minimax-m4-the-intelligence-frontier-under-compute-constraints.md) — 帖文介绍 MiniMax M4 在算力约束下通过稀疏注意力、异构芯片适配与强化学习扩展提升智能，并展示其代码生成与工程能力。 / The post introduces how MiniMax M4 advances the intelligence frontier under compute constraints through sparse attention, heterogeneous-chip adaptation, and large-scale reinforcement learning, while showcasing code generation and engineering capabilities.
+
+- [MiniMax 发布 M4：算力约束下的智能扩展 / MiniMax Launches M4: Scaling Intelligence Under Compute Constraints](./sources/articles/minimax-launches-m4-scaling-intelligence-under-compute-constrain.md) — MiniMax 官方宣布 M4 模型，拥有 2.74T 参数、66B 激活参数、1M 上下文窗口，并将开放模型权重。 / MiniMax officially announces the M4 model with 2.74T parameters, 66B active parameters, and a 1M context window, with open model weights to follow.
+
 - [Joka：本机文字海报工作室 / Joka: Local-First Text Poster Studio](./sources/articles/joka-local-first-text-poster-studio.md) — 帖文称 Joka 是约 4–5 MB、零云端依赖的 macOS 常驻菜单栏文字海报工具，选中文字按 ⌥⌘P 即可生成海报。 / The article describes Joka as a roughly 4–5 MB, zero-cloud macOS menu-bar poster studio that turns selected text into a poster with ⌥⌘P.
 
 - [Magpie 贡献卡片支持发牌 / Magpie Contribution Cards Support Dealing](./sources/articles/magpie-contribution-cards-support-dealing.md) — Magpie 贡献卡片现已支持发牌，早前帖文称其带有防伪标识。 / Magpie contribution cards now support dealing; an earlier post said they carry anti-counterfeiting marks.

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:20:38.819Z",
+  "url": "https://x.com/MiniMax_AI/status/2128508504067436763",
+  "slug": "f9f5c5f4605cf3e4",
+  "content_hash": "dbdac3179f63526c5a4d610fb6919cdf36ecc0bbdc8bfc42a59e27bb59ad9f9f",
+  "source": {
+    "path": "sources/articles/minimax-launches-m4-scaling-intelligence-under-compute-constrain.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/lab-inference-serving-cost-efficiency.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文披露 100 TPS 与百万 Token 定价，涉及大厂推理成本效率，与该主题相关。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 MiniMax M4 的开放权重前沿模型发布，与该主题直接相关。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "帖文提及“Flash Economics”推理定价与模型策略，与 Pro/Flash 模型策略主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "帖文核心是 MiniMax M4 的开放权重前沿模型发布，与该主题直接相关。",
+    "topics/pro-vs-flash-model-strategy.md": "帖文提及“Flash Economics”推理定价与模型策略，与 Pro/Flash 模型策略主题相关。",
+    "topics/lab-inference-serving-cost-efficiency.md": "帖文披露 100 TPS 与百万 Token 定价，涉及大厂推理成本效率，与该主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/minimax-launches-m4-scaling-intelligence-under-compute-constrain.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/pro-vs-flash-model-strategy.md",
+      "topics/lab-inference-serving-cost-efficiency.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "帖文核心是 MiniMax M4 的开放权重前沿模型发布，与该主题直接相关。",
+      "topics/pro-vs-flash-model-strategy.md": "帖文提及“Flash Economics”推理定价与模型策略，与 Pro/Flash 模型策略主题相关。",
+      "topics/lab-inference-serving-cost-efficiency.md": "帖文披露 100 TPS 与百万 Token 定价，涉及大厂推理成本效率，与该主题相关。"
+    },
+    "notes": "发帖时间按文章显示为 2026 年 12 月 3 日；所有主张均引用自该帖文，未独立核实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/minimax-launches-m4-scaling-intelligence-under-compute-constrain.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

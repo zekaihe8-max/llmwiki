@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/ai-assisted-local-businesses.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "帖文讨论组织建立持久 AI 能力，与 AI 原生组织主题相邻，但本文是基金会项目，宜复用不改写。",
+    "topics/ai-assisted-local-businesses.md": "帖文面向外部使命驱动组织提供 AI 能力支持，与既有组织采用 AI 的主题相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "帖文讨论组织建立持久 AI 能力，与 AI 原生组织主题相邻，但本文是基金会项目，宜复用不改写。"
+    },
+    {
+      "path": "topics/ai-assisted-local-businesses.md",
+      "action": "unchanged",
+      "reason": "帖文面向外部使命驱动组织提供 AI 能力支持，与既有组织采用 AI 的主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文内容，不添加外部事实或新主题。"
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:21:42.836Z",
+  "url": "https://x.com/sundarpichai/status/2128536733155479702",
+  "slug": "28e99a67c62710b3",
+  "content_hash": "c7fcf071940abfe32863f9e727d5f943413964749594626edb1528dbf03fc657",
+  "source": {
+    "path": "sources/articles/pichai-on-medgemma-2-open-healthcare-model.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/tools-building-own-models.md",
+    "topics/ai-peer-review-science-adaptation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "医疗、临床评分和临床指南场景需要专业领域适配，该主题可作为邻近参考。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文核心是开放模型发布，与开放权重前沿模型主题最接近。"
+    },
+    {
+      "path": "topics/tools-building-own-models.md",
+      "action": "unchanged",
+      "reason": "帖文涉及平台方发布模型并支持开发者构建应用，可归入工具与平台自建模型的邻近主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "帖文核心是开放模型发布，与开放权重前沿模型主题最接近。",
+    "topics/tools-building-own-models.md": "帖文涉及平台方发布模型并支持开发者构建应用，可归入工具与平台自建模型的邻近主题。",
+    "topics/ai-peer-review-science-adaptation.md": "医疗、临床评分和临床指南场景需要专业领域适配，该主题可作为邻近参考。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/pichai-on-medgemma-2-open-healthcare-model.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/tools-building-own-models.md",
+      "topics/ai-peer-review-science-adaptation.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "帖文核心是开放模型发布，与开放权重前沿模型主题最接近。",
+      "topics/tools-building-own-models.md": "帖文涉及平台方发布模型并支持开发者构建应用，可归入工具与平台自建模型的邻近主题。",
+      "topics/ai-peer-review-science-adaptation.md": "医疗、临床评分和临床指南场景需要专业领域适配，该主题可作为邻近参考。"
+    },
+    "notes": "仅依据帖文内容整理；对未独立核实的主张使用「帖文称」表述。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/pichai-on-medgemma-2-open-healthcare-model.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:22:41.210Z",
+  "url": "https://x.com/eastdakota/status/2128329678633287903",
+  "slug": "42ecbf5897fc8afa",
+  "content_hash": "6b22a1a06421e878c52c61ac2299dfc970cf70a51da15771c0029cc35be860c1",
+  "source": {
+    "path": "sources/articles/matthew-prince-encrypted-systems-must-urgently-move-to-post-quan.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/confidential-computing-cloud-ai.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "帖子涉及加密系统与账号资产安全卫生。"
+    },
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "帖子涉及云与计算环境中的加密信任和迁移需求。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "帖子涉及加密系统与账号资产安全卫生。",
+    "topics/confidential-computing-cloud-ai.md": "帖子涉及云与计算环境中的加密信任和迁移需求。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/matthew-prince-encrypted-systems-must-urgently-move-to-post-quan.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/confidential-computing-cloud-ai.md"
+    ],
+    "selection_reasons": {
+      "topics/account-and-asset-security-hygiene.md": "帖子涉及加密系统与账号资产安全卫生。",
+      "topics/confidential-computing-cloud-ai.md": "帖子涉及云与计算环境中的加密信任和迁移需求。"
+    },
+    "notes": "未新建主题；内容仅基于提供的帖文摘录。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/matthew-prince-encrypted-systems-must-urgently-move-to-post-quan.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

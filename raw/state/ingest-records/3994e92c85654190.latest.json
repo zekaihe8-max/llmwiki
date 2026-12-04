@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:30:47.607Z",
+  "url": "https://x.com/xiaomovps/status/2128441533703827871",
+  "slug": "3994e92c85654190",
+  "content_hash": "712e740ea1477bc793793c9ea6effb739b71d1dfbe22bca9cbfa6b470d9a8eab",
+  "source": {
+    "path": "sources/articles/gemini-4-carbon-vs-claude-opus-5-5-in-video-recreation.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/agentic-video-editing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "内容涉及不同模型与渠道在真实任务中的表现，以及是否调用外部 API、MCP 和本机模型带来的取舍。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文以复刻视频、成片节奏、画面和封面质感作为评价场景，与智能体视频剪辑主题直接相关。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "帖文核心是比较 Gemini 与 Claude 在真实视频复刻任务中的 Harness 与外部工具调用差异，而非单纯比较 token 数或模型参数。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/harness-comparison-beyond-tokens.md": "帖文核心是比较 Gemini 与 Claude 在真实视频复刻任务中的 Harness 与外部工具调用差异，而非单纯比较 token 数或模型参数。",
+    "topics/agent-model-channel-tradeoffs.md": "内容涉及不同模型与渠道在真实任务中的表现，以及是否调用外部 API、MCP 和本机模型带来的取舍。",
+    "topics/agentic-video-editing.md": "帖文以复刻视频、成片节奏、画面和封面质感作为评价场景，与智能体视频剪辑主题直接相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/gemini-4-carbon-vs-claude-opus-5-5-in-video-recreation.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/harness-comparison-beyond-tokens.md",
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/agentic-video-editing.md"
+    ],
+    "selection_reasons": {
+      "topics/harness-comparison-beyond-tokens.md": "帖文核心是比较 Gemini 与 Claude 在真实视频复刻任务中的 Harness 与外部工具调用差异，而非单纯比较 token 数或模型参数。",
+      "topics/agent-model-channel-tradeoffs.md": "内容涉及不同模型与渠道在真实任务中的表现，以及是否调用外部 API、MCP 和本机模型带来的取舍。",
+      "topics/agentic-video-editing.md": "帖文以复刻视频、成片节奏、画面和封面质感作为评价场景，与智能体视频剪辑主题直接相关。"
+    },
+    "notes": "文章为 X 帖文转述，涉及未核实的模型与产品主张，摘要中已用「帖文称」标注。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/gemini-4-carbon-vs-claude-opus-5-5-in-video-recreation.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

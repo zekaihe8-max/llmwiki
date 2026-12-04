@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/harness-comparison-beyond-tokens.md"
+  ],
+  "selection_reasons": {
+    "topics/public-benchmark-quality-scrutiny.md": "该帖讨论 ShellBench 评测结果与模型排名，适合参照公开评测质量审视类主题。",
+    "topics/community-evals-vs-score-hype.md": "帖文以榜单分数对比模型表现，适合参照社区评测与避免刷分/碰瓷式解读的主题。",
+    "topics/harness-comparison-beyond-tokens.md": "帖文强调 5 个 agent harness 与大规模尝试，适合参照 Harness 对比相关主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "该帖讨论 ShellBench 评测结果与模型排名，适合参照公开评测质量审视类主题。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文以榜单分数对比模型表现，适合参照社区评测与避免刷分/碰瓷式解读的主题。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "帖文强调 5 个 agent harness 与大规模尝试，适合参照 Harness 对比相关主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据所给帖文内容，未扩展额外事实。"
+}

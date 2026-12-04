@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/confidential-computing-cloud-ai.md"
+  ],
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文章核心是企业应尽快迁移加密系统，与账号和资产安全卫生最贴近。",
+    "topics/confidential-computing-cloud-ai.md": "涉及云端与 AI 时代加密系统的机密性风险，可作为相邻主题参考。"
+  },
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章核心是企业应尽快迁移加密系统，与账号和资产安全卫生最贴近。"
+    },
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "涉及云端与 AI 时代加密系统的机密性风险，可作为相邻主题参考。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Article content is limited to the provided X post and quoted material; no external URLs or claims added."
+}

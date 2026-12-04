@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "selection_reasons": {
+    "topics/public-benchmark-quality-scrutiny.md": "帖子涉及基准分数是否可信，适合归入“信任公开榜前先审质量”。",
+    "topics/community-evals-vs-score-hype.md": "“benchmaxxing”和“scores are the real deal”直接对应社区实测与刷分质疑。",
+    "topics/open-weight-frontier-models.md": "MiniMax 被放在顶级开放模型实验室的语境中讨论。"
+  },
+  "topics": [
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖子涉及基准分数是否可信，适合归入“信任公开榜前先审质量”。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "“benchmaxxing”和“scores are the real deal”直接对应社区实测与刷分质疑。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "MiniMax 被放在顶级开放模型实验室的语境中讨论。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "内容仅基于用户提供的帖文与转发内容；MiniMax M4 的规格与架构主张均按官方帖子表述处理。"
+}

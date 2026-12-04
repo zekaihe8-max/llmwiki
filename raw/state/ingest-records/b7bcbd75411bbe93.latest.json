@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:23:20.604Z",
+  "url": "https://blog.cloudflare.com/project-quantum-leap",
+  "slug": "b7bcbd75411bbe93",
+  "content_hash": "1c468c52aed42204d55ebef4a57e091cae6e459acf868da386b16a77048ff54e",
+  "source": {
+    "path": "sources/articles/cloudflare-will-be-fully-post-quantum-in-2027.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/confidential-computing-cloud-ai.md",
+    "topics/programmable-edge-compute.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章涉及加密身份认证、证书迁移与供应商安全要求，属账号与资产安全卫生范畴。"
+    },
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "Cloudflare 作为云平台推进后量子密码学，与机密计算及云端安全基础设施相关。"
+    },
+    {
+      "path": "topics/programmable-edge-compute.md",
+      "action": "unchanged",
+      "reason": "Cloudflare 是边缘计算平台，其 TLS、SSH 与 SASE 升级直接影响边缘连接安全。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "文章涉及加密身份认证、证书迁移与供应商安全要求，属账号与资产安全卫生范畴。",
+    "topics/confidential-computing-cloud-ai.md": "Cloudflare 作为云平台推进后量子密码学，与机密计算及云端安全基础设施相关。",
+    "topics/programmable-edge-compute.md": "Cloudflare 是边缘计算平台，其 TLS、SSH 与 SASE 升级直接影响边缘连接安全。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/cloudflare-will-be-fully-post-quantum-in-2027.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/confidential-computing-cloud-ai.md",
+      "topics/programmable-edge-compute.md"
+    ],
+    "selection_reasons": {
+      "topics/account-and-asset-security-hygiene.md": "文章涉及加密身份认证、证书迁移与供应商安全要求，属账号与资产安全卫生范畴。",
+      "topics/confidential-computing-cloud-ai.md": "Cloudflare 作为云平台推进后量子密码学，与机密计算及云端安全基础设施相关。",
+      "topics/programmable-edge-compute.md": "Cloudflare 是边缘计算平台，其 TLS、SSH 与 SASE 升级直接影响边缘连接安全。"
+    },
+    "notes": "现有话题中没有直接覆盖后量子密码学的条目，已选取最接近的安全与云边缘计算话题并保持 unchanged。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/cloudflare-will-be-fully-post-quantum-in-2027.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

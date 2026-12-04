@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:25:32.507Z",
+  "url": "https://x.com/googledevs/status/2128581479903154540",
+  "slug": "76e5d79acd42983a",
+  "content_hash": "de4095913f992c834df41b8eabbea6435ac9d81d40b68d4293ee11a78040e291",
+  "source": {
+    "path": "sources/articles/gemini-api-adds-mid-conversation-instruction-and-tool-updates.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/context-engineering-for-agents.md",
+    "topics/coding-agent-token-saving-tooling.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "帖文强调 prompt cache 保持有效，与编程 Agent 的成本与 Token 节省工具主题相关。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文涉及会话中途调整系统指令，与 Agent 上下文工程直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/context-engineering-for-agents.md": "帖文涉及会话中途调整系统指令，与 Agent 上下文工程直接相关。",
+    "topics/coding-agent-token-saving-tooling.md": "帖文强调 prompt cache 保持有效，与编程 Agent 的成本与 Token 节省工具主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/gemini-api-adds-mid-conversation-instruction-and-tool-updates.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/context-engineering-for-agents.md",
+      "topics/coding-agent-token-saving-tooling.md"
+    ],
+    "selection_reasons": {
+      "topics/context-engineering-for-agents.md": "帖文涉及会话中途调整系统指令，与 Agent 上下文工程直接相关。",
+      "topics/coding-agent-token-saving-tooling.md": "帖文强调 prompt cache 保持有效，与编程 Agent 的成本与 Token 节省工具主题相关。"
+    },
+    "notes": "未新增主题，仅复用现有主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/gemini-api-adds-mid-conversation-instruction-and-tool-updates.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

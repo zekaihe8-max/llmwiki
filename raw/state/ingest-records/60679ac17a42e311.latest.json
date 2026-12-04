@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:22:55.076Z",
+  "url": "https://x.com/eastdakota/status/2128489246545867062",
+  "slug": "60679ac17a42e311",
+  "content_hash": "0898bc4a63148ba079e8336ba8926e96f894047365bcf58ecfee2d2588a1ee6e",
+  "source": {
+    "path": "sources/articles/cloudflare-moves-its-post-quantum-encryption-deadline-up-to-2027.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-models-cyber-defense.md",
+    "topics/agent-swarms-cyber-defense.md",
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/cyber-research-models-without-jailbreak.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "同为安全议题，但侧重个人账号与资产安全习惯，不适合吸收本条的加密期限信息，无需改动。"
+    },
+    {
+      "path": "topics/agent-swarms-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "同为网络安全主题，但讨论 Agent Swarm 形式的网防，与本条的机构级加密迁移期限不重合，无需改动。"
+    },
+    {
+      "path": "topics/cyber-research-models-without-jailbreak.md",
+      "action": "unchanged",
+      "reason": "同为网络安全相关条目，但聚焦模型选型与 Harness，与本条话题不同，仅作参照。"
+    },
+    {
+      "path": "topics/open-models-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "同为网络安全主题，但侧重点是开源模型在防御中的使用，与 Cloudflare 的后量子加密迁移无关，无需改动。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-models-cyber-defense.md": "同为网络安全主题，但侧重点是开源模型在防御中的使用，与 Cloudflare 的后量子加密迁移无关，无需改动。",
+    "topics/agent-swarms-cyber-defense.md": "同为网络安全主题，但讨论 Agent Swarm 形式的网防，与本条的机构级加密迁移期限不重合，无需改动。",
+    "topics/account-and-asset-security-hygiene.md": "同为安全议题，但侧重个人账号与资产安全习惯，不适合吸收本条的加密期限信息，无需改动。",
+    "topics/cyber-research-models-without-jailbreak.md": "同为网络安全相关条目，但聚焦模型选型与 Harness，与本条话题不同，仅作参照。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/cloudflare-moves-its-post-quantum-encryption-deadline-up-to-2027.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-models-cyber-defense.md",
+      "topics/agent-swarms-cyber-defense.md",
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/cyber-research-models-without-jailbreak.md"
+    ],
+    "selection_reasons": {
+      "topics/open-models-cyber-defense.md": "同为网络安全主题，但侧重点是开源模型在防御中的使用，与 Cloudflare 的后量子加密迁移无关，无需改动。",
+      "topics/agent-swarms-cyber-defense.md": "同为网络安全主题，但讨论 Agent Swarm 形式的网防，与本条的机构级加密迁移期限不重合，无需改动。",
+      "topics/account-and-asset-security-hygiene.md": "同为安全议题，但侧重个人账号与资产安全习惯，不适合吸收本条的加密期限信息，无需改动。",
+      "topics/cyber-research-models-without-jailbreak.md": "同为网络安全相关条目，但聚焦模型选型与 Harness，与本条话题不同，仅作参照。"
+    },
+    "notes": "正文无 Cloudflare 后量子加密迁移期限的专门条目。所列条目仅用于确认无可复用主题，故均保持不变。摘要未断言 Q1 所属年份。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/cloudflare-moves-its-post-quantum-encryption-deadline-up-to-2027.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

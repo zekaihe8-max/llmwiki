@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:26:38.384Z",
+  "url": "https://x.com/rauchg/status/2128619417483592118",
+  "slug": "fa11ef22d9490fd4",
+  "content_hash": "821948e2922781246fb6b45a0b4df36e9c4efb52b8faf2c574a9dea918a775ae",
+  "source": {
+    "path": "sources/articles/vercel-testing-p-384-certificate-rollout-on-its-cdn.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/programmable-edge-compute.md",
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/account-and-asset-security-hygiene.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 TLS 证书算法、椭圆曲线和后量子混合密钥交换，属于通用安全卫生范畴，仅有较弱的关联。"
+    },
+    {
+      "path": "topics/programmable-edge-compute.md",
+      "action": "unchanged",
+      "reason": "帖文讲的正是 Vercel 在其 CDN 边缘网络上灰度配置证书与加密，与可编程边缘计算同属边缘层能力。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文以 ismywebsitepostquantum.com 的 96/100 分作为主要依据，直接涉及对公开评测分数的看待。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/programmable-edge-compute.md": "帖文讲的正是 Vercel 在其 CDN 边缘网络上灰度配置证书与加密，与可编程边缘计算同属边缘层能力。",
+    "topics/public-benchmark-quality-scrutiny.md": "帖文以 ismywebsitepostquantum.com 的 96/100 分作为主要依据，直接涉及对公开评测分数的看待。",
+    "topics/account-and-asset-security-hygiene.md": "帖文涉及 TLS 证书算法、椭圆曲线和后量子混合密钥交换，属于通用安全卫生范畴，仅有较弱的关联。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/vercel-testing-p-384-certificate-rollout-on-its-cdn.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/programmable-edge-compute.md",
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/account-and-asset-security-hygiene.md"
+    ],
+    "selection_reasons": {
+      "topics/programmable-edge-compute.md": "帖文讲的正是 Vercel 在其 CDN 边缘网络上灰度配置证书与加密，与可编程边缘计算同属边缘层能力。",
+      "topics/public-benchmark-quality-scrutiny.md": "帖文以 ismywebsitepostquantum.com 的 96/100 分作为主要依据，直接涉及对公开评测分数的看待。",
+      "topics/account-and-asset-security-hygiene.md": "帖文涉及 TLS 证书算法、椭圆曲线和后量子混合密钥交换，属于通用安全卫生范畴，仅有较弱的关联。"
+    },
+    "notes": "帖文中 rauch.com 与 ismywebsitepostquantum.com 的链接为 t.co 短链，未在本条中转录。抓取标记的发布时间为 Dec 3, 2026。96/100 分数、NSA 指南对齐及「最强 TLS 配置」均为发帖人表述，未经独立核实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/vercel-testing-p-384-certificate-rollout-on-its-cdn.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
