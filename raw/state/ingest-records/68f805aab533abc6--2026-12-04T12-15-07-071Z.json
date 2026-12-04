@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:15:07.071Z",
+  "url": "https://mira.pro/",
+  "slug": "68f805aab533abc6",
+  "content_hash": "2339da7288c64040805b66836b840ba17a03e615d333d8c8cfe4975f82634809",
+  "source": {
+    "path": "sources/articles/mira-pro-local-first-agent-workspace-at-100x-throughput.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-auto-mode.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/local-desensitization-before-models.md",
+    "topics/personal-agent-cloud-env-pitfalls.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "文中提到的 Bot 模式与多会话并行执行属于智能体自动模式范畴"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "12 个助手并行、不限智能体数量涉及智能体算力与治理"
+    },
+    {
+      "path": "topics/local-desensitization-before-models.md",
+      "action": "unchanged",
+      "reason": "本地磁盘存储聊天与语音数据，符合本地脱敏与本地优先的语境"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "强调无第三方云、私有部署与本地文件，对应个人 Agent 云环境的备份与隔离讨论"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-auto-mode.md": "文中提到的 Bot 模式与多会话并行执行属于智能体自动模式范畴",
+    "topics/agent-compute-and-governance.md": "12 个助手并行、不限智能体数量涉及智能体算力与治理",
+    "topics/local-desensitization-before-models.md": "本地磁盘存储聊天与语音数据，符合本地脱敏与本地优先的语境",
+    "topics/personal-agent-cloud-env-pitfalls.md": "强调无第三方云、私有部署与本地文件，对应个人 Agent 云环境的备份与隔离讨论"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/mira-pro-local-first-agent-workspace-at-100x-throughput.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-auto-mode.md",
+      "topics/agent-compute-and-governance.md",
+      "topics/local-desensitization-before-models.md",
+      "topics/personal-agent-cloud-env-pitfalls.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-auto-mode.md": "文中提到的 Bot 模式与多会话并行执行属于智能体自动模式范畴",
+      "topics/agent-compute-and-governance.md": "12 个助手并行、不限智能体数量涉及智能体算力与治理",
+      "topics/local-desensitization-before-models.md": "本地磁盘存储聊天与语音数据，符合本地脱敏与本地优先的语境",
+      "topics/personal-agent-cloud-env-pitfalls.md": "强调无第三方云、私有部署与本地文件，对应个人 Agent 云环境的备份与隔离讨论"
+    },
+    "notes": "文章为商业落地页，未独立核实其性能、折扣与隐私声明；以上内容仅基于提供的页面文本。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/mira-pro-local-first-agent-workspace-at-100x-throughput.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

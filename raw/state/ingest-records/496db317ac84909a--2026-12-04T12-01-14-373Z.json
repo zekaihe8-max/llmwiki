@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:01:14.373Z",
+  "url": "https://x.com/op7418/status/2128661464835854829",
+  "slug": "496db317ac84909a",
+  "content_hash": "795efd04e4c27ed8c0f2e9537a105694417073308e50cf5f92d3df6a347860bb",
+  "source": {
+    "path": "sources/articles/poteto-suggests-deleting-unstructured-text-from-codebases.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/code-over-spec.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/agents-md-token-efficiency.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "涉及代码库中项目指令与文本的 Token 开销与精简。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "文章主张以代码表达意图而非依赖非结构化文本，与“代码重于规格”主题直接相关。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "涉及非结构化文本对 Agent 上下文和性能的潜在负面影响。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/code-over-spec.md": "文章主张以代码表达意图而非依赖非结构化文本，与“代码重于规格”主题直接相关。",
+    "topics/context-engineering-for-agents.md": "涉及非结构化文本对 Agent 上下文和性能的潜在负面影响。",
+    "topics/agents-md-token-efficiency.md": "涉及代码库中项目指令与文本的 Token 开销与精简。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/poteto-suggests-deleting-unstructured-text-from-codebases.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/code-over-spec.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/agents-md-token-efficiency.md"
+    ],
+    "selection_reasons": {
+      "topics/code-over-spec.md": "文章主张以代码表达意图而非依赖非结构化文本，与“代码重于规格”主题直接相关。",
+      "topics/context-engineering-for-agents.md": "涉及非结构化文本对 Agent 上下文和性能的潜在负面影响。",
+      "topics/agents-md-token-efficiency.md": "涉及代码库中项目指令与文本的 Token 开销与精简。"
+    },
+    "notes": "来源为 X 帖文及其转发，未引入外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/poteto-suggests-deleting-unstructured-text-from-codebases.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

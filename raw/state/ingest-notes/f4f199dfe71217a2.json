@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/agent-skill-authoring.md",
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/open-source-in-ai-assistant-editing.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章核心是作者用 Agent 驱动创意 AI 视频生成与分镜，与智能体视频剪辑主题最贴合。",
+    "topics/agent-skill-authoring.md": "作者把方法论打包成可安装的 cine-director SKILL，并写进 Claude Code/Codex/Antigravity，属于 Agent Skill 编写实践。",
+    "topics/image-generation-pose-reference-libraries.md": "文章用大量篇幅讨论定妆照、三格角色卡等参考图的质量把关，与该主题的生图参考库与质量边界相符。",
+    "topics/open-source-in-ai-assistant-editing.md": "作者把开源 SKILL 装进 AI 助手并用自然语言直接出图出片，契合开源工具装进 AI 助手做自然语言剪辑。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章核心是作者用 Agent 驱动创意 AI 视频生成与分镜，与智能体视频剪辑主题最贴合。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "作者把方法论打包成可安装的 cine-director SKILL，并写进 Claude Code/Codex/Antigravity，属于 Agent Skill 编写实践。"
+    },
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "文章用大量篇幅讨论定妆照、三格角色卡等参考图的质量把关，与该主题的生图参考库与质量边界相符。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "作者把开源 SKILL 装进 AI 助手并用自然语言直接出图出片，契合开源工具装进 AI 助手做自然语言剪辑。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章为作者的教学兼推广帖，含对 MAGI-2 浏览量、价格、模型对比效果等未独立核实的自述主张，摘要与要点均以「帖文称/作者认为」标注；含 OpenDesign Go 与 github.com/wquguru/cine-director 链接均来自原文，未新增。四篇主题均判定 unchanged，未创建新主题。"
+}

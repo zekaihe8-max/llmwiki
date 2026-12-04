@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/code-over-spec.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/agents-md-token-efficiency.md"
+  ],
+  "selection_reasons": {
+    "topics/code-over-spec.md": "文章主张以代码表达意图而非依赖非结构化文本，与“代码重于规格”主题直接相关。",
+    "topics/context-engineering-for-agents.md": "涉及非结构化文本对 Agent 上下文和性能的潜在负面影响。",
+    "topics/agents-md-token-efficiency.md": "涉及代码库中项目指令与文本的 Token 开销与精简。"
+  },
+  "topics": [
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "文章主张以代码表达意图而非依赖非结构化文本，与“代码重于规格”主题直接相关。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "涉及非结构化文本对 Agent 上下文和性能的潜在负面影响。"
+    },
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "涉及代码库中项目指令与文本的 Token 开销与精简。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 帖文及其转发，未引入外部事实。"
+}

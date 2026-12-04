@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/raise-ambition-until-ai-frontier.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/llm-formal-verification.md"
+  ],
+  "selection_reasons": {
+    "topics/raise-ambition-until-ai-frontier.md": "帖文核心主张是给 AI 下达“大胆/狂妄”的提示词，与“把目标抬到更野心”主题高度相关。",
+    "topics/tasks-confidently-handed-to-ai.md": "帖文强调 AI 能认真执行并完成人类不敢交代的任务，对应“放心交给 AI”的讨论。",
+    "topics/agent-scaled-engineering.md": "原帖示例涉及大规模代码库重构与性能提升，属于智能体规模化工程场景。",
+    "topics/llm-formal-verification.md": "原帖提到形式化证明不变量或寻找反例，与 LLM 形式化验证相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/raise-ambition-until-ai-frontier.md",
+      "action": "unchanged",
+      "reason": "帖文核心主张是给 AI 下达“大胆/狂妄”的提示词，与“把目标抬到更野心”主题高度相关。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "帖文强调 AI 能认真执行并完成人类不敢交代的任务，对应“放心交给 AI”的讨论。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "原帖示例涉及大规模代码库重构与性能提升，属于智能体规模化工程场景。"
+    },
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "原帖提到形式化证明不变量或寻找反例，与 LLM 形式化验证相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 平台 Gorden Sun 的转发帖文，引用了 poteto 的原始内容。"
+}

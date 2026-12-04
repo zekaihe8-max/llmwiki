@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/china-open-source-lead-us-compute.md"
+  ],
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "该主题聚焦本地开放助手与小模型，直接对应帖文中的本地 Qwen4 小模型部署。",
+    "topics/open-weight-frontier-models.md": "帖文提到 Qwen4 开放权重发布，适合归入开放权重模型主题。",
+    "topics/china-open-source-lead-us-compute.md": "帖文评价阿里在可本地运行的小模型上的开源表现，契合中国开源模型话题。"
+  },
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "该主题聚焦本地开放助手与小模型，直接对应帖文中的本地 Qwen4 小模型部署。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文提到 Qwen4 开放权重发布，适合归入开放权重模型主题。"
+    },
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "帖文评价阿里在可本地运行的小模型上的开源表现，契合中国开源模型话题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "沿用现有主题，未新增主题。"
+}

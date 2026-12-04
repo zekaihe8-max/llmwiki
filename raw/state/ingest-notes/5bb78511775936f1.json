@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/reuse-before-write.md",
+    "topics/skills-stack-native-app-recreation.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文核心是制作并发布一组 AI Skill（提示词），与该主题的 Skill 编写方法直接相关。",
+    "topics/agent-skills-open-standard.md": "文章将 Skill 以 GitHub 仓库形式公开分享，涉及 Agent Skills 的开放与传播。",
+    "topics/reuse-before-write.md": "作者从 CEO 处获取现成提示词并直接复用制作 Skill，体现先复用再编写的思路。",
+    "topics/skills-stack-native-app-recreation.md": "联名 Skill 将多组提示词组合为面向网文创作的实用能力，类似 Skills 组合复刻原生感产品。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文核心是制作并发布一组 AI Skill（提示词），与该主题的 Skill 编写方法直接相关。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "文章将 Skill 以 GitHub 仓库形式公开分享，涉及 Agent Skills 的开放与传播。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "作者从 CEO 处获取现成提示词并直接复用制作 Skill，体现先复用再编写的思路。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "联名 Skill 将多组提示词组合为面向网文创作的实用能力，类似 Skills 组合复刻原生感产品。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "互动数字按文中出现的 12、22、111、227 依次对应平台常见指标，bullets 中仅引用明确的点赞与收藏数。"
+}

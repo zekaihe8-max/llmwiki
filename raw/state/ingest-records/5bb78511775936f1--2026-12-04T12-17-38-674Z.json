@@ -1,0 +1,74 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:17:38.674Z",
+  "url": "https://x.com/oran_ge/status/2128481533291794521",
+  "slug": "5bb78511775936f1",
+  "content_hash": "660266ee4d9eb8de95e8700adacdefd860173d053abbd8c02925c26eb859548f",
+  "source": {
+    "path": "sources/articles/xingyue-writing-cola-joint-web-novel-skill-released.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/reuse-before-write.md",
+    "topics/skills-stack-native-app-recreation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文发布的是一套可安装的联名网文 Skill，含大纲、开篇、续写和审稿四组提示词，属于 Agent Skill 的编写与打包。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "帖文把 Skill 代码托管到 GitHub 仓库并给出安装地址，属于 Skill 的打包与分发。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "作者是在拿到星月写作已有的核心提示词后再做成联名 Skill，先复用现成提示词而不是从零重写。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "四组提示词被组合成一套可在 Cola 里使用的网文工作流，用来复现星月写作的大纲到审稿能力。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文发布的是一套可安装的联名网文 Skill，含大纲、开篇、续写和审稿四组提示词，属于 Agent Skill 的编写与打包。",
+    "topics/agent-skills-open-standard.md": "帖文把 Skill 代码托管到 GitHub 仓库并给出安装地址，属于 Skill 的打包与分发。",
+    "topics/reuse-before-write.md": "作者是在拿到星月写作已有的核心提示词后再做成联名 Skill，先复用现成提示词而不是从零重写。",
+    "topics/skills-stack-native-app-recreation.md": "四组提示词被组合成一套可在 Cola 里使用的网文工作流，用来复现星月写作的大纲到审稿能力。"
+  },
+  "files_changed": [
+    "sources/articles/xingyue-writing-cola-joint-web-novel-skill-released.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/agent-skills-open-standard.md",
+      "topics/reuse-before-write.md",
+      "topics/skills-stack-native-app-recreation.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "帖文发布的是一套可安装的联名网文 Skill，含大纲、开篇、续写和审稿四组提示词，属于 Agent Skill 的编写与打包。",
+      "topics/agent-skills-open-standard.md": "帖文把 Skill 代码托管到 GitHub 仓库并给出安装地址，属于 Skill 的打包与分发。",
+      "topics/reuse-before-write.md": "作者是在拿到星月写作已有的核心提示词后再做成联名 Skill，先复用现成提示词而不是从零重写。",
+      "topics/skills-stack-native-app-recreation.md": "四组提示词被组合成一套可在 Cola 里使用的网文工作流，用来复现星月写作的大纲到审稿能力。"
+    },
+    "notes": "In-place bilingual rewrite of one ZH summary bullet; no topic pages edited; promote sourced → filed.",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/xingyue-writing-cola-joint-web-novel-skill-released.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

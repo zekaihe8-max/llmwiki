@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "文章核心是本地运行开放权重模型，并接入 Pi Agent 作为编码助手。",
+    "topics/gpu-ai-compute-unlock.md": "文章重点包括 24GB L4 显存账本、量化档位和本地推理速度。",
+    "topics/open-weight-frontier-models.md": "事件背景是 Qwen4 开放权重发布，以及量化生态和本地部署。"
+  },
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章核心是本地运行开放权重模型，并接入 Pi Agent 作为编码助手。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章重点包括 24GB L4 显存账本、量化档位和本地推理速度。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "事件背景是 Qwen4 开放权重发布，以及量化生态和本地部署。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource is the article URL."
+}

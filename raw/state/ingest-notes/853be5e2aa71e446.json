@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agents-md-token-efficiency.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/code-over-spec.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "selection_reasons": {
+    "topics/agents-md-token-efficiency.md": "文章重点讨论 AGENTS.md 等项目指令文件及其对上下文窗口与模型表现的影响，与该主题直接相关。",
+    "topics/context-engineering-for-agents.md": "文中涉及上下文窗口占用、盲评 diff 与构建产物打分，属于 Agent 上下文工程范畴。",
+    "topics/code-over-spec.md": "核心主张是把约束直接写进代码结构，让代码本身足够清晰，不需要靠文字反复叮嘱，与代码重于规格一致。",
+    "topics/agent-skill-authoring.md": "文中多次提到 Skills 文件及其清理、保留与淘汰，与 Agent Skill 编写相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "文章重点讨论 AGENTS.md 等项目指令文件及其对上下文窗口与模型表现的影响，与该主题直接相关。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文中涉及上下文窗口占用、盲评 diff 与构建产物打分，属于 Agent 上下文工程范畴。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "核心主张是把约束直接写进代码结构，让代码本身足够清晰，不需要靠文字反复叮嘱，与代码重于规格一致。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文中多次提到 Skills 文件及其清理、保留与淘汰，与 Agent Skill 编写相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 上 shao__meng 转发的 poteto/lauren 帖文，未独立核实实验数据，未编造 URL 或超出文章内容的事实。"
+}

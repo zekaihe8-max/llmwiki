@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-identity-platform-keys.md",
+    "topics/agent-skill-authoring.md",
+    "topics/account-and-asset-security-hygiene.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-identity-platform-keys.md": "文章核心是用户扫码授权，让 AI 助手以账号身份访问抖音数据并执行部分操作。",
+    "topics/agent-skill-authoring.md": "作者围绕 CLI 封装开源 skill，把命令组合、数据计算、结论输出和避坑经验写进技能。",
+    "topics/account-and-asset-security-hygiene.md": "文中提到扫码会给出权限，不使用时需在抖音授权管理中撤销，属于账号安全与权限卫生问题。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-identity-platform-keys.md",
+      "action": "unchanged",
+      "reason": "文章核心是用户扫码授权，让 AI 助手以账号身份访问抖音数据并执行部分操作。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "作者围绕 CLI 封装开源 skill，把命令组合、数据计算、结论输出和避坑经验写进技能。"
+    },
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文中提到扫码会给出权限，不使用时需在抖音授权管理中撤销，属于账号安全与权限卫生问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "按规则复用现有主题，不新建主题。"
+}

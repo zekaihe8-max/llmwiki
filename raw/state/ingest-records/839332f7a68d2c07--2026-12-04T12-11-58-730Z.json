@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:11:58.730Z",
+  "url": "https://x.com/Gorden_Sun/status/2128774061396459630",
+  "slug": "839332f7a68d2c07",
+  "content_hash": "2ca5a88b8dabfbb377fa87fa8826e6d494deaac782a51291f217ced9958e03ef",
+  "source": {
+    "path": "sources/articles/how-strong-is-fujitsu-s-photon-architecture.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/lab-inference-serving-cost-efficiency.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文核心是追问 PHOTON 是否真有那么猛，贴近社区实测、宣传热度与刷分质疑的对比。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文强调推理吞吐提升、内存占用下降以及 GPU 服务器数量缩减，归入大厂推理服务成本效率主题。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文涉及新模型在 26 项基准上的平均分和横向对比，适合放在审视公开基准质量与使用边界的语境下。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/public-benchmark-quality-scrutiny.md": "帖文涉及新模型在 26 项基准上的平均分和横向对比，适合放在审视公开基准质量与使用边界的语境下。",
+    "topics/community-evals-vs-score-hype.md": "帖文核心是追问 PHOTON 是否真有那么猛，贴近社区实测、宣传热度与刷分质疑的对比。",
+    "topics/lab-inference-serving-cost-efficiency.md": "帖文强调推理吞吐提升、内存占用下降以及 GPU 服务器数量缩减，归入大厂推理服务成本效率主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/how-strong-is-fujitsu-s-photon-architecture.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/lab-inference-serving-cost-efficiency.md"
+    ],
+    "selection_reasons": {
+      "topics/public-benchmark-quality-scrutiny.md": "帖文涉及新模型在 26 项基准上的平均分和横向对比，适合放在审视公开基准质量与使用边界的语境下。",
+      "topics/community-evals-vs-score-hype.md": "帖文核心是追问 PHOTON 是否真有那么猛，贴近社区实测、宣传热度与刷分质疑的对比。",
+      "topics/lab-inference-serving-cost-efficiency.md": "帖文强调推理吞吐提升、内存占用下降以及 GPU 服务器数量缩减，归入大厂推理服务成本效率主题。"
+    },
+    "notes": "Source.resource: https://x.com/Gorden_Sun/status/2128774061396459630",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/how-strong-is-fujitsu-s-photon-architecture.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

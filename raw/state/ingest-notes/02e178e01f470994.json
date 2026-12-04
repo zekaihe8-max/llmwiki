@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agentic-video-editing.md",
+    "topics/workflows-before-agents.md",
+    "topics/context-engineering-for-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "本文正是一个可安装的 Agent Skill 仓库，与技能编写最直接相关",
+    "topics/agentic-video-editing.md": "Cine Director 面向 AI 视频提示词与导演工作流，属于智能体视频制作范畴",
+    "topics/workflows-before-agents.md": "仓库强调先路由骨架、再生成，再自检，体现工作流优先于智能体",
+    "topics/context-engineering-for-agents.md": "技能通过 SKILL.md、AGENTS.md 与模板库对 Agent 上下文进行结构化约束"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "本文正是一个可安装的 Agent Skill 仓库，与技能编写最直接相关"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "Cine Director 面向 AI 视频提示词与导演工作流，属于智能体视频制作范畴"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "仓库强调先路由骨架、再生成，再自检，体现工作流优先于智能体"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "技能通过 SKILL.md、AGENTS.md 与模板库对 Agent 上下文进行结构化约束"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有事实均来源于提供的 GitHub 页面 Markdown，未引入外部链接或未在文中出现的模型/数据。"
+}

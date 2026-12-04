@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-identity-platform-keys.md",
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/agent-auto-mode.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-identity-platform-keys.md": "帖文涉及用平台官方 CLI 连接账号、让 Agent 执行投稿与维护，属于 Agent 身份与平台握钥的主题。",
+    "topics/account-and-asset-security-hygiene.md": "帖文强调实名账号发布会被标记，以及账号维护和数据导出，贴近账号安全卫生。",
+    "topics/agent-auto-mode.md": "帖文讨论 Agent 自动投稿、评论、作品分析和粉丝关系分析，符合智能体自动模式。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-identity-platform-keys.md",
+      "action": "unchanged",
+      "reason": "帖文涉及用平台官方 CLI 连接账号、让 Agent 执行投稿与维护，属于 Agent 身份与平台握钥的主题。"
+    },
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "帖文强调实名账号发布会被标记，以及账号维护和数据导出，贴近账号安全卫生。"
+    },
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "帖文讨论 Agent 自动投稿、评论、作品分析和粉丝关系分析，符合智能体自动模式。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source: https://x.com/op7418/status/2128709448449610115"
+}

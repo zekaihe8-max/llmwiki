@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:11:25.599Z",
+  "url": "https://x.com/0xLogicrw/status/2128693936487354868",
+  "slug": "bcb617749c0ce37a",
+  "content_hash": "78eb696e95b6f74ee57d6813d8edbafaaa80e2efe26f24a4871996e774f2a0a7",
+  "source": {
+    "path": "sources/articles/minimax-m4-tops-vals-index-open-weight-model-leaderboard.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/china-open-source-lead-us-compute.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "国产开源模型登顶全球开源榜并接近国产闭源旗舰，关联中美开源模型能力对比叙事。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文引用社区第三方评测 Vals Index 及模型得分，属于评测分数与刷分语境。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章主体是开放权重前沿模型 MiniMax M4 在公开榜单的表现与定位。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "使用公开榜单作为证据时需审视其金融、编程、法律、税务等业务场景与指标质量。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章主体是开放权重前沿模型 MiniMax M4 在公开榜单的表现与定位。",
+    "topics/community-evals-vs-score-hype.md": "帖文引用社区第三方评测 Vals Index 及模型得分，属于评测分数与刷分语境。",
+    "topics/public-benchmark-quality-scrutiny.md": "使用公开榜单作为证据时需审视其金融、编程、法律、税务等业务场景与指标质量。",
+    "topics/china-open-source-lead-us-compute.md": "国产开源模型登顶全球开源榜并接近国产闭源旗舰，关联中美开源模型能力对比叙事。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/minimax-m4-tops-vals-index-open-weight-model-leaderboard.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/china-open-source-lead-us-compute.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "文章主体是开放权重前沿模型 MiniMax M4 在公开榜单的表现与定位。",
+      "topics/community-evals-vs-score-hype.md": "帖文引用社区第三方评测 Vals Index 及模型得分，属于评测分数与刷分语境。",
+      "topics/public-benchmark-quality-scrutiny.md": "使用公开榜单作为证据时需审视其金融、编程、法律、税务等业务场景与指标质量。",
+      "topics/china-open-source-lead-us-compute.md": "国产开源模型登顶全球开源榜并接近国产闭源旗舰，关联中美开源模型能力对比叙事。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/minimax-m4-tops-vals-index-open-weight-model-leaderboard.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

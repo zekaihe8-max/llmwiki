@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:02:59.769Z",
+  "url": "https://github.com/alchaincyf/huashu-douyin-kit",
+  "slug": "a9fe201bf2533ce4",
+  "content_hash": "6fa95ea44696a4fc5012ec55142b1bfe00827337bc2c7eb77e64619f64fc606f",
+  "source": {
+    "path": "sources/articles/douyin-treasure-box-huashu-douyin-kit-a-douyin-agent-skill-for-a.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/agent-auto-mode.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "文章强调扫码授权、权限撤销、写操作确认、数据经过模型服务等账号与安全事项。"
+    },
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "文章提到 AI 分身开通评论或私聊场景后会自动回消息，直到关闭，体现自动模式的范围与边界。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章本身是一个可安装到 Claude Code、Codex、Kimi Code 等 AI 助手的 Agent Skill，涉及技能模式、安装目录与使用边界。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文章明确哪些抖音操作可以交给 AI，哪些不能，以及发布默认停在投稿前。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章本身是一个可安装到 Claude Code、Codex、Kimi Code 等 AI 助手的 Agent Skill，涉及技能模式、安装目录与使用边界。",
+    "topics/account-and-asset-security-hygiene.md": "文章强调扫码授权、权限撤销、写操作确认、数据经过模型服务等账号与安全事项。",
+    "topics/tasks-confidently-handed-to-ai.md": "文章明确哪些抖音操作可以交给 AI，哪些不能，以及发布默认停在投稿前。",
+    "topics/agent-auto-mode.md": "文章提到 AI 分身开通评论或私聊场景后会自动回消息，直到关闭，体现自动模式的范围与边界。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/douyin-treasure-box-huashu-douyin-kit-a-douyin-agent-skill-for-a.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/tasks-confidently-handed-to-ai.md",
+      "topics/agent-auto-mode.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "文章本身是一个可安装到 Claude Code、Codex、Kimi Code 等 AI 助手的 Agent Skill，涉及技能模式、安装目录与使用边界。",
+      "topics/account-and-asset-security-hygiene.md": "文章强调扫码授权、权限撤销、写操作确认、数据经过模型服务等账号与安全事项。",
+      "topics/tasks-confidently-handed-to-ai.md": "文章明确哪些抖音操作可以交给 AI，哪些不能，以及发布默认停在投稿前。",
+      "topics/agent-auto-mode.md": "文章提到 AI 分身开通评论或私聊场景后会自动回消息，直到关闭，体现自动模式的范围与边界。"
+    },
+    "notes": "Source.resource: https://github.com/alchaincyf/huashu-douyin-kit",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/douyin-treasure-box-huashu-douyin-kit-a-douyin-agent-skill-for-a.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

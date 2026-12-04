@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T12:06:55.506Z",
+  "url": "https://x.com/leaf_sanren/status/2128798045592805768",
+  "slug": "78b93d1a46ca6de1",
+  "content_hash": "026b0ebbc53bfc3e70498aa43d7631b94bc3c76655b8c58f66bef77e57da12ba",
+  "source": {
+    "path": "sources/articles/growing-9-000-followers-in-a-month-without-follow-backs-or-trend.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/reuse-before-write.md",
+    "topics/workflows-before-agents.md",
+    "topics/geo-personal-website-first-step.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/geo-personal-website-first-step.md",
+      "action": "unchanged",
+      "reason": "文章把赌注押在会被读者保存、回头照做、并「让 Agent 也读取顺利」的长文上，与内容可被发现/引用的 GEO 主题相关。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "文章强调「找对标，找到最后是找自己」，不断复刻自己已验证的爆款结构、句式与开头（如「天机泄露」系列），与「先复用再编写」高度契合。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "作者主张先建立可复用的 Write in Public 工作流，且坚持素材须自己实测产出而非让 AI 拼凑他人内容，体现「工作流优先」取向。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/reuse-before-write.md": "文章强调「找对标，找到最后是找自己」，不断复刻自己已验证的爆款结构、句式与开头（如「天机泄露」系列），与「先复用再编写」高度契合。",
+    "topics/workflows-before-agents.md": "作者主张先建立可复用的 Write in Public 工作流，且坚持素材须自己实测产出而非让 AI 拼凑他人内容，体现「工作流优先」取向。",
+    "topics/geo-personal-website-first-step.md": "文章把赌注押在会被读者保存、回头照做、并「让 Agent 也读取顺利」的长文上，与内容可被发现/引用的 GEO 主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/growing-9-000-followers-in-a-month-without-follow-backs-or-trend.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/reuse-before-write.md",
+      "topics/workflows-before-agents.md",
+      "topics/geo-personal-website-first-step.md"
+    ],
+    "selection_reasons": {
+      "topics/reuse-before-write.md": "文章强调「找对标，找到最后是找自己」，不断复刻自己已验证的爆款结构、句式与开头（如「天机泄露」系列），与「先复用再编写」高度契合。",
+      "topics/workflows-before-agents.md": "作者主张先建立可复用的 Write in Public 工作流，且坚持素材须自己实测产出而非让 AI 拼凑他人内容，体现「工作流优先」取向。",
+      "topics/geo-personal-website-first-step.md": "文章把赌注押在会被读者保存、回头照做、并「让 Agent 也读取顺利」的长文上，与内容可被发现/引用的 GEO 主题相关。"
+    },
+    "notes": "涨粉数、浏览数、收藏数等均为作者在帖文中的自述，未作独立核实；文中不含外部链接，未新增任何事实或 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/growing-9-000-followers-in-a-month-without-follow-backs-or-trend.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

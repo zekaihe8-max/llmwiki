@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/llm-maintained-wiki.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/unified-agent-resource-library.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/llm-maintained-wiki.md": "最贴近：文章正是用工作流一次性构建、之后作答的 LLM 维护 wiki。",
+    "topics/context-engineering-for-agents.md": "知识 wiki 作为 agentic 检索的上下文来源，与面向 Agent 的上下文工程相关。",
+    "topics/unified-agent-resource-library.md": "wiki 存于共享记忆存储、以只读方式挂载，属跨 Agent 的共享资源库。",
+    "topics/workflows-before-agents.md": "构建核心是一个动态工作流（抽取器→解析器→分析器/组织者），契合工作流优先的思路。"
+  },
+  "topics": [
+    {
+      "path": "topics/llm-maintained-wiki.md",
+      "action": "unchanged",
+      "reason": "最贴近：文章正是用工作流一次性构建、之后作答的 LLM 维护 wiki。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "知识 wiki 作为 agentic 检索的上下文来源，与面向 Agent 的上下文工程相关。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "wiki 存于共享记忆存储、以只读方式挂载，属跨 Agent 的共享资源库。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "构建核心是一个动态工作流（抽取器→解析器→分析器/组织者），契合工作流优先的思路。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "成本、价格比与回本点均为文章自述的实测/声明数据，未独立核实；相关托管功能属 Managed Agents beta。"
+}

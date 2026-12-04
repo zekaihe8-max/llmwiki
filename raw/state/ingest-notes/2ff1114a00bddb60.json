@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/long-conversation-default-compression.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "仓库本体是一份Skill：四组reference提示词加安装与授权说明，帖子展示的是面向Cola的Skill组织与写法。",
+    "topics/agent-skills-open-standard.md": "帖子把仓库软链进Cola账号的skills目录，属Skill打包分发范畴；同时限定Cola用户、非MIT，涉及Skill分发边界。",
+    "topics/context-engineering-for-agents.md": "每章续写要读入前N-1章定稿、设定集和本章大纲，审稿以全量前文为事实基准，是用外部文件为Agent组织上下文。",
+    "topics/long-conversation-default-compression.md": "帖子明确说纯对话窗口容易撑爆或遗忘伏笔，改用目录保存设定与定稿章节，正是长会话记忆与上下文压力问题。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "仓库本体是一份Skill：四组reference提示词加安装与授权说明，帖子展示的是面向Cola的Skill组织与写法。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "帖子把仓库软链进Cola账号的skills目录，属Skill打包分发范畴；同时限定Cola用户、非MIT，涉及Skill分发边界。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "每章续写要读入前N-1章定稿、设定集和本章大纲，审稿以全量前文为事实基准，是用外部文件为Agent组织上下文。"
+    },
+    {
+      "path": "topics/long-conversation-default-compression.md",
+      "action": "unchanged",
+      "reason": "帖子明确说纯对话窗口容易撑爆或遗忘伏笔，改用目录保存设定与定稿章节，正是长会话记忆与上下文压力问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "内容全部来自所给仓库帖文，未核实；帖文自身声明均标为「帖文称/帖文声明」。所有 consulted topics 均保持 unchanged。"
+}

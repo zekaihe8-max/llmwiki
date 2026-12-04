@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/geo-personal-website-first-step.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "selection_reasons": {
+    "topics/geo-personal-website-first-step.md": "该文涉及 GEO/答案引擎优化的早期基础步骤，与 OpenAEO 的 AEO 审计主题最接近。",
+    "topics/agent-skill-authoring.md": "OpenAEO 以编程代理技能/插件形式分发，和 Agent Skill 编写主题直接相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/geo-personal-website-first-step.md",
+      "action": "unchanged",
+      "reason": "该文涉及 GEO/答案引擎优化的早期基础步骤，与 OpenAEO 的 AEO 审计主题最接近。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "OpenAEO 以编程代理技能/插件形式分发，和 Agent Skill 编写主题直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Article claims are attributed with ‘帖文称’ where appropriate; no new topic created."
+}
