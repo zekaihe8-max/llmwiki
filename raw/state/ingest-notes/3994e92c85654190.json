@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/agentic-video-editing.md"
+  ],
+  "selection_reasons": {
+    "topics/harness-comparison-beyond-tokens.md": "帖文核心是比较 Gemini 与 Claude 在真实视频复刻任务中的 Harness 与外部工具调用差异，而非单纯比较 token 数或模型参数。",
+    "topics/agent-model-channel-tradeoffs.md": "内容涉及不同模型与渠道在真实任务中的表现，以及是否调用外部 API、MCP 和本机模型带来的取舍。",
+    "topics/agentic-video-editing.md": "帖文以复刻视频、成片节奏、画面和封面质感作为评价场景，与智能体视频剪辑主题直接相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "帖文核心是比较 Gemini 与 Claude 在真实视频复刻任务中的 Harness 与外部工具调用差异，而非单纯比较 token 数或模型参数。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "内容涉及不同模型与渠道在真实任务中的表现，以及是否调用外部 API、MCP 和本机模型带来的取舍。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文以复刻视频、成片节奏、画面和封面质感作为评价场景，与智能体视频剪辑主题直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章为 X 帖文转述，涉及未核实的模型与产品主张，摘要中已用「帖文称」标注。"
+}

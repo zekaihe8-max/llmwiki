@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/context-engineering-for-agents.md",
+    "topics/coding-agent-token-saving-tooling.md"
+  ],
+  "selection_reasons": {
+    "topics/context-engineering-for-agents.md": "帖文涉及会话中途调整系统指令，与 Agent 上下文工程直接相关。",
+    "topics/coding-agent-token-saving-tooling.md": "帖文强调 prompt cache 保持有效，与编程 Agent 的成本与 Token 节省工具主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文涉及会话中途调整系统指令，与 Agent 上下文工程直接相关。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "帖文强调 prompt cache 保持有效，与编程 Agent 的成本与 Token 节省工具主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未新增主题，仅复用现有主题。"
+}

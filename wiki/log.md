@@ -1,3 +1,69 @@
+## 2026-12-04
+
+* **创建 / Creation**: 归档 [张立行：Minimax-M4 真实历史 Bug 盲测初评](./sources/articles/zhang-lixing-initial-blind-test-notes-on-minimax-m4.md)。 / Filed [Zhang Lixing: Initial blind-test notes on Minimax-M4](./sources/articles/zhang-lixing-initial-blind-test-notes-on-minimax-m4.md).
+
+* **创建 / Creation**: 归档 [向阳乔木：Opus 5.5 干活快于 Gemini 4 Neon，后者需更多微操](./sources/articles/xiangyang-qiaomu-opus-5-5-gets-work-done-faster-than-gemini-4-ne.md)。 / Filed [Xiangyang Qiaomu: Opus 5.5 Gets Work Done Faster Than Gemini 4 Neon, Latter Needs More Micro-management](./sources/articles/xiangyang-qiaomu-opus-5-5-gets-work-done-faster-than-gemini-4-ne.md).
+
+* **创建 / Creation**: 归档 [Gemini 4 Carbon 与 Claude Opus 5.5 复刻视频对比](./sources/articles/gemini-4-carbon-vs-claude-opus-5-5-in-video-recreation.md)。 / Filed [Gemini 4 Carbon vs Claude Opus 5.5 in Video Recreation](./sources/articles/gemini-4-carbon-vs-claude-opus-5-5-in-video-recreation.md).
+
+* **创建 / Creation**: 归档 [宝玉 (@dotey) 拆解 12 个 UX 与系统术语，教你如何向 AI 提需求](./sources/articles/bao-yu-dotey-breaks-down-12-ux-and-system-terms-to-teach-ai-requ.md)。 / Filed [Bao Yu (@dotey) Breaks Down 12 UX and System Terms to Teach AI Requests](./sources/articles/bao-yu-dotey-breaks-down-12-ux-and-system-terms-to-teach-ai-requ.md).
+
+* **创建 / Creation**: 归档 [AI 基准测试常见错误：评分器沙箱、Harness 与联网限制](./sources/articles/common-ai-benchmark-errors-grader-sandboxing-harness-and-interne.md)。 / Filed [Common AI Benchmark Errors: Grader Sandboxing, Harness, and Internet Restrictions](./sources/articles/common-ai-benchmark-errors-grader-sandboxing-harness-and-interne.md).
+
+* **创建 / Creation**: 归档 [让 Claude Code 或 Codex 一次做出好看网站的 11 条提示规则](./sources/articles/11-prompt-rules-to-make-claude-code-or-codex-build-a-good-lookin.md)。 / Filed [11 Prompt Rules to Make Claude Code or Codex Build a Good-Looking Website in One Shot](./sources/articles/11-prompt-rules-to-make-claude-code-or-codex-build-a-good-lookin.md).
+
+* **创建 / Creation**: 归档 [八家公司罕见联手呼吁迁移抗量子加密](./sources/articles/eight-companies-rarely-unite-behind-post-quantum-crypto-migratio.md)。 / Filed [Eight Companies Rarely Unite Behind Post-Quantum Crypto Migration](./sources/articles/eight-companies-rarely-unite-behind-post-quantum-crypto-migratio.md).
+
+* **创建 / Creation**: 归档 [MiniMax M4 发布与基准刷分质疑](./sources/articles/minimax-m4-launch-and-benchmark-maxxing-scrutiny.md)。 / Filed [MiniMax M4 Launch and Benchmark-Maxxing Scrutiny](./sources/articles/minimax-m4-launch-and-benchmark-maxxing-scrutiny.md).
+
+* **创建 / Creation**: 归档 [弗朗索瓦·肖莱：比特币可能已完，“以计算为生，以计算为亡”](./sources/articles/fran-ois-chollet-btc-probably-over-live-by-computation-die-by-co.md)。 / Filed [François Chollet: BTC probably over, “live by computation, die by computation”](./sources/articles/fran-ois-chollet-btc-probably-over-live-by-computation-die-by-co.md).
+
+* **创建 / Creation**: 归档 [Aaron Levie：企业是时候转向后量子](./sources/articles/aaron-levie-it-is-time-to-move-to-post-quantum.md)。 / Filed [Aaron Levie: It is time to move to post-quantum](./sources/articles/aaron-levie-it-is-time-to-move-to-post-quantum.md).
+
+* **创建 / Creation**: 归档 [秩序](./sources/articles/order.md)。 / Filed [Order](./sources/articles/order.md).
+
+* **创建 / Creation**: 归档 [传闻中的 AI 密码分析突破与后量子加密迁移紧迫性](./sources/articles/rumored-ai-cryptanalysis-breakthrough-and-the-urgency-of-post-qu.md)。 / Filed [Rumored AI Cryptanalysis Breakthrough and the Urgency of Post-Quantum Migration](./sources/articles/rumored-ai-cryptanalysis-breakthrough-and-the-urgency-of-post-qu.md).
+
+* **创建 / Creation**: 归档 [逢山开路，遇水架桥：让 Agent 接管没有接口的老系统](./sources/articles/paving-the-way-how-agents-take-over-legacy-systems-without-apis.md)。 / Filed [Paving the Way: How Agents Take Over Legacy Systems Without APIs](./sources/articles/paving-the-way-how-agents-take-over-legacy-systems-without-apis.md).
+
+* **创建 / Creation**: 归档 [Rex 公开发布：让任意机器如同 localhost](./sources/articles/rex-is-publicly-available-make-any-machine-feel-like-localhost.md)。 / Filed [Rex Is Publicly Available: Make Any Machine Feel Like localhost](./sources/articles/rex-is-publicly-available-make-any-machine-feel-like-localhost.md).
+
+* **创建 / Creation**: 归档 [Vercel CDN 灰度推送 P-384 证书](./sources/articles/vercel-testing-p-384-certificate-rollout-on-its-cdn.md)。 / Filed [Vercel Testing P-384 Certificate Rollout on Its CDN](./sources/articles/vercel-testing-p-384-certificate-rollout-on-its-cdn.md).
+
+* **创建 / Creation**: 归档 [后量子密码风暴之眼](./sources/articles/the-eye-of-a-cryptographic-storm.md)。 / Filed [The Eye of a Cryptographic Storm](./sources/articles/the-eye-of-a-cryptographic-storm.md).
+
+* **创建 / Creation**: 归档 [ShellBench 新增 7 个模型：日常任务仍难](./sources/articles/shellbench-adds-7-models-everyday-tasks-remain-hard.md)。 / Filed [ShellBench Adds 7 Models: Everyday Tasks Remain Hard](./sources/articles/shellbench-adds-7-models-everyday-tasks-remain-hard.md).
+
+* **创建 / Creation**: 归档 [Gemini API 推出会话中系统指令与工具更新](./sources/articles/gemini-api-adds-mid-conversation-instruction-and-tool-updates.md)。 / Filed [Gemini API adds mid-conversation instruction and tool updates](./sources/articles/gemini-api-adds-mid-conversation-instruction-and-tool-updates.md).
+
+* **创建 / Creation**: 归档 [OpenAI：如何测量模型对齐](./sources/articles/openai-how-we-measure-alignment.md)。 / Filed [OpenAI: How We Measure Alignment](./sources/articles/openai-how-we-measure-alignment.md).
+
+* **创建 / Creation**: 归档 [Frontier for All：OpenAI Foundation 的 1 亿美元承诺](./sources/articles/frontier-for-all-openai-foundation-s-100m-commitment.md)。 / Filed [Frontier for All: OpenAI Foundation’s $100M Commitment](./sources/articles/frontier-for-all-openai-foundation-s-100m-commitment.md).
+
+* **创建 / Creation**: 归档 [OpenAI 基金会承诺 1 亿美元推进“面向所有人的前沿”，助力非营利组织落地 AI](./sources/articles/openai-foundation-commits-100-million-to-frontier-for-all-to-hel.md)。 / Filed [OpenAI Foundation Commits $100 Million to Frontier for All to Help Nonprofits Adopt AI](./sources/articles/openai-foundation-commits-100-million-to-frontier-for-all-to-hel.md).
+
+* **创建 / Creation**: 归档 [Claude 个人财务测试版在美国向 Pro、Max、Ultra 用户开放](./sources/articles/claude-personal-finance-rolls-out-in-beta-to-pro-max-and-ultra-u.md)。 / Filed [Claude Personal Finance rolls out in beta to Pro, Max, and Ultra users in the US](./sources/articles/claude-personal-finance-rolls-out-in-beta-to-pro-max-and-ultra-u.md).
+
+* **创建 / Creation**: 归档 [Claude 登陆 Apple Watch](./sources/articles/claude-arrives-on-apple-watch.md)。 / Filed [Claude arrives on Apple Watch](./sources/articles/claude-arrives-on-apple-watch.md).
+
+* **创建 / Creation**: 归档 [Cloudflare 将于 2027 年实现全面后量子安全](./sources/articles/cloudflare-will-be-fully-post-quantum-in-2027.md)。 / Filed [Cloudflare Will Be Fully Post-Quantum in 2027](./sources/articles/cloudflare-will-be-fully-post-quantum-in-2027.md).
+
+* **创建 / Creation**: 归档 [Cloudflare 后量子加密期限提前至2027](./sources/articles/cloudflare-moves-its-post-quantum-encryption-deadline-up-to-2027.md)。 / Filed [Cloudflare Moves Its Post-Quantum Encryption Deadline Up to 2027](./sources/articles/cloudflare-moves-its-post-quantum-encryption-deadline-up-to-2027.md).
+
+* **创建 / Creation**: 归档 [Matthew Prince：加密系统需紧急转向后量子/后 AI 标准](./sources/articles/matthew-prince-encrypted-systems-must-urgently-move-to-post-quan.md)。 / Filed [Matthew Prince: Encrypted Systems Must Urgently Move to Post-Quantum/Post-AI Standards](./sources/articles/matthew-prince-encrypted-systems-must-urgently-move-to-post-quan.md).
+
+* **创建 / Creation**: 归档 [多家科技公司联合支持后量子密码迁移](./sources/articles/tech-companies-jointly-support-post-quantum-cryptography-migrati.md)。 / Filed [Tech Companies Jointly Support Post-Quantum Cryptography Migration](./sources/articles/tech-companies-jointly-support-post-quantum-cryptography-migrati.md).
+
+* **创建 / Creation**: 归档 [研究博客：MedGemma 2，面向健康 AI 开发者的开放模型](./sources/articles/introducing-medgemma-2-our-most-capable-open-model-for-health-ai.md)。 / Filed [Introducing MedGemma 2: Our most capable open model for health AI developers](./sources/articles/introducing-medgemma-2-our-most-capable-open-model-for-health-ai.md).
+
+* **创建 / Creation**: 归档 [Pichai：MedGemma 2 医疗开放模型](./sources/articles/pichai-on-medgemma-2-open-healthcare-model.md)。 / Filed [Pichai on MedGemma 2 Open Healthcare Model](./sources/articles/pichai-on-medgemma-2-open-healthcare-model.md).
+
+* **创建 / Creation**: 归档 [MedGemma 2：面向健康 AI 开发者的多模态开放模型](./sources/articles/medgemma-2-multimodal-open-model-for-health-ai-developers.md)。 / Filed [MedGemma 2: Multimodal Open Model for Health AI Developers](./sources/articles/medgemma-2-multimodal-open-model-for-health-ai-developers.md).
+
+* **创建 / Creation**: 归档 [MiniMax M4：算力约束下的智能前沿](./sources/articles/minimax-m4-the-intelligence-frontier-under-compute-constraints.md)。 / Filed [MiniMax M4: The Intelligence Frontier Under Compute Constraints](./sources/articles/minimax-m4-the-intelligence-frontier-under-compute-constraints.md).
+
+* **创建 / Creation**: 归档 [MiniMax 发布 M4：算力约束下的智能扩展](./sources/articles/minimax-launches-m4-scaling-intelligence-under-compute-constrain.md)。 / Filed [MiniMax Launches M4: Scaling Intelligence Under Compute Constraints](./sources/articles/minimax-launches-m4-scaling-intelligence-under-compute-constrain.md).
+
 ## 2026-12-03
 
 * **创建 / Creation**: 归档 [Joka：本机文字海报工作室](./sources/articles/joka-local-first-text-poster-studio.md)。 / Filed [Joka: Local-First Text Poster Studio](./sources/articles/joka-local-first-text-poster-studio.md).

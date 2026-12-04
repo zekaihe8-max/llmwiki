@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:29:54.243Z",
+  "url": "https://x.com/HamelHusain/status/2128552523883852268",
+  "slug": "be9693f2e24e1feb",
+  "content_hash": "5d777b66bbf9a3dfa819e5f20decf8f0be15301c04d1ebc78a56f8668f60585c",
+  "source": {
+    "path": "sources/articles/common-ai-benchmark-errors-grader-sandboxing-harness-and-interne.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/adversarial-review-external-evidence.md",
+    "topics/harness-comparison-beyond-tokens.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "内容涉及评分器沙箱、作弊防护和评审可信度，属于对抗评审与证据核验范畴。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文章把 Harness 是否被削弱或适配模型列为基准错误，和 Harness 评估相关。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文章围绕公开 AI 基准的常见缺陷与审计质量展开，直接对应该主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/public-benchmark-quality-scrutiny.md": "文章围绕公开 AI 基准的常见缺陷与审计质量展开，直接对应该主题。",
+    "topics/adversarial-review-external-evidence.md": "内容涉及评分器沙箱、作弊防护和评审可信度，属于对抗评审与证据核验范畴。",
+    "topics/harness-comparison-beyond-tokens.md": "文章把 Harness 是否被削弱或适配模型列为基准错误，和 Harness 评估相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/common-ai-benchmark-errors-grader-sandboxing-harness-and-interne.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/adversarial-review-external-evidence.md",
+      "topics/harness-comparison-beyond-tokens.md"
+    ],
+    "selection_reasons": {
+      "topics/public-benchmark-quality-scrutiny.md": "文章围绕公开 AI 基准的常见缺陷与审计质量展开，直接对应该主题。",
+      "topics/adversarial-review-external-evidence.md": "内容涉及评分器沙箱、作弊防护和评审可信度，属于对抗评审与证据核验范畴。",
+      "topics/harness-comparison-beyond-tokens.md": "文章把 Harness 是否被削弱或适配模型列为基准错误，和 Harness 评估相关。"
+    },
+    "notes": "未新增主题；沿用现有主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/common-ai-benchmark-errors-grader-sandboxing-harness-and-interne.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

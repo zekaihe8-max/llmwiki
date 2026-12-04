@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ux-dx-and-ax.md",
+    "topics/calibrating-ai-guidance.md",
+    "topics/one-question-at-a-time.md"
+  ],
+  "selection_reasons": {
+    "topics/ux-dx-and-ax.md": "文章核心是 UX 与界面体验术语，与该主题领域高度相关",
+    "topics/calibrating-ai-guidance.md": "文中讨论如何向 AI 提出需求及术语与大白话的关系，与 AI 引导校准相关",
+    "topics/one-question-at-a-time.md": "文中强调向 AI 表达清晰、可执行的需求，与一次只问一个问题的沟通原则相近"
+  },
+  "topics": [
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "文章核心是 UX 与界面体验术语，与该主题领域高度相关"
+    },
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "文中讨论如何向 AI 提出需求及术语与大白话的关系，与 AI 引导校准相关"
+    },
+    {
+      "path": "topics/one-question-at-a-time.md",
+      "action": "unchanged",
+      "reason": "文中强调向 AI 表达清晰、可执行的需求，与一次只问一个问题的沟通原则相近"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source is a single X post by @dotey quoting @poteto/lauren; all claims are grounded in the fetched markdown."
+}

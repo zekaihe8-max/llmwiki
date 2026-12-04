@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:22:21.442Z",
+  "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+  "slug": "dcf8c98db6560e61",
+  "content_hash": "cccd096cf7f32f7247bd1b77f698a334e1f696ba5362cd78407bf715bb46df6f",
+  "source": {
+    "path": "sources/articles/tech-companies-jointly-support-post-quantum-cryptography-migrati.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/confidential-computing-cloud-ai.md",
+    "topics/open-models-cyber-defense.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "后量子密码迁移属于安全基础设施与资产保护卫生的延伸主题。"
+    },
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "声明涉及组织、互联网基础设施与云厂商语境下的安全迁移。"
+    },
+    {
+      "path": "topics/open-models-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "后量子密码迁移可归入更广义的网络防御与安全生态议题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "后量子密码迁移属于安全基础设施与资产保护卫生的延伸主题。",
+    "topics/confidential-computing-cloud-ai.md": "声明涉及组织、互联网基础设施与云厂商语境下的安全迁移。",
+    "topics/open-models-cyber-defense.md": "后量子密码迁移可归入更广义的网络防御与安全生态议题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/tech-companies-jointly-support-post-quantum-cryptography-migrati.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/confidential-computing-cloud-ai.md",
+      "topics/open-models-cyber-defense.md"
+    ],
+    "selection_reasons": {
+      "topics/account-and-asset-security-hygiene.md": "后量子密码迁移属于安全基础设施与资产保护卫生的延伸主题。",
+      "topics/confidential-computing-cloud-ai.md": "声明涉及组织、互联网基础设施与云厂商语境下的安全迁移。",
+      "topics/open-models-cyber-defense.md": "后量子密码迁移可归入更广义的网络防御与安全生态议题。"
+    },
+    "notes": "仅复用既有主题，未创建新主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/tech-companies-jointly-support-post-quantum-cryptography-migrati.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

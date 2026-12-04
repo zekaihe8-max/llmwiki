@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/computer-use.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "selection_reasons": {
+    "topics/computer-use.md": "文章核心之一是给 Agent 配齐浏览器、桌面和手机操控能力，直接对应 Computer Use 主题。",
+    "topics/context-engineering-for-agents.md": "文章讨论把为人设计的接口翻译成 Agent 友好的接口，避免上下文窗口被垃圾数据堆满，与 Agent 上下文工程高度相关。",
+    "topics/agent-scaled-engineering.md": "文章涉及多 Agent、多设备调度、老系统限流、权限、审计和高频调用治理，属于智能体规模化工程问题。"
+  },
+  "topics": [
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "文章核心之一是给 Agent 配齐浏览器、桌面和手机操控能力，直接对应 Computer Use 主题。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文章讨论把为人设计的接口翻译成 Agent 友好的接口，避免上下文窗口被垃圾数据堆满，与 Agent 上下文工程高度相关。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章涉及多 Agent、多设备调度、老系统限流、权限、审计和高频调用治理，属于智能体规模化工程问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:23:55.437Z",
+  "url": "https://x.com/claudeai/status/2128554320027066723",
+  "slug": "c359e2ed5de5c03d",
+  "content_hash": "e218b3d0b487d11c2f84a09fcbbf4a7cd0e95ed4844eab3542e3f1e0d50bc30f",
+  "source": {
+    "path": "sources/articles/claude-personal-finance-rolls-out-in-beta-to-pro-max-and-ultra-u.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "帖文强调账户连接的只读权限，以及 Claude 不能移动或管理资金，与账号和资产安全卫生最接近。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "功能向 Pro、Max、Ultra 等付费层级用户推出，体现高端订阅权益的扩展。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "帖文强调账户连接的只读权限，以及 Claude 不能移动或管理资金，与账号和资产安全卫生最接近。",
+    "topics/premium-ai-subscription-value.md": "功能向 Pro、Max、Ultra 等付费层级用户推出，体现高端订阅权益的扩展。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/claude-personal-finance-rolls-out-in-beta-to-pro-max-and-ultra-u.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/account-and-asset-security-hygiene.md": "帖文强调账户连接的只读权限，以及 Claude 不能移动或管理资金，与账号和资产安全卫生最接近。",
+      "topics/premium-ai-subscription-value.md": "功能向 Pro、Max、Ultra 等付费层级用户推出，体现高端订阅权益的扩展。"
+    },
+    "notes": "Source.resource: https://x.com/claudeai/status/2128554320027066723",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/claude-personal-finance-rolls-out-in-beta-to-pro-max-and-ultra-u.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-04T00:27:23.129Z",
+  "url": "https://x.com/emollick/status/2128365233479573748",
+  "slug": "9d427c4a85d8830d",
+  "content_hash": "7fddae1ddf8c75d3bfd86958d57111a830a27ab74b26abd43c62c00eb693097b",
+  "source": {
+    "path": "sources/articles/rumored-ai-cryptanalysis-breakthrough-and-the-urgency-of-post-qu.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/confidential-computing-cloud-ai.md",
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/adversarial-review-external-evidence.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "迁移加密系统属于基础安全与资产保护卫生，适合复用该主题。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "内容主要是传闻且缺少细节，需要外部证据核验，适合该主题。"
+    },
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "帖文涉及加密系统、云端服务与 AI 安全风险，与机密计算和云端 AI 安全主题最接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/confidential-computing-cloud-ai.md": "帖文涉及加密系统、云端服务与 AI 安全风险，与机密计算和云端 AI 安全主题最接近。",
+    "topics/account-and-asset-security-hygiene.md": "迁移加密系统属于基础安全与资产保护卫生，适合复用该主题。",
+    "topics/adversarial-review-external-evidence.md": "内容主要是传闻且缺少细节，需要外部证据核验，适合该主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/rumored-ai-cryptanalysis-breakthrough-and-the-urgency-of-post-qu.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/confidential-computing-cloud-ai.md",
+      "topics/account-and-asset-security-hygiene.md",
+      "topics/adversarial-review-external-evidence.md"
+    ],
+    "selection_reasons": {
+      "topics/confidential-computing-cloud-ai.md": "帖文涉及加密系统、云端服务与 AI 安全风险，与机密计算和云端 AI 安全主题最接近。",
+      "topics/account-and-asset-security-hygiene.md": "迁移加密系统属于基础安全与资产保护卫生，适合复用该主题。",
+      "topics/adversarial-review-external-evidence.md": "内容主要是传闻且缺少细节，需要外部证据核验，适合该主题。"
+    },
+    "notes": "仅记录帖文与引用帖中的传闻、警示和联合声明，不扩展未提供的事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/rumored-ai-cryptanalysis-breakthrough-and-the-urgency-of-post-qu.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/lab-inference-serving-cost-efficiency.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "帖文核心是 MiniMax M4 的开放权重前沿模型发布，与该主题直接相关。",
+    "topics/pro-vs-flash-model-strategy.md": "帖文提及“Flash Economics”推理定价与模型策略，与 Pro/Flash 模型策略主题相关。",
+    "topics/lab-inference-serving-cost-efficiency.md": "帖文披露 100 TPS 与百万 Token 定价，涉及大厂推理成本效率，与该主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 MiniMax M4 的开放权重前沿模型发布，与该主题直接相关。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "帖文提及“Flash Economics”推理定价与模型策略，与 Pro/Flash 模型策略主题相关。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文披露 100 TPS 与百万 Token 定价，涉及大厂推理成本效率，与该主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "发帖时间按文章显示为 2026 年 12 月 3 日；所有主张均引用自该帖文，未独立核实。"
+}

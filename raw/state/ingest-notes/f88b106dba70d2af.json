@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/ai-facing-fullstack-repo-map.md",
+    "topics/reuse-before-write.md",
+    "topics/confidential-computing-cloud-ai.md"
+  ],
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "同属密码与密钥安全卫生，帖文的核心是旧算法淘汰与抗量子迁移。",
+    "topics/ai-facing-fullstack-repo-map.md": "提示词要求 AI 给出 file:line 定位、保护对象和仓库外的 CDN TLS、KMS 等，本质是让 AI 绘制全栈密码依赖地图。",
+    "topics/reuse-before-write.md": "帖子用现成提示词驱动 Claude Code 盘点代码库，而非自行编写审计脚本。",
+    "topics/confidential-computing-cloud-ai.md": "抗量子迁移关切的正是今天被截获的数据日后遭解密，与机密计算保护数据机密性的出发点相通。"
+  },
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "同属密码与密钥安全卫生，帖文的核心是旧算法淘汰与抗量子迁移。"
+    },
+    {
+      "path": "topics/ai-facing-fullstack-repo-map.md",
+      "action": "unchanged",
+      "reason": "提示词要求 AI 给出 file:line 定位、保护对象和仓库外的 CDN TLS、KMS 等，本质是让 AI 绘制全栈密码依赖地图。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "帖子用现成提示词驱动 Claude Code 盘点代码库，而非自行编写审计脚本。"
+    },
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "抗量子迁移关切的正是今天被截获的数据日后遭解密，与机密计算保护数据机密性的出发点相通。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "按提供的原始 slug 填写 cite_id。引用的联合声明在「National Institute of」处截断，未补全机构名称。Vox 帖子中「从不就任何事情达成一致」「要求整个互联网更换加密」「今天被记录的内容日后可被解密」等表述均为帖子主张，未经核实，摘要已用「帖文称」标注。"
+}

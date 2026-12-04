@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/account-and-asset-security-hygiene.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "selection_reasons": {
+    "topics/account-and-asset-security-hygiene.md": "帖文强调账户连接的只读权限，以及 Claude 不能移动或管理资金，与账号和资产安全卫生最接近。",
+    "topics/premium-ai-subscription-value.md": "功能向 Pro、Max、Ultra 等付费层级用户推出，体现高端订阅权益的扩展。"
+  },
+  "topics": [
+    {
+      "path": "topics/account-and-asset-security-hygiene.md",
+      "action": "unchanged",
+      "reason": "帖文强调账户连接的只读权限，以及 Claude 不能移动或管理资金，与账号和资产安全卫生最接近。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "功能向 Pro、Max、Ultra 等付费层级用户推出，体现高端订阅权益的扩展。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/claudeai/status/2128554320027066723"
+}
