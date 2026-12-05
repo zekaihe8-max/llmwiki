@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/grok-bot-x-api-substitute.md",
+    "topics/grok-bot-x-intel-defense-not-post.md",
+    "topics/software-factory.md",
+    "topics/coding-agent-ux-vs-quota.md"
+  ],
+  "selection_reasons": {
+    "topics/grok-bot-x-api-substitute.md": "文章提及 Grok Bot 与 X、API，主题高度相关，无需新建",
+    "topics/grok-bot-x-intel-defense-not-post.md": "文章提及 Grok Bot 与 X 平台权益，主题相关，无需新建",
+    "topics/software-factory.md": "文章面向开发者构建工具，与软件工厂主题相近，无需新建",
+    "topics/coding-agent-ux-vs-quota.md": "文章涉及 Ultra 使用量池与编程 Agent，与编程 Agent 体验与额度相关，无需新建"
+  },
+  "topics": [
+    {
+      "path": "topics/grok-bot-x-api-substitute.md",
+      "action": "unchanged",
+      "reason": "文章提及 Grok Bot 与 X、API，主题高度相关，无需新建"
+    },
+    {
+      "path": "topics/grok-bot-x-intel-defense-not-post.md",
+      "action": "unchanged",
+      "reason": "文章提及 Grok Bot 与 X 平台权益，主题相关，无需新建"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "文章面向开发者构建工具，与软件工厂主题相近，无需新建"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "文章涉及 Ultra 使用量池与编程 Agent，与编程 Agent 体验与额度相关，无需新建"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source URL: https://grok.com/builders"
+}

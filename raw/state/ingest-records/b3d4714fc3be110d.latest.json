@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T11:58:54.575Z",
+  "url": "https://github.com/backnotprop/pstack",
+  "slug": "b3d4714fc3be110d",
+  "content_hash": "5a09c90735d549f44b0c0e45e9f9e8c1e5c8fb4f1a9de9d54503cd53a89d108a",
+  "source": {
+    "path": "sources/articles/pstack-a-standalone-mirror-of-agent-skills.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skills-open-standard.md",
+    "topics/agent-skill-authoring.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖文称 pstack 通过严谨技能、poteto-mode 和并行 Agent 支持高质量、规模化工程。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "pstack 由多个 SKILL.md、playbook 和作者/评估技能组成，可挂接到技能编写主题。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "文章直接围绕 Agent Skills 开放格式、跨 Agent 安装与 skills CLI 展开。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skills-open-standard.md": "文章直接围绕 Agent Skills 开放格式、跨 Agent 安装与 skills CLI 展开。",
+    "topics/agent-skill-authoring.md": "pstack 由多个 SKILL.md、playbook 和作者/评估技能组成，可挂接到技能编写主题。",
+    "topics/agent-scaled-engineering.md": "帖文称 pstack 通过严谨技能、poteto-mode 和并行 Agent 支持高质量、规模化工程。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/pstack-a-standalone-mirror-of-agent-skills.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skills-open-standard.md",
+      "topics/agent-skill-authoring.md",
+      "topics/agent-scaled-engineering.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skills-open-standard.md": "文章直接围绕 Agent Skills 开放格式、跨 Agent 安装与 skills CLI 展开。",
+      "topics/agent-skill-authoring.md": "pstack 由多个 SKILL.md、playbook 和作者/评估技能组成，可挂接到技能编写主题。",
+      "topics/agent-scaled-engineering.md": "帖文称 pstack 通过严谨技能、poteto-mode 和并行 Agent 支持高质量、规模化工程。"
+    },
+    "notes": "复用现有 Agent Skills、技能编写与规模化工程主题，不新建主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/pstack-a-standalone-mirror-of-agent-skills.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

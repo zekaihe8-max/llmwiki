@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skills-open-standard.md",
+    "topics/agent-skill-authoring.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skills-open-standard.md": "文章直接围绕 Agent Skills 开放格式、跨 Agent 安装与 skills CLI 展开。",
+    "topics/agent-skill-authoring.md": "pstack 由多个 SKILL.md、playbook 和作者/评估技能组成，可挂接到技能编写主题。",
+    "topics/agent-scaled-engineering.md": "帖文称 pstack 通过严谨技能、poteto-mode 和并行 Agent 支持高质量、规模化工程。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "文章直接围绕 Agent Skills 开放格式、跨 Agent 安装与 skills CLI 展开。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "pstack 由多个 SKILL.md、playbook 和作者/评估技能组成，可挂接到技能编写主题。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖文称 pstack 通过严谨技能、poteto-mode 和并行 Agent 支持高质量、规模化工程。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "复用现有 Agent Skills、技能编写与规模化工程主题，不新建主题。"
+}

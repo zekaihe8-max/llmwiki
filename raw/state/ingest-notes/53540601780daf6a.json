@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "文中重点讨论消费级 6GB 显卡和低显存设备运行大模型，与消费级 GPU AI 算力解锁主题相关。",
+    "topics/local-open-assistant-models.md": "文章介绍本地运行开源 Qwen4 模型的多种工具方案，属于本地开放助手模型范畴。",
+    "topics/open-weight-frontier-models.md": "Qwen4-35B-A3B 是开放权重前沿模型，文中围绕其量化与本地推理展开。"
+  },
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文中重点讨论消费级 6GB 显卡和低显存设备运行大模型，与消费级 GPU AI 算力解锁主题相关。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章介绍本地运行开源 Qwen4 模型的多种工具方案，属于本地开放助手模型范畴。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "Qwen4-35B-A3B 是开放权重前沿模型，文中围绕其量化与本地推理展开。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source: https://x.com/xiaomovps/status/2129149278459138065"
+}

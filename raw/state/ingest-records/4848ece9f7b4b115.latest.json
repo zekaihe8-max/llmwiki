@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T11:59:47.665Z",
+  "url": "https://x.com/xiaomovps/status/2128817876652167557",
+  "slug": "4848ece9f7b4b115",
+  "content_hash": "7bb6ebaf982e2d19b92f924dd60494cc7bd308d61b0f3f37cf978610601e8af4",
+  "source": {
+    "path": "sources/articles/5-built-in-antigravity-features-you-should-know.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/ux-dx-and-ax.md",
+    "topics/mobile-agent-dev-full-chain.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "帖子围绕编程 Agent 难用（单窗口一问一答、额度不知怎么看）展开，并给出额度显示与风险提示的解法，与该主题高度契合。"
+    },
+    {
+      "path": "topics/mobile-agent-dev-full-chain.md",
+      "action": "unchanged",
+      "reason": "Remote Control 支持离开电脑后用手机在浏览器里看进度、发消息和确认；引用帖文还讲了用 UU 远程在手机上操作家里的 Mac。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "5 个功能都是桌面端界面与交互层面的改动（状态显示、分屏、划词批注、界面布局、远程接管），属于 UX/DX/AX 范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/coding-agent-ux-vs-quota.md": "帖子围绕编程 Agent 难用（单窗口一问一答、额度不知怎么看）展开，并给出额度显示与风险提示的解法，与该主题高度契合。",
+    "topics/ux-dx-and-ax.md": "5 个功能都是桌面端界面与交互层面的改动（状态显示、分屏、划词批注、界面布局、远程接管），属于 UX/DX/AX 范畴。",
+    "topics/mobile-agent-dev-full-chain.md": "Remote Control 支持离开电脑后用手机在浏览器里看进度、发消息和确认；引用帖文还讲了用 UU 远程在手机上操作家里的 Mac。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/5-built-in-antigravity-features-you-should-know.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/ux-dx-and-ax.md",
+      "topics/mobile-agent-dev-full-chain.md"
+    ],
+    "selection_reasons": {
+      "topics/coding-agent-ux-vs-quota.md": "帖子围绕编程 Agent 难用（单窗口一问一答、额度不知怎么看）展开，并给出额度显示与风险提示的解法，与该主题高度契合。",
+      "topics/ux-dx-and-ax.md": "5 个功能都是桌面端界面与交互层面的改动（状态显示、分屏、划词批注、界面布局、远程接管），属于 UX/DX/AX 范畴。",
+      "topics/mobile-agent-dev-full-chain.md": "Remote Control 支持离开电脑后用手机在浏览器里看进度、发消息和确认；引用帖文还讲了用 UU 远程在手机上操作家里的 Mac。"
+    },
+    "notes": "文中引用帖文来自阿蔺（@alin_zone，Dec 2），称用 UU 远程操作家里的 Mac 是在手机上用 Antigravity 不阉割的办法，未纳入正文 5 个功能及要点。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/5-built-in-antigravity-features-you-should-know.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

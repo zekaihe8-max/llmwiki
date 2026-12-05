@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/harness-comparison-beyond-tokens.md"
+  ],
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "帖文聚焦编程 Agent 省 Token 的 CLI 与插件工具，直接对应该主题。",
+    "topics/coding-agent-ux-vs-quota.md": "内容讨论 Antigravity 额度上限与使用体验的权衡，与主题高度相关。",
+    "topics/context-engineering-for-agents.md": "涉及 MCP 检索、上下文压缩与日志截断，属于 Agent 上下文工程范畴。",
+    "topics/harness-comparison-beyond-tokens.md": "文中对比 FrontierHarness、Pi、OpenCode 等壳子的成本，属于 Harness 对比讨论。"
+  },
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "帖文聚焦编程 Agent 省 Token 的 CLI 与插件工具，直接对应该主题。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "内容讨论 Antigravity 额度上限与使用体验的权衡，与主题高度相关。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "涉及 MCP 检索、上下文压缩与日志截断，属于 Agent 上下文工程范畴。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文中对比 FrontierHarness、Pi、OpenCode 等壳子的成本，属于 Harness 对比讨论。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主题 action 均为 unchanged，未创建新主题；事实均来源于提供的帖文 markdown，未编造 URL 或外部信息。"
+}

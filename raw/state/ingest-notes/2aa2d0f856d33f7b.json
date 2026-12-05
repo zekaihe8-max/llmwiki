@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/tech-misuse-concern-continuity.md",
+    "topics/agent-swarms-cyber-defense.md",
+    "topics/open-models-cyber-defense.md"
+  ],
+  "selection_reasons": {
+    "topics/tech-misuse-concern-continuity.md": "文章核心是开源自动化渗透工具被滥用、被攻击组织利用后的持续关切。",
+    "topics/agent-swarms-cyber-defense.md": "ARTEX 涉及 Planner、Worker 与多智能体攻防场景，与网防 Agent Swarm 品类接近。",
+    "topics/open-models-cyber-defense.md": "帖文强调工具不绑死大模型，可接入多种模型，且处于开源安全工具与网络攻防生态中。"
+  },
+  "topics": [
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "文章核心是开源自动化渗透工具被滥用、被攻击组织利用后的持续关切。"
+    },
+    {
+      "path": "topics/agent-swarms-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "ARTEX 涉及 Planner、Worker 与多智能体攻防场景，与网防 Agent Swarm 品类接近。"
+    },
+    {
+      "path": "topics/open-models-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "帖文强调工具不绑死大模型，可接入多种模型，且处于开源安全工具与网络攻防生态中。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

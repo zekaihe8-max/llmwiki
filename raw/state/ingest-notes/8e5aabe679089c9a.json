@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/millenarian-apocalypse-discourse.md",
+    "topics/pacing-the-frontier-legislation.md"
+  ],
+  "selection_reasons": {
+    "topics/millenarian-apocalypse-discourse.md": "帖文以“身处奇点之中”和“新闻非常混乱”表达一种加速、失序的终局感，与该主题最接近。",
+    "topics/pacing-the-frontier-legislation.md": "帖文并置后量子迁移、算法突破与美联储通胀目标，呈现前沿政策与技术节奏的快速变化，可作为相邻主题复用。"
+  },
+  "topics": [
+    {
+      "path": "topics/millenarian-apocalypse-discourse.md",
+      "action": "unchanged",
+      "reason": "帖文以“身处奇点之中”和“新闻非常混乱”表达一种加速、失序的终局感，与该主题最接近。"
+    },
+    {
+      "path": "topics/pacing-the-frontier-legislation.md",
+      "action": "unchanged",
+      "reason": "帖文并置后量子迁移、算法突破与美联储通胀目标，呈现前沿政策与技术节奏的快速变化，可作为相邻主题复用。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "原文页面还显示 24、66、738、161 等互动数字；未将摘要提示中的 734 赞作为正文事实。"
+}

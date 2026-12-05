@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T12:00:40.002Z",
+  "url": "https://x.com/cgnot996/status/2129008491578986980",
+  "slug": "28af116a1bb5bbe5",
+  "content_hash": "d013214ced2170fd424196fe7b26deb2d97896faef288c71541ac9e58fc7a1de",
+  "source": {
+    "path": "sources/articles/grok-for-builders-developer-support-program.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/grok-bot-x-api-substitute.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "文章涉及开发者额度、共享额度和提前体验，贴近编程 Agent 的体验与额度主题。"
+    },
+    {
+      "path": "topics/grok-bot-x-api-substitute.md",
+      "action": "unchanged",
+      "reason": "文章提到 Grok Build、Grok Bot、Grok API 等共享额度，和该主题中 Grok Bot/API 资源使用相关。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章核心权益之一是 Grok Ultra 订阅，与该主题的高端 AI 订阅价值直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "文章核心权益之一是 Grok Ultra 订阅，与该主题的高端 AI 订阅价值直接相关。",
+    "topics/coding-agent-ux-vs-quota.md": "文章涉及开发者额度、共享额度和提前体验，贴近编程 Agent 的体验与额度主题。",
+    "topics/grok-bot-x-api-substitute.md": "文章提到 Grok Build、Grok Bot、Grok API 等共享额度，和该主题中 Grok Bot/API 资源使用相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/grok-for-builders-developer-support-program.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/premium-ai-subscription-value.md",
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/grok-bot-x-api-substitute.md"
+    ],
+    "selection_reasons": {
+      "topics/premium-ai-subscription-value.md": "文章核心权益之一是 Grok Ultra 订阅，与该主题的高端 AI 订阅价值直接相关。",
+      "topics/coding-agent-ux-vs-quota.md": "文章涉及开发者额度、共享额度和提前体验，贴近编程 Agent 的体验与额度主题。",
+      "topics/grok-bot-x-api-substitute.md": "文章提到 Grok Build、Grok Bot、Grok API 等共享额度，和该主题中 Grok Bot/API 资源使用相关。"
+    },
+    "notes": "未新增主题；内容依据帖文与引用原帖，不补充未给出的门槛或官方规则。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/grok-for-builders-developer-support-program.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

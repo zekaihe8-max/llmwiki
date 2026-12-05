@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/grok-bot-x-api-substitute.md",
+    "topics/grok-bot-x-intel-defense-not-post.md"
+  ],
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "帖文涉及本地模型，与本地开放助手和机器人小模型话题最接近。",
+    "topics/grok-bot-x-api-substitute.md": "帖文核心对象是 Grok Bot，可复用于 Grok Bot 能力与桥接相关话题。",
+    "topics/grok-bot-x-intel-defense-not-post.md": "该话题也围绕 Grok Bot 的用途与行为边界，可作为相近上下文复用。"
+  },
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "帖文涉及本地模型，与本地开放助手和机器人小模型话题最接近。"
+    },
+    {
+      "path": "topics/grok-bot-x-api-substitute.md",
+      "action": "unchanged",
+      "reason": "帖文核心对象是 Grok Bot，可复用于 Grok Bot 能力与桥接相关话题。"
+    },
+    {
+      "path": "topics/grok-bot-x-intel-defense-not-post.md",
+      "action": "unchanged",
+      "reason": "该话题也围绕 Grok Bot 的用途与行为边界，可作为相近上下文复用。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

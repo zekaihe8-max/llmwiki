@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T12:03:15.655Z",
+  "url": "https://x.com/turingou/status/2129136150652866629",
+  "slug": "12641493f724bda2",
+  "content_hash": "cd5b065ff93d10ca5f13ff9287df2fbddf449efbe65d7c391df86e4880c369cc",
+  "source": {
+    "path": "sources/articles/ai-native-company-case-3-people-and-ai-agents-reach-an-80m-run-r.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "帖子核心是 AI 原生公司案例，强调 AI agents 推动公司快速增长与盈利。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "3 人团队配合大量 AI agents 实现高速产出，与软件工厂式智能体规模化生产主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "帖子核心是 AI 原生公司案例，强调 AI agents 推动公司快速增长与盈利。",
+    "topics/software-factory.md": "3 人团队配合大量 AI agents 实现高速产出，与软件工厂式智能体规模化生产主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/ai-native-company-case-3-people-and-ai-agents-reach-an-80m-run-r.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-native-companies.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-native-companies.md": "帖子核心是 AI 原生公司案例，强调 AI agents 推动公司快速增长与盈利。",
+      "topics/software-factory.md": "3 人团队配合大量 AI agents 实现高速产出，与软件工厂式智能体规模化生产主题相关。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/ai-native-company-case-3-people-and-ai-agents-reach-an-80m-run-r.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

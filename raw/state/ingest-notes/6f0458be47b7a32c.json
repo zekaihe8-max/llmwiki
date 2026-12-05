@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/code-over-spec.md",
+    "topics/agents-md-token-efficiency.md"
+  ],
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "文章聚焦 mcpfs 降低编程 Agent 调用 MCP 工具时的 Token 与操作开销。",
+    "topics/context-engineering-for-agents.md": "mcpfs 试图不一次性将所有工具说明塞进上下文，属于 Agent 上下文工程优化。",
+    "topics/code-over-spec.md": "文中将 mcpfs 与 Code Mode 对比，涉及把工具规格转化为可执行代码或命令的思路。",
+    "topics/agents-md-token-efficiency.md": "文章引用 Anthropic 测算的 Token 压缩数据，与 Token 效率主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "文章聚焦 mcpfs 降低编程 Agent 调用 MCP 工具时的 Token 与操作开销。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "mcpfs 试图不一次性将所有工具说明塞进上下文，属于 Agent 上下文工程优化。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "文中将 mcpfs 与 Code Mode 对比，涉及把工具规格转化为可执行代码或命令的思路。"
+    },
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "文章引用 Anthropic 测算的 Token 压缩数据，与 Token 效率主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source is a single X post; unverified claims are attributed with「帖文称」."
+}

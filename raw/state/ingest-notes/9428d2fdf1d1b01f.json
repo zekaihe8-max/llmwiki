@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/phone-own-server-agent-workbench.md",
+    "topics/mobile-agent-dev-full-chain.md"
+  ],
+  "selection_reasons": {
+    "topics/phone-own-server-agent-workbench.md": "帖文核心是把安卓手机变成可长期运行的 Linux 容器/Agent 工作环境，与该主题最贴近。",
+    "topics/mobile-agent-dev-full-chain.md": "帖文涉及在手机上运行 Linux、SSH、Tailscale 与 CLI Agent，属于手机端 Agent 开发链路。"
+  },
+  "topics": [
+    {
+      "path": "topics/phone-own-server-agent-workbench.md",
+      "action": "unchanged",
+      "reason": "帖文核心是把安卓手机变成可长期运行的 Linux 容器/Agent 工作环境，与该主题最贴近。"
+    },
+    {
+      "path": "topics/mobile-agent-dev-full-chain.md",
+      "action": "unchanged",
+      "reason": "帖文涉及在手机上运行 Linux、SSH、Tailscale 与 CLI Agent，属于手机端 Agent 开发链路。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未创建新主题；内容仅基于帖文所述，未补充外部事实。"
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T11:56:59.757Z",
+  "url": "https://x.com/leaf_sanren/status/2129094417759838342",
+  "slug": "659285ff8be5f8db",
+  "content_hash": "710d9d03f155fb73759541ee3483aaab643ad9ad34df1e710780df0af369c122",
+  "source": {
+    "path": "sources/articles/leaf-publishes-index-of-20-ai-practical-long-form-articles.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/grok-bot-x-api-substitute.md",
+    "topics/claude-subscription-risk-control-weights.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章模块一涉及 Gemini 4 与 Antigravity 的自动化视频剪辑与出片流程。"
+    },
+    {
+      "path": "topics/claude-subscription-risk-control-weights.md",
+      "action": "unchanged",
+      "reason": "文章模块四涉及如何拥有稳定 Claude 号与防封号渠道实测。"
+    },
+    {
+      "path": "topics/grok-bot-x-api-substitute.md",
+      "action": "unchanged",
+      "reason": "文章模块四介绍 Grok Bot 省额度与带 Bot 的全套方法。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "文章模块二提到 DSH 智能体团队并行调度 Codex 和 Claude Code 等编程 Agent。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章模块一涉及 Gemini 4 与 Antigravity 的自动化视频剪辑与出片流程。",
+    "topics/personal-agent-foreman-over-coding-agents.md": "文章模块二提到 DSH 智能体团队并行调度 Codex 和 Claude Code 等编程 Agent。",
+    "topics/grok-bot-x-api-substitute.md": "文章模块四介绍 Grok Bot 省额度与带 Bot 的全套方法。",
+    "topics/claude-subscription-risk-control-weights.md": "文章模块四涉及如何拥有稳定 Claude 号与防封号渠道实测。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/leaf-publishes-index-of-20-ai-practical-long-form-articles.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agentic-video-editing.md",
+      "topics/personal-agent-foreman-over-coding-agents.md",
+      "topics/grok-bot-x-api-substitute.md",
+      "topics/claude-subscription-risk-control-weights.md"
+    ],
+    "selection_reasons": {
+      "topics/agentic-video-editing.md": "文章模块一涉及 Gemini 4 与 Antigravity 的自动化视频剪辑与出片流程。",
+      "topics/personal-agent-foreman-over-coding-agents.md": "文章模块二提到 DSH 智能体团队并行调度 Codex 和 Claude Code 等编程 Agent。",
+      "topics/grok-bot-x-api-substitute.md": "文章模块四介绍 Grok Bot 省额度与带 Bot 的全套方法。",
+      "topics/claude-subscription-risk-control-weights.md": "文章模块四涉及如何拥有稳定 Claude 号与防封号渠道实测。"
+    },
+    "notes": "所有事实仅基于提供的 X 帖文 Markdown，未编造超出文章的 URL 或信息。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/leaf-publishes-index-of-20-ai-practical-long-form-articles.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

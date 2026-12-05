@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/ai-code-vs-messy-code-double-standard.md",
+    "topics/vibe-coding-memory-paradox.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "帖文提到快手因老系统拖累、需为 AI 重构，与 AI 原生公司 vs 传统老系统公司的议题相近。",
+    "topics/ai-code-vs-messy-code-double-standard.md": "帖文涉及 AI Coding 与老系统/屎山代码的张力，适合对照。",
+    "topics/vibe-coding-memory-paradox.md": "帖文讨论如何判断是否深度使用 AI Coding，与 AI Coding 使用深度相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "帖文提到快手因老系统拖累、需为 AI 重构，与 AI 原生公司 vs 传统老系统公司的议题相近。"
+    },
+    {
+      "path": "topics/ai-code-vs-messy-code-double-standard.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI Coding 与老系统/屎山代码的张力，适合对照。"
+    },
+    {
+      "path": "topics/vibe-coding-memory-paradox.md",
+      "action": "unchanged",
+      "reason": "帖文讨论如何判断是否深度使用 AI Coding，与 AI Coding 使用深度相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有事实均来自抓取的 X 帖文 markdown，未引入外部信息。"
+}

@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/html-image-fun-knowledge-learning.md",
+    "topics/casual-ai-minigame-first-try.md",
+    "topics/interactive-world-models.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "帖文核心是用 AI 生成代码复刻视频，与智能体视频剪辑主题相近。",
+    "topics/html-image-fun-knowledge-learning.md": "涉及单文件 HTML 与 Three.js 生成的趣味视觉内容。",
+    "topics/casual-ai-minigame-first-try.md": "展示 AI 一次生成可运行的趣味交互内容。",
+    "topics/interactive-world-models.md": "Three.js 场景涉及实时交互式 3D 世界模拟。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文核心是用 AI 生成代码复刻视频，与智能体视频剪辑主题相近。"
+    },
+    {
+      "path": "topics/html-image-fun-knowledge-learning.md",
+      "action": "unchanged",
+      "reason": "涉及单文件 HTML 与 Three.js 生成的趣味视觉内容。"
+    },
+    {
+      "path": "topics/casual-ai-minigame-first-try.md",
+      "action": "unchanged",
+      "reason": "展示 AI 一次生成可运行的趣味交互内容。"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "Three.js 场景涉及实时交互式 3D 世界模拟。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 帖文 @leaf_sanren，未独立核实 Gemini 4 Neon 实际能力。"
+}
