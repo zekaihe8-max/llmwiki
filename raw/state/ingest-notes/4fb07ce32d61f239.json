@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/programmable-edge-compute.md",
+    "topics/phone-own-server-agent-workbench.md",
+    "topics/on-chip-agent-runtime.md"
+  ],
+  "selection_reasons": {
+    "topics/programmable-edge-compute.md": "Droidspaces 把已 root 的安卓手机变成可运行 Linux 容器和硬件直通的边缘计算节点，与该话题最接近。",
+    "topics/phone-own-server-agent-workbench.md": "安卓容器可开机自启并持续运行，为把安卓设备当作自有服务器或工作台提供运行时基础。",
+    "topics/on-chip-agent-runtime.md": "该文展示在宿主内核上直接运行 Linux init 与服务的本地运行时路径，可与设备端运行时话题相邻参照。"
+  },
+  "topics": [
+    {
+      "path": "topics/programmable-edge-compute.md",
+      "action": "unchanged",
+      "reason": "Droidspaces 把已 root 的安卓手机变成可运行 Linux 容器和硬件直通的边缘计算节点，与该话题最接近。"
+    },
+    {
+      "path": "topics/phone-own-server-agent-workbench.md",
+      "action": "unchanged",
+      "reason": "安卓容器可开机自启并持续运行，为把安卓设备当作自有服务器或工作台提供运行时基础。"
+    },
+    {
+      "path": "topics/on-chip-agent-runtime.md",
+      "action": "unchanged",
+      "reason": "该文展示在宿主内核上直接运行 Linux init 与服务的本地运行时路径，可与设备端运行时话题相邻参照。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章为 GitHub 仓库双语 README，摘要中的能力与限制均按仓库原文转述。"
+}

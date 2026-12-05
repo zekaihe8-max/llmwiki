@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T11:52:34.601Z",
+  "url": "https://x.com/wquguru/status/2129034513124860219",
+  "slug": "118ede6814c6ea29",
+  "content_hash": "2626685e8a4d6003e78c863035554b293987dd3ff765b86de50b575587d562d1",
+  "source": {
+    "path": "sources/articles/douyin-cli-emergency-brake-46-commands-cut-to-8-reverse-timeline.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-assisted-os-port-wave.md",
+    "topics/code-over-spec.md",
+    "topics/mobile-agent-dev-full-chain.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-os-port-wave.md",
+      "action": "unchanged",
+      "reason": "文章核心是对官方 CDN 二进制做逆向对比，属于系统破解/移植风潮下的取证式分析。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "版本间命令的增删体现“代码重于规格”，实际二进制变化比公开计划更能反映真实指令。"
+    },
+    {
+      "path": "topics/mobile-agent-dev-full-chain.md",
+      "action": "unchanged",
+      "reason": "抖音 CLI 与移动端客户端/Agent 功能开发相关，涉及命令层的全链路变更。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-assisted-os-port-wave.md": "文章核心是对官方 CDN 二进制做逆向对比，属于系统破解/移植风潮下的取证式分析。",
+    "topics/code-over-spec.md": "版本间命令的增删体现“代码重于规格”，实际二进制变化比公开计划更能反映真实指令。",
+    "topics/mobile-agent-dev-full-chain.md": "抖音 CLI 与移动端客户端/Agent 功能开发相关，涉及命令层的全链路变更。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/douyin-cli-emergency-brake-46-commands-cut-to-8-reverse-timeline.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-assisted-os-port-wave.md",
+      "topics/code-over-spec.md",
+      "topics/mobile-agent-dev-full-chain.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-assisted-os-port-wave.md": "文章核心是对官方 CDN 二进制做逆向对比，属于系统破解/移植风潮下的取证式分析。",
+      "topics/code-over-spec.md": "版本间命令的增删体现“代码重于规格”，实际二进制变化比公开计划更能反映真实指令。",
+      "topics/mobile-agent-dev-full-chain.md": "抖音 CLI 与移动端客户端/Agent 功能开发相关，涉及命令层的全链路变更。"
+    },
+    "notes": "互动数据（84 赞、109 收藏）来自用户提供的消息提示，抓取的 Markdown 正文中未直接显示。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/douyin-cli-emergency-brake-46-commands-cut-to-8-reverse-timeline.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

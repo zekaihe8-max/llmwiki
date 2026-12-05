@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T12:06:40.347Z",
+  "url": "https://x.com/lxfater/status/2129093436988907797",
+  "slug": "9428d2fdf1d1b01f",
+  "content_hash": "48c4cac667068b88cc10e72c548b1da0245a2f67ff8773aa5077776d3fd8bc9a",
+  "source": {
+    "path": "sources/articles/droidspaces-turning-an-idle-android-phone-into-a-zero-overhead-l.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/phone-own-server-agent-workbench.md",
+    "topics/mobile-agent-dev-full-chain.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/mobile-agent-dev-full-chain.md",
+      "action": "unchanged",
+      "reason": "帖文涉及在手机上运行 Linux、SSH、Tailscale 与 CLI Agent，属于手机端 Agent 开发链路。"
+    },
+    {
+      "path": "topics/phone-own-server-agent-workbench.md",
+      "action": "unchanged",
+      "reason": "帖文核心是把安卓手机变成可长期运行的 Linux 容器/Agent 工作环境，与该主题最贴近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/phone-own-server-agent-workbench.md": "帖文核心是把安卓手机变成可长期运行的 Linux 容器/Agent 工作环境，与该主题最贴近。",
+    "topics/mobile-agent-dev-full-chain.md": "帖文涉及在手机上运行 Linux、SSH、Tailscale 与 CLI Agent，属于手机端 Agent 开发链路。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/droidspaces-turning-an-idle-android-phone-into-a-zero-overhead-l.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/phone-own-server-agent-workbench.md",
+      "topics/mobile-agent-dev-full-chain.md"
+    ],
+    "selection_reasons": {
+      "topics/phone-own-server-agent-workbench.md": "帖文核心是把安卓手机变成可长期运行的 Linux 容器/Agent 工作环境，与该主题最贴近。",
+      "topics/mobile-agent-dev-full-chain.md": "帖文涉及在手机上运行 Linux、SSH、Tailscale 与 CLI Agent，属于手机端 Agent 开发链路。"
+    },
+    "notes": "未创建新主题；内容仅基于帖文所述，未补充外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/droidspaces-turning-an-idle-android-phone-into-a-zero-overhead-l.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

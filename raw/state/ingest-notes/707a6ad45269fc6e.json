@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/voice-input-oral-vs-document-for-agents.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/tasks-confidently-handed-to-ai.md": "文章明确区分哪些写作环节可交给 AI（编辑、结构建议）、哪些必须人工完成（初稿、核心立意），与“放心交给 AI 的任务”边界讨论高度相关。",
+    "topics/ai-assisted-clipping-and-notes.md": "帖文展示 AI 辅助写作与思考整理的实操流程，属于 AI 辅助笔记与内容加工的典型案例。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "第一步明确建议用语音输入把零散想法倒给 AI 再梳理，与语音输入转文书整理的场景直接对应。",
+    "topics/workflows-before-agents.md": "全文围绕人类主导的写作工作流展开，AI 仅作为工具介入，符合“工作流优先于智能体”的判断。"
+  },
+  "topics": [
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文章明确区分哪些写作环节可交给 AI（编辑、结构建议）、哪些必须人工完成（初稿、核心立意），与“放心交给 AI 的任务”边界讨论高度相关。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "帖文展示 AI 辅助写作与思考整理的实操流程，属于 AI 辅助笔记与内容加工的典型案例。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "第一步明确建议用语音输入把零散想法倒给 AI 再梳理，与语音输入转文书整理的场景直接对应。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "全文围绕人类主导的写作工作流展开，AI 仅作为工具介入，符合“工作流优先于智能体”的判断。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未创建新话题，全部复用现有目录并标记 unchanged。"
+}

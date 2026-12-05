@@ -1,3 +1,85 @@
+## 2026-12-05
+
+* **创建 / Creation**: 归档 [OpenAI 开源 mcpfs，将 MCP 服务器挂载为 Linux 文件夹](./sources/articles/openai-open-sources-mcpfs-mounting-mcp-servers-as-linux-folders.md)。 / Filed [OpenAI open-sources mcpfs, mounting MCP servers as Linux folders](./sources/articles/openai-open-sources-mcpfs-mounting-mcp-servers-as-linux-folders.md).
+
+* **创建 / Creation**: 归档 [Droidspaces：把闲置安卓手机改成零损耗 Linux 容器服务器](./sources/articles/droidspaces-turning-an-idle-android-phone-into-a-zero-overhead-l.md)。 / Filed [Droidspaces: Turning an Idle Android Phone into a Zero-Overhead Linux Container Server](./sources/articles/droidspaces-turning-an-idle-android-phone-into-a-zero-overhead-l.md).
+
+* **创建 / Creation**: 归档 [Droidspaces：在已 root 的安卓与 Linux 上原生运行完整 Linux 容器](./sources/articles/droidspaces-full-linux-distro-containers-on-rooted-android-and-l.md)。 / Filed [Droidspaces: full Linux distro containers on rooted Android and Linux at native speed](./sources/articles/droidspaces-full-linux-distro-containers-on-rooted-android-and-l.md).
+
+* **创建 / Creation**: 归档 [本地 Agent 联网搜索：5 个免费 API 与 MCP 方案](./sources/articles/local-agent-web-search-5-free-apis-and-mcp-solutions.md)。 / Filed [Local Agent Web Search: 5 Free APIs and MCP Solutions](./sources/articles/local-agent-web-search-5-free-apis-and-mcp-solutions.md).
+
+* **创建 / Creation**: 归档 [Factory Work Streams：把工程委派给 Orchestrator 与 Agent 群](./sources/articles/factory-work-streams-delegating-engineering-to-orchestrators-and.md)。 / Filed [Factory Work Streams: Delegating Engineering to Orchestrators and Agent Swarms](./sources/articles/factory-work-streams-delegating-engineering-to-orchestrators-and.md).
+
+* **创建 / Creation**: 归档 [Anthropic 公开 Claude 预训练 loss 曲线，Kaplan 解读 loss 作为前沿节奏指标的三大缺陷](./sources/articles/anthropic-releases-claude-pretraining-loss-curves-kaplan-details.md)。 / Filed [Anthropic releases Claude pretraining loss curves; Kaplan details three flaws of loss as a frontier pacing indicator](./sources/articles/anthropic-releases-claude-pretraining-loss-curves-kaplan-details.md).
+
+* **创建 / Creation**: 归档 [杭州千人大会演讲：grokbot 控制本地模型](./sources/articles/hangzhou-thousand-person-conference-talk-grokbot-controls-local.md)。 / Filed [Hangzhou Thousand-Person Conference Talk: grokbot Controls Local Model](./sources/articles/hangzhou-thousand-person-conference-talk-grokbot-controls-local.md).
+
+* **创建 / Creation**: 归档 [老板一听 AI 降本就兴奋，想把人全部换成 Agent](./sources/articles/bosses-excited-by-ai-cost-cutting-want-to-replace-everyone-with.md)。 / Filed [Bosses excited by AI cost-cutting, want to replace everyone with agents](./sources/articles/bosses-excited-by-ai-cost-cutting-want-to-replace-everyone-with.md).
+
+* **创建 / Creation**: 归档 [Juice-1：首款设计品味模型发布帖](./sources/articles/juice-1-first-design-taste-model-launch-post.md)。 / Filed [Juice-1: First Design Taste Model Launch Post](./sources/articles/juice-1-first-design-taste-model-launch-post.md).
+
+* **创建 / Creation**: 归档 [Juice-1：专注设计品位的模型](./sources/articles/juice-1-a-model-focused-on-design-taste.md)。 / Filed [Juice-1: A Model Focused on Design Taste](./sources/articles/juice-1-a-model-focused-on-design-taste.md).
+
+* **创建 / Creation**: 归档 [AI 原生公司案例：3 人团队与 AI Agents 达到 8000 万美元年化收入](./sources/articles/ai-native-company-case-3-people-and-ai-agents-reach-an-80m-run-r.md)。 / Filed [AI-Native Company Case: 3 People and AI Agents Reach an $80M Run Rate](./sources/articles/ai-native-company-case-3-people-and-ai-agents-reach-an-80m-run-r.md).
+
+* **创建 / Creation**: 归档 [自制服装 AI 的多环节模拟一致性 Benchmark 做到 99.8](./sources/articles/self-made-clothing-ai-reaches-99-8-on-multi-stage-simulation-con.md)。 / Filed [Self-made Clothing AI Reaches 99.8 on Multi-stage Simulation Consistency Benchmark](./sources/articles/self-made-clothing-ai-reaches-99-8-on-multi-stage-simulation-con.md).
+
+* **创建 / Creation**: 归档 [郭宇称我们已身处奇点之中](./sources/articles/guoyu-says-we-are-already-in-the-singularity.md)。 / Filed [Guoyu Says We Are Already in the Singularity](./sources/articles/guoyu-says-we-are-already-in-the-singularity.md).
+
+* **创建 / Creation**: 归档 [他把 Anthropic 首席科学家的文章读成一句反直觉的话](./sources/articles/he-reads-anthropic-chief-scientist-s-article-as-one-counterintui.md)。 / Filed [He reads Anthropic chief scientist's article as one counterintuitive statement](./sources/articles/he-reads-anthropic-chief-scientist-s-article-as-one-counterintui.md).
+
+* **创建 / Creation**: 归档 [Mira 只读导入旧会话与多模型按量调用试测](./sources/articles/testing-mira-for-read-only-session-imports-and-pay-as-you-go-mul.md)。 / Filed [Testing Mira for read-only session imports and pay-as-you-go multi-model calls](./sources/articles/testing-mira-for-read-only-session-imports-and-pay-as-you-go-mul.md).
+
+* **创建 / Creation**: 归档 [Grok for Builders 开发者计划](./sources/articles/grok-for-builders.md)。 / Filed [Grok for Builders](./sources/articles/grok-for-builders.md).
+
+* **创建 / Creation**: 归档 [Grok for Builders 开发者扶持计划](./sources/articles/grok-for-builders-developer-support-program.md)。 / Filed [Grok for Builders Developer Support Program](./sources/articles/grok-for-builders-developer-support-program.md).
+
+* **创建 / Creation**: 归档 [额度还是不够时，他又补了 5 个 CLI 和插件招式](./sources/articles/when-quota-still-isn-t-enough-5-more-cli-and-plugin-tricks.md)。 / Filed [When quota still isn't enough, 5 more CLI and plugin tricks](./sources/articles/when-quota-still-isn-t-enough-5-more-cli-and-plugin-tricks.md).
+
+* **创建 / Creation**: 归档 [谷歌 Antigravity 你必须知道的 5 个自带功能](./sources/articles/5-built-in-antigravity-features-you-should-know.md)。 / Filed [5 Built-in Antigravity Features You Should Know](./sources/articles/5-built-in-antigravity-features-you-should-know.md).
+
+* **创建 / Creation**: 归档 [低配本地运行 Qwen4-35B-A3B：16GB Mac 和 6GB 显卡也能扛住](./sources/articles/running-qwen4-35b-a3b-on-low-end-hardware-16gb-mac-and-6gb-gpu-c.md)。 / Filed [Running Qwen4-35B-A3B on Low-End Hardware: 16GB Mac and 6GB GPU Can Handle It](./sources/articles/running-qwen4-35b-a3b-on-low-end-hardware-16gb-mac-and-6gb-gpu-c.md).
+
+* **创建 / Creation**: 归档 [pstack：独立镜像的 Agent Skills 技能包](./sources/articles/pstack-a-standalone-mirror-of-agent-skills.md)。 / Filed [pstack: a standalone mirror of Agent Skills](./sources/articles/pstack-a-standalone-mirror-of-agent-skills.md).
+
+* **创建 / Creation**: 归档 [Lauren 的六套 Coding Agent 方法论](./sources/articles/lauren-s-six-coding-agent-methods.md)。 / Filed [Lauren's Six Coding Agent Methods](./sources/articles/lauren-s-six-coding-agent-methods.md).
+
+* **创建 / Creation**: 归档 [二创提示词：AI 复刻“鹈鹕骑自行车”视频](./sources/articles/derivative-prompt-ai-recreation-of-pelican-riding-a-bicycle-vide.md)。 / Filed [Derivative Prompt: AI Recreation of "Pelican Riding a Bicycle" Video](./sources/articles/derivative-prompt-ai-recreation-of-pelican-riding-a-bicycle-vide.md).
+
+* **创建 / Creation**: 归档 [Gemini 4 Neon 鹈鹕骑自行车演示](./sources/articles/gemini-4-neon-pelican-riding-a-bicycle-demo.md)。 / Filed [Gemini 4 Neon Pelican Riding a Bicycle Demo](./sources/articles/gemini-4-neon-pelican-riding-a-bicycle-demo.md).
+
+* **创建 / Creation**: 归档 [ReelCue 仓库：参考视频风格 AI 配乐技能](./sources/articles/reelcue-repository-reference-style-ai-scoring-skill.md)。 / Filed [ReelCue repository: reference-style AI scoring skill](./sources/articles/reelcue-repository-reference-style-ai-scoring-skill.md).
+
+* **创建 / Creation**: 归档 [ReelCue Skill：让 Agent 看懂画面节奏，一键配 BGM 与音效](./sources/articles/reelcue-skill-bgm-and-sfx-driven-by-a-video-s-rhythm-and-visuals.md)。 / Filed [ReelCue Skill: BGM and SFX Driven by a Video's Rhythm and Visuals](./sources/articles/reelcue-skill-bgm-and-sfx-driven-by-a-video-s-rhythm-and-visuals.md).
+
+* **创建 / Creation**: 归档 [Leaf 发布 20 篇 AI 实操长文总索引](./sources/articles/leaf-publishes-index-of-20-ai-practical-long-form-articles.md)。 / Filed [Leaf publishes index of 20 AI practical long-form articles](./sources/articles/leaf-publishes-index-of-20-ai-practical-long-form-articles.md).
+
+* **创建 / Creation**: 归档 [他公布两周 X 收益 2990 美元：265 赞、314 收藏的长文复盘](./sources/articles/he-reports-2-990-in-two-week-x-earnings-a-long-form-playbook-wit.md)。 / Filed [He Reports $2,990 in Two-Week X Earnings: A Long-Form Playbook with 265 Likes and 314 Saves](./sources/articles/he-reports-2-990-in-two-week-x-earnings-a-long-form-playbook-wit.md).
+
+* **创建 / Creation**: 归档 [闪电.skill · huashu-flash](./sources/articles/huashu-flash-lightning-skill.md)。 / Filed [huashu-flash · Lightning Skill](./sources/articles/huashu-flash-lightning-skill.md).
+
+* **创建 / Creation**: 归档 [10倍比2倍更容易：限制Agent能力的，其实是你的想象力！](./sources/articles/10x-is-easier-than-2x-what-limits-agent-capability-is-your-imagi.md)。 / Filed [10x Is Easier Than 2x: What Limits Agent Capability Is Your Imagination](./sources/articles/10x-is-easier-than-2x-what-limits-agent-capability-is-your-imagi.md).
+
+* **创建 / Creation**: 归档 [独立开发者搞 Vibe Coding 应研究 Not Boring：两人团队靠设计与皮肤变现，技术并非核心](./sources/articles/indie-developers-doing-vibe-coding-should-study-not-boring-two-p.md)。 / Filed [Indie developers doing Vibe Coding should study Not Boring: two-person team monetizes via design and skins, technology is not core](./sources/articles/indie-developers-doing-vibe-coding-should-study-not-boring-two-p.md).
+
+* **创建 / Creation**: 归档 [ARTEX 维护版开源发布：多智能体安全检查工具加强沙箱与网络隔离](./sources/articles/maintained-artex-open-source-release-multi-agent-security-tool-h.md)。 / Filed [Maintained ARTEX Open-Source Release: Multi-Agent Security Tool Hardens Sandbox and Network Isolation](./sources/articles/maintained-artex-open-source-release-multi-agent-security-tool-h.md).
+
+* **创建 / Creation**: 归档 [ARTEX：四个月开源工具的来龙去脉](./sources/articles/artex-the-origin-story-of-a-four-month-open-source-tool.md)。 / Filed [ARTEX: The Origin Story of a Four-Month Open-Source Tool](./sources/articles/artex-the-origin-story-of-a-four-month-open-source-tool.md).
+
+* **创建 / Creation**: 归档 [抖音 CLI 一夜急刹：46 命令砍至 8，逆向时间线指向高层指令](./sources/articles/douyin-cli-emergency-brake-46-commands-cut-to-8-reverse-timeline.md)。 / Filed [Douyin CLI Emergency Brake: 46 Commands Cut to 8, Reverse Timeline Points to Top-Level Order](./sources/articles/douyin-cli-emergency-brake-46-commands-cut-to-8-reverse-timeline.md).
+
+* **创建 / Creation**: 归档 [Antigravity 正式支持香港和澳门](./sources/articles/antigravity-officially-supports-hong-kong-and-macau.md)。 / Filed [Antigravity Officially Supports Hong Kong and Macau](./sources/articles/antigravity-officially-supports-hong-kong-and-macau.md).
+
+* **创建 / Creation**: 归档 [抖音官方 CLI 大幅收缩，47 命令仅剩 9，Agent 自动化功能被移除](./sources/articles/douyin-official-cli-sharply-shrinks-47-commands-reduced-to-9-age.md)。 / Filed [Douyin official CLI sharply shrinks, 47 commands reduced to 9, agent automation functions removed](./sources/articles/douyin-official-cli-sharply-shrinks-47-commands-reduced-to-9-age.md).
+
+* **创建 / Creation**: 归档 [Antigravity 现已支持香港与澳门](./sources/articles/antigravity-now-supports-hong-kong-and-macau.md)。 / Filed [Antigravity Now Supports Hong Kong and Macau](./sources/articles/antigravity-now-supports-hong-kong-and-macau.md).
+
+* **创建 / Creation**: 归档 [宝玉转发小盖与快手同学的 AI Coding 长谈，称快手被老系统拖累](./sources/articles/bao-yu-reposts-xiao-gai-s-ai-coding-talk-with-kuaishou-colleague.md)。 / Filed [Bao Yu reposts Xiao Gai's AI Coding talk with Kuaishou colleague, says legacy systems hold Kuaishou back](./sources/articles/bao-yu-reposts-xiao-gai-s-ai-coding-talk-with-kuaishou-colleague.md).
+
+* **创建 / Creation**: 归档 [垃圾机器也是好编辑：用 AI 改进写作](./sources/articles/the-slop-machine-is-a-great-editor.md)。 / Filed [The Slop Machine Is a Great Editor](./sources/articles/the-slop-machine-is-a-great-editor.md).
+
+* **创建 / Creation**: 归档 [把 AI 当编辑而非作者：Felix 的五步 AI 写作流程](./sources/articles/treat-ai-as-editor-not-author-felix-s-five-step-ai-writing-workf.md)。 / Filed [Treat AI as Editor, Not Author: Felix's Five-Step AI Writing Workflow](./sources/articles/treat-ai-as-editor-not-author-felix-s-five-step-ai-writing-workf.md).
+
 ## 2026-12-04
 
 * **创建 / Creation**: 归档 [Magpie 贡献墙动画：贡献者组成喜鹊](./sources/articles/magpie-contribution-wall-animation-contributors-form-a-magpie.md)。 / Filed [Magpie Contribution Wall Animation: Contributors Form a Magpie](./sources/articles/magpie-contribution-wall-animation-contributors-form-a-magpie.md).

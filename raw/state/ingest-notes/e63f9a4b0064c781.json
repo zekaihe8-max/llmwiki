@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/enterprise-ai-digital-employee-headcount.md",
+    "topics/ai-cybersecurity-jobs.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "selection_reasons": {
+    "topics/enterprise-ai-digital-employee-headcount.md": "讨论大厂 AI 数字员工与编制，与帖文中老板用 Agent 替代人、降本的主题最贴近。",
+    "topics/ai-cybersecurity-jobs.md": "关注 AI 对岗位的影响，与帖文中担心人被 Agent 替代的职场忧虑相关。",
+    "topics/agent-scaled-engineering.md": "涉及智能体规模化工程，与帖文提到的大规模用 Agent 替代人力相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "讨论大厂 AI 数字员工与编制，与帖文中老板用 Agent 替代人、降本的主题最贴近。"
+    },
+    {
+      "path": "topics/ai-cybersecurity-jobs.md",
+      "action": "unchanged",
+      "reason": "关注 AI 对岗位的影响，与帖文中担心人被 Agent 替代的职场忧虑相关。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "涉及智能体规模化工程，与帖文提到的大规模用 Agent 替代人力相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Fetched markdown 未明确标注 16、2、44、18 分别对应转发、评论、点赞还是收藏，故仅原样列出。"
+}

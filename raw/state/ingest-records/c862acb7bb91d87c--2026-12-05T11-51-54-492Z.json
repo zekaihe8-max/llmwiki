@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T11:51:54.492Z",
+  "url": "https://x.com/op7418/status/2129035451457794543",
+  "slug": "c862acb7bb91d87c",
+  "content_hash": "cf15edc42434ce572934a8b465a2936443c8714288b04c06f4d29b714fa33b32",
+  "source": {
+    "path": "sources/articles/antigravity-officially-supports-hong-kong-and-macau.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/china-special-edition-preinstalls.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/china-special-edition-preinstalls.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 Antigravity 在香港和澳门的地区可用性，最接近地区版本与本地化话题。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "地区可用性会影响 AI 产品与服务的获取，可复用高端 AI 订阅价值主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/china-special-edition-preinstalls.md": "帖文核心是 Antigravity 在香港和澳门的地区可用性，最接近地区版本与本地化话题。",
+    "topics/premium-ai-subscription-value.md": "地区可用性会影响 AI 产品与服务的获取，可复用高端 AI 订阅价值主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/antigravity-officially-supports-hong-kong-and-macau.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/china-special-edition-preinstalls.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/china-special-edition-preinstalls.md": "帖文核心是 Antigravity 在香港和澳门的地区可用性，最接近地区版本与本地化话题。",
+      "topics/premium-ai-subscription-value.md": "地区可用性会影响 AI 产品与服务的获取，可复用高端 AI 订阅价值主题。"
+    },
+    "notes": "标题提示中的点赞与收藏数未在正文出现，因此未写入。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/antigravity-officially-supports-hong-kong-and-macau.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

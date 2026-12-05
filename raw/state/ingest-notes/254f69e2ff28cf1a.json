@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/agent-skill-authoring.md",
+    "topics/open-source-in-ai-assistant-editing.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章核心是智能体辅助视频配乐与剪辑工作流。",
+    "topics/agent-skill-authoring.md": "ReelCue 以 SKILL.md 和技能包形式让助手执行任务，贴近 Agent Skill 编写主题。",
+    "topics/open-source-in-ai-assistant-editing.md": "文章展示了开源脚本与 FFmpeg 工具被装入 AI 助手完成编辑类任务。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章核心是智能体辅助视频配乐与剪辑工作流。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "ReelCue 以 SKILL.md 和技能包形式让助手执行任务，贴近 Agent Skill 编写主题。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "文章展示了开源脚本与 FFmpeg 工具被装入 AI 助手完成编辑类任务。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://github.com/bmz404/ReelCue"
+}

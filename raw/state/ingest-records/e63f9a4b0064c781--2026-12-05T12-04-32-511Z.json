@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T12:04:32.511Z",
+  "url": "https://x.com/ai_xiaomu/status/2129124364331463099",
+  "slug": "e63f9a4b0064c781",
+  "content_hash": "b10f9fd5d44ecba436b010adfcad4984562848a34166c421420f2f1c57506adf",
+  "source": {
+    "path": "sources/articles/bosses-excited-by-ai-cost-cutting-want-to-replace-everyone-with.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/enterprise-ai-digital-employee-headcount.md",
+    "topics/ai-cybersecurity-jobs.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "涉及智能体规模化工程，与帖文提到的大规模用 Agent 替代人力相关。"
+    },
+    {
+      "path": "topics/ai-cybersecurity-jobs.md",
+      "action": "unchanged",
+      "reason": "关注 AI 对岗位的影响，与帖文中担心人被 Agent 替代的职场忧虑相关。"
+    },
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "讨论大厂 AI 数字员工与编制，与帖文中老板用 Agent 替代人、降本的主题最贴近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/enterprise-ai-digital-employee-headcount.md": "讨论大厂 AI 数字员工与编制，与帖文中老板用 Agent 替代人、降本的主题最贴近。",
+    "topics/ai-cybersecurity-jobs.md": "关注 AI 对岗位的影响，与帖文中担心人被 Agent 替代的职场忧虑相关。",
+    "topics/agent-scaled-engineering.md": "涉及智能体规模化工程，与帖文提到的大规模用 Agent 替代人力相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/bosses-excited-by-ai-cost-cutting-want-to-replace-everyone-with.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/enterprise-ai-digital-employee-headcount.md",
+      "topics/ai-cybersecurity-jobs.md",
+      "topics/agent-scaled-engineering.md"
+    ],
+    "selection_reasons": {
+      "topics/enterprise-ai-digital-employee-headcount.md": "讨论大厂 AI 数字员工与编制，与帖文中老板用 Agent 替代人、降本的主题最贴近。",
+      "topics/ai-cybersecurity-jobs.md": "关注 AI 对岗位的影响，与帖文中担心人被 Agent 替代的职场忧虑相关。",
+      "topics/agent-scaled-engineering.md": "涉及智能体规模化工程，与帖文提到的大规模用 Agent 替代人力相关。"
+    },
+    "notes": "Fetched markdown 未明确标注 16、2、44、18 分别对应转发、评论、点赞还是收藏，故仅原样列出。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/bosses-excited-by-ai-cost-cutting-want-to-replace-everyone-with.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

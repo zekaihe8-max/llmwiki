@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/code-over-spec.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/llm-formal-verification.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "文章讨论如何用并发、验证和工程约束规模化 Coding Agent 产出。",
+    "topics/code-over-spec.md": "文章强调把说明性文本替换为可执行代码、类型、Lint 和测试。",
+    "topics/context-engineering-for-agents.md": "第六条涉及上下文窗口保护、子 Agent 分工和多模型评审。",
+    "topics/llm-formal-verification.md": "第二条提到用 TLA+ 或 Lean 4 对并发和状态机寻找反例。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章讨论如何用并发、验证和工程约束规模化 Coding Agent 产出。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "文章强调把说明性文本替换为可执行代码、类型、Lint 和测试。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "第六条涉及上下文窗口保护、子 Agent 分工和多模型评审。"
+    },
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "第二条提到用 TLA+ 或 Lean 4 对并发和状态机寻找反例。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/xiaomovps/status/2129090073253826888"
+}

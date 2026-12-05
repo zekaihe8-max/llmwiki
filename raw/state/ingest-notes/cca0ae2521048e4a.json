@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/simulation-ready-open-3d-assets.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "selection_reasons": {
+    "topics/image-generation-pose-reference-libraries.md": "帖文关注 AI 生成服装的视觉质量与细节一致性，可与生图参考库及质量边界主题复用。",
+    "topics/simulation-ready-open-3d-assets.md": "帖文提到 3D 人台和模拟一致性，可邻近复用仿真三维资产主题。",
+    "topics/public-benchmark-quality-scrutiny.md": "帖文给出 99.8 的 benchmark 分数，可邻近复用对 benchmark 分数与质量审视的主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "帖文关注 AI 生成服装的视觉质量与细节一致性，可与生图参考库及质量边界主题复用。"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "帖文提到 3D 人台和模拟一致性，可邻近复用仿真三维资产主题。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文给出 99.8 的 benchmark 分数，可邻近复用对 benchmark 分数与质量审视的主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章为作者自述成绩，未提供 benchmark 数据集、样本量或第三方验证细节。"
+}

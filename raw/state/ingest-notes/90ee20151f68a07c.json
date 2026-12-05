@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/software-factory.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/ai-task-horizon-growth.md"
+  ],
+  "selection_reasons": {
+    "topics/software-factory.md": "文章核心是 Factory 的 Work Streams、Droid 与 Missions，属于软件工厂和 AI 工程生产主题。",
+    "topics/agent-scaled-engineering.md": "文中强调 10 到 40 个 Agent、长时运行、共享上下文与 PR 审查瓶颈，贴近智能体规模化工程。",
+    "topics/personal-agent-foreman-over-coding-agents.md": "orchestrator 作为统管层拆任务并派给编码 Agent，类似包工头调度编程 Agent。",
+    "topics/ai-task-horizon-growth.md": "从 Missions 连续数天到 Work Streams 的长程委派，体现 AI 任务时界增长。"
+  },
+  "topics": [
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Factory 的 Work Streams、Droid 与 Missions，属于软件工厂和 AI 工程生产主题。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文中强调 10 到 40 个 Agent、长时运行、共享上下文与 PR 审查瓶颈，贴近智能体规模化工程。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "orchestrator 作为统管层拆任务并派给编码 Agent，类似包工头调度编程 Agent。"
+    },
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "从 Missions 连续数天到 Work Streams 的长程委派，体现 AI 任务时界增长。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source resource: https://x.com/shao__meng/status/2129006398013112551"
+}

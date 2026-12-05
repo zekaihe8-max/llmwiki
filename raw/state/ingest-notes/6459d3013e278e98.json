@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/pacing-the-frontier-legislation.md",
+    "topics/frontier-training-containment.md",
+    "topics/embedded-third-party-evals.md"
+  ],
+  "selection_reasons": {
+    "topics/pacing-the-frontier-legislation.md": "文章核心是用 loss 等指标给前沿训练“踩节奏”，与该主题的治理原则直接相关。",
+    "topics/frontier-training-containment.md": "文中提到避免无人监督的递归自我改进、内部模型不立即用于能力研发，涉及前沿训练隔离与管控。",
+    "topics/embedded-third-party-evals.md": "文中提到驻场评估人员审计指标与承诺，与驻场第三方评估主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/pacing-the-frontier-legislation.md",
+      "action": "unchanged",
+      "reason": "文章核心是用 loss 等指标给前沿训练“踩节奏”，与该主题的治理原则直接相关。"
+    },
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "文中提到避免无人监督的递归自我改进、内部模型不立即用于能力研发，涉及前沿训练隔离与管控。"
+    },
+    {
+      "path": "topics/embedded-third-party-evals.md",
+      "action": "unchanged",
+      "reason": "文中提到驻场评估人员审计指标与承诺，与驻场第三方评估主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

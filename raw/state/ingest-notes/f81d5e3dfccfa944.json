@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/agent-skill-authoring.md",
+    "topics/open-source-in-ai-assistant-editing.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "帖文核心正是让 Agent 分析视频节奏与画面并自动生成配乐和音效，属于智能体视频剪辑范畴。",
+    "topics/agent-skill-authoring.md": "推荐对象是一个可安装、可由 Agent 调用的 Skill，直接对应该主题。",
+    "topics/open-source-in-ai-assistant-editing.md": "ReelCue 是以 GitHub 开源形式发布并计划接入本地剪辑流的工具，与该主题关注的开源工具做自然语言剪辑接近。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文核心正是让 Agent 分析视频节奏与画面并自动生成配乐和音效，属于智能体视频剪辑范畴。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "推荐对象是一个可安装、可由 Agent 调用的 Skill，直接对应该主题。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "ReelCue 是以 GitHub 开源形式发布并计划接入本地剪辑流的工具，与该主题关注的开源工具做自然语言剪辑接近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "ReelCue 的功能均为帖文转述，未独立核实；正文引用的演示视频来自 @cashinmyhouse 的另一帖子。"
+}

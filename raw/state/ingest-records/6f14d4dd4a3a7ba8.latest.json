@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T11:56:37.149Z",
+  "url": "https://x.com/leaf_sanren/status/2129079002027758065",
+  "slug": "6f14d4dd4a3a7ba8",
+  "content_hash": "b7e7b8f65a267973dad2c5fb2330bd8b87a0d311f74bdcdd38270fd45e34df19",
+  "source": {
+    "path": "sources/articles/he-reports-2-990-in-two-week-x-earnings-a-long-form-playbook-wit.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/ai-product-self-rec-amplify.md",
+    "topics/peer-economics-before-vibe-coding.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-product-self-rec-amplify.md",
+      "action": "unchanged",
+      "reason": "帖文包含个人复盘、社群筹备和技能权益包装，带有自荐与放大传播色彩。"
+    },
+    {
+      "path": "topics/peer-economics-before-vibe-coding.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 X 收益、流量和创作者变现，适合从赚钱同行与平台经济角度复用。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文提到 20 美元谷歌订阅已回本，适合复用该主题讨论 AI 订阅价值。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文提到 20 美元谷歌订阅已回本，适合复用该主题讨论 AI 订阅价值。",
+    "topics/ai-product-self-rec-amplify.md": "帖文包含个人复盘、社群筹备和技能权益包装，带有自荐与放大传播色彩。",
+    "topics/peer-economics-before-vibe-coding.md": "帖文核心是 X 收益、流量和创作者变现，适合从赚钱同行与平台经济角度复用。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/he-reports-2-990-in-two-week-x-earnings-a-long-form-playbook-wit.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/premium-ai-subscription-value.md",
+      "topics/ai-product-self-rec-amplify.md",
+      "topics/peer-economics-before-vibe-coding.md"
+    ],
+    "selection_reasons": {
+      "topics/premium-ai-subscription-value.md": "帖文提到 20 美元谷歌订阅已回本，适合复用该主题讨论 AI 订阅价值。",
+      "topics/ai-product-self-rec-amplify.md": "帖文包含个人复盘、社群筹备和技能权益包装，带有自荐与放大传播色彩。",
+      "topics/peer-economics-before-vibe-coding.md": "帖文核心是 X 收益、流量和创作者变现，适合从赚钱同行与平台经济角度复用。"
+    },
+    "notes": "仅依据给定帖文与标题提示整理，未补充外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/he-reports-2-990-in-two-week-x-earnings-a-long-form-playbook-wit.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

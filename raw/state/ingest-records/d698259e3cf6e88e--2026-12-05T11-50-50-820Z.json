@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T11:50:50.820Z",
+  "url": "https://x.com/dotey/status/2128951419625685077",
+  "slug": "d698259e3cf6e88e",
+  "content_hash": "20f9c0dd6d85d7045a4fbe1663db5113215f068fef406f429a1dafc8e598fde2",
+  "source": {
+    "path": "sources/articles/antigravity-now-supports-hong-kong-and-macau.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/china-special-edition-preinstalls.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/china-special-edition-preinstalls.md",
+      "action": "unchanged",
+      "reason": "该话题讨论产品在不同地区的版本与获取方式，与本文其他地区支持范围的题材相近。原文只有一句公告，没有地区差异的具体信息，不足以增补，保持原样。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "现有话题中最贴近 Antigravity 这类编程 Agent 条目的话题，内容讲编程 Agent 的体验与额度。原文未展开 Antigravity 的功能与额度，只能作为归类参照，无需改动。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/coding-agent-ux-vs-quota.md": "现有话题中最贴近 Antigravity 这类编程 Agent 条目的话题，内容讲编程 Agent 的体验与额度。原文未展开 Antigravity 的功能与额度，只能作为归类参照，无需改动。",
+    "topics/china-special-edition-preinstalls.md": "该话题讨论产品在不同地区的版本与获取方式，与本文其他地区支持范围的题材相近。原文只有一句公告，没有地区差异的具体信息，不足以增补，保持原样。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/antigravity-now-supports-hong-kong-and-macau.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/china-special-edition-preinstalls.md"
+    ],
+    "selection_reasons": {
+      "topics/coding-agent-ux-vs-quota.md": "现有话题中最贴近 Antigravity 这类编程 Agent 条目的话题，内容讲编程 Agent 的体验与额度。原文未展开 Antigravity 的功能与额度，只能作为归类参照，无需改动。",
+      "topics/china-special-edition-preinstalls.md": "该话题讨论产品在不同地区的版本与获取方式，与本文其他地区支持范围的题材相近。原文只有一句公告，没有地区差异的具体信息，不足以增补，保持原样。"
+    },
+    "notes": "原文只有一句地区可用性公告，没有 Antigravity 的功能、产品或地区差异信息。摘要未补充原文以外的事实。现有话题库中没有更贴切的话题。若后续再收到 Antigravity 帖文，可把地区支持等更新并入 coding-agent-ux-vs-quota，或另建专条。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/antigravity-now-supports-hong-kong-and-macau.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

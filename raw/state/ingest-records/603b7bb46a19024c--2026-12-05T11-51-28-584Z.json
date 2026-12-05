@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T11:51:28.584Z",
+  "url": "https://x.com/op7418/status/2129073337582354760",
+  "slug": "603b7bb46a19024c",
+  "content_hash": "7f157cb2521108d91f3495a0aee9c5f001ff0f2eedac09804ee8dace9b81e8bf",
+  "source": {
+    "path": "sources/articles/douyin-official-cli-sharply-shrinks-47-commands-reduced-to-9-age.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-identity-platform-keys.md",
+    "topics/agent-auto-mode.md",
+    "topics/computer-use.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "文中提到 Agent 可自动投稿、评论和分析粉丝，属于 Agent 自动化场景，受 CLI 收缩直接影响。"
+    },
+    {
+      "path": "topics/agent-identity-platform-keys.md",
+      "action": "unchanged",
+      "reason": "文章核心是平台收回向 Agent 开放的 CLI 接入，直接关联 Agent 与平台的身份凭证和 API 权限。"
+    },
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "CLI 被程序调用以操控平台属于计算机使用与自动化，平台收紧接口会限制此类 Agent 操作。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-identity-platform-keys.md": "文章核心是平台收回向 Agent 开放的 CLI 接入，直接关联 Agent 与平台的身份凭证和 API 权限。",
+    "topics/agent-auto-mode.md": "文中提到 Agent 可自动投稿、评论和分析粉丝，属于 Agent 自动化场景，受 CLI 收缩直接影响。",
+    "topics/computer-use.md": "CLI 被程序调用以操控平台属于计算机使用与自动化，平台收紧接口会限制此类 Agent 操作。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/douyin-official-cli-sharply-shrinks-47-commands-reduced-to-9-age.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-identity-platform-keys.md",
+      "topics/agent-auto-mode.md",
+      "topics/computer-use.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-identity-platform-keys.md": "文章核心是平台收回向 Agent 开放的 CLI 接入，直接关联 Agent 与平台的身份凭证和 API 权限。",
+      "topics/agent-auto-mode.md": "文中提到 Agent 可自动投稿、评论和分析粉丝，属于 Agent 自动化场景，受 CLI 收缩直接影响。",
+      "topics/computer-use.md": "CLI 被程序调用以操控平台属于计算机使用与自动化，平台收紧接口会限制此类 Agent 操作。"
+    },
+    "notes": "来源为 X 用户 @op7418（歸藏/guizang.ai）的两条帖文，后一条对前一条的 CLI 开放消息进行反转。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/douyin-official-cli-sharply-shrinks-47-commands-reduced-to-9-age.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

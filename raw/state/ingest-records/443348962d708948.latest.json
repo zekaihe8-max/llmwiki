@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-05T11:56:13.720Z",
+  "url": "https://github.com/alchaincyf/huashu-flash",
+  "slug": "443348962d708948",
+  "content_hash": "c38f03b2af74a7627a5a70367c3e876db3b839d07ba7df87b8e5db43887fb8ec",
+  "source": {
+    "path": "sources/articles/huashu-flash-lightning-skill.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/claude-code-authorship-and-voice.md",
+    "topics/skills-stack-native-app-recreation.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章核心是将性能优化方法封装为可安装的 Agent Skill，与 Agent Skill 编写主题直接相关。"
+    },
+    {
+      "path": "topics/claude-code-authorship-and-voice.md",
+      "action": "unchanged",
+      "reason": "文章明确支持通过 Claude Code / Codex 安装该 Skill，涉及 Claude Code 使用场景。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "文章通过 `npx skills add` 安装原生应用重建，与技能栈原生应用重建主题相关。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "文章关注用户可用速度与开发者体验，涉及 UX/DX/AX 主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章核心是将性能优化方法封装为可安装的 Agent Skill，与 Agent Skill 编写主题直接相关。",
+    "topics/claude-code-authorship-and-voice.md": "文章明确支持通过 Claude Code / Codex 安装该 Skill，涉及 Claude Code 使用场景。",
+    "topics/skills-stack-native-app-recreation.md": "文章通过 `npx skills add` 安装原生应用重建，与技能栈原生应用重建主题相关。",
+    "topics/ux-dx-and-ax.md": "文章关注用户可用速度与开发者体验，涉及 UX/DX/AX 主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/huashu-flash-lightning-skill.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/claude-code-authorship-and-voice.md",
+      "topics/skills-stack-native-app-recreation.md",
+      "topics/ux-dx-and-ax.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "文章核心是将性能优化方法封装为可安装的 Agent Skill，与 Agent Skill 编写主题直接相关。",
+      "topics/claude-code-authorship-and-voice.md": "文章明确支持通过 Claude Code / Codex 安装该 Skill，涉及 Claude Code 使用场景。",
+      "topics/skills-stack-native-app-recreation.md": "文章通过 `npx skills add` 安装原生应用重建，与技能栈原生应用重建主题相关。",
+      "topics/ux-dx-and-ax.md": "文章关注用户可用速度与开发者体验，涉及 UX/DX/AX 主题。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/huashu-flash-lightning-skill.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

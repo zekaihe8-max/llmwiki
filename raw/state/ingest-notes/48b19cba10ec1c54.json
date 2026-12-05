@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/workflows-before-agents.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/voice-input-oral-vs-document-for-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/workflows-before-agents.md": "文章核心是写作不是单次生成，而是澄清、提纲、草稿、编辑的流程，与工作流优先的议题相接。",
+    "topics/tasks-confidently-handed-to-ai.md": "文章区分哪些写作环节可放心交给模型，如思考、结构与编辑，以及哪些应自己写，如可丢弃草稿。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "文中建议把混乱念头口述给模型，再整理成文本，与口头输入转文书整理的议题相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "文章核心是写作不是单次生成，而是澄清、提纲、草稿、编辑的流程，与工作流优先的议题相接。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文章区分哪些写作环节可放心交给模型，如思考、结构与编辑，以及哪些应自己写，如可丢弃草稿。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "文中建议把混乱念头口述给模型，再整理成文本，与口头输入转文书整理的议题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章建议的提示词和流程均为模型无关的写作方法，重点在把 AI 当作编辑与思考伙伴，而非直接代写终稿。"
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/coding-agent-ux-vs-quota.md"
+  ],
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "文章核心是编程 Agent 调用成本、按量余额、折扣和实测扣费，与省 Token/开销主题一致。",
+    "topics/agent-model-channel-tradeoffs.md": "文章涉及第三方模型渠道、原厂模型切换、渠道折扣与价格差异，属于面向 Agent 的模型渠道取舍。",
+    "topics/coding-agent-ux-vs-quota.md": "文章提到月卡额度不含 Claude Code/Codex、按量余额、体验开关和本地文件保留，贴合编程 Agent 体验与额度主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "文章核心是编程 Agent 调用成本、按量余额、折扣和实测扣费，与省 Token/开销主题一致。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "文章涉及第三方模型渠道、原厂模型切换、渠道折扣与价格差异，属于面向 Agent 的模型渠道取舍。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "文章提到月卡额度不含 Claude Code/Codex、按量余额、体验开关和本地文件保留，贴合编程 Agent 体验与额度主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Article is treated as author’s personal test claims; no new topic is created."
+}

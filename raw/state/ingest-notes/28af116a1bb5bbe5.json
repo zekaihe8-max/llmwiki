@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/grok-bot-x-api-substitute.md"
+  ],
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "文章核心权益之一是 Grok Ultra 订阅，与该主题的高端 AI 订阅价值直接相关。",
+    "topics/coding-agent-ux-vs-quota.md": "文章涉及开发者额度、共享额度和提前体验，贴近编程 Agent 的体验与额度主题。",
+    "topics/grok-bot-x-api-substitute.md": "文章提到 Grok Build、Grok Bot、Grok API 等共享额度，和该主题中 Grok Bot/API 资源使用相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章核心权益之一是 Grok Ultra 订阅，与该主题的高端 AI 订阅价值直接相关。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "文章涉及开发者额度、共享额度和提前体验，贴近编程 Agent 的体验与额度主题。"
+    },
+    {
+      "path": "topics/grok-bot-x-api-substitute.md",
+      "action": "unchanged",
+      "reason": "文章提到 Grok Build、Grok Bot、Grok API 等共享额度，和该主题中 Grok Bot/API 资源使用相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未新增主题；内容依据帖文与引用原帖，不补充未给出的门槛或官方规则。"
+}

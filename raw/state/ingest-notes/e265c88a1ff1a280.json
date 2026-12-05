@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/raise-ambition-until-ai-frontier.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/coding-agent-token-saving-tooling.md"
+  ],
+  "selection_reasons": {
+    "topics/raise-ambition-until-ai-frontier.md": "文章核心是抬高 AI 目标到 10 倍，与该主题最贴近。",
+    "topics/agent-scaled-engineering.md": "文中性能优化、网站提速和 App 案例属于智能体规模化工程实践。",
+    "topics/coding-agent-token-saving-tooling.md": "文章讨论狂目标带来的 token 开销、验收和风险控制。"
+  },
+  "topics": [
+    {
+      "path": "topics/raise-ambition-until-ai-frontier.md",
+      "action": "unchanged",
+      "reason": "文章核心是抬高 AI 目标到 10 倍，与该主题最贴近。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文中性能优化、网站提速和 App 案例属于智能体规模化工程实践。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "文章讨论狂目标带来的 token 开销、验收和风险控制。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/AlchainHust/status/2129051900393959676; raw slug: e265c88a1ff1a280"
+}
