@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:11:48.398Z",
+  "url": "https://x.com/op7418/status/2129394662737924458",
+  "slug": "a23e77b190010da2",
+  "content_hash": "5147690fe7a2e96a69c7b57e0442a1a68d52b5d8f2587c774651126dbc324f58",
+  "source": {
+    "path": "sources/articles/google-resets-gemini-quotas-again.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/usage-limit-ab-tests.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "文章涉及 Gemini 额度重置对使用体验与限制的影响。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "文章核心是用量额度限制的调整与重置。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/coding-agent-ux-vs-quota.md": "文章涉及 Gemini 额度重置对使用体验与限制的影响。",
+    "topics/usage-limit-ab-tests.md": "文章核心是用量额度限制的调整与重置。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-resets-gemini-quotas-again.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/usage-limit-ab-tests.md"
+    ],
+    "selection_reasons": {
+      "topics/coding-agent-ux-vs-quota.md": "文章涉及 Gemini 额度重置对使用体验与限制的影响。",
+      "topics/usage-limit-ab-tests.md": "文章核心是用量额度限制的调整与重置。"
+    },
+    "notes": "Source.resource: https://x.com/op7418/status/2129394662737924458",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-resets-gemini-quotas-again.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

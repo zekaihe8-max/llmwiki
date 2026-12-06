@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T11:58:50.308Z",
+  "url": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle",
+  "slug": "f1c8a24bf896d288",
+  "content_hash": "a32ff6ed68c93234c146b9e98024e6aaa7ff22d197d37d8da75f26410ad1cd2e",
+  "source": {
+    "path": "sources/articles/how-anthropic-secures-its-ai-native-software-development-lifecyc.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md",
+    "topics/adversarial-review-external-evidence.md",
+    "topics/divergent-tasks-human-design-gate.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "自动化评审 Agent、发现有效性证明与多源上下文校验，可与对抗评审及证据化评审相连接。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章核心是智能体规模化参与工程交付后的安全流程重构，与该主题最贴近。"
+    },
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "计划阶段的项目安全评审与关键代码人工批准，体现高风险或发散任务需要人工把关。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "文中把规划、编码、CI、部署作为 AI 原生软件流水线的安全门，可归入软件工厂议题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "文章核心是智能体规模化参与工程交付后的安全流程重构，与该主题最贴近。",
+    "topics/software-factory.md": "文中把规划、编码、CI、部署作为 AI 原生软件流水线的安全门，可归入软件工厂议题。",
+    "topics/adversarial-review-external-evidence.md": "自动化评审 Agent、发现有效性证明与多源上下文校验，可与对抗评审及证据化评审相连接。",
+    "topics/divergent-tasks-human-design-gate.md": "计划阶段的项目安全评审与关键代码人工批准，体现高风险或发散任务需要人工把关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/how-anthropic-secures-its-ai-native-software-development-lifecyc.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-scaled-engineering.md",
+      "topics/software-factory.md",
+      "topics/adversarial-review-external-evidence.md",
+      "topics/divergent-tasks-human-design-gate.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-scaled-engineering.md": "文章核心是智能体规模化参与工程交付后的安全流程重构，与该主题最贴近。",
+      "topics/software-factory.md": "文中把规划、编码、CI、部署作为 AI 原生软件流水线的安全门，可归入软件工厂议题。",
+      "topics/adversarial-review-external-evidence.md": "自动化评审 Agent、发现有效性证明与多源上下文校验，可与对抗评审及证据化评审相连接。",
+      "topics/divergent-tasks-human-design-gate.md": "计划阶段的项目安全评审与关键代码人工批准，体现高风险或发散任务需要人工把关。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/how-anthropic-secures-its-ai-native-software-development-lifecyc.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

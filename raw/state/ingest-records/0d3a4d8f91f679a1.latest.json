@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:11:10.986Z",
+  "url": "https://ramp.com/ramp-rate-top-100",
+  "slug": "0d3a4d8f91f679a1",
+  "content_hash": "d761a47b32c765ce1b0e8d393dfd34feeb270ab790a2582032dada15bb231e48",
+  "source": {
+    "path": "sources/articles/2026-ramp-rate-top-100-fastest-growing-software.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/agentic-ai-foundation.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "多家上榜公司涉及 AI 智能体与代理工作流，可复用该主题背景。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "榜单中大量公司属于 AI 原生软件企业，与该主题高度相关。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "Ramp Rate 是第三方发布的增长榜单，引用前需留意其统计口径与数据来源。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "上榜企业多为软件产品与平台，与软件工厂主题存在领域重叠。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "榜单中大量公司属于 AI 原生软件企业，与该主题高度相关。",
+    "topics/public-benchmark-quality-scrutiny.md": "Ramp Rate 是第三方发布的增长榜单，引用前需留意其统计口径与数据来源。",
+    "topics/agentic-ai-foundation.md": "多家上榜公司涉及 AI 智能体与代理工作流，可复用该主题背景。",
+    "topics/software-factory.md": "上榜企业多为软件产品与平台，与软件工厂主题存在领域重叠。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/2026-ramp-rate-top-100-fastest-growing-software.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-native-companies.md",
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/agentic-ai-foundation.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-native-companies.md": "榜单中大量公司属于 AI 原生软件企业，与该主题高度相关。",
+      "topics/public-benchmark-quality-scrutiny.md": "Ramp Rate 是第三方发布的增长榜单，引用前需留意其统计口径与数据来源。",
+      "topics/agentic-ai-foundation.md": "多家上榜公司涉及 AI 智能体与代理工作流，可复用该主题背景。",
+      "topics/software-factory.md": "上榜企业多为软件产品与平台，与软件工厂主题存在领域重叠。"
+    },
+    "notes": "所有数据均来源于提供的 Ramp 页面 Markdown，未引入外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/2026-ramp-rate-top-100-fastest-growing-software.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

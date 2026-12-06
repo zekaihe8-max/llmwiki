@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:15:33.595Z",
+  "url": "https://x.com/leaf_sanren/status/2129473872730972336",
+  "slug": "a2c68fa0652b77c7",
+  "content_hash": "a7be8c6b4e654867be8cc5b15c3ba054c06e9448560ba5789dee8d9dd1313fe7",
+  "source": {
+    "path": "sources/articles/a-1-3m-view-x-long-form-post-synced-to-a-small-wechat-official-a.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/reuse-before-write.md",
+    "topics/ai-product-self-rec-amplify.md",
+    "topics/dsh-grok-cross-dispatch.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-product-self-rec-amplify.md",
+      "action": "unchanged",
+      "reason": "属于个人作品与教程的自荐和借势传播，与 AI 产品自荐加热相邻。"
+    },
+    {
+      "path": "topics/dsh-grok-cross-dispatch.md",
+      "action": "unchanged",
+      "reason": "双推 Skill 用 DSH 制作、跨平台派发内容，与 DSH 跨派话题相邻。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "核心是一篇长文在 X 与公众号间跨平台复用，与「先复用再编写」最贴近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/reuse-before-write.md": "核心是一篇长文在 X 与公众号间跨平台复用，与「先复用再编写」最贴近。",
+    "topics/ai-product-self-rec-amplify.md": "属于个人作品与教程的自荐和借势传播，与 AI 产品自荐加热相邻。",
+    "topics/dsh-grok-cross-dispatch.md": "双推 Skill 用 DSH 制作、跨平台派发内容，与 DSH 跨派话题相邻。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/a-1-3m-view-x-long-form-post-synced-to-a-small-wechat-official-a.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/reuse-before-write.md",
+      "topics/ai-product-self-rec-amplify.md",
+      "topics/dsh-grok-cross-dispatch.md"
+    ],
+    "selection_reasons": {
+      "topics/reuse-before-write.md": "核心是一篇长文在 X 与公众号间跨平台复用，与「先复用再编写」最贴近。",
+      "topics/ai-product-self-rec-amplify.md": "属于个人作品与教程的自荐和借势传播，与 AI 产品自荐加热相邻。",
+      "topics/dsh-grok-cross-dispatch.md": "双推 Skill 用 DSH 制作、跨平台派发内容，与 DSH 跨派话题相邻。"
+    },
+    "notes": "内容来自单个推广性帖子；「帖文称」标注均为作者自述，阅读、转发与互动数据未经核实。摘要标题提示中的 21 个赞、15 个收藏未出现在抓取正文中，故未写入条目。该文与《超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1》（/leaf_sanren/status/2127390179979850070）关联，后者已有 agentic-video-editing 等话题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/a-1-3m-view-x-long-form-post-synced-to-a-small-wechat-official-a.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

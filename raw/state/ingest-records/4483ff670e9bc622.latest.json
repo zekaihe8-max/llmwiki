@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T11:55:50.621Z",
+  "url": "https://x.com/wquguru/status/2129430894322794936",
+  "slug": "4483ff670e9bc622",
+  "content_hash": "4f2eee74731ec24b599121e228940a74cb522c458e2e421228197ccc0cb107c5",
+  "source": {
+    "path": "sources/articles/uncensored-qwen4-download-traffic-inverts-against-measured-quali.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文核心是社区 Q4 实测分数、下载热度与刷屏帖之间的倒挂和避雷。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "内容围绕 Qwen4-35B-A3B 的无审查衍生仓库和量化版本展开。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文章通过多仓库横评和具体分数提示不能只信流量，需要审视公开评测结果。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/community-evals-vs-score-hype.md": "帖文核心是社区 Q4 实测分数、下载热度与刷屏帖之间的倒挂和避雷。",
+    "topics/public-benchmark-quality-scrutiny.md": "文章通过多仓库横评和具体分数提示不能只信流量，需要审视公开评测结果。",
+    "topics/open-weight-frontier-models.md": "内容围绕 Qwen4-35B-A3B 的无审查衍生仓库和量化版本展开。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/uncensored-qwen4-download-traffic-inverts-against-measured-quali.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/community-evals-vs-score-hype.md",
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/open-weight-frontier-models.md"
+    ],
+    "selection_reasons": {
+      "topics/community-evals-vs-score-hype.md": "帖文核心是社区 Q4 实测分数、下载热度与刷屏帖之间的倒挂和避雷。",
+      "topics/public-benchmark-quality-scrutiny.md": "文章通过多仓库横评和具体分数提示不能只信流量，需要审视公开评测结果。",
+      "topics/open-weight-frontier-models.md": "内容围绕 Qwen4-35B-A3B 的无审查衍生仓库和量化版本展开。"
+    },
+    "notes": "分数、下载量与排名均为帖文作者说法，未另行核实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/uncensored-qwen4-download-traffic-inverts-against-measured-quali.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

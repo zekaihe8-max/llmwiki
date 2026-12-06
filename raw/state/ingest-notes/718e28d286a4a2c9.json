@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/local-open-assistant-models.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "selection_reasons": {
+    "topics/community-evals-vs-score-hype.md": "帖文核心是下载量、浏览量等热度指标与 70 题横评等实测表现之间的倒挂，与该主题「社区实测对抗刷分碰瓷」最贴近。",
+    "topics/public-benchmark-quality-scrutiny.md": "帖文引用他人量化横评，却只给出截断后的片段，正涉及公开测评数据可信度的审视，与该主题相关。",
+    "topics/local-open-assistant-models.md": "讨论对象是量化后的 Qwen4-35B-A3B 能否在本地（22.5GB 显存/内存）跑起来干活，与该主题相关。",
+    "topics/gpu-ai-compute-unlock.md": "22.5GB 显存/内存属于消费级硬件本地运行大模型时的算力与内存门槛，与该主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文核心是下载量、浏览量等热度指标与 70 题横评等实测表现之间的倒挂，与该主题「社区实测对抗刷分碰瓷」最贴近。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文引用他人量化横评，却只给出截断后的片段，正涉及公开测评数据可信度的审视，与该主题相关。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "讨论对象是量化后的 Qwen4-35B-A3B 能否在本地（22.5GB 显存/内存）跑起来干活，与该主题相关。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "22.5GB 显存/内存属于消费级硬件本地运行大模型时的算力与内存门槛，与该主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "本帖是帖文对本人早前帖文的转引，抓取到的正文不含具体链接与完整评测数据；引用帖在「53」处被截断。所有主张（4-bit 必要性、22.5GB 需求、47 个衍生仓库、倒挂结论等）均未经独立核实，表述用「帖文称」等限定。"
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/calibrating-ai-guidance.md",
+    "topics/geo-personal-website-first-step.md",
+    "topics/tasks-confidently-handed-to-ai.md"
+  ],
+  "selection_reasons": {
+    "topics/calibrating-ai-guidance.md": "「校准对 AI 的过度与不足引导」与本文主张最直接相关，两者都讨论如何把握给 AI 的指导幅度；本文用目标、约束、充分授权来回答「引导多少」，而该主题已有对应讨论。",
+    "topics/geo-personal-website-first-step.md": "「GEO 第一步：个人网站与友情链接」同样聚焦作者自建网站的搜索流量增长；本文把外链当作被拒绝的付费方案，切入角度不同，但同属该主题关注的场景。",
+    "topics/tasks-confidently-handed-to-ai.md": "「哪些活已放心交给 AI」关注可放心托付的任务范围；本文进一步把内容生产与运营方式也纳入授权范围，并让 Agent 全权限调用 Neon，与「委托什么、交到什么程度」相邻。"
+  },
+  "topics": [
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "「校准对 AI 的过度与不足引导」与本文主张最直接相关，两者都讨论如何把握给 AI 的指导幅度；本文用目标、约束、充分授权来回答「引导多少」，而该主题已有对应讨论。"
+    },
+    {
+      "path": "topics/geo-personal-website-first-step.md",
+      "action": "unchanged",
+      "reason": "「GEO 第一步：个人网站与友情链接」同样聚焦作者自建网站的搜索流量增长；本文把外链当作被拒绝的付费方案，切入角度不同，但同属该主题关注的场景。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "「哪些活已放心交给 AI」关注可放心托付的任务范围；本文进一步把内容生产与运营方式也纳入授权范围，并让 Agent 全权限调用 Neon，与「委托什么、交到什么程度」相邻。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "帖文称效果为「不到一周，效果惊人」，但无可核实数据，故未写成已证实事实；标题已处理 digest 标题提示「补充」。"
+}

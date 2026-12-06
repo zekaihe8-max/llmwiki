@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "GGUF 量化模型适合本地运行开源助手，与本条目属性直接相关。",
+    "topics/open-weight-frontier-models.md": "Qwen4-35B-A3B 是开放权重前沿模型的量化发布形态。",
+    "topics/gpu-ai-compute-unlock.md": "低比特 GGUF 量化旨在让消费级 GPU 能够本地推理大模型。",
+    "topics/community-evals-vs-score-hype.md": "帖文中包含社区基准测试与对比章节，涉及实测与分数可信度议题。"
+  },
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "GGUF 量化模型适合本地运行开源助手，与本条目属性直接相关。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "Qwen4-35B-A3B 是开放权重前沿模型的量化发布形态。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "低比特 GGUF 量化旨在让消费级 GPU 能够本地推理大模型。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文中包含社区基准测试与对比章节，涉及实测与分数可信度议题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Fetched markdown includes a Jinja chat-template snippet at the top, but the visible article is the Hugging Face model card; no URLs or facts beyond the article were invented."
+}

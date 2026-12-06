@@ -1,0 +1,65 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:19:07.521Z",
+  "url": "https://x.com/dotey/status/2129495230948982939",
+  "slug": "761986f3ee1299c6",
+  "content_hash": "f913ba36f774c7ee3ed14db9e29f7d5df4dd84788642062babc368422d2815b0",
+  "source": {
+    "path": "sources/articles/x-source-0948982939.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/ux-dx-and-ax.md",
+    "topics/calibrating-ai-guidance.md",
+    "topics/one-question-at-a-time.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "用可命名的黑话向 AI 提需求，属于校准对 AI 的引导粒度。"
+    },
+    {
+      "path": "topics/one-question-at-a-time.md",
+      "action": "unchanged",
+      "reason": "把黑话落成可对 AI 说的需求句，属于把请求说清楚的提示实践。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "帖文拆解的是游戏手感与界面体验术语，直接服务 UX 表达。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ux-dx-and-ax.md": "帖文拆解的是游戏手感与界面体验术语，直接服务 UX 表达。",
+    "topics/calibrating-ai-guidance.md": "用可命名的黑话向 AI 提需求，属于校准对 AI 的引导粒度。",
+    "topics/one-question-at-a-time.md": "把黑话落成可对 AI 说的需求句，属于把请求说清楚的提示实践。"
+  },
+  "files_changed": [
+    "sources/articles/x-source-0948982939.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ux-dx-and-ax.md",
+      "topics/calibrating-ai-guidance.md",
+      "topics/one-question-at-a-time.md"
+    ],
+    "selection_reasons": {
+      "topics/ux-dx-and-ax.md": "帖文拆解的是游戏手感与界面体验术语，直接服务 UX 表达。",
+      "topics/calibrating-ai-guidance.md": "用可命名的黑话向 AI 提需求，属于校准对 AI 的引导粒度。",
+      "topics/one-question-at-a-time.md": "把黑话落成可对 AI 说的需求句，属于把请求说清楚的提示实践。"
+    },
+    "notes": "lint promotion in place; topics unchanged",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/x-source-0948982939.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

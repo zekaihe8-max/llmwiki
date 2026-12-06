@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:03:44.869Z",
+  "url": "https://x.com/AlchainHust/status/2129407542552084769",
+  "slug": "84dc12a1952dedf6",
+  "content_hash": "e1f62a70bbdf6f06084a339b612256fb76f395b9df96a4c338fbf3d40037dcc6",
+  "source": {
+    "path": "sources/articles/using-gemini-4-neon-for-website-seo-with-a-100x-google-traffic-g.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/geo-personal-website-first-step.md",
+    "topics/tasks-confidently-handed-to-ai.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/geo-personal-website-first-step.md",
+      "action": "unchanged",
+      "reason": "该主题关注个人网站与搜索可见度，和帖文中网站及 Google 搜索流量提升直接相关。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "帖文把网站数据分析和 SEO 方案制定交给 AI 模型，符合已经放心交给 AI 的任务。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/geo-personal-website-first-step.md": "该主题关注个人网站与搜索可见度，和帖文中网站及 Google 搜索流量提升直接相关。",
+    "topics/tasks-confidently-handed-to-ai.md": "帖文把网站数据分析和 SEO 方案制定交给 AI 模型，符合已经放心交给 AI 的任务。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/using-gemini-4-neon-for-website-seo-with-a-100x-google-traffic-g.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/geo-personal-website-first-step.md",
+      "topics/tasks-confidently-handed-to-ai.md"
+    ],
+    "selection_reasons": {
+      "topics/geo-personal-website-first-step.md": "该主题关注个人网站与搜索可见度，和帖文中网站及 Google 搜索流量提升直接相关。",
+      "topics/tasks-confidently-handed-to-ai.md": "帖文把网站数据分析和 SEO 方案制定交给 AI 模型，符合已经放心交给 AI 的任务。"
+    },
+    "notes": "仅依据帖文与标题提示；不推断媒体内容细节或互动数字含义。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/using-gemini-4-neon-for-website-seo-with-a-100x-google-traffic-g.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

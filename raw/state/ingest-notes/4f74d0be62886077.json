@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/cyber-research-models-without-jailbreak.md",
+    "topics/frontier-training-containment.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "selection_reasons": {
+    "topics/cyber-research-models-without-jailbreak.md": "帖文涉及测试模型的密码能力、在发布前发现弱点并给防御者时间，与网安研究选型和安全约束相关。",
+    "topics/frontier-training-containment.md": "帖文称收紧最强模型安全、限制访问与披露，近似前沿模型测试与隔离防护。",
+    "topics/tech-misuse-concern-continuity.md": "帖文强调负责任披露、限制滥用并提升防护，与技术滥用关切的延续相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/cyber-research-models-without-jailbreak.md",
+      "action": "unchanged",
+      "reason": "帖文涉及测试模型的密码能力、在发布前发现弱点并给防御者时间，与网安研究选型和安全约束相关。"
+    },
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "帖文称收紧最强模型安全、限制访问与披露，近似前沿模型测试与隔离防护。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文强调负责任披露、限制滥用并提升防护，与技术滥用关切的延续相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://openai.com/index/joint-statement-recent-advances-cryptography"
+}

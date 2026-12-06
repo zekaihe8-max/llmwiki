@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/usage-limit-ab-tests.md"
+  ],
+  "selection_reasons": {
+    "topics/coding-agent-ux-vs-quota.md": "文章涉及 Gemini 额度重置对使用体验与限制的影响。",
+    "topics/usage-limit-ab-tests.md": "文章核心是用量额度限制的调整与重置。"
+  },
+  "topics": [
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "文章涉及 Gemini 额度重置对使用体验与限制的影响。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "文章核心是用量额度限制的调整与重置。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/op7418/status/2129394662737924458"
+}

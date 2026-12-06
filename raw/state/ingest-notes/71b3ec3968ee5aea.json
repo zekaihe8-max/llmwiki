@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-worktree-cleanup.md",
+    "topics/multiagent-infra-four-problems.md",
+    "topics/divergent-tasks-human-design-gate.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-worktree-cleanup.md": "最接近 worktree 管理主题，但帖文重点是并行开 7 个 worktree，不涉及完成即删，因此保持不变。",
+    "topics/multiagent-infra-four-problems.md": "涉及多智能体/ swarming 的基建问题，与本帖的 swarm 并行执行相关，但来源未提出新的基建问题。",
+    "topics/divergent-tasks-human-design-gate.md": "对应 Agent 面对发散产品目标时反向质疑设计方向的情况，但帖文没有扩展人审设计门禁主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-worktree-cleanup.md",
+      "action": "unchanged",
+      "reason": "最接近 worktree 管理主题，但帖文重点是并行开 7 个 worktree，不涉及完成即删，因此保持不变。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "涉及多智能体/ swarming 的基建问题，与本帖的 swarm 并行执行相关，但来源未提出新的基建问题。"
+    },
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "对应 Agent 面对发散产品目标时反向质疑设计方向的情况，但帖文没有扩展人审设计门禁主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "互动数据以帖文页面原始数字为准，未将未标注的数字解释为点赞或收藏。"
+}

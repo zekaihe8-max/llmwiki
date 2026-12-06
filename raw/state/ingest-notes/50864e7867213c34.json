@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章核心是借助 Agent 与 ComfyUI 完成视频生成、续接、超分和字幕，最贴近智能体视频剪辑主题。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "内容涉及 Colab 云端环境抢占、模型拉取、同卡复用和避免释放实例等个人 Agent 云环境操作与注意点。",
+    "topics/agent-compute-and-governance.md": "文章围绕获取并持续占用 A100 算力、成本核算与本地零显卡压力展开，符合智能体算力与治理关注点。",
+    "topics/agent-skill-authoring.md": "文中使用开源武打 Skill h3-fight 生成剧本并通过门禁，体现 Agent Skill 的复用与实践。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章核心是借助 Agent 与 ComfyUI 完成视频生成、续接、超分和字幕，最贴近智能体视频剪辑主题。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "内容涉及 Colab 云端环境抢占、模型拉取、同卡复用和避免释放实例等个人 Agent 云环境操作与注意点。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文章围绕获取并持续占用 A100 算力、成本核算与本地零显卡压力展开，符合智能体算力与治理关注点。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文中使用开源武打 Skill h3-fight 生成剧本并通过门禁，体现 Agent Skill 的复用与实践。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未创建新主题；现有主题已覆盖智能体视频剪辑、云环境算力使用与 Skill 复用。"
+}

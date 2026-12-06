@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/cloud-auto-model-routing.md",
+    "topics/multi-harness-router-vs-personal-dispatch.md"
+  ],
+  "selection_reasons": {
+    "topics/cloud-auto-model-routing.md": "帖文提到通过 Magpie 路由到任何模型，与跨模型路由主题相关。",
+    "topics/multi-harness-router-vs-personal-dispatch.md": "文章涉及浏览器内的模型路由能力，可对应路由基建与个人助手派活的区别。"
+  },
+  "topics": [
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "帖文提到通过 Magpie 路由到任何模型，与跨模型路由主题相关。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "文章涉及浏览器内的模型路由能力，可对应路由基建与个人助手派活的区别。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Article URL (Source.resource): https://x.com/dingyi/status/2129456804967170500"
+}

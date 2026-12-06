@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/geo-personal-website-first-step.md",
+    "topics/tasks-confidently-handed-to-ai.md"
+  ],
+  "selection_reasons": {
+    "topics/geo-personal-website-first-step.md": "该主题关注个人网站与搜索可见度，和帖文中网站及 Google 搜索流量提升直接相关。",
+    "topics/tasks-confidently-handed-to-ai.md": "帖文把网站数据分析和 SEO 方案制定交给 AI 模型，符合已经放心交给 AI 的任务。"
+  },
+  "topics": [
+    {
+      "path": "topics/geo-personal-website-first-step.md",
+      "action": "unchanged",
+      "reason": "该主题关注个人网站与搜索可见度，和帖文中网站及 Google 搜索流量提升直接相关。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "帖文把网站数据分析和 SEO 方案制定交给 AI 模型，符合已经放心交给 AI 的任务。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据帖文与标题提示；不推断媒体内容细节或互动数字含义。"
+}

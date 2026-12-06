@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "文章核心是用智能体规模化软件工程流程，与该主题高度相关。",
+    "topics/software-factory.md": "AI 原生 SDLC 把开发生命周期重构为类工厂的闭环，与软件工厂概念相近。",
+    "topics/agent-compute-and-governance.md": "文中多次提到治理、人工在环和审批门禁，与智能体治理主题相关。",
+    "topics/workflows-before-agents.md": "手册强调先重塑工作流再引入智能体，与“工作流优先于智能体”主题一致。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章核心是用智能体规模化软件工程流程，与该主题高度相关。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "AI 原生 SDLC 把开发生命周期重构为类工厂的闭环，与软件工厂概念相近。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中多次提到治理、人工在环和审批门禁，与智能体治理主题相关。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "手册强调先重塑工作流再引入智能体，与“工作流优先于智能体”主题一致。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source URL: https://claude.com/resources/articles/the-ai-native-sdlc-playbook"
+}

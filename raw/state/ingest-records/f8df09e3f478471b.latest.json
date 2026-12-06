@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:12:59.199Z",
+  "url": "https://x.com/Gorden_Sun/status/2129516489418080546",
+  "slug": "f8df09e3f478471b",
+  "content_hash": "2d4c7753f592ea20d50a2758809c531bfaa400317e0adc5c82391b9a03dc5792",
+  "source": {
+    "path": "sources/articles/gemini-4-neon-autonomously-pretrains-an-llm-from-scratch-with-ze.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md",
+    "topics/ai-task-horizon-growth.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖子展示 Agent 在双机 16 卡 H100 集群上自主完成从实验策略、编码、分布式训练到排错的完整预训练工程，是智能体规模化工程的典型例证。"
+    },
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "从零预训练跨越实验设计、编码、训练、消融、排错到论文撰写，帖文称耗时 24 小时，体现了 AI 单轮可承接的任务时界拉长。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "帖文称由 Gemini 4 Neon 自主完成代码编写、25 组消融、排错、模型融合乃至论文撰写，覆盖端到端的生产链路，贴近软件工厂主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "帖子展示 Agent 在双机 16 卡 H100 集群上自主完成从实验策略、编码、分布式训练到排错的完整预训练工程，是智能体规模化工程的典型例证。",
+    "topics/software-factory.md": "帖文称由 Gemini 4 Neon 自主完成代码编写、25 组消融、排错、模型融合乃至论文撰写，覆盖端到端的生产链路，贴近软件工厂主题。",
+    "topics/ai-task-horizon-growth.md": "从零预训练跨越实验设计、编码、训练、消融、排错到论文撰写，帖文称耗时 24 小时，体现了 AI 单轮可承接的任务时界拉长。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/gemini-4-neon-autonomously-pretrains-an-llm-from-scratch-with-ze.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-scaled-engineering.md",
+      "topics/software-factory.md",
+      "topics/ai-task-horizon-growth.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-scaled-engineering.md": "帖子展示 Agent 在双机 16 卡 H100 集群上自主完成从实验策略、编码、分布式训练到排错的完整预训练工程，是智能体规模化工程的典型例证。",
+      "topics/software-factory.md": "帖文称由 Gemini 4 Neon 自主完成代码编写、25 组消融、排错、模型融合乃至论文撰写，覆盖端到端的生产链路，贴近软件工厂主题。",
+      "topics/ai-task-horizon-growth.md": "从零预训练跨越实验设计、编码、训练、消融、排错到论文撰写，帖文称耗时 24 小时，体现了 AI 单轮可承接的任务时界拉长。"
+    },
+    "notes": "论文与模型链接在抓取到的原文中均为截断形式，JSON 中照原样保留，未做任何补全。帖文正文称零人工介入，但发帖人表述为「使用……训练」，两者关系未作说明，摘要统一以「帖文称」标注。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/gemini-4-neon-autonomously-pretrains-an-llm-from-scratch-with-ze.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

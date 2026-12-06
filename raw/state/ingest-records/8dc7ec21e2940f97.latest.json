@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:10:09.899Z",
+  "url": "https://aside.com/",
+  "slug": "8dc7ec21e2940f97",
+  "content_hash": "4321dfd1be05f325f5e98fccac9830b8c87296cda6d302ee41cc42c5f33a871f",
+  "source": {
+    "path": "sources/articles/aside-website-design-reference-collection.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/landing-page-site-clone-over-skill.md",
+    "topics/design-to-code-byo-subscriptions.md",
+    "topics/geo-personal-website-first-step.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/design-to-code-byo-subscriptions.md",
+      "action": "unchanged",
+      "reason": "涉及设计到代码的工作流，与设计参考收集相邻"
+    },
+    {
+      "path": "topics/geo-personal-website-first-step.md",
+      "action": "unchanged",
+      "reason": "涉及个人网站与关于页面等站点基础内容"
+    },
+    {
+      "path": "topics/landing-page-site-clone-over-skill.md",
+      "action": "unchanged",
+      "reason": "与从现有网站寻找设计示例、复刻参考最为相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/landing-page-site-clone-over-skill.md": "与从现有网站寻找设计示例、复刻参考最为相关",
+    "topics/design-to-code-byo-subscriptions.md": "涉及设计到代码的工作流，与设计参考收集相邻",
+    "topics/geo-personal-website-first-step.md": "涉及个人网站与关于页面等站点基础内容"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/aside-website-design-reference-collection.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/landing-page-site-clone-over-skill.md",
+      "topics/design-to-code-byo-subscriptions.md",
+      "topics/geo-personal-website-first-step.md"
+    ],
+    "selection_reasons": {
+      "topics/landing-page-site-clone-over-skill.md": "与从现有网站寻找设计示例、复刻参考最为相关",
+      "topics/design-to-code-byo-subscriptions.md": "涉及设计到代码的工作流，与设计参考收集相邻",
+      "topics/geo-personal-website-first-step.md": "涉及个人网站与关于页面等站点基础内容"
+    },
+    "notes": "来源文章极短且仅为待办清单式内容，未提供可独立核实的额外事实，故全部主题均标记为 unchanged。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/aside-website-design-reference-collection.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

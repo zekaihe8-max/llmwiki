@@ -25,6 +25,98 @@ The visitor entry is rendered by the site home component. The OKF knowledge dire
 
 ### Source 与 Topic / Sources and topics
 
+- [整理：必知的 4 个 AI 额度重置账号 / Roundup: Four Accounts to Follow for AI Quota Resets](./sources/articles/roundup-four-accounts-to-follow-for-ai-quota-resets.md) — 帖文整理四个常用于发布 AI 编程工具额度重置与限额公告的账号。 / The post roundups four accounts that often announce AI coding-tool quota resets and limit changes.
+
+- [新技能 extract-taste：从视觉参考复刻设计语言 / New skill extract-taste: recreating design language from visual references](./sources/articles/new-skill-extract-taste-recreating-design-language-from-visual-r.md) — Ibelick 介绍名为 extract-taste 的新技能，可从视觉参考中复刻排版、组件、布局与动效等设计语言。 / Ibelick introduces a new skill called extract-taste that recreates design language such as typography, components, layouts, and motion from visual references.
+
+- [samwise：代码园丁式 Grok Bot / samwise: A Code Gardener Grok Bot](./sources/articles/samwise-a-code-gardener-grok-bot.md) — 帖文称 samwise 是面向代码库清理与重构的 Grok Bot，通过内置 Skill 与 pstack 让代理工作更确定、可验证且省 token。 / The post says samwise is a Grok Bot for codebase cleanup and refactoring, using built-in Skills and pstack to make agent work more deterministic, verifiable, and token-efficient.
+
+- [samwise：代码库园丁 / samwise: Codebase Gardener](./sources/articles/samwise-codebase-gardener.md) — 一个会清理 PR 和代码库中“杂草”并生成防复发规则的第三方 Grok Bot。 / A third-party Grok Bot that weeds PRs and codebases and turns each fix into a rule.
+
+- [公众号草稿一键推送 / One-command WeChat Official Account Draft Push](./sources/articles/one-command-wechat-official-account-draft-push.md) — 一个通过 CDP 驱动浏览器，把 Markdown 文章推入微信公众号草稿箱并可作为 Agent skill 使用的仓库。 / A repository that uses CDP-driven browser automation to push Markdown articles into a WeChat official-account draft box and can be used as an agent skill.
+
+- [X 上百万阅读长文同步小公众号，获 7,734 阅读与平台流量券 / A 1.3M-View X Long-Form Post, Synced to a Small WeChat Official Account](./sources/articles/a-1-3m-view-x-long-form-post-synced-to-a-small-wechat-official-a.md) — 帖文称，@leaf_sanren 把 X 上 130 万阅读的长文同步到几乎没人看的小公众号，获得 7,734 阅读、1,770 次转发和平台 500 流量激励券，并分享用 DSH 做的公众号与 X 双推 Skill。 / According to a post by @leaf_sanren, a long-form article with 1.3 million views on X, synced to a barely-read WeChat official account, drew 7,734 reads, 1,770 shares and a 500-visitor platform traffic voucher; the post also links a DSH-built skill for dual-posting to WeChat and X.
+
+- [他把 Greg Isenberg 的 Agent 七步指南整理得很清楚 / Greg Isenberg's Agent seven-step guide clearly organized](./sources/articles/greg-isenberg-s-agent-seven-step-guide-clearly-organized.md) — 帖文整理了 Greg Isenberg 从零开始使用 AI Agent 的七步指南，涵盖简报、记忆、Skills、评测、品味、并行与日程接入。 / The post organizes Greg Isenberg's seven-step guide to using AI agents from scratch, covering briefs, memory, Skills, evals, taste, parallel execution, and tool/schedule integration.
+
+- [PreTrainBench gemini-4-neon-seed2 模型 / PreTrainBench gemini-4-neon-seed2 Model](./sources/articles/pretrainbench-gemini-4-neon-seed2-model.md) — 一个由 PreTrainBench 从零训练的 53.8 亿参数文本生成模型，采用 ApexLM 稀疏专家混合架构。 / A 5.38B-parameter text-generation model trained from scratch by PreTrainBench, using the ApexLM sparse mixture-of-experts decoder architecture.
+
+- [ApexLM：固定算力预算下从零预训练 10.8GB 基础语言模型 / ApexLM: Pre-training a 1.06B-parameter base language model from scratch under a fixed H100 compute budget](./sources/articles/apexlm-pre-training-a-1-06b-parameter-base-language-model-from-s.md) — 介绍 ApexLM 项目：在 16 块 H100 GPU、24 小时固定算力预算下，从零预训练一个 10.8 GB、10.6 亿活跃参数的自包含基础语言模型，并以字节级 BPB 和多域基准评估其性能。 / Introduces ApexLM, a self-contained 1.06B-parameter base language model pre-trained from scratch under a 24-hour, 16-GPU H100 budget, evaluated via byte-level BPB and standard base-model benchmarks.
+
+- [Gemini 4 Neon 零人工介入自主完成 LLM 从零预训练 / Gemini 4 Neon Autonomously Pretrains an LLM From Scratch With Zero Human Intervention](./sources/articles/gemini-4-neon-autonomously-pretrains-an-llm-from-scratch-with-ze.md) — 帖文称，Gemini 4 Neon 借助 Antigravity 在双机 16 张 H100 上零人工介入、24 小时从零训出 5.3B 总参数、1B 激活参数的 MoE 模型，性能超过同规模稠密模型。 / The post says that with Antigravity, Gemini 4 Neon spent 24 hours training a 5.3B-total/1B-active-parameter MoE model from scratch on 16 H100 GPUs with zero human intervention, reportedly beating same-size dense models.
+
+- [公告：Antigravity 周活突破 500 万，重置 Gemini 额度 / Announcement: Antigravity hits 5 million weekly active users, resets Gemini quota](./sources/articles/announcement-antigravity-hits-5-million-weekly-active-users-rese.md) — Antigravity 宣布周活用户突破 500 万，并为所有人重置 Gemini 额度。 / Antigravity announces over 5 million weekly active users and a Gemini quota reset for all users.
+
+- [谷歌又重置了 Gemini 额度 / Google Resets Gemini Quotas Again](./sources/articles/google-resets-gemini-quotas-again.md) — 帖文称谷歌在 Antigravity 周活用户达到 500 万后，宣布为所有人重置 Gemini 额度。 / The post says Google announced resetting Gemini quotas for everyone after Antigravity reached 5 million weekly active users.
+
+- [Fable 做出类银河城平台跳跃游戏 / Fable makes a Metroidvania-style platformer](./sources/articles/fable-makes-a-metroidvania-style-platformer.md) — 帖文转发了一款用 Fable 制作的类银河城平台跳跃游戏，并称赞其跳跃与场景表现。 / The post shares a Metroidvania-style platformer made with Fable and praises its movement and scene quality.
+
+- [2026 Ramp Rate Top 100 最快增长软件榜单 / 2026 Ramp Rate Top 100 Fastest-Growing Software](./sources/articles/2026-ramp-rate-top-100-fastest-growing-software.md) — Ramp 发布 2026 年最快增长软件 Top 100 榜单，Anthropic 排名第一。 / Ramp releases the 2026 Ramp Rate Top 100 ranking of fastest-growing software, with Anthropic ranked first.
+
+- [Ramp 2026 增长最快软件公司榜观察 / Ramp 2026 Fastest-Growing Software Companies Observation](./sources/articles/ramp-2026-fastest-growing-software-companies-observation.md) — 帖文转述 Ramp 发布的 2026 年增长最快 100 家软件公司榜，并点评 Granola、Wispr Flow、Higgsfield 与 Manus。 / The post relays Ramp’s 2026 list of the 100 fastest-growing software companies and comments on Granola, Wispr Flow, Higgsfield, and Manus.
+
+- [OPPO Mini 只要三千多，帖文称全方位吊打 Duo / OPPO Mini for Just Over 3,000: Post Claims It 'Crushes' Duo](./sources/articles/oppo-mini-for-just-over-3-000-post-claims-it-crushes-duo.md) — 帖文称三千多元的 OPPO Mini 配备 OLED 屏、没有折痕，体验胜过 iPhone Duo；若只为用 Rex 买最新 iPad Mini，省下的钱够买一年大模型。 / The post says the ~3,000-yuan OPPO Mini has an OLED screen, no crease, and beats iPhone Duo, adding that money saved by not buying the latest iPad Mini just for Rex could cover a year of model usage.
+
+- [网页设计参考收集 / Aside: Website Design Reference Collection](./sources/articles/aside-website-design-reference-collection.md) — 记录寻找网页设计示例并保存截图的简短工作流。 / A short workflow for finding website design examples and saving screenshots.
+
+- [Aside 2.0 声称全方位超越 Arc 与 Dia 并支持 Magpie 模型路由 / Aside 2.0 claims to surpass Arc and Dia with Magpie model routing](./sources/articles/aside-2-0-claims-to-surpass-arc-and-dia-with-magpie-model-routin.md) — 帖文称 Aside 2.0 已全方位超越 Arc 和 Dia，并可通过 Magpie 路由到任何模型。 / The post claims Aside 2.0 has surpassed Arc and Dia and can route to any model via Magpie.
+
+- [在 15GB T4 上跑 Qwen4-35B-A3B：3-bit 量化综合表现最佳 / Running Qwen4-35B-A3B on 15GB T4: 3-bit quantization performs best overall](./sources/articles/running-qwen4-35b-a3b-on-15gb-t4-3-bit-quantization-performs-bes.md) — 在 15GB 显存的 Tesla T4 上实测 Qwen4-35B-A3B 四档量化，发现 3-bit 混合卸载综合表现最好，4-bit 因速度暴跌体验最差 / Testing four quantization levels of Qwen4-35B-A3B on a 15GB Tesla T4 shows 3-bit mixed offloading performs best overall, while 4-bit suffers severe speed drops and the worst experience
+
+- [看完 DSH、Pi 与 Freehand 后，彻底放弃全能 Harness / After Trying DSH, Pi, and Freehand, I Completely Abandoned the Search for an All-in-One Harness](./sources/articles/after-trying-dsh-pi-and-freehand-i-completely-abandoned-the-sear.md) — 帖文称作者按场景拆分工具：DSH 做长流程工作台，Pi 做高频编码与省额度主力，Freehand 放入隔离容器做顶模实验。 / The post claims the author splits tools by scenario: DSH for long-form workflows, Pi for frequent coding and token savings, and Freehand as an isolated frontier-model experiment.
+
+- [Freehand 仓库：极简智能体 Harness / Freehand Repository: Minimal Agent Harness](./sources/articles/freehand-repository-minimal-agent-harness.md) — 该仓库介绍 Freehand，一个把策略、工具与上下文决策交给前沿模型的极简 Agent Harness。 / This repository introduces Freehand, a minimal agent harness that delegates strategy, tools, and context decisions to frontier models.
+
+- [微软 Freehand 将 Agent 工具砍至单一 bash，强模型下成本更低 / Microsoft Freehand Cuts Agent Tools to Single Bash, Lower Cost with Strong Models](./sources/articles/microsoft-freehand-cuts-agent-tools-to-single-bash-lower-cost-wi.md) — 微软研究院开源 Freehand，仅保留 bash 工具，在强模型基准上得分更高且成本更低，但弱模型表现不佳且缺乏沙箱。 / Microsoft Research open-sources Freehand, keeping only the bash tool; it scores higher and costs less with strong models on benchmarks, but underperforms with weak models and lacks sandboxing.
+
+- [用 Antigravity 与 Colab A100 不碰本地显卡制作 80 秒 2K《龙珠 Z》片段 / Making an 80-Second 2K Dragon Ball Z Clip with Antigravity and Colab A100 Without Local GPU](./sources/articles/making-an-80-second-2k-dragon-ball-z-clip-with-antigravity-and-c.md) — 帖文称作者用 Google Antigravity 多 Agent 与云端 Colab A100 完成 80 秒 2K 日语配音和中英字幕的《龙珠 Z》短片，全程不依赖本地显卡。 / The post says the creator used Google Antigravity multi-agent workflows and a cloud Colab A100 to produce an 80-second 2K Japanese-dubbed Dragon Ball Z clip with bilingual subtitles without relying on a local GPU.
+
+- [Orca+Bot 让我关闭了 T3 Code / Orca plus Bot led me to close T3 Code](./sources/articles/orca-plus-bot-led-me-to-close-t3-code.md) — 用户称 Orca 配合 Bot 让他关闭了 T3 Code，帖文在 X 上获 4.37 万次浏览与多组互动数据。 / The user says Orca combined with Bot caused him to close T3 Code; the post on X received 43.7K views and multiple engagement figures.
+
+- [他测了两天 MiniMax M4，164 个赞、63 个收藏 / He Tested MiniMax M4 for Two Days: 164 Likes, 63 Favorites](./sources/articles/he-tested-minimax-m4-for-two-days-164-likes-63-favorites.md) — 帖文称 MiniMax M4 在 AA 与 Arena 测评中位列开源第一，3T 级别模型定价偏低，但生成网页等任务推理耗时较长。 / The post claims MiniMax M4 ranks first among open-source models on AA and Arena benchmarks, with a 3T-scale model priced below many competitors, though webpage generation and similar tasks involve slow inference.
+
+- [huashu-chrome 仓库：给 Agent 的 Chrome 浏览器操作层 / huashu-chrome repo: A browser operation layer for agents](./sources/articles/huashu-chrome-repo-a-browser-operation-layer-for-agents.md) — huashu-chrome 通过 MCP server 与 Chrome 扩展，让 AI agent 在用户已登录的浏览器中执行网页操作，并以效果校验和经验回流降低试错。 / huashu-chrome uses an MCP server and a Chrome extension to let AI agents operate a user's logged-in browser, reducing trial and error through effect verification and learned experience.
+
+- [抖音CLI权限回收与Huashu-Chrome浏览器平替 / Douyin CLI Permission Revocation and the Huashu-Chrome Browser Alternative](./sources/articles/douyin-cli-permission-revocation-and-the-huashu-chrome-browser-a.md) — 文章讲述抖音CLI权限被回收后，作者用Huashu-Chrome让AI操控已登录的Chrome浏览器完成抖音任务。 / The article describes using Huashu-Chrome to let AI control a logged-in Chrome browser for Douyin tasks after Douyin CLI permissions were revoked.
+
+- [补充：给 Agent 清晰目标、约束与充分授权，别成为 Agent 的瓶颈 / Supplement: Give Agents Clear Goals, Constraints and Full Authorization—Don't Be the Agent's Bottleneck](./sources/articles/supplement-give-agents-clear-goals-constraints-and-full-authoriz.md) — 花叔补充说，与其给 AI 细致指导，不如讲清目标与约束并充分授权，并以 Gemini 4 Neon 一月内提升 Google 搜索流量百倍的实验为例。 / In a follow-up post, the author says clear goals, constraints and full delegation beat detailed instructions, citing his Gemini Neon experiment aimed at a 100x rise in Google search traffic within a month.
+
+- [用 Gemini 4 Neon 制定网站 SEO，目标 Google 流量提升 100 倍 / Using Gemini 4 Neon for Website SEO with a 100x Google Traffic Goal](./sources/articles/using-gemini-4-neon-for-website-seo-with-a-100x-google-traffic-g.md) — 花叔帖文称，借助 Gemini 4 Neon 分析网站数据并制定 SEO 方案，目标是让 Google 带来的流量提升 100 倍。 / A post by AlchainHust says Gemini 4 Neon was used to analyze website data and create an SEO plan aimed at a 100x increase in traffic from Google.
+
+- [qiaomu-3d：一句话生成可打印、可上网页的 3D 模型，无需 Blender / qiaomu-3d: Generate printable and web-ready 3D models from one sentence, no Blender required](./sources/articles/qiaomu-3d-generate-printable-and-web-ready-3d-models-from-one-se.md) — 基于 Forma 引擎的 Agent Skill，让 AI 用参数化脚本快速生成水密 3D 模型并导出多种格式或生成交互网页。 / An Agent Skill bundling the Forma engine that lets AI generate watertight 3D models via short parametric scripts and export multiple formats or generate an interactive web page.
+
+- [他把压缩到 1MB 多的 Blender 项目打成 skill / He Packaged a Blender Project Compressed to About 1MB as a Skill](./sources/articles/he-packaged-a-blender-project-compressed-to-about-1mb-as-a-skill.md) — 帖文称向阳乔木将一个压缩到约 1MB 的 Blender 开源项目打包成 skill，便于调用生成各种 3D 模型。 / The post says Xiangyang Qiaomu packaged a Blender open-source project compressed to about 1MB into a skill for generating various 3D models.
+
+- [让 Carbon 优化产品，它开了 7 个 worktree 还质疑目标 / Asked to Optimize a Product, Carbon Opens 7 Worktrees and Challenges the Goal](./sources/articles/asked-to-optimize-a-product-carbon-opens-7-worktrees-and-challen.md) — 帖文称 Gemini Carbon 在接到优化截图产品的任务后，以 swarm 开 7 个 worktree，并反向质疑 CleanShot X 的产品方向。 / The post claims Gemini Carbon opened seven worktrees via swarm after being asked to improve a screenshot product, then pushed back on CleanShot X's direction.
+
+- [截图工具新增图表 OCR，自动检测表格并支持粘贴为多种格式 / Screenshot tool adds chart OCR, auto-detects tables and supports pasting as multiple formats](./sources/articles/screenshot-tool-adds-chart-ocr-auto-detects-tables-and-supports.md) — 用户 @vista8 称其新开发的截图工具增加了图表 OCR 识别，按 command + shift + 2 截屏后自动检测表格，可粘贴为飞书、Excel 或 Markdown 表格。 / User @vista8 says their newly developed screenshot tool adds chart OCR recognition; pressing command + shift + 2 captures the screen and auto-detects tables, with results pasteable as Feishu, Excel, or Markdown tables.
+
+- [RockShot 官网 / RockShot Official Website](./sources/articles/rockshot-official-website.md) — 介绍 RockShot 的复制历史面板：自动收集复制内容，支持截图、本机 Vision 文字识别与快速粘贴。 / A clipboard history panel that automatically collects copied content, screenshots, and on-device Vision-recognized text for quick search and paste.
+
+- [发布 Rockshot：CleanShot X 的免费开源平替 / Rockshot: A Free Open-Source CleanShot X Alternative](./sources/articles/rockshot-a-free-open-source-cleanshot-x-alternative.md) — 向阳乔木发布开源截图工具 Rockshot，称其为 CleanShot X 的免费平替并邀请反馈。 / 向阳乔木 released Rockshot, an open-source screenshot tool described as a free CleanShot X alternative, and invited feedback.
+
+- [宝玉说明 / 宝玉说明](./sources/articles/x-source-0948982939.md) — 宝玉说明 / 宝玉说明
+
+- [用行业黑话写提示词 / Prompting with Industry Jargon](./sources/articles/prompting-with-industry-jargon.md) — 宝玉科普用行业黑话提升提示词效果，帖文称尤其适合世界知识丰富的谷歌 Gemini 模型。 / Bao Yu popularizes jargon-based prompts, which the post claims suit world-knowledge-rich Google Gemini models especially well.
+
+- [OpenAI 与 Anthropic 就近期密码学进展发布联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography](./sources/articles/joint-statement-from-openai-and-anthropic-on-recent-advances-in.md) — OpenAI 与 Anthropic 称发现部分互联网密码学的数学弱点，支持尽快迁移后量子密码并加强模型安全。 / OpenAI and Anthropic say they found mathematical weaknesses in some internet cryptography, support faster post-quantum migration, and are strengthening model safeguards.
+
+- [Anthropic 与 OpenAI 关于近期密码学进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography](./sources/articles/joint-statement-from-anthropic-and-openai-on-recent-advances-in.md) — Anthropic 与 OpenAI 声明测试未发布模型时发现既有密码学弱点，已报告美国政府并推动加速迁移后量子密码。 / Anthropic and OpenAI state that they found pre-existing cryptographic weaknesses while testing unreleased models, reported them to the U.S. government, and are accelerating migration to post-quantum cryptography.
+
+- [OpenAI 与 Anthropic 联合披露加密算法弱点，提前至 2027 年换用后量子加密 / OpenAI and Anthropic jointly disclose encryption weakness, accelerate post-quantum migration to 2027](./sources/articles/openai-and-anthropic-jointly-disclose-encryption-weakness-accele.md) — OpenAI 和 Anthropic 联合声明称在未发布 AI 模型测试中发现主流加密算法底层数学弱点，并计划 2027 年上半年前完成核心系统后量子加密迁移。 / OpenAI and Anthropic jointly stated they found underlying mathematical weaknesses in mainstream encryption algorithms during unreleased AI model testing, and plan to complete post-quantum encryption migration for core systems by H1 2027.
+
+- [Anthropic 的 AI 原生软件开发生命周期安全实践 / How Anthropic secures its AI-native software development lifecycle](./sources/articles/how-anthropic-secures-its-ai-native-software-development-lifecyc.md) — Anthropic 分享其在 AI 大量编写与合入代码的背景下，如何通过安全左移、访问边界、自动化评审和人工问责保护 AI 原生软件开发生命周期。 / Anthropic describes how it secures an AI-native SDLC where AI authors most merged code by shifting security left, containing access, automating reviews, and keeping humans accountable.
+
+- [AI 原生 SDLC 手册 / The AI-native SDLC Playbook](./sources/articles/the-ai-native-sdlc-playbook.md) — 本手册说明如何在计划、设计、构建、测试、部署、维护六个阶段嵌入 AI，构建以智能体为核心的软件开发生命周期。 / This playbook explains how to embed AI across the plan, design, build, test, deploy, and maintain stages to build an agent-native software development lifecycle.
+
+- [AI 原生开发里，编码已经不是最贵的那一段 / In AI-native development, coding is no longer the most expensive stage](./sources/articles/in-ai-native-development-coding-is-no-longer-the-most-expensive.md) — AI 编程降低构建成本后，计划、设计、测试等阶段成为瓶颈，人类角色转向定方向、验收与把关。 / After AI programming lowers build costs, planning, design, and testing become bottlenecks, and human roles shift to setting direction, acceptance, and gatekeeping.
+
+- [想真干活，4-bit 还是更稳 / Want Real Work Done? 4-bit Still Wins for Qwen4-35B-A3B](./sources/articles/want-real-work-done-4-bit-still-wins-for-qwen4-35b-a3b.md) — 帖文称 Qwen4-35B-A3B 各量化版本差距明显，想真干活 4-bit 还是有必要（22.5GB 显存/内存），并引用横评指出最火的无审查模型未必最强。 / The poster says quantization variants of Qwen4-35B-A3B vary widely and 4-bit is still the safer pick for real work at 22.5GB VRAM/RAM, citing comparisons in which the hottest uncensored option is not the best.
+
+- [dealignai Qwen4-35B-A3B-UNCENSORED-GGUF 量化模型 / dealignai Qwen4-35B-A3B-UNCENSORED-GGUF Quantized Model](./sources/articles/dealignai-qwen4-35b-a3b-uncensored-gguf-quantized-model.md) — dealignai 发布的基于 Qwen4 的 35B 参数 GGUF 量化模型，支持多模态与长文本，标注为未审查。 / A dealignai-released Qwen4-based 35B-parameter GGUF-quantized model supporting multimodal and long-context inputs, labeled uncensored.
+
+- [无审查 Qwen4 流量榜与实测榜倒挂 / Uncensored Qwen4: Download Traffic Inverts Against Measured Quality](./sources/articles/uncensored-qwen4-download-traffic-inverts-against-measured-quali.md) — 帖文称下载热度最高的 Qwen4 无审查版本并非实测最强，dealignai 在 Q4 横评中分数领先。 / The post claims the most downloaded uncensored Qwen4 model is not the strongest, while dealignai leads a Q4 quantized comparison.
+
 - [OpenAI 开源 mcpfs，将 MCP 服务器挂载为 Linux 文件夹 / OpenAI open-sources mcpfs, mounting MCP servers as Linux folders](./sources/articles/openai-open-sources-mcpfs-mounting-mcp-servers-as-linux-folders.md) — OpenAI 开源的 mcpfs 可将任意 MCP 服务器挂载为 Linux 目录，让 Agent 通过 shell 命令调用工具、读取资源，以降低上下文 Token 开销。 / OpenAI's open-source mcpfs mounts any MCP server as a Linux directory, letting agents invoke tools and read resources via shell commands to reduce context token overhead.
 
 - [Droidspaces：把闲置安卓手机改成零损耗 Linux 容器服务器 / Droidspaces: Turning an Idle Android Phone into a Zero-Overhead Linux Container Server](./sources/articles/droidspaces-turning-an-idle-android-phone-into-a-zero-overhead-l.md) — 帖文称开源项目 Droidspaces 可复用手机 Linux 内核以 LXC 式容器运行 Linux 发行版，但需要 Root 和适配内核。 / The post says Droidspaces reuses the phone's Linux kernel to run LXC-like containers, requiring root and a compatible kernel.

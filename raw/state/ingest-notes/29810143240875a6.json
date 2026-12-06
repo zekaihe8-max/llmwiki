@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/deterministic-refactor-automerge.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "帖文核心是清理上下文与废代码以节省 token，与编程 Agent 省 Token 主题一致。",
+    "topics/deterministic-refactor-automerge.md": "帖文强调重构、规则固化、对 Agent 更确定和可验证，贴近确定性重构主题。",
+    "topics/agent-skill-authoring.md": "samwise 的上手与清理流程由两个内置 Skill 承载，适合归入 Agent Skill 编写主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "帖文核心是清理上下文与废代码以节省 token，与编程 Agent 省 Token 主题一致。"
+    },
+    {
+      "path": "topics/deterministic-refactor-automerge.md",
+      "action": "unchanged",
+      "reason": "帖文强调重构、规则固化、对 Agent 更确定和可验证，贴近确定性重构主题。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "samwise 的上手与清理流程由两个内置 Skill 承载，适合归入 Agent Skill 编写主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅复述帖文与嵌入推文的说法，未验证 Bot 实际效果。"
+}

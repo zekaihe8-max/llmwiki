@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/reuse-before-write.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "本文介绍的是一个可安装的 Agent Skill，与技能编写与结构直接相关。",
+    "topics/agent-skills-open-standard.md": "qiaomu-3d 遵循 Agent Skills 安装与使用规范，属于开放标准下的技能实例。",
+    "topics/reuse-before-write.md": "项目直接复用 Forma 引擎而非从零构建 CAD 内核，体现先复用再编写的原则。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "本文介绍的是一个可安装的 Agent Skill，与技能编写与结构直接相关。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "qiaomu-3d 遵循 Agent Skills 安装与使用规范，属于开放标准下的技能实例。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "项目直接复用 Forma 引擎而非从零构建 CAD 内核，体现先复用再编写的原则。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

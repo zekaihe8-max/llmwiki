@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:05:44.085Z",
+  "url": "https://x.com/oran_ge/status/2129202188060971048",
+  "slug": "c0d94c1290811751",
+  "content_hash": "f1db1975e60e67cfa3d59f8737d4a0ef01f9cb7c4146db4263bd50e171de06c5",
+  "source": {
+    "path": "sources/articles/he-tested-minimax-m4-for-two-days-164-likes-63-favorites.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/china-open-source-lead-us-compute.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/china-open-source-lead-us-compute.md",
+      "action": "unchanged",
+      "reason": "文中讨论中国模型算力紧缺、DeepSeek 与 MiniMax 打低价格，以及算力约束下追求智能前沿。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "文中提到百万 Token 定价、KV 缓存压缩、长上下文下放固态硬盘等推理成本与效率细节。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文主体是对开放权重前沿模型 MiniMax M4 的实测与定价分析。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文中引用 AA 分数与 Arena 排名，涉及公开榜单与开源模型评价。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "帖文主体是对开放权重前沿模型 MiniMax M4 的实测与定价分析。",
+    "topics/china-open-source-lead-us-compute.md": "文中讨论中国模型算力紧缺、DeepSeek 与 MiniMax 打低价格，以及算力约束下追求智能前沿。",
+    "topics/lab-inference-serving-cost-efficiency.md": "文中提到百万 Token 定价、KV 缓存压缩、长上下文下放固态硬盘等推理成本与效率细节。",
+    "topics/public-benchmark-quality-scrutiny.md": "文中引用 AA 分数与 Arena 排名，涉及公开榜单与开源模型评价。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/he-tested-minimax-m4-for-two-days-164-likes-63-favorites.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/china-open-source-lead-us-compute.md",
+      "topics/lab-inference-serving-cost-efficiency.md",
+      "topics/public-benchmark-quality-scrutiny.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "帖文主体是对开放权重前沿模型 MiniMax M4 的实测与定价分析。",
+      "topics/china-open-source-lead-us-compute.md": "文中讨论中国模型算力紧缺、DeepSeek 与 MiniMax 打低价格，以及算力约束下追求智能前沿。",
+      "topics/lab-inference-serving-cost-efficiency.md": "文中提到百万 Token 定价、KV 缓存压缩、长上下文下放固态硬盘等推理成本与效率细节。",
+      "topics/public-benchmark-quality-scrutiny.md": "文中引用 AA 分数与 Arena 排名，涉及公开榜单与开源模型评价。"
+    },
+    "notes": "来源为 X 平台 @oran_ge 于 2026-12-05 发布的帖文，未独立核实模型评分与定价细节。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/he-tested-minimax-m4-for-two-days-164-likes-63-favorites.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

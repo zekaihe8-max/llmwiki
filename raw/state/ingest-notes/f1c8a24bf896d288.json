@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md",
+    "topics/adversarial-review-external-evidence.md",
+    "topics/divergent-tasks-human-design-gate.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "文章核心是智能体规模化参与工程交付后的安全流程重构，与该主题最贴近。",
+    "topics/software-factory.md": "文中把规划、编码、CI、部署作为 AI 原生软件流水线的安全门，可归入软件工厂议题。",
+    "topics/adversarial-review-external-evidence.md": "自动化评审 Agent、发现有效性证明与多源上下文校验，可与对抗评审及证据化评审相连接。",
+    "topics/divergent-tasks-human-design-gate.md": "计划阶段的项目安全评审与关键代码人工批准，体现高风险或发散任务需要人工把关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章核心是智能体规模化参与工程交付后的安全流程重构，与该主题最贴近。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "文中把规划、编码、CI、部署作为 AI 原生软件流水线的安全门，可归入软件工厂议题。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "自动化评审 Agent、发现有效性证明与多源上下文校验，可与对抗评审及证据化评审相连接。"
+    },
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "计划阶段的项目安全评审与关键代码人工批准，体现高风险或发散任务需要人工把关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

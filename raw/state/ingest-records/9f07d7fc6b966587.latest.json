@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:10:44.983Z",
+  "url": "https://x.com/dingyi/status/2129425096179851364",
+  "slug": "9f07d7fc6b966587",
+  "content_hash": "03a74293efd1225effe77c2fcadcaf0b0136e50241439d7f35bf4b585af3db15",
+  "source": {
+    "path": "sources/articles/ramp-2026-fastest-growing-software-companies-observation.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "帖文点名的 Granola、Wispr Flow、Higgsfield、Manus 属于受关注的软件产品，与 AI 原生公司或新产品公司增长讨论最接近。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文章围绕 Ramp 的增长榜单展开，并对榜内公司过往争议作出评价，适合沿用公开榜单质量审视主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "帖文点名的 Granola、Wispr Flow、Higgsfield、Manus 属于受关注的软件产品，与 AI 原生公司或新产品公司增长讨论最接近。",
+    "topics/public-benchmark-quality-scrutiny.md": "文章围绕 Ramp 的增长榜单展开，并对榜内公司过往争议作出评价，适合沿用公开榜单质量审视主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/ramp-2026-fastest-growing-software-companies-observation.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-native-companies.md",
+      "topics/public-benchmark-quality-scrutiny.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-native-companies.md": "帖文点名的 Granola、Wispr Flow、Higgsfield、Manus 属于受关注的软件产品，与 AI 原生公司或新产品公司增长讨论最接近。",
+      "topics/public-benchmark-quality-scrutiny.md": "文章围绕 Ramp 的增长榜单展开，并对榜内公司过往争议作出评价，适合沿用公开榜单质量审视主题。"
+    },
+    "notes": "仅依据提供帖文与 Ramp 链接标题整理，未访问 Ramp 原始榜单。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/ramp-2026-fastest-growing-software-companies-observation.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

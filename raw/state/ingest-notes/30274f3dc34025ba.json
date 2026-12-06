@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/usage-limit-ab-tests.md",
+    "topics/ai-native-companies.md"
+  ],
+  "selection_reasons": {
+    "topics/coding-agent-ux-vs-quota.md": "帖文涉及 AI 编程产品额度重置，与编程 Agent 体验与额度主题相关。",
+    "topics/usage-limit-ab-tests.md": "Gemini 额度重置属于用量上限变更，与用量上限 A/B 测试主题相关。",
+    "topics/ai-native-companies.md": "Antigravity 作为 AI 原生产品的用户增长公告，与 AI 原生公司主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 编程产品额度重置，与编程 Agent 体验与额度主题相关。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "Gemini 额度重置属于用量上限变更，与用量上限 A/B 测试主题相关。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "Antigravity 作为 AI 原生产品的用户增长公告，与 AI 原生公司主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "基于单条 X 帖文撰写，未独立核实 Antigravity 用户数据与额度重置执行情况。"
+}

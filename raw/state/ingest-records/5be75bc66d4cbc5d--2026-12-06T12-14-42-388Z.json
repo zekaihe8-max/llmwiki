@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:14:42.388Z",
+  "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2-1123-192759-70e0",
+  "slug": "5be75bc66d4cbc5d",
+  "content_hash": "8eab6dbf2eddd003fbaffee06218c4954feed041ae1d7e8aa77ea324af50c18e",
+  "source": {
+    "path": "sources/articles/pretrainbench-gemini-4-neon-seed2-model.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/tools-building-own-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "本条目涉及本地开放助手与小型模型，与 Hugging Face 开放权重模型卡片最为贴近。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "该模型为开放权重且号称从零训练，属于开放权重模型范畴。"
+    },
+    {
+      "path": "topics/tools-building-own-models.md",
+      "action": "unchanged",
+      "reason": "帖文提到从零训练并使用自定义代码与 Antigravity CLI，涉及工具产品自建模型。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "本条目涉及本地开放助手与小型模型，与 Hugging Face 开放权重模型卡片最为贴近。",
+    "topics/open-weight-frontier-models.md": "该模型为开放权重且号称从零训练，属于开放权重模型范畴。",
+    "topics/tools-building-own-models.md": "帖文提到从零训练并使用自定义代码与 Antigravity CLI，涉及工具产品自建模型。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/pretrainbench-gemini-4-neon-seed2-model.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/local-open-assistant-models.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/tools-building-own-models.md"
+    ],
+    "selection_reasons": {
+      "topics/local-open-assistant-models.md": "本条目涉及本地开放助手与小型模型，与 Hugging Face 开放权重模型卡片最为贴近。",
+      "topics/open-weight-frontier-models.md": "该模型为开放权重且号称从零训练，属于开放权重模型范畴。",
+      "topics/tools-building-own-models.md": "帖文提到从零训练并使用自定义代码与 Antigravity CLI，涉及工具产品自建模型。"
+    },
+    "notes": "页面中存在 config.json 架构解析警告（architectures 必须为数组），但不影响上述事实提取。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/pretrainbench-gemini-4-neon-seed2-model.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

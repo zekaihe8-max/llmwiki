@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:09:48.519Z",
+  "url": "https://x.com/dingyi/status/2129456804967170500",
+  "slug": "d38d92d67667a990",
+  "content_hash": "0941483b855d5340d5c489722753c3c015a886bdf530bb126e61b479b6ec887e",
+  "source": {
+    "path": "sources/articles/aside-2-0-claims-to-surpass-arc-and-dia-with-magpie-model-routin.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/cloud-auto-model-routing.md",
+    "topics/multi-harness-router-vs-personal-dispatch.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "帖文提到通过 Magpie 路由到任何模型，与跨模型路由主题相关。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "文章涉及浏览器内的模型路由能力，可对应路由基建与个人助手派活的区别。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/cloud-auto-model-routing.md": "帖文提到通过 Magpie 路由到任何模型，与跨模型路由主题相关。",
+    "topics/multi-harness-router-vs-personal-dispatch.md": "文章涉及浏览器内的模型路由能力，可对应路由基建与个人助手派活的区别。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/aside-2-0-claims-to-surpass-arc-and-dia-with-magpie-model-routin.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/cloud-auto-model-routing.md",
+      "topics/multi-harness-router-vs-personal-dispatch.md"
+    ],
+    "selection_reasons": {
+      "topics/cloud-auto-model-routing.md": "帖文提到通过 Magpie 路由到任何模型，与跨模型路由主题相关。",
+      "topics/multi-harness-router-vs-personal-dispatch.md": "文章涉及浏览器内的模型路由能力，可对应路由基建与个人助手派活的区别。"
+    },
+    "notes": "Article URL (Source.resource): https://x.com/dingyi/status/2129456804967170500",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/aside-2-0-claims-to-surpass-arc-and-dia-with-magpie-model-routin.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

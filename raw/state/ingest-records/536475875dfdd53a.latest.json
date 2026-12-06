@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:08:41.863Z",
+  "url": "https://x.com/xiaomovps/status/2129513931110822351",
+  "slug": "536475875dfdd53a",
+  "content_hash": "c509997e17097c1caa539eeb78548fbab9e91bcf94ca937c83404fdb1f36383c",
+  "source": {
+    "path": "sources/articles/after-trying-dsh-pi-and-freehand-i-completely-abandoned-the-sear.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/multi-harness-router-vs-personal-dispatch.md",
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/minimal-core-community-extensions.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "Pi 被作者用于高频编码、测开源模型并盯紧 Token 账单。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文章比较 DSH、Pi、Freehand，不仅看 token，还看工具数量、成本、跑分与场景适配。"
+    },
+    {
+      "path": "topics/minimal-core-community-extensions.md",
+      "action": "unchanged",
+      "reason": "Pi 的少量工具与 Freehand 的 1 个 bash 体现极简核心与插件式扩展的取舍。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "核心观点是放弃一个全能 Harness，按不同任务分派给不同工具。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/harness-comparison-beyond-tokens.md": "文章比较 DSH、Pi、Freehand，不仅看 token，还看工具数量、成本、跑分与场景适配。",
+    "topics/multi-harness-router-vs-personal-dispatch.md": "核心观点是放弃一个全能 Harness，按不同任务分派给不同工具。",
+    "topics/coding-agent-token-saving-tooling.md": "Pi 被作者用于高频编码、测开源模型并盯紧 Token 账单。",
+    "topics/minimal-core-community-extensions.md": "Pi 的少量工具与 Freehand 的 1 个 bash 体现极简核心与插件式扩展的取舍。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/after-trying-dsh-pi-and-freehand-i-completely-abandoned-the-sear.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/harness-comparison-beyond-tokens.md",
+      "topics/multi-harness-router-vs-personal-dispatch.md",
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/minimal-core-community-extensions.md"
+    ],
+    "selection_reasons": {
+      "topics/harness-comparison-beyond-tokens.md": "文章比较 DSH、Pi、Freehand，不仅看 token，还看工具数量、成本、跑分与场景适配。",
+      "topics/multi-harness-router-vs-personal-dispatch.md": "核心观点是放弃一个全能 Harness，按不同任务分派给不同工具。",
+      "topics/coding-agent-token-saving-tooling.md": "Pi 被作者用于高频编码、测开源模型并盯紧 Token 账单。",
+      "topics/minimal-core-community-extensions.md": "Pi 的少量工具与 Freehand 的 1 个 bash 体现极简核心与插件式扩展的取舍。"
+    },
+    "notes": "cite_id 沿用文章 raw slug；未创建新主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/after-trying-dsh-pi-and-freehand-i-completely-abandoned-the-sear.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

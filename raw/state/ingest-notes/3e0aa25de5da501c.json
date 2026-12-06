@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/computer-use.md",
+    "topics/loose-web-agent-harness-plugins.md",
+    "topics/harness-comparison-beyond-tokens.md"
+  ],
+  "selection_reasons": {
+    "topics/computer-use.md": "文章核心是让 Agent 在真实浏览器中执行点击、填表、导航等操作，与 Computer Use 主题最接近。",
+    "topics/loose-web-agent-harness-plugins.md": "huashu-chrome 以 Chrome 扩展和 MCP server 接入 Agent，属于宽松网页环境下的 Agent Harness 插件形态。",
+    "topics/harness-comparison-beyond-tokens.md": "文章对比多个浏览器 Agent 方案，重点不在 token 数，而在登录态、隔离、站点经验和人工交接。"
+  },
+  "topics": [
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "文章核心是让 Agent 在真实浏览器中执行点击、填表、导航等操作，与 Computer Use 主题最接近。"
+    },
+    {
+      "path": "topics/loose-web-agent-harness-plugins.md",
+      "action": "unchanged",
+      "reason": "huashu-chrome 以 Chrome 扩展和 MCP server 接入 Agent，属于宽松网页环境下的 Agent Harness 插件形态。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文章对比多个浏览器 Agent 方案，重点不在 token 数，而在登录态、隔离、站点经验和人工交接。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅基于给定文章 markdown 摘录，不补充外部事实。"
+}

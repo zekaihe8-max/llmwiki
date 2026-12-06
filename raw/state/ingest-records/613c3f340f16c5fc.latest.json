@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:11:30.635Z",
+  "url": "https://x.com/op7418/status/2129427338484166963",
+  "slug": "613c3f340f16c5fc",
+  "content_hash": "ccf72dcd43e696e491dad735bc15a902fd918903f12554a5065c4fd155d905bb",
+  "source": {
+    "path": "sources/articles/fable-makes-a-metroidvania-style-platformer.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/casual-ai-minigame-first-try.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/casual-ai-minigame-first-try.md",
+      "action": "unchanged",
+      "reason": "该主题收录随手生成的小游戏案例，与帖文展示的 Fable 平台跳跃游戏相近。"
+    },
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "该主题关注 AI 游戏生成与模型能力拐点，契合帖文对 Fable 游戏效果和后续模型能力的讨论。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/vibe-gaming-model-inflection.md": "该主题关注 AI 游戏生成与模型能力拐点，契合帖文对 Fable 游戏效果和后续模型能力的讨论。",
+    "topics/casual-ai-minigame-first-try.md": "该主题收录随手生成的小游戏案例，与帖文展示的 Fable 平台跳跃游戏相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/fable-makes-a-metroidvania-style-platformer.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/vibe-gaming-model-inflection.md",
+      "topics/casual-ai-minigame-first-try.md"
+    ],
+    "selection_reasons": {
+      "topics/vibe-gaming-model-inflection.md": "该主题关注 AI 游戏生成与模型能力拐点，契合帖文对 Fable 游戏效果和后续模型能力的讨论。",
+      "topics/casual-ai-minigame-first-try.md": "该主题收录随手生成的小游戏案例，与帖文展示的 Fable 平台跳跃游戏相近。"
+    },
+    "notes": "未写入点赞或收藏数，因抓取 Markdown 中的计数展示不明确。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/fable-makes-a-metroidvania-style-platformer.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

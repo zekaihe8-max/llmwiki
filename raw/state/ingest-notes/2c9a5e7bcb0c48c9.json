@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/agent-auto-mode.md",
+    "topics/agent-in-inbox.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章第3步专门讲如何编写 SKILL.md，与该主题直接对应",
+    "topics/context-engineering-for-agents.md": "第1-2步的简报、记忆与 AGENTS.md 属于 Agent 上下文工程范畴",
+    "topics/agent-auto-mode.md": "第7步把 Agent 接入日程并逐步自动运行，涉及自动模式",
+    "topics/agent-in-inbox.md": "第7步先从只读邮箱和日历开始，与 Agent 进收件箱相关"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章第3步专门讲如何编写 SKILL.md，与该主题直接对应"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "第1-2步的简报、记忆与 AGENTS.md 属于 Agent 上下文工程范畴"
+    },
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "第7步把 Agent 接入日程并逐步自动运行，涉及自动模式"
+    },
+    {
+      "path": "topics/agent-in-inbox.md",
+      "action": "unchanged",
+      "reason": "第7步先从只读邮箱和日历开始，与 Agent 进收件箱相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有引用均来自提供的帖文正文，未编造额外事实或 URL。"
+}
