@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/computer-use.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-assisted-clipping-and-notes.md": "涉及截图剪藏与笔记类工具，与帖文中的截图 OCR 功能最为贴近",
+    "topics/computer-use.md": "涉及系统级快捷键与屏幕捕获操作，与 command + shift + 2 截屏相关",
+    "topics/ux-dx-and-ax.md": "帖文强调“太方便了”与粘贴流程，涉及工具用户体验与交互设计"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "涉及截图剪藏与笔记类工具，与帖文中的截图 OCR 功能最为贴近"
+    },
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "涉及系统级快捷键与屏幕捕获操作，与 command + shift + 2 截屏相关"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "帖文强调“太方便了”与粘贴流程，涉及工具用户体验与交互设计"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主题均保持 unchanged，未创建新主题；内容仅基于提供的帖文 markdown。"
+}

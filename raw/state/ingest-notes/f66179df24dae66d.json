@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/usage-limit-ab-tests.md"
+  ],
+  "selection_reasons": {
+    "topics/coding-agent-ux-vs-quota.md": "文章围绕 Codex、Antigravity、Claude、MiniMax Code 等编程工具的额度重置信息源展开，与既有编程 Agent 体验和额度主题最接近。",
+    "topics/premium-ai-subscription-value.md": "帖文涉及订阅用户、套餐、重置卡和额度权益，适合归入高端 AI 订阅价值主题。",
+    "topics/usage-limit-ab-tests.md": "文章关注限额调整与额度重置公告，可作为用量上限观察的关联主题；现有主题可直接复用。"
+  },
+  "topics": [
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "文章围绕 Codex、Antigravity、Claude、MiniMax Code 等编程工具的额度重置信息源展开，与既有编程 Agent 体验和额度主题最接近。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文涉及订阅用户、套餐、重置卡和额度权益，适合归入高端 AI 订阅价值主题。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "文章关注限额调整与额度重置公告，可作为用量上限观察的关联主题；现有主题可直接复用。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅据帖文整理，未新建主题。"
+}

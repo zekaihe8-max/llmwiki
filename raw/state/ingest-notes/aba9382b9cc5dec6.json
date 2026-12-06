@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/context-engineering-for-agents.md",
+    "topics/calibrating-ai-guidance.md",
+    "topics/one-question-at-a-time.md"
+  ],
+  "selection_reasons": {
+    "topics/context-engineering-for-agents.md": "最贴近：帖子核心是提示词/上下文工程技巧，用精确的行业术语提升模型输出。",
+    "topics/calibrating-ai-guidance.md": "次贴近：涉及如何给出恰当的 AI 引导以发挥模型能力，与选词引导主题相关。",
+    "topics/one-question-at-a-time.md": "弱相关：同属提示词措辞与提问方式，但角度不同。"
+  },
+  "topics": [
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "最贴近：帖子核心是提示词/上下文工程技巧，用精确的行业术语提升模型输出。"
+    },
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "次贴近：涉及如何给出恰当的 AI 引导以发挥模型能力，与选词引导主题相关。"
+    },
+    {
+      "path": "topics/one-question-at-a-time.md",
+      "action": "unchanged",
+      "reason": "弱相关：同属提示词措辞与提问方式，但角度不同。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均来自未经核实的帖文，已用「帖文称」标注；「土豆姐」为帖文原文用语，未做进一步核实；未编造外部 URL 或事实。"
+}

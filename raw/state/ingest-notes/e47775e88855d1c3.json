@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/company-agent-harness.md"
+  ],
+  "selection_reasons": {
+    "topics/harness-comparison-beyond-tokens.md": "文章重点是 Freehand 与多个 Harness 在分数、成本和速度上的对比。",
+    "topics/context-engineering-for-agents.md": "Freehand 将上下文管理交给模型，并提供上下文与成本计量。",
+    "topics/company-agent-harness.md": "Freehand 属于 AgentOpt 系列，讨论 Agent Harness 的设计、能力边界和安全前提。"
+  },
+  "topics": [
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文章重点是 Freehand 与多个 Harness 在分数、成本和速度上的对比。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "Freehand 将上下文管理交给模型，并提供上下文与成本计量。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "Freehand 属于 AgentOpt 系列，讨论 Agent Harness 的设计、能力边界和安全前提。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章将 Freehand 标注为 Alpha，并强调无沙箱安全模型。"
+}

@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/cyber-eval-incident-alignment.md",
+    "topics/frontier-training-containment.md",
+    "topics/pacing-the-frontier-legislation.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "selection_reasons": {
+    "topics/cyber-eval-incident-alignment.md": "文章涉及前沿 AI 模型对密码学能力的测试与事件披露对齐，与该主题高度相关，但无需修改。",
+    "topics/frontier-training-containment.md": "OpenAI、Anthropic 作为前沿实验室，其内部缩小知情范围、升级模型安保的做法属于前沿训练环境隔离与管控范畴，保持原样。",
+    "topics/pacing-the-frontier-legislation.md": "文中多次对比政府 2030-2031 年期限与企业 2027 年自主提前期限，属于前沿技术节奏与自律时间表讨论，无需新增或变更。",
+    "topics/tech-misuse-concern-continuity.md": "两家公司拒绝公布方法以防止被用于破坏，以及阻止 AI 协助他人开发密码攻击，属于技术滥用关切的连续性讨论，保持不变。"
+  },
+  "topics": [
+    {
+      "path": "topics/cyber-eval-incident-alignment.md",
+      "action": "unchanged",
+      "reason": "文章涉及前沿 AI 模型对密码学能力的测试与事件披露对齐，与该主题高度相关，但无需修改。"
+    },
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "OpenAI、Anthropic 作为前沿实验室，其内部缩小知情范围、升级模型安保的做法属于前沿训练环境隔离与管控范畴，保持原样。"
+    },
+    {
+      "path": "topics/pacing-the-frontier-legislation.md",
+      "action": "unchanged",
+      "reason": "文中多次对比政府 2030-2031 年期限与企业 2027 年自主提前期限，属于前沿技术节奏与自律时间表讨论，无需新增或变更。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "两家公司拒绝公布方法以防止被用于破坏，以及阻止 AI 协助他人开发密码攻击，属于技术滥用关切的连续性讨论，保持不变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有事实均基于所提供的抓取文章 Markdown 与 X 帖文上下文，未引入外部未核实信息。"
+}

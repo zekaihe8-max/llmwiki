@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:04:39.503Z",
+  "url": "https://x.com/AlchainHust/status/2129516034642125245",
+  "slug": "1ea0c94c9de9d602",
+  "content_hash": "418841d3880663e50100980fad484399f25a0dae1a831eca302b77fc533ab841",
+  "source": {
+    "path": "sources/articles/douyin-cli-permission-revocation-and-the-huashu-chrome-browser-a.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/computer-use.md",
+    "topics/loose-web-agent-harness-plugins.md",
+    "topics/tasks-confidently-handed-to-ai.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "文章核心是AI通过浏览器图形界面代替CLI操作抖音。"
+    },
+    {
+      "path": "topics/loose-web-agent-harness-plugins.md",
+      "action": "unchanged",
+      "reason": "huashu-chrome以本地服务加Chrome扩展的方式承载Agent的网页操作，符合Harness与插件式网页管控主题。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文章列举下载、读评论、取播放量、准备发布等交给AI的任务，并设置人工确认边界。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/computer-use.md": "文章核心是AI通过浏览器图形界面代替CLI操作抖音。",
+    "topics/loose-web-agent-harness-plugins.md": "huashu-chrome以本地服务加Chrome扩展的方式承载Agent的网页操作，符合Harness与插件式网页管控主题。",
+    "topics/tasks-confidently-handed-to-ai.md": "文章列举下载、读评论、取播放量、准备发布等交给AI的任务，并设置人工确认边界。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/douyin-cli-permission-revocation-and-the-huashu-chrome-browser-a.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/computer-use.md",
+      "topics/loose-web-agent-harness-plugins.md",
+      "topics/tasks-confidently-handed-to-ai.md"
+    ],
+    "selection_reasons": {
+      "topics/computer-use.md": "文章核心是AI通过浏览器图形界面代替CLI操作抖音。",
+      "topics/loose-web-agent-harness-plugins.md": "huashu-chrome以本地服务加Chrome扩展的方式承载Agent的网页操作，符合Harness与插件式网页管控主题。",
+      "topics/tasks-confidently-handed-to-ai.md": "文章列举下载、读评论、取播放量、准备发布等交给AI的任务，并设置人工确认边界。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/douyin-cli-permission-revocation-and-the-huashu-chrome-browser-a.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

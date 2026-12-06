@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "selection_reasons": {
+    "topics/community-evals-vs-score-hype.md": "帖文核心是社区 Q4 实测分数、下载热度与刷屏帖之间的倒挂和避雷。",
+    "topics/public-benchmark-quality-scrutiny.md": "文章通过多仓库横评和具体分数提示不能只信流量，需要审视公开评测结果。",
+    "topics/open-weight-frontier-models.md": "内容围绕 Qwen4-35B-A3B 的无审查衍生仓库和量化版本展开。"
+  },
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文核心是社区 Q4 实测分数、下载热度与刷屏帖之间的倒挂和避雷。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文章通过多仓库横评和具体分数提示不能只信流量，需要审视公开评测结果。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "内容围绕 Qwen4-35B-A3B 的无审查衍生仓库和量化版本展开。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "分数、下载量与排名均为帖文作者说法，未另行核实。"
+}

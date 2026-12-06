@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/software-factory.md",
+    "topics/ai-task-horizon-growth.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "帖子展示 Agent 在双机 16 卡 H100 集群上自主完成从实验策略、编码、分布式训练到排错的完整预训练工程，是智能体规模化工程的典型例证。",
+    "topics/software-factory.md": "帖文称由 Gemini 4 Neon 自主完成代码编写、25 组消融、排错、模型融合乃至论文撰写，覆盖端到端的生产链路，贴近软件工厂主题。",
+    "topics/ai-task-horizon-growth.md": "从零预训练跨越实验设计、编码、训练、消融、排错到论文撰写，帖文称耗时 24 小时，体现了 AI 单轮可承接的任务时界拉长。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖子展示 Agent 在双机 16 卡 H100 集群上自主完成从实验策略、编码、分布式训练到排错的完整预训练工程，是智能体规模化工程的典型例证。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "帖文称由 Gemini 4 Neon 自主完成代码编写、25 组消融、排错、模型融合乃至论文撰写，覆盖端到端的生产链路，贴近软件工厂主题。"
+    },
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "从零预训练跨越实验设计、编码、训练、消融、排错到论文撰写，帖文称耗时 24 小时，体现了 AI 单轮可承接的任务时界拉长。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "论文与模型链接在抓取到的原文中均为截断形式，JSON 中照原样保留，未做任何补全。帖文正文称零人工介入，但发帖人表述为「使用……训练」，两者关系未作说明，摘要统一以「帖文称」标注。"
+}

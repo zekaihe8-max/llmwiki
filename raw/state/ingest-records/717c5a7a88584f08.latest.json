@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:02:49.393Z",
+  "url": "https://x.com/vista8/status/2129212343330738189",
+  "slug": "717c5a7a88584f08",
+  "content_hash": "bed55329b3f6e143d5bca67da804108c0ed83e7e99ff8a00f16ce850faa72597",
+  "source": {
+    "path": "sources/articles/he-packaged-a-blender-project-compressed-to-about-1mb-as-a-skill.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/skills-stack-native-app-recreation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文核心是作者把 Blender 项目打包成可调用的 skill，直接对应 Skill 编写与封装。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "帖文给出 npx skills add 的安装方式，涉及 Agent Skills 生态与分发。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "作者把 skill 作为生成 3D 模型和后续工具的基础，与用 Skills 组合能力做产品相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文核心是作者把 Blender 项目打包成可调用的 skill，直接对应 Skill 编写与封装。",
+    "topics/agent-skills-open-standard.md": "帖文给出 npx skills add 的安装方式，涉及 Agent Skills 生态与分发。",
+    "topics/skills-stack-native-app-recreation.md": "作者把 skill 作为生成 3D 模型和后续工具的基础，与用 Skills 组合能力做产品相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/he-packaged-a-blender-project-compressed-to-about-1mb-as-a-skill.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/agent-skills-open-standard.md",
+      "topics/skills-stack-native-app-recreation.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "帖文核心是作者把 Blender 项目打包成可调用的 skill，直接对应 Skill 编写与封装。",
+      "topics/agent-skills-open-standard.md": "帖文给出 npx skills add 的安装方式，涉及 Agent Skills 生态与分发。",
+      "topics/skills-stack-native-app-recreation.md": "作者把 skill 作为生成 3D 模型和后续工具的基础，与用 Skills 组合能力做产品相关。"
+    },
+    "notes": "Source.resource: https://x.com/vista8/status/2129212343330738189",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/he-packaged-a-blender-project-compressed-to-about-1mb-as-a-skill.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

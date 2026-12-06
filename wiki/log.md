@@ -1,3 +1,97 @@
+## 2026-12-06
+
+* **创建 / Creation**: 归档 [整理：必知的 4 个 AI 额度重置账号](./sources/articles/roundup-four-accounts-to-follow-for-ai-quota-resets.md)。 / Filed [Roundup: Four Accounts to Follow for AI Quota Resets](./sources/articles/roundup-four-accounts-to-follow-for-ai-quota-resets.md).
+
+* **创建 / Creation**: 归档 [新技能 extract-taste：从视觉参考复刻设计语言](./sources/articles/new-skill-extract-taste-recreating-design-language-from-visual-r.md)。 / Filed [New skill extract-taste: recreating design language from visual references](./sources/articles/new-skill-extract-taste-recreating-design-language-from-visual-r.md).
+
+* **创建 / Creation**: 归档 [samwise：代码园丁式 Grok Bot](./sources/articles/samwise-a-code-gardener-grok-bot.md)。 / Filed [samwise: A Code Gardener Grok Bot](./sources/articles/samwise-a-code-gardener-grok-bot.md).
+
+* **创建 / Creation**: 归档 [samwise：代码库园丁](./sources/articles/samwise-codebase-gardener.md)。 / Filed [samwise: Codebase Gardener](./sources/articles/samwise-codebase-gardener.md).
+
+* **创建 / Creation**: 归档 [公众号草稿一键推送](./sources/articles/one-command-wechat-official-account-draft-push.md)。 / Filed [One-command WeChat Official Account Draft Push](./sources/articles/one-command-wechat-official-account-draft-push.md).
+
+* **创建 / Creation**: 归档 [X 上百万阅读长文同步小公众号，获 7,734 阅读与平台流量券](./sources/articles/a-1-3m-view-x-long-form-post-synced-to-a-small-wechat-official-a.md)。 / Filed [A 1.3M-View X Long-Form Post, Synced to a Small WeChat Official Account](./sources/articles/a-1-3m-view-x-long-form-post-synced-to-a-small-wechat-official-a.md).
+
+* **创建 / Creation**: 归档 [他把 Greg Isenberg 的 Agent 七步指南整理得很清楚](./sources/articles/greg-isenberg-s-agent-seven-step-guide-clearly-organized.md)。 / Filed [Greg Isenberg's Agent seven-step guide clearly organized](./sources/articles/greg-isenberg-s-agent-seven-step-guide-clearly-organized.md).
+
+* **创建 / Creation**: 归档 [PreTrainBench gemini-4-neon-seed2 模型](./sources/articles/pretrainbench-gemini-4-neon-seed2-model.md)。 / Filed [PreTrainBench gemini-4-neon-seed2 Model](./sources/articles/pretrainbench-gemini-4-neon-seed2-model.md).
+
+* **创建 / Creation**: 归档 [ApexLM：固定算力预算下从零预训练 10.8GB 基础语言模型](./sources/articles/apexlm-pre-training-a-1-06b-parameter-base-language-model-from-s.md)。 / Filed [ApexLM: Pre-training a 1.06B-parameter base language model from scratch under a fixed H100 compute budget](./sources/articles/apexlm-pre-training-a-1-06b-parameter-base-language-model-from-s.md).
+
+* **创建 / Creation**: 归档 [Gemini 4 Neon 零人工介入自主完成 LLM 从零预训练](./sources/articles/gemini-4-neon-autonomously-pretrains-an-llm-from-scratch-with-ze.md)。 / Filed [Gemini 4 Neon Autonomously Pretrains an LLM From Scratch With Zero Human Intervention](./sources/articles/gemini-4-neon-autonomously-pretrains-an-llm-from-scratch-with-ze.md).
+
+* **创建 / Creation**: 归档 [公告：Antigravity 周活突破 500 万，重置 Gemini 额度](./sources/articles/announcement-antigravity-hits-5-million-weekly-active-users-rese.md)。 / Filed [Announcement: Antigravity hits 5 million weekly active users, resets Gemini quota](./sources/articles/announcement-antigravity-hits-5-million-weekly-active-users-rese.md).
+
+* **创建 / Creation**: 归档 [谷歌又重置了 Gemini 额度](./sources/articles/google-resets-gemini-quotas-again.md)。 / Filed [Google Resets Gemini Quotas Again](./sources/articles/google-resets-gemini-quotas-again.md).
+
+* **创建 / Creation**: 归档 [Fable 做出类银河城平台跳跃游戏](./sources/articles/fable-makes-a-metroidvania-style-platformer.md)。 / Filed [Fable makes a Metroidvania-style platformer](./sources/articles/fable-makes-a-metroidvania-style-platformer.md).
+
+* **创建 / Creation**: 归档 [2026 Ramp Rate Top 100 最快增长软件榜单](./sources/articles/2026-ramp-rate-top-100-fastest-growing-software.md)。 / Filed [2026 Ramp Rate Top 100 Fastest-Growing Software](./sources/articles/2026-ramp-rate-top-100-fastest-growing-software.md).
+
+* **创建 / Creation**: 归档 [Ramp 2026 增长最快软件公司榜观察](./sources/articles/ramp-2026-fastest-growing-software-companies-observation.md)。 / Filed [Ramp 2026 Fastest-Growing Software Companies Observation](./sources/articles/ramp-2026-fastest-growing-software-companies-observation.md).
+
+* **创建 / Creation**: 归档 [OPPO Mini 只要三千多，帖文称全方位吊打 Duo](./sources/articles/oppo-mini-for-just-over-3-000-post-claims-it-crushes-duo.md)。 / Filed [OPPO Mini for Just Over 3,000: Post Claims It 'Crushes' Duo](./sources/articles/oppo-mini-for-just-over-3-000-post-claims-it-crushes-duo.md).
+
+* **创建 / Creation**: 归档 [网页设计参考收集](./sources/articles/aside-website-design-reference-collection.md)。 / Filed [Aside: Website Design Reference Collection](./sources/articles/aside-website-design-reference-collection.md).
+
+* **创建 / Creation**: 归档 [Aside 2.0 声称全方位超越 Arc 与 Dia 并支持 Magpie 模型路由](./sources/articles/aside-2-0-claims-to-surpass-arc-and-dia-with-magpie-model-routin.md)。 / Filed [Aside 2.0 claims to surpass Arc and Dia with Magpie model routing](./sources/articles/aside-2-0-claims-to-surpass-arc-and-dia-with-magpie-model-routin.md).
+
+* **创建 / Creation**: 归档 [在 15GB T4 上跑 Qwen4-35B-A3B：3-bit 量化综合表现最佳](./sources/articles/running-qwen4-35b-a3b-on-15gb-t4-3-bit-quantization-performs-bes.md)。 / Filed [Running Qwen4-35B-A3B on 15GB T4: 3-bit quantization performs best overall](./sources/articles/running-qwen4-35b-a3b-on-15gb-t4-3-bit-quantization-performs-bes.md).
+
+* **创建 / Creation**: 归档 [看完 DSH、Pi 与 Freehand 后，彻底放弃全能 Harness](./sources/articles/after-trying-dsh-pi-and-freehand-i-completely-abandoned-the-sear.md)。 / Filed [After Trying DSH, Pi, and Freehand, I Completely Abandoned the Search for an All-in-One Harness](./sources/articles/after-trying-dsh-pi-and-freehand-i-completely-abandoned-the-sear.md).
+
+* **创建 / Creation**: 归档 [Freehand 仓库：极简智能体 Harness](./sources/articles/freehand-repository-minimal-agent-harness.md)。 / Filed [Freehand Repository: Minimal Agent Harness](./sources/articles/freehand-repository-minimal-agent-harness.md).
+
+* **创建 / Creation**: 归档 [微软 Freehand 将 Agent 工具砍至单一 bash，强模型下成本更低](./sources/articles/microsoft-freehand-cuts-agent-tools-to-single-bash-lower-cost-wi.md)。 / Filed [Microsoft Freehand Cuts Agent Tools to Single Bash, Lower Cost with Strong Models](./sources/articles/microsoft-freehand-cuts-agent-tools-to-single-bash-lower-cost-wi.md).
+
+* **创建 / Creation**: 归档 [用 Antigravity 与 Colab A100 不碰本地显卡制作 80 秒 2K《龙珠 Z》片段](./sources/articles/making-an-80-second-2k-dragon-ball-z-clip-with-antigravity-and-c.md)。 / Filed [Making an 80-Second 2K Dragon Ball Z Clip with Antigravity and Colab A100 Without Local GPU](./sources/articles/making-an-80-second-2k-dragon-ball-z-clip-with-antigravity-and-c.md).
+
+* **创建 / Creation**: 归档 [Orca+Bot 让我关闭了 T3 Code](./sources/articles/orca-plus-bot-led-me-to-close-t3-code.md)。 / Filed [Orca plus Bot led me to close T3 Code](./sources/articles/orca-plus-bot-led-me-to-close-t3-code.md).
+
+* **创建 / Creation**: 归档 [他测了两天 MiniMax M4，164 个赞、63 个收藏](./sources/articles/he-tested-minimax-m4-for-two-days-164-likes-63-favorites.md)。 / Filed [He Tested MiniMax M4 for Two Days: 164 Likes, 63 Favorites](./sources/articles/he-tested-minimax-m4-for-two-days-164-likes-63-favorites.md).
+
+* **创建 / Creation**: 归档 [huashu-chrome 仓库：给 Agent 的 Chrome 浏览器操作层](./sources/articles/huashu-chrome-repo-a-browser-operation-layer-for-agents.md)。 / Filed [huashu-chrome repo: A browser operation layer for agents](./sources/articles/huashu-chrome-repo-a-browser-operation-layer-for-agents.md).
+
+* **创建 / Creation**: 归档 [抖音CLI权限回收与Huashu-Chrome浏览器平替](./sources/articles/douyin-cli-permission-revocation-and-the-huashu-chrome-browser-a.md)。 / Filed [Douyin CLI Permission Revocation and the Huashu-Chrome Browser Alternative](./sources/articles/douyin-cli-permission-revocation-and-the-huashu-chrome-browser-a.md).
+
+* **创建 / Creation**: 归档 [补充：给 Agent 清晰目标、约束与充分授权，别成为 Agent 的瓶颈](./sources/articles/supplement-give-agents-clear-goals-constraints-and-full-authoriz.md)。 / Filed [Supplement: Give Agents Clear Goals, Constraints and Full Authorization—Don't Be the Agent's Bottleneck](./sources/articles/supplement-give-agents-clear-goals-constraints-and-full-authoriz.md).
+
+* **创建 / Creation**: 归档 [用 Gemini 4 Neon 制定网站 SEO，目标 Google 流量提升 100 倍](./sources/articles/using-gemini-4-neon-for-website-seo-with-a-100x-google-traffic-g.md)。 / Filed [Using Gemini 4 Neon for Website SEO with a 100x Google Traffic Goal](./sources/articles/using-gemini-4-neon-for-website-seo-with-a-100x-google-traffic-g.md).
+
+* **创建 / Creation**: 归档 [qiaomu-3d：一句话生成可打印、可上网页的 3D 模型，无需 Blender](./sources/articles/qiaomu-3d-generate-printable-and-web-ready-3d-models-from-one-se.md)。 / Filed [qiaomu-3d: Generate printable and web-ready 3D models from one sentence, no Blender required](./sources/articles/qiaomu-3d-generate-printable-and-web-ready-3d-models-from-one-se.md).
+
+* **创建 / Creation**: 归档 [他把压缩到 1MB 多的 Blender 项目打成 skill](./sources/articles/he-packaged-a-blender-project-compressed-to-about-1mb-as-a-skill.md)。 / Filed [He Packaged a Blender Project Compressed to About 1MB as a Skill](./sources/articles/he-packaged-a-blender-project-compressed-to-about-1mb-as-a-skill.md).
+
+* **创建 / Creation**: 归档 [让 Carbon 优化产品，它开了 7 个 worktree 还质疑目标](./sources/articles/asked-to-optimize-a-product-carbon-opens-7-worktrees-and-challen.md)。 / Filed [Asked to Optimize a Product, Carbon Opens 7 Worktrees and Challenges the Goal](./sources/articles/asked-to-optimize-a-product-carbon-opens-7-worktrees-and-challen.md).
+
+* **创建 / Creation**: 归档 [截图工具新增图表 OCR，自动检测表格并支持粘贴为多种格式](./sources/articles/screenshot-tool-adds-chart-ocr-auto-detects-tables-and-supports.md)。 / Filed [Screenshot tool adds chart OCR, auto-detects tables and supports pasting as multiple formats](./sources/articles/screenshot-tool-adds-chart-ocr-auto-detects-tables-and-supports.md).
+
+* **创建 / Creation**: 归档 [RockShot 官网](./sources/articles/rockshot-official-website.md)。 / Filed [RockShot Official Website](./sources/articles/rockshot-official-website.md).
+
+* **创建 / Creation**: 归档 [发布 Rockshot：CleanShot X 的免费开源平替](./sources/articles/rockshot-a-free-open-source-cleanshot-x-alternative.md)。 / Filed [Rockshot: A Free Open-Source CleanShot X Alternative](./sources/articles/rockshot-a-free-open-source-cleanshot-x-alternative.md).
+
+* **创建 / Creation**: 归档 [宝玉说明](./sources/articles/x-source-0948982939.md)。 / Filed [宝玉说明](./sources/articles/x-source-0948982939.md).
+
+* **创建 / Creation**: 归档 [用行业黑话写提示词](./sources/articles/prompting-with-industry-jargon.md)。 / Filed [Prompting with Industry Jargon](./sources/articles/prompting-with-industry-jargon.md).
+
+* **创建 / Creation**: 归档 [OpenAI 与 Anthropic 就近期密码学进展发布联合声明](./sources/articles/joint-statement-from-openai-and-anthropic-on-recent-advances-in.md)。 / Filed [Joint statement from OpenAI and Anthropic on recent advances in cryptography](./sources/articles/joint-statement-from-openai-and-anthropic-on-recent-advances-in.md).
+
+* **创建 / Creation**: 归档 [Anthropic 与 OpenAI 关于近期密码学进展的联合声明](./sources/articles/joint-statement-from-anthropic-and-openai-on-recent-advances-in.md)。 / Filed [Joint statement from Anthropic and OpenAI on recent advances in cryptography](./sources/articles/joint-statement-from-anthropic-and-openai-on-recent-advances-in.md).
+
+* **创建 / Creation**: 归档 [OpenAI 与 Anthropic 联合披露加密算法弱点，提前至 2027 年换用后量子加密](./sources/articles/openai-and-anthropic-jointly-disclose-encryption-weakness-accele.md)。 / Filed [OpenAI and Anthropic jointly disclose encryption weakness, accelerate post-quantum migration to 2027](./sources/articles/openai-and-anthropic-jointly-disclose-encryption-weakness-accele.md).
+
+* **创建 / Creation**: 归档 [Anthropic 的 AI 原生软件开发生命周期安全实践](./sources/articles/how-anthropic-secures-its-ai-native-software-development-lifecyc.md)。 / Filed [How Anthropic secures its AI-native software development lifecycle](./sources/articles/how-anthropic-secures-its-ai-native-software-development-lifecyc.md).
+
+* **创建 / Creation**: 归档 [AI 原生 SDLC 手册](./sources/articles/the-ai-native-sdlc-playbook.md)。 / Filed [The AI-native SDLC Playbook](./sources/articles/the-ai-native-sdlc-playbook.md).
+
+* **创建 / Creation**: 归档 [AI 原生开发里，编码已经不是最贵的那一段](./sources/articles/in-ai-native-development-coding-is-no-longer-the-most-expensive.md)。 / Filed [In AI-native development, coding is no longer the most expensive stage](./sources/articles/in-ai-native-development-coding-is-no-longer-the-most-expensive.md).
+
+* **创建 / Creation**: 归档 [想真干活，4-bit 还是更稳](./sources/articles/want-real-work-done-4-bit-still-wins-for-qwen4-35b-a3b.md)。 / Filed [Want Real Work Done? 4-bit Still Wins for Qwen4-35B-A3B](./sources/articles/want-real-work-done-4-bit-still-wins-for-qwen4-35b-a3b.md).
+
+* **创建 / Creation**: 归档 [dealignai Qwen4-35B-A3B-UNCENSORED-GGUF 量化模型](./sources/articles/dealignai-qwen4-35b-a3b-uncensored-gguf-quantized-model.md)。 / Filed [dealignai Qwen4-35B-A3B-UNCENSORED-GGUF Quantized Model](./sources/articles/dealignai-qwen4-35b-a3b-uncensored-gguf-quantized-model.md).
+
+* **创建 / Creation**: 归档 [无审查 Qwen4 流量榜与实测榜倒挂](./sources/articles/uncensored-qwen4-download-traffic-inverts-against-measured-quali.md)。 / Filed [Uncensored Qwen4: Download Traffic Inverts Against Measured Quality](./sources/articles/uncensored-qwen4-download-traffic-inverts-against-measured-quali.md).
+
 ## 2026-12-05
 
 * **创建 / Creation**: 归档 [OpenAI 开源 mcpfs，将 MCP 服务器挂载为 Linux 文件夹](./sources/articles/openai-open-sources-mcpfs-mounting-mcp-servers-as-linux-folders.md)。 / Filed [OpenAI open-sources mcpfs, mounting MCP servers as Linux folders](./sources/articles/openai-open-sources-mcpfs-mounting-mcp-servers-as-linux-folders.md).

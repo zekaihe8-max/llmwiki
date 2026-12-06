@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:01:46.924Z",
+  "url": "https://rockshot.qiaomu.ai/",
+  "slug": "589c204b2f25de47",
+  "content_hash": "f1a912f947e66c7e724c142ae6b3b1a626932688b5fff954e29a27b08d1bef06",
+  "source": {
+    "path": "sources/articles/rockshot-official-website.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/launcher-shortcut-ai-over-agent.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "自动收集复制内容、截图并可搜索，与剪藏和媒体笔记主题最接近。"
+    },
+    {
+      "path": "topics/launcher-shortcut-ai-over-agent.md",
+      "action": "unchanged",
+      "reason": "文章强调按 ⌘⇧V 直接唤出面板，与快捷键启动工具的主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-assisted-clipping-and-notes.md": "自动收集复制内容、截图并可搜索，与剪藏和媒体笔记主题最接近。",
+    "topics/launcher-shortcut-ai-over-agent.md": "文章强调按 ⌘⇧V 直接唤出面板，与快捷键启动工具的主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/rockshot-official-website.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/launcher-shortcut-ai-over-agent.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-assisted-clipping-and-notes.md": "自动收集复制内容、截图并可搜索，与剪藏和媒体笔记主题最接近。",
+      "topics/launcher-shortcut-ai-over-agent.md": "文章强调按 ⌘⇧V 直接唤出面板，与快捷键启动工具的主题相关。"
+    },
+    "notes": "Source.resource: https://rockshot.qiaomu.ai/",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/rockshot-official-website.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

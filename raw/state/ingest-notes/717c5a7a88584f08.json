@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/skills-stack-native-app-recreation.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文核心是作者把 Blender 项目打包成可调用的 skill，直接对应 Skill 编写与封装。",
+    "topics/agent-skills-open-standard.md": "帖文给出 npx skills add 的安装方式，涉及 Agent Skills 生态与分发。",
+    "topics/skills-stack-native-app-recreation.md": "作者把 skill 作为生成 3D 模型和后续工具的基础，与用 Skills 组合能力做产品相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文核心是作者把 Blender 项目打包成可调用的 skill，直接对应 Skill 编写与封装。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "帖文给出 npx skills add 的安装方式，涉及 Agent Skills 生态与分发。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "作者把 skill 作为生成 3D 模型和后续工具的基础，与用 Skills 组合能力做产品相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/vista8/status/2129212343330738189"
+}

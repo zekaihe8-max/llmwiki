@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:01:24.596Z",
+  "url": "https://x.com/vista8/status/2129425732103462986",
+  "slug": "0b430ae82c0bcfb3",
+  "content_hash": "e64d6efda585d9ce5a45dc0da8877200c736a6148080fbfb1031ab73540bf545",
+  "source": {
+    "path": "sources/articles/rockshot-a-free-open-source-cleanshot-x-alternative.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/reuse-before-write.md",
+    "topics/ai-assisted-clipping-and-notes.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "内容涉及截图、录屏生成 GIF 等剪藏与媒体捕获工具需求。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "帖文提到以 Snapzy 为底并计划融合 ClipMark，符合先复用现有开源项目再编写扩展的思路。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/reuse-before-write.md": "帖文提到以 Snapzy 为底并计划融合 ClipMark，符合先复用现有开源项目再编写扩展的思路。",
+    "topics/ai-assisted-clipping-and-notes.md": "内容涉及截图、录屏生成 GIF 等剪藏与媒体捕获工具需求。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/rockshot-a-free-open-source-cleanshot-x-alternative.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/reuse-before-write.md",
+      "topics/ai-assisted-clipping-and-notes.md"
+    ],
+    "selection_reasons": {
+      "topics/reuse-before-write.md": "帖文提到以 Snapzy 为底并计划融合 ClipMark，符合先复用现有开源项目再编写扩展的思路。",
+      "topics/ai-assisted-clipping-and-notes.md": "内容涉及截图、录屏生成 GIF 等剪藏与媒体捕获工具需求。"
+    },
+    "notes": "帖文中 CleanShot、Cleanshot、Cleashot 拼写不完全一致，摘要按原文含义概括。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/rockshot-a-free-open-source-cleanshot-x-alternative.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

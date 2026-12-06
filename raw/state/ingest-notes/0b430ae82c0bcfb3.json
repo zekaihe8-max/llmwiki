@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/reuse-before-write.md",
+    "topics/ai-assisted-clipping-and-notes.md"
+  ],
+  "selection_reasons": {
+    "topics/reuse-before-write.md": "帖文提到以 Snapzy 为底并计划融合 ClipMark，符合先复用现有开源项目再编写扩展的思路。",
+    "topics/ai-assisted-clipping-and-notes.md": "内容涉及截图、录屏生成 GIF 等剪藏与媒体捕获工具需求。"
+  },
+  "topics": [
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "帖文提到以 Snapzy 为底并计划融合 ClipMark，符合先复用现有开源项目再编写扩展的思路。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "内容涉及截图、录屏生成 GIF 等剪藏与媒体捕获工具需求。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "帖文中 CleanShot、Cleanshot、Cleashot 拼写不完全一致，摘要按原文含义概括。"
+}

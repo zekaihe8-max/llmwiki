@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:12:28.923Z",
+  "url": "https://x.com/_mohansolo/status/2129336314948681895",
+  "slug": "30274f3dc34025ba",
+  "content_hash": "4efd759e57b65bfd2721103c24de06fab665bd45c65b25f24bba85f86a0a5dac",
+  "source": {
+    "path": "sources/articles/announcement-antigravity-hits-5-million-weekly-active-users-rese.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/usage-limit-ab-tests.md",
+    "topics/ai-native-companies.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "Antigravity 作为 AI 原生产品的用户增长公告，与 AI 原生公司主题相关。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 编程产品额度重置，与编程 Agent 体验与额度主题相关。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "Gemini 额度重置属于用量上限变更，与用量上限 A/B 测试主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/coding-agent-ux-vs-quota.md": "帖文涉及 AI 编程产品额度重置，与编程 Agent 体验与额度主题相关。",
+    "topics/usage-limit-ab-tests.md": "Gemini 额度重置属于用量上限变更，与用量上限 A/B 测试主题相关。",
+    "topics/ai-native-companies.md": "Antigravity 作为 AI 原生产品的用户增长公告，与 AI 原生公司主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/announcement-antigravity-hits-5-million-weekly-active-users-rese.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/usage-limit-ab-tests.md",
+      "topics/ai-native-companies.md"
+    ],
+    "selection_reasons": {
+      "topics/coding-agent-ux-vs-quota.md": "帖文涉及 AI 编程产品额度重置，与编程 Agent 体验与额度主题相关。",
+      "topics/usage-limit-ab-tests.md": "Gemini 额度重置属于用量上限变更，与用量上限 A/B 测试主题相关。",
+      "topics/ai-native-companies.md": "Antigravity 作为 AI 原生产品的用户增长公告，与 AI 原生公司主题相关。"
+    },
+    "notes": "基于单条 X 帖文撰写，未独立核实 Antigravity 用户数据与额度重置执行情况。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/announcement-antigravity-hits-5-million-weekly-active-users-rese.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

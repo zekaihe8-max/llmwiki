@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "文章聚焦在本地运行开源权重模型 Qwen4-35B-A3B，与本地开放助手与模型主题直接相关，保持原有条目不变。",
+    "topics/gpu-ai-compute-unlock.md": "文章在 15GB T4 GPU 上通过量化和分层卸载解锁 35B 模型推理，属于 GPU AI 算力解锁范畴，保持原有条目不变。",
+    "topics/agent-model-channel-tradeoffs.md": "文章比较不同量化档位并将其接入 pi Agent，涉及面向 Agent 的模型渠道与精度取舍，保持原有条目不变。",
+    "topics/open-weight-frontier-models.md": "Qwen4-35B-A3B 是开放权重前沿模型，文章对其在低显存设备上的实测属于此主题，保持原有条目不变。"
+  },
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章聚焦在本地运行开源权重模型 Qwen4-35B-A3B，与本地开放助手与模型主题直接相关，保持原有条目不变。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章在 15GB T4 GPU 上通过量化和分层卸载解锁 35B 模型推理，属于 GPU AI 算力解锁范畴，保持原有条目不变。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "文章比较不同量化档位并将其接入 pi Agent，涉及面向 Agent 的模型渠道与精度取舍，保持原有条目不变。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "Qwen4-35B-A3B 是开放权重前沿模型，文章对其在低显存设备上的实测属于此主题，保持原有条目不变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有数据均源自提供的帖文内容，未引入外部事实或 URL。"
+}

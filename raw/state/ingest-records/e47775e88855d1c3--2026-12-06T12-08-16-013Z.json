@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:08:16.013Z",
+  "url": "https://github.com/microsoft/FreeHand",
+  "slug": "e47775e88855d1c3",
+  "content_hash": "e6ff564eba71d3f3c5f74eaaa4339cb2f567e6c20e25e43479d5a6659a55b341",
+  "source": {
+    "path": "sources/articles/freehand-repository-minimal-agent-harness.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/company-agent-harness.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "Freehand 属于 AgentOpt 系列，讨论 Agent Harness 的设计、能力边界和安全前提。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "Freehand 将上下文管理交给模型，并提供上下文与成本计量。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文章重点是 Freehand 与多个 Harness 在分数、成本和速度上的对比。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/harness-comparison-beyond-tokens.md": "文章重点是 Freehand 与多个 Harness 在分数、成本和速度上的对比。",
+    "topics/context-engineering-for-agents.md": "Freehand 将上下文管理交给模型，并提供上下文与成本计量。",
+    "topics/company-agent-harness.md": "Freehand 属于 AgentOpt 系列，讨论 Agent Harness 的设计、能力边界和安全前提。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/freehand-repository-minimal-agent-harness.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/harness-comparison-beyond-tokens.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/company-agent-harness.md"
+    ],
+    "selection_reasons": {
+      "topics/harness-comparison-beyond-tokens.md": "文章重点是 Freehand 与多个 Harness 在分数、成本和速度上的对比。",
+      "topics/context-engineering-for-agents.md": "Freehand 将上下文管理交给模型，并提供上下文与成本计量。",
+      "topics/company-agent-harness.md": "Freehand 属于 AgentOpt 系列，讨论 Agent Harness 的设计、能力边界和安全前提。"
+    },
+    "notes": "文章将 Freehand 标注为 Alpha，并强调无沙箱安全模型。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/freehand-repository-minimal-agent-harness.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

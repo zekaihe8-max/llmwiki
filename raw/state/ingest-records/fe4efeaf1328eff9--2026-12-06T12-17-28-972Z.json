@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:17:28.972Z",
+  "url": "https://x.com/Ibelick/status/2128766346716500384",
+  "slug": "fe4efeaf1328eff9",
+  "content_hash": "5c044a229909b04697158583d8df0209fa4dd484c07e063425151183b4b29c0a",
+  "source": {
+    "path": "sources/articles/new-skill-extract-taste-recreating-design-language-from-visual-r.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/design-taste-led-linux-desktop-trial.md",
+    "topics/landing-page-site-clone-over-skill.md",
+    "topics/skills-stack-native-app-recreation.md",
+    "topics/design-to-code-byo-subscriptions.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/design-taste-led-linux-desktop-trial.md",
+      "action": "unchanged",
+      "reason": "均涉及设计品味与视觉风格的提取与应用。"
+    },
+    {
+      "path": "topics/design-to-code-byo-subscriptions.md",
+      "action": "unchanged",
+      "reason": "涉及从设计到代码/画布的还原，与 extract-taste 的设计语言复刻相关。"
+    },
+    {
+      "path": "topics/landing-page-site-clone-over-skill.md",
+      "action": "unchanged",
+      "reason": "帖文以网站视觉复刻为例，与“选站复刻优于专用 Skill”的讨论相近。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "都围绕用 Skill 组合复刻现有产品的视觉与交互体验。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/design-taste-led-linux-desktop-trial.md": "均涉及设计品味与视觉风格的提取与应用。",
+    "topics/landing-page-site-clone-over-skill.md": "帖文以网站视觉复刻为例，与“选站复刻优于专用 Skill”的讨论相近。",
+    "topics/skills-stack-native-app-recreation.md": "都围绕用 Skill 组合复刻现有产品的视觉与交互体验。",
+    "topics/design-to-code-byo-subscriptions.md": "涉及从设计到代码/画布的还原，与 extract-taste 的设计语言复刻相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/new-skill-extract-taste-recreating-design-language-from-visual-r.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/design-taste-led-linux-desktop-trial.md",
+      "topics/landing-page-site-clone-over-skill.md",
+      "topics/skills-stack-native-app-recreation.md",
+      "topics/design-to-code-byo-subscriptions.md"
+    ],
+    "selection_reasons": {
+      "topics/design-taste-led-linux-desktop-trial.md": "均涉及设计品味与视觉风格的提取与应用。",
+      "topics/landing-page-site-clone-over-skill.md": "帖文以网站视觉复刻为例，与“选站复刻优于专用 Skill”的讨论相近。",
+      "topics/skills-stack-native-app-recreation.md": "都围绕用 Skill 组合复刻现有产品的视觉与交互体验。",
+      "topics/design-to-code-byo-subscriptions.md": "涉及从设计到代码/画布的还原，与 extract-taste 的设计语言复刻相关。"
+    },
+    "notes": "所有主张均基于所抓取帖文，未引入外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/new-skill-extract-taste-recreating-design-language-from-visual-r.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

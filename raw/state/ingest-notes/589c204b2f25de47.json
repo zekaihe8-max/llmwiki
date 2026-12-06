@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/launcher-shortcut-ai-over-agent.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-assisted-clipping-and-notes.md": "自动收集复制内容、截图并可搜索，与剪藏和媒体笔记主题最接近。",
+    "topics/launcher-shortcut-ai-over-agent.md": "文章强调按 ⌘⇧V 直接唤出面板，与快捷键启动工具的主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "自动收集复制内容、截图并可搜索，与剪藏和媒体笔记主题最接近。"
+    },
+    {
+      "path": "topics/launcher-shortcut-ai-over-agent.md",
+      "action": "unchanged",
+      "reason": "文章强调按 ⌘⇧V 直接唤出面板，与快捷键启动工具的主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://rockshot.qiaomu.ai/"
+}

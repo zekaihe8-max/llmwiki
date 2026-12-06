@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:13:52.662Z",
+  "url": "https://pretrainbench.org/papers/1123-192759-70e0",
+  "slug": "b236e437ed6d3a67",
+  "content_hash": "4cd63fae8ace6da488b06ea553f00af9150b1a722f74b74a95897afcaeda9636",
+  "source": {
+    "path": "sources/articles/apexlm-pre-training-a-1-06b-parameter-base-language-model-from-s.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/tools-building-own-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/ai-media-training-corpus-loop.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-media-training-corpus-loop.md",
+      "action": "unchanged",
+      "reason": "文中详细构建了去污多域预训练语料与留出验证集，涉及训练语料闭环。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "ApexLM 为开放权重、自包含的前沿基础模型实现，契合该主题。"
+    },
+    {
+      "path": "topics/tools-building-own-models.md",
+      "action": "unchanged",
+      "reason": "文章讲述从零自建基础语言模型，与“工具产品自建模型”主题高度相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/tools-building-own-models.md": "文章讲述从零自建基础语言模型，与“工具产品自建模型”主题高度相关。",
+    "topics/open-weight-frontier-models.md": "ApexLM 为开放权重、自包含的前沿基础模型实现，契合该主题。",
+    "topics/ai-media-training-corpus-loop.md": "文中详细构建了去污多域预训练语料与留出验证集，涉及训练语料闭环。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/apexlm-pre-training-a-1-06b-parameter-base-language-model-from-s.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/tools-building-own-models.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/ai-media-training-corpus-loop.md"
+    ],
+    "selection_reasons": {
+      "topics/tools-building-own-models.md": "文章讲述从零自建基础语言模型，与“工具产品自建模型”主题高度相关。",
+      "topics/open-weight-frontier-models.md": "ApexLM 为开放权重、自包含的前沿基础模型实现，契合该主题。",
+      "topics/ai-media-training-corpus-loop.md": "文中详细构建了去污多域预训练语料与留出验证集，涉及训练语料闭环。"
+    },
+    "notes": "所有事实均源自提供的文章 Markdown，未引入外部 URL 或未在文中出现的数据。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/apexlm-pre-training-a-1-06b-parameter-base-language-model-from-s.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

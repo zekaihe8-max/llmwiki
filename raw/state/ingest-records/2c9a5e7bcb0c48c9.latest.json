@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:15:10.778Z",
+  "url": "https://x.com/shao__meng/status/2129469645279338584",
+  "slug": "2c9a5e7bcb0c48c9",
+  "content_hash": "f68dd4fba36af7de146800e621bb8a82a0644c484bd14eeaf286d9ef400456cc",
+  "source": {
+    "path": "sources/articles/greg-isenberg-s-agent-seven-step-guide-clearly-organized.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/agent-auto-mode.md",
+    "topics/agent-in-inbox.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "第7步把 Agent 接入日程并逐步自动运行，涉及自动模式"
+    },
+    {
+      "path": "topics/agent-in-inbox.md",
+      "action": "unchanged",
+      "reason": "第7步先从只读邮箱和日历开始，与 Agent 进收件箱相关"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章第3步专门讲如何编写 SKILL.md，与该主题直接对应"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "第1-2步的简报、记忆与 AGENTS.md 属于 Agent 上下文工程范畴"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章第3步专门讲如何编写 SKILL.md，与该主题直接对应",
+    "topics/context-engineering-for-agents.md": "第1-2步的简报、记忆与 AGENTS.md 属于 Agent 上下文工程范畴",
+    "topics/agent-auto-mode.md": "第7步把 Agent 接入日程并逐步自动运行，涉及自动模式",
+    "topics/agent-in-inbox.md": "第7步先从只读邮箱和日历开始，与 Agent 进收件箱相关"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/greg-isenberg-s-agent-seven-step-guide-clearly-organized.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/agent-auto-mode.md",
+      "topics/agent-in-inbox.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "文章第3步专门讲如何编写 SKILL.md，与该主题直接对应",
+      "topics/context-engineering-for-agents.md": "第1-2步的简报、记忆与 AGENTS.md 属于 Agent 上下文工程范畴",
+      "topics/agent-auto-mode.md": "第7步把 Agent 接入日程并逐步自动运行，涉及自动模式",
+      "topics/agent-in-inbox.md": "第7步先从只读邮箱和日历开始，与 Agent 进收件箱相关"
+    },
+    "notes": "所有引用均来自提供的帖文正文，未编造额外事实或 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/greg-isenberg-s-agent-seven-step-guide-clearly-organized.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

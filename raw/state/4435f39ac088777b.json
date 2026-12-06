@@ -1,0 +1,34 @@
+{
+  "slug": "4435f39ac088777b",
+  "url": "https://openartifacts.net/a/96z6tc95bpkq4x6fset7",
+  "title": "页面",
+  "digest": "2026-12-06-cn-x.md",
+  "status": "failed",
+  "hash": "4435f39ac088777bdcb8f9159b19a53d11867a2cd6efadd0b0f2a2cde070cc9d",
+  "first_seen": "2026-12-06T11:55:11.914Z",
+  "last_seen": "2026-12-06T11:55:11.914Z",
+  "fetched_at": null,
+  "content_hash": null,
+  "article_path": null,
+  "fetched_url": null,
+  "source_path": null,
+  "error": "fetched page had no article body",
+  "compile_error": null,
+  "compile_agent": null,
+  "attempts": [
+    {
+      "at": "2026-12-06T11:55:15.109Z",
+      "stage": "fetch",
+      "error": "fetched page had no article body"
+    },
+    {
+      "at": "2026-12-06T12:19:13.899Z",
+      "stage": "fetch",
+      "error": "fetched page had no article body"
+    }
+  ],
+  "filed_at": null,
+  "skipped_at": null,
+  "last_fetch_error": "fetched page had no article body",
+  "last_fetch_failed_at": "2026-12-06T12:19:13.899Z"
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:03:28.260Z",
+  "url": "https://github.com/joeseesun/qiaomu-3d",
+  "slug": "9ebdd6d5635135dc",
+  "content_hash": "198fa998955f7bfa8892e44c8a07d1b808eebafc0007d623220b734d99129cc3",
+  "source": {
+    "path": "sources/articles/qiaomu-3d-generate-printable-and-web-ready-3d-models-from-one-se.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/reuse-before-write.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "本文介绍的是一个可安装的 Agent Skill，与技能编写与结构直接相关。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "qiaomu-3d 遵循 Agent Skills 安装与使用规范，属于开放标准下的技能实例。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "项目直接复用 Forma 引擎而非从零构建 CAD 内核，体现先复用再编写的原则。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "本文介绍的是一个可安装的 Agent Skill，与技能编写与结构直接相关。",
+    "topics/agent-skills-open-standard.md": "qiaomu-3d 遵循 Agent Skills 安装与使用规范，属于开放标准下的技能实例。",
+    "topics/reuse-before-write.md": "项目直接复用 Forma 引擎而非从零构建 CAD 内核，体现先复用再编写的原则。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/qiaomu-3d-generate-printable-and-web-ready-3d-models-from-one-se.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/agent-skills-open-standard.md",
+      "topics/reuse-before-write.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "本文介绍的是一个可安装的 Agent Skill，与技能编写与结构直接相关。",
+      "topics/agent-skills-open-standard.md": "qiaomu-3d 遵循 Agent Skills 安装与使用规范，属于开放标准下的技能实例。",
+      "topics/reuse-before-write.md": "项目直接复用 Forma 引擎而非从零构建 CAD 内核，体现先复用再编写的原则。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/qiaomu-3d-generate-printable-and-web-ready-3d-models-from-one-se.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/computer-use.md",
+    "topics/loose-web-agent-harness-plugins.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章明确把仓库本身描述为 skill，并提到 SKILL.md 供 Agent 读取。",
+    "topics/computer-use.md": "项目通过 CDP 驱动浏览器完成上传、粘贴、填表等界面操作。",
+    "topics/loose-web-agent-harness-plugins.md": "它依赖已登录网页后台和页面结构，属于 Agent 操作网页后台的边界场景。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章明确把仓库本身描述为 skill，并提到 SKILL.md 供 Agent 读取。"
+    },
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "项目通过 CDP 驱动浏览器完成上传、粘贴、填表等界面操作。"
+    },
+    {
+      "path": "topics/loose-web-agent-harness-plugins.md",
+      "action": "unchanged",
+      "reason": "它依赖已登录网页后台和页面结构，属于 Agent 操作网页后台的边界场景。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://github.com/YeJe-cpu/wechat-draft-push"
+}

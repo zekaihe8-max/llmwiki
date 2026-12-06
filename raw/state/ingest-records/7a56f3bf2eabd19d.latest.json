@@ -1,0 +1,65 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-06T12:19:07.376Z",
+  "url": "https://x.com/xiaomovps/status/2129497321691877733",
+  "slug": "7a56f3bf2eabd19d",
+  "content_hash": "d8c213380fcce438d625af04b485e04caacd6811732306a3488d78fe582830f4",
+  "source": {
+    "path": "sources/articles/microsoft-freehand-cuts-agent-tools-to-single-bash-lower-cost-wi.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/company-agent-harness.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "微软研究院开源的极简 Agent Harness，与公司级 Harness 原语讨论相关。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "Freehand 把上下文交给模型自行删改 transcript，属于 Agent 上下文工程。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "帖文对比 Freehand 与官方 Harness 在强弱模型上的得分与成本，属于 Harness 效果对比。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/harness-comparison-beyond-tokens.md": "帖文对比 Freehand 与官方 Harness 在强弱模型上的得分与成本，属于 Harness 效果对比。",
+    "topics/context-engineering-for-agents.md": "Freehand 把上下文交给模型自行删改 transcript，属于 Agent 上下文工程。",
+    "topics/company-agent-harness.md": "微软研究院开源的极简 Agent Harness，与公司级 Harness 原语讨论相关。"
+  },
+  "files_changed": [
+    "sources/articles/microsoft-freehand-cuts-agent-tools-to-single-bash-lower-cost-wi.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/harness-comparison-beyond-tokens.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/company-agent-harness.md"
+    ],
+    "selection_reasons": {
+      "topics/harness-comparison-beyond-tokens.md": "帖文对比 Freehand 与官方 Harness 在强弱模型上的得分与成本，属于 Harness 效果对比。",
+      "topics/context-engineering-for-agents.md": "Freehand 把上下文交给模型自行删改 transcript，属于 Agent 上下文工程。",
+      "topics/company-agent-harness.md": "微软研究院开源的极简 Agent Harness，与公司级 Harness 原语讨论相关。"
+    },
+    "notes": "lint promotion in place; topics unchanged",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/microsoft-freehand-cuts-agent-tools-to-single-bash-lower-cost-wi.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
