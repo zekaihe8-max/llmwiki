@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:20:34.782Z",
+  "url": "https://x.com/sundarpichai/status/2129009868380279120",
+  "slug": "317e719a438face1",
+  "content_hash": "e91b0a10acf295e66ad6513902efc4de54dd3fa32ba027c196a84dff9874562c",
+  "source": {
+    "path": "sources/articles/gemini-4-neon-two-weeks-later-post-claims-api-token-subscription.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "Antigravity 日活增长和 API token 使用热度与智能体相关算力消耗主题相关。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文强调 API 累计 token 和模型速度提升，涉及推理服务效率。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文直接提到 Google AI Ultra 付费订阅翻倍以上，最贴近高端订阅价值。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文直接提到 Google AI Ultra 付费订阅翻倍以上，最贴近高端订阅价值。",
+    "topics/lab-inference-serving-cost-efficiency.md": "帖文强调 API 累计 token 和模型速度提升，涉及推理服务效率。",
+    "topics/agent-compute-and-governance.md": "Antigravity 日活增长和 API token 使用热度与智能体相关算力消耗主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/gemini-4-neon-two-weeks-later-post-claims-api-token-subscription.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/premium-ai-subscription-value.md",
+      "topics/lab-inference-serving-cost-efficiency.md",
+      "topics/agent-compute-and-governance.md"
+    ],
+    "selection_reasons": {
+      "topics/premium-ai-subscription-value.md": "帖文直接提到 Google AI Ultra 付费订阅翻倍以上，最贴近高端订阅价值。",
+      "topics/lab-inference-serving-cost-efficiency.md": "帖文强调 API 累计 token 和模型速度提升，涉及推理服务效率。",
+      "topics/agent-compute-and-governance.md": "Antigravity 日活增长和 API token 使用热度与智能体相关算力消耗主题相关。"
+    },
+    "notes": "Source.resource: https://x.com/sundarpichai/status/2129009868380279120",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/gemini-4-neon-two-weeks-later-post-claims-api-token-subscription.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

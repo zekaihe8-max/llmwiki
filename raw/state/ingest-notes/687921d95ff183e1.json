@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/software-factory.md",
+    "topics/code-over-spec.md"
+  ],
+  "selection_reasons": {
+    "topics/software-factory.md": "帖文直接给出软件工厂的实践建议。",
+    "topics/code-over-spec.md": "帖文讨论规格规划的价值与递减收益，并强调直接接触代码。"
+  },
+  "topics": [
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "帖文直接给出软件工厂的实践建议。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "帖文讨论规格规划的价值与递减收益，并强调直接接触代码。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

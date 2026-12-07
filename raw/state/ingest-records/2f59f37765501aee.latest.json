@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:22:17.880Z",
+  "url": "https://x.com/ArtificialAnlys/status/2128925339179221033",
+  "slug": "2f59f37765501aee",
+  "content_hash": "d763625723035a9ffb187ea6de40e34a8d3ca99859f8028cef14a1bbd4465c2f",
+  "source": {
+    "path": "sources/articles/glm-5-4-scores-42-on-the-artificial-analysis-intelligence-index.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/lab-inference-serving-cost-efficiency.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "Artificial Analysis 作为第三方评测机构发布旗舰模型分数，属实测数据而非官方刷分宣传。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "重点拆解单任务成本与输入/输出 token 构成，对应大厂推理成本效率议题。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文自曝幻觉率下降部分源于答题更少，正是「信任公开榜前先审质量」的典型案例。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/public-benchmark-quality-scrutiny.md": "帖文自曝幻觉率下降部分源于答题更少，正是「信任公开榜前先审质量」的典型案例。",
+    "topics/community-evals-vs-score-hype.md": "Artificial Analysis 作为第三方评测机构发布旗舰模型分数，属实测数据而非官方刷分宣传。",
+    "topics/lab-inference-serving-cost-efficiency.md": "重点拆解单任务成本与输入/输出 token 构成，对应大厂推理成本效率议题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/glm-5-4-scores-42-on-the-artificial-analysis-intelligence-index.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/lab-inference-serving-cost-efficiency.md"
+    ],
+    "selection_reasons": {
+      "topics/public-benchmark-quality-scrutiny.md": "帖文自曝幻觉率下降部分源于答题更少，正是「信任公开榜前先审质量」的典型案例。",
+      "topics/community-evals-vs-score-hype.md": "Artificial Analysis 作为第三方评测机构发布旗舰模型分数，属实测数据而非官方刷分宣传。",
+      "topics/lab-inference-serving-cost-efficiency.md": "重点拆解单任务成本与输入/输出 token 构成，对应大厂推理成本效率议题。"
+    },
+    "notes": "帖文发布于 2026-12-04（Dec 4, 2026），全部指标为 Artificial Analysis 单方评测主张，未经独立核实；GLM-5.4 首发闭源，权重未开放。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/glm-5-4-scores-42-on-the-artificial-analysis-intelligence-index.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:26:47.101Z",
+  "url": "https://x.com/Voxyz_ai/status/2129335014748004379",
+  "slug": "90693c6370520c67",
+  "content_hash": "c66ad78d777d44b1b767779ff07309789a649bf8e30e77c845d8068b9e54e0c6",
+  "source": {
+    "path": "sources/articles/turn-fixed-skill-steps-into-scripts.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/agents-md-token-efficiency.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文核心是审查并改写 Skill 与指令文件，最贴近 Agent Skill 编写。"
+    },
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文提到 SKILL.md 等指令文件的 token 效率，可归入项目指令与 Token 效率。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "帖文目标是通过改写指令和脚本减少 token 与耗时，属于编程 Agent 省 Token 工具与开销。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文核心是审查并改写 Skill 与指令文件，最贴近 Agent Skill 编写。",
+    "topics/coding-agent-token-saving-tooling.md": "帖文目标是通过改写指令和脚本减少 token 与耗时，属于编程 Agent 省 Token 工具与开销。",
+    "topics/agents-md-token-efficiency.md": "帖文提到 SKILL.md 等指令文件的 token 效率，可归入项目指令与 Token 效率。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/turn-fixed-skill-steps-into-scripts.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/agents-md-token-efficiency.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "帖文核心是审查并改写 Skill 与指令文件，最贴近 Agent Skill 编写。",
+      "topics/coding-agent-token-saving-tooling.md": "帖文目标是通过改写指令和脚本减少 token 与耗时，属于编程 Agent 省 Token 工具与开销。",
+      "topics/agents-md-token-efficiency.md": "帖文提到 SKILL.md 等指令文件的 token 效率，可归入项目指令与 Token 效率。"
+    },
+    "notes": "内容仅基于所给 X 帖文摘要。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/turn-fixed-skill-steps-into-scripts.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

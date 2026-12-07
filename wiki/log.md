@@ -1,3 +1,55 @@
+## 2026-12-07
+
+* **创建 / Creation**: 归档 [AGY CLI 的 1M 上下文与权限状态栏配置](./sources/articles/agy-cli-1m-context-and-permission-status-line-configuration.md)。 / Filed [AGY CLI 1M Context and Permission/Status-Line Configuration](./sources/articles/agy-cli-1m-context-and-permission-status-line-configuration.md).
+
+* **创建 / Creation**: 归档 [软件工厂建议：保持系统理解，先规划但不过度规划](./sources/articles/software-factory-advice-maintain-system-understanding-plan-but-d.md)。 / Filed [Software factory advice: maintain system understanding, plan but don't overplan](./sources/articles/software-factory-advice-maintain-system-understanding-plan-but-d.md).
+
+* **创建 / Creation**: 归档 [让 Claude 把 Skill 中的固定步骤改写成脚本](./sources/articles/turn-fixed-skill-steps-into-scripts.md)。 / Filed [Turn Fixed Skill Steps into Scripts](./sources/articles/turn-fixed-skill-steps-into-scripts.md).
+
+* **创建 / Creation**: 归档 [无手脚规则：让 Claude Code 自动完成网页操作](./sources/articles/pretend-i-have-no-limbs-let-claude-code-handle-the-browser.md)。 / Filed [Pretend I Have No Limbs: Let Claude Code Handle the Browser](./sources/articles/pretend-i-have-no-limbs-let-claude-code-handle-the-browser.md).
+
+* **创建 / Creation**: 归档 [Vox 的全自动 AI 编码工作流：Paseo 多智能体设置步骤与完整提示词](./sources/articles/my-fully-automated-ai-coding-workflow-setup-steps-and-the-full-p.md)。 / Filed [My Fully Automated AI Coding Workflow: Setup Steps and the Full Prompt (Paseo Multi-Agent)](./sources/articles/my-fully-automated-ai-coding-workflow-setup-steps-and-the-full-p.md).
+
+* **创建 / Creation**: 归档 [FDE 是什么？拆解科技行业增长最快的岗位](./sources/articles/wtf-is-fde-a-deep-dive-into-tech-s-fastest-growing-role.md)。 / Filed [WTF is FDE? A Deep Dive into Tech's Fastest-Growing Role](./sources/articles/wtf-is-fde-a-deep-dive-into-tech-s-fastest-growing-role.md).
+
+* **创建 / Creation**: 归档 [向阳乔木 (@vista8)：Mac App 习惯性加 CLI，便于 Agent 调用](./sources/articles/xiangyang-qiaomu-vista8-adding-cli-to-mac-apps-for-agent-calls.md)。 / Filed [Xiangyang Qiaomu (@vista8): Adding CLI to Mac Apps for Agent Calls](./sources/articles/xiangyang-qiaomu-vista8-adding-cli-to-mac-apps-for-agent-calls.md).
+
+* **创建 / Creation**: 归档 [软件工厂之争：集中共享基建还是个人卓越](./sources/articles/software-factory-debate-centralized-shared-infrastructure-vs-ind.md)。 / Filed [Software Factory Debate: Centralized Shared Infrastructure vs Individual Excellence](./sources/articles/software-factory-debate-centralized-shared-infrastructure-vs-ind.md).
+
+* **创建 / Creation**: 归档 [最新模型直查 SQLite，CLI 不再必需](./sources/articles/latest-models-query-sqlite-directly-making-clis-unnecessary.md)。 / Filed [Latest Models Query SQLite Directly, Making CLIs Unnecessary](./sources/articles/latest-models-query-sqlite-directly-making-clis-unnecessary.md).
+
+* **创建 / Creation**: 归档 [验证循环的复利投入](./sources/articles/compounding-investment-in-the-verification-loop.md)。 / Filed [Compounding Investment in the Verification Loop](./sources/articles/compounding-investment-in-the-verification-loop.md).
+
+* **创建 / Creation**: 归档 [Guillermo Rauch：智能体无处不在，Vercel Board 跨环境协调](./sources/articles/guillermo-rauch-agents-everywhere-with-vercel-board-coordinating.md)。 / Filed [Guillermo Rauch: Agents Everywhere, with Vercel Board Coordinating Across Environments](./sources/articles/guillermo-rauch-agents-everywhere-with-vercel-board-coordinating.md).
+
+* **创建 / Creation**: 归档 [决策即瓶颈：智能体把决策变成可实证的问题](./sources/articles/fran-ois-chollet-fchollet-on-x.md)。 / Filed [François Chollet (@fchollet) on X](./sources/articles/fran-ois-chollet-fchollet-on-x.md).
+
+* **创建 / Creation**: 归档 [自有前沿模型与组织实验意愿](./sources/articles/own-frontier-models-and-willingness-to-experiment.md)。 / Filed [Own Frontier Models and Willingness to Experiment](./sources/articles/own-frontier-models-and-willingness-to-experiment.md).
+
+* **创建 / Creation**: 归档 [谷歌产品中的模型混用](./sources/articles/google-s-mix-of-models-across-products.md)。 / Filed [Google's Mix of Models Across Products](./sources/articles/google-s-mix-of-models-across-products.md).
+
+* **创建 / Creation**: 归档 [量化数学末日：AI 攻克开放数学问题](./sources/articles/quantifying-the-mathocalypse.md)。 / Filed [Quantifying the mathocalypse](./sources/articles/quantifying-the-mathocalypse.md).
+
+* **创建 / Creation**: 归档 [数学进展加速：半年或抵二十五年](./sources/articles/math-progress-accelerates-six-months-may-equal-25-years.md)。 / Filed [Math Progress Accelerates: Six Months May Equal 25 Years](./sources/articles/math-progress-accelerates-six-months-may-equal-25-years.md).
+
+* **创建 / Creation**: 归档 [不要外推今天的智能成本权衡](./sources/articles/do-not-extrapolate-today-s-intelligence-cost-tradeoff.md)。 / Filed [Do Not Extrapolate Today's Intelligence-Cost Tradeoff](./sources/articles/do-not-extrapolate-today-s-intelligence-cost-tradeoff.md).
+
+* **创建 / Creation**: 归档 [GLM-5.4 登 Artificial Analysis 智能指数 42 分](./sources/articles/glm-5-4-scores-42-on-the-artificial-analysis-intelligence-index.md)。 / Filed [GLM-5.4 Scores 42 on the Artificial Analysis Intelligence Index](./sources/articles/glm-5-4-scores-42-on-the-artificial-analysis-intelligence-index.md).
+
+* **创建 / Creation**: 归档 [评测：MiniMax M4 指数 47 追平 Kimi K3.1 Pro，每任务成本不足其半](./sources/articles/review-minimax-m4-matches-kimi-k3-1-pro-at-47-on-the-index-at-le.md)。 / Filed [Review: MiniMax M4 Matches Kimi K3.1 Pro at 47 on the Index, at Less Than Half the Cost per Task](./sources/articles/review-minimax-m4-matches-kimi-k3-1-pro-at-47-on-the-index-at-le.md).
+
+* **创建 / Creation**: 归档 [Gemini 4 Neon 面向 AI Pro 与 Ultra 订阅者在搜索中全球推出](./sources/articles/gemini-4-neon-rolls-out-globally-in-search-for-ai-pro-and-ultra.md)。 / Filed [Gemini 4 Neon Rolls Out Globally in Search for AI Pro and Ultra Subscribers](./sources/articles/gemini-4-neon-rolls-out-globally-in-search-for-ai-pro-and-ultra.md).
+
+* **创建 / Creation**: 归档 [Gemini API 即时额度层级升级](./sources/articles/gemini-api-instant-quota-tier-upgrades.md)。 / Filed [Gemini API Instant Quota Tier Upgrades](./sources/articles/gemini-api-instant-quota-tier-upgrades.md).
+
+* **创建 / Creation**: 归档 [Logan Kilpatrick：Gemini API Neon Token 累计达 100 万亿](./sources/articles/logan-kilpatrick-gemini-api-neon-tokens-reach-100-trillion.md)。 / Filed [Logan Kilpatrick: Gemini API Neon Tokens Reach 100 Trillion](./sources/articles/logan-kilpatrick-gemini-api-neon-tokens-reach-100-trillion.md).
+
+* **创建 / Creation**: 归档 [Gemini 4 Neon 上线两周：帖文称 API Token、订阅与 DAU 齐升](./sources/articles/gemini-4-neon-two-weeks-later-post-claims-api-token-subscription.md)。 / Filed [Gemini 4 Neon Two Weeks Later: Post Claims API Token, Subscription, and DAU Momentum](./sources/articles/gemini-4-neon-two-weeks-later-post-claims-api-token-subscription.md).
+
+* **创建 / Creation**: 归档 [测量模型能力以调节前沿节奏](./sources/articles/measuring-model-capabilities-for-pacing-the-frontier.md)。 / Filed [Measuring model capabilities for pacing the frontier](./sources/articles/measuring-model-capabilities-for-pacing-the-frontier.md).
+
+* **创建 / Creation**: 归档 [Anthropic 分享预训练损失趋势](./sources/articles/anthropic-shares-pretraining-loss-trend.md)。 / Filed [Anthropic Shares Pretraining Loss Trend](./sources/articles/anthropic-shares-pretraining-loss-trend.md).
+
 ## 2026-12-06
 
 * **创建 / Creation**: 归档 [整理：必知的 4 个 AI 额度重置账号](./sources/articles/roundup-four-accounts-to-follow-for-ai-quota-resets.md)。 / Filed [Roundup: Four Accounts to Follow for AI Quota Resets](./sources/articles/roundup-four-accounts-to-follow-for-ai-quota-resets.md).

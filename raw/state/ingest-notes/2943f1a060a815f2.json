@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/multiagent-infra-four-problems.md",
+    "topics/adversarial-review-external-evidence.md"
+  ],
+  "selection_reasons": {
+    "topics/personal-agent-foreman-over-coding-agents.md": "文章的核心是协调器把任务派给多个编程 Agent，并在上线前由人做最终签核，符合个人 Agent 当包工头调度编程 Agent 的主题。",
+    "topics/multiagent-infra-four-problems.md": "文中详述 Paseo 的角色档案、插件、工作树、完成通知与手机中继等基础设施问题。",
+    "topics/adversarial-review-external-evidence.md": "文章用 Astra、评审和第二意见相互挑错，并用评分门槛控制评审噪声。"
+  },
+  "topics": [
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "文章的核心是协调器把任务派给多个编程 Agent，并在上线前由人做最终签核，符合个人 Agent 当包工头调度编程 Agent 的主题。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "文中详述 Paseo 的角色档案、插件、工作树、完成通知与手机中继等基础设施问题。"
+    },
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "文章用 Astra、评审和第二意见相互挑错，并用评分门槛控制评审噪声。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章中的完整提示词在抓取内容末尾被截断，本摘要仅覆盖可见部分。"
+}

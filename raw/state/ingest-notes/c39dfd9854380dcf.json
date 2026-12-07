@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/pro-vs-flash-model-strategy.md"
+  ],
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文的核心信息是该模型面向 AI Pro 与 Ultra 付费订阅者提供，直接关系高端 AI 订阅的权益与价值。",
+    "topics/pro-vs-flash-model-strategy.md": "Gemini 4 Neon 是 Gemini 系列的新模型，贴近该主题的模型策略语境，但帖文未提及 Pro/Flash 或具体取舍，关联性较弱。"
+  },
+  "topics": [
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文的核心信息是该模型面向 AI Pro 与 Ultra 付费订阅者提供，直接关系高端 AI 订阅的权益与价值。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "Gemini 4 Neon 是 Gemini 系列的新模型，贴近该主题的模型策略语境，但帖文未提及 Pro/Flash 或具体取舍，关联性较弱。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 Google 官方 X 帖文（抓取时间 2026-12-04），抓取内容仅含正文、一张图片链接与互动计数；模型能力、价格、配额及地域限制均未提及，未作推断。"
+}

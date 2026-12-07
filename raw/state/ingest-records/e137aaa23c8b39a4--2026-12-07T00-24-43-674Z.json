@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:24:43.674Z",
+  "url": "https://x.com/rauchg/status/2129406860239520128",
+  "slug": "e137aaa23c8b39a4",
+  "content_hash": "5434342749245c7ba8c2530a0911af73de584eae5786832374b5bd773529fdd5",
+  "source": {
+    "path": "sources/articles/compounding-investment-in-the-verification-loop.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/deterministic-refactor-automerge.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/adversarial-review-external-evidence.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/adversarial-review-external-evidence.md",
+      "action": "unchanged",
+      "reason": "相关：验证强度与产品品质的关联，可归入评审与质量保障讨论。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "相关：本帖以测试规模与品质论述智能体工程投入的价值。"
+    },
+    {
+      "path": "topics/deterministic-refactor-automerge.md",
+      "action": "unchanged",
+      "reason": "最接近：本帖以验证循环解释 Agent 快速合入 PR 的原因。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "相关：把持续验证视为可累积的投资，与软件工厂式研发思路相通。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/deterministic-refactor-automerge.md": "最接近：本帖以验证循环解释 Agent 快速合入 PR 的原因。",
+    "topics/agent-scaled-engineering.md": "相关：本帖以测试规模与品质论述智能体工程投入的价值。",
+    "topics/adversarial-review-external-evidence.md": "相关：验证强度与产品品质的关联，可归入评审与质量保障讨论。",
+    "topics/software-factory.md": "相关：把持续验证视为可累积的投资，与软件工厂式研发思路相通。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/compounding-investment-in-the-verification-loop.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/deterministic-refactor-automerge.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/adversarial-review-external-evidence.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/deterministic-refactor-automerge.md": "最接近：本帖以验证循环解释 Agent 快速合入 PR 的原因。",
+      "topics/agent-scaled-engineering.md": "相关：本帖以测试规模与品质论述智能体工程投入的价值。",
+      "topics/adversarial-review-external-evidence.md": "相关：验证强度与产品品质的关联，可归入评审与质量保障讨论。",
+      "topics/software-factory.md": "相关：把持续验证视为可累积的投资，与软件工厂式研发思路相通。"
+    },
+    "notes": "帖文附一张图片，抓取内容未描述其信息；互动数字含义未注明，未采用；帖文数据为作者自述，未经独立核实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/compounding-investment-in-the-verification-loop.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

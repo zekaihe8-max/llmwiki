@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:21:41.266Z",
+  "url": "https://x.com/Google/status/2128672364518887798",
+  "slug": "c39dfd9854380dcf",
+  "content_hash": "fd9d1ed3c62830c1eaf859f8bbda7fc11af4465151bac1897525f880401ef938",
+  "source": {
+    "path": "sources/articles/gemini-4-neon-rolls-out-globally-in-search-for-ai-pro-and-ultra.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/pro-vs-flash-model-strategy.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文的核心信息是该模型面向 AI Pro 与 Ultra 付费订阅者提供，直接关系高端 AI 订阅的权益与价值。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "Gemini 4 Neon 是 Gemini 系列的新模型，贴近该主题的模型策略语境，但帖文未提及 Pro/Flash 或具体取舍，关联性较弱。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文的核心信息是该模型面向 AI Pro 与 Ultra 付费订阅者提供，直接关系高端 AI 订阅的权益与价值。",
+    "topics/pro-vs-flash-model-strategy.md": "Gemini 4 Neon 是 Gemini 系列的新模型，贴近该主题的模型策略语境，但帖文未提及 Pro/Flash 或具体取舍，关联性较弱。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/gemini-4-neon-rolls-out-globally-in-search-for-ai-pro-and-ultra.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/premium-ai-subscription-value.md",
+      "topics/pro-vs-flash-model-strategy.md"
+    ],
+    "selection_reasons": {
+      "topics/premium-ai-subscription-value.md": "帖文的核心信息是该模型面向 AI Pro 与 Ultra 付费订阅者提供，直接关系高端 AI 订阅的权益与价值。",
+      "topics/pro-vs-flash-model-strategy.md": "Gemini 4 Neon 是 Gemini 系列的新模型，贴近该主题的模型策略语境，但帖文未提及 Pro/Flash 或具体取舍，关联性较弱。"
+    },
+    "notes": "来源为 Google 官方 X 帖文（抓取时间 2026-12-04），抓取内容仅含正文、一张图片链接与互动计数；模型能力、价格、配额及地域限制均未提及，未作推断。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/gemini-4-neon-rolls-out-globally-in-search-for-ai-pro-and-ultra.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

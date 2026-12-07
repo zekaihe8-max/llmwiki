@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/expert-decisions-follow-agent-presets.md",
+    "topics/ai-task-horizon-growth.md"
+  ],
+  "selection_reasons": {
+    "topics/tasks-confidently-handed-to-ai.md": "帖文称智能体让一切重要决策都能被系统性测试，涉及哪些任务与决策已可放心交给智能体执行，与该主题最接近。",
+    "topics/expert-decisions-follow-agent-presets.md": "帖文的核心是决策如何被智能体重构为可测试的问题，与该主题关注的决策与智能体的关系相邻。",
+    "topics/ai-task-horizon-growth.md": "帖文对生产力的定义是做出开放式决策、削减未来路径的速率，与该主题关于智能体可承担任务范围的讨论相邻。"
+  },
+  "topics": [
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "帖文称智能体让一切重要决策都能被系统性测试，涉及哪些任务与决策已可放心交给智能体执行，与该主题最接近。"
+    },
+    {
+      "path": "topics/expert-decisions-follow-agent-presets.md",
+      "action": "unchanged",
+      "reason": "帖文的核心是决策如何被智能体重构为可测试的问题，与该主题关注的决策与智能体的关系相邻。"
+    },
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "帖文对生产力的定义是做出开放式决策、削减未来路径的速率，与该主题关于智能体可承担任务范围的讨论相邻。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "源文为 X 帖子页面，正文为一条推文加一条所附的更早推文。所附推文的显示日期为 May 18，年份无法从源文确认，源文中「一年前」的具体指向同样无法确认；各条主张均以「帖文称」表述，未核实。"
+}

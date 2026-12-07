@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/reuse-before-write.md",
+    "topics/ai-task-horizon-growth.md"
+  ],
+  "selection_reasons": {
+    "topics/reuse-before-write.md": "帖文强调模型直接复用现有 SQLite 能力，而不是依赖作者新写的 CLI。",
+    "topics/ai-task-horizon-growth.md": "最新模型能完成以往可能需要专门工具支持的数据库查询任务，体现可执行任务范围的扩展。"
+  },
+  "topics": [
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "帖文强调模型直接复用现有 SQLite 能力，而不是依赖作者新写的 CLI。"
+    },
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "最新模型能完成以往可能需要专门工具支持的数据库查询任务，体现可执行任务范围的扩展。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "原文引用存在截断。"
+}

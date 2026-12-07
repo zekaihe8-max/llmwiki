@@ -1,0 +1,34 @@
+{
+  "slug": "3a1e31e2ebdf8ce9",
+  "url": "https://x.com/i/article/2129517120643817473",
+  "title": "文章",
+  "digest": "2026-12-07-frontier-ai.md",
+  "status": "failed",
+  "hash": "3a1e31e2ebdf8ce96a9b6b5c0bdeb938cddf94ce5caa4f9110e51d3432cd9cab",
+  "first_seen": "2026-12-07T00:19:31.413Z",
+  "last_seen": "2026-12-07T00:19:31.413Z",
+  "fetched_at": null,
+  "content_hash": null,
+  "article_path": null,
+  "fetched_url": null,
+  "source_path": null,
+  "error": "fetched page had no article body",
+  "compile_error": null,
+  "compile_agent": null,
+  "attempts": [
+    {
+      "at": "2026-12-07T00:19:38.507Z",
+      "stage": "fetch",
+      "error": "fetched page had no article body"
+    },
+    {
+      "at": "2026-12-07T00:27:36.905Z",
+      "stage": "fetch",
+      "error": "fetched page had no article body"
+    }
+  ],
+  "filed_at": null,
+  "skipped_at": null,
+  "last_fetch_error": "fetched page had no article body",
+  "last_fetch_failed_at": "2026-12-07T00:27:36.905Z"
+}

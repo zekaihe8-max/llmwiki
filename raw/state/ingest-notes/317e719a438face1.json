@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/premium-ai-subscription-value.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "selection_reasons": {
+    "topics/premium-ai-subscription-value.md": "帖文直接提到 Google AI Ultra 付费订阅翻倍以上，最贴近高端订阅价值。",
+    "topics/lab-inference-serving-cost-efficiency.md": "帖文强调 API 累计 token 和模型速度提升，涉及推理服务效率。",
+    "topics/agent-compute-and-governance.md": "Antigravity 日活增长和 API token 使用热度与智能体相关算力消耗主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "帖文直接提到 Google AI Ultra 付费订阅翻倍以上，最贴近高端订阅价值。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文强调 API 累计 token 和模型速度提升，涉及推理服务效率。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "Antigravity 日活增长和 API token 使用热度与智能体相关算力消耗主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://x.com/sundarpichai/status/2129009868380279120"
+}
