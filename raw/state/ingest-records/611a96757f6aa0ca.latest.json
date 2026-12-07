@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:22:03.551Z",
+  "url": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+  "slug": "611a96757f6aa0ca",
+  "content_hash": "36dd320292b0d43df06d21a2a6f141ae135b79aa806d0b464371b0d54f8b022d",
+  "source": {
+    "path": "sources/articles/review-minimax-m4-matches-kimi-k3-1-pro-at-47-on-the-index-at-le.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文以打分和排名对比呈现，第三方实测评分与宣传口径的对照与该主题相关，但契合度次之，仅作参考。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "帖文明言 M4 发布时为闭权重，称安全评估后才释出，许可未公布，属于开放权重模型话题的边界情形。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文核心是第三方评测机构的指数、终端与编码基准分数，以及智能提升伴随拒答增多的解读问题，与该主题最贴近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/public-benchmark-quality-scrutiny.md": "帖文核心是第三方评测机构的指数、终端与编码基准分数，以及智能提升伴随拒答增多的解读问题，与该主题最贴近。",
+    "topics/community-evals-vs-score-hype.md": "帖文以打分和排名对比呈现，第三方实测评分与宣传口径的对照与该主题相关，但契合度次之，仅作参考。",
+    "topics/open-weight-frontier-models.md": "帖文明言 M4 发布时为闭权重，称安全评估后才释出，许可未公布，属于开放权重模型话题的边界情形。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/review-minimax-m4-matches-kimi-k3-1-pro-at-47-on-the-index-at-le.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/open-weight-frontier-models.md"
+    ],
+    "selection_reasons": {
+      "topics/public-benchmark-quality-scrutiny.md": "帖文核心是第三方评测机构的指数、终端与编码基准分数，以及智能提升伴随拒答增多的解读问题，与该主题最贴近。",
+      "topics/community-evals-vs-score-hype.md": "帖文以打分和排名对比呈现，第三方实测评分与宣传口径的对照与该主题相关，但契合度次之，仅作参考。",
+      "topics/open-weight-frontier-models.md": "帖文明言 M4 发布时为闭权重，称安全评估后才释出，许可未公布，属于开放权重模型话题的边界情形。"
+    },
+    "notes": "来源为 X 帖文（标注 Dec 4, 2026），数据未独立核实。帖文「同分下成本更低」的论点基于每次索引任务成本（1.74 对 3.68 美元），但 M4 输出 token 约为 Kimi 两倍，而帖文未给出单位价格下的任务成本换算；AA-Omniscience 幻觉率 91%→42% 的口径（是否仅计已回答问题）帖文未说明。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/review-minimax-m4-matches-kimi-k3-1-pro-at-47-on-the-index-at-le.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:20:57.703Z",
+  "url": "https://x.com/OfficialLoganK/status/2129011456029122582",
+  "slug": "60e449c456a551b6",
+  "content_hash": "3a8c0d590fd45df7049634f99d472dfbf2ddbca0f05cb5a7325481ce11f5df15",
+  "source": {
+    "path": "sources/articles/logan-kilpatrick-gemini-api-neon-tokens-reach-100-trillion.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "Neon token 的累计数量反映算力消耗规模，可挂到智能体算力与治理主题下。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "该帖涉及 Gemini API 的大规模推理 token 用量，最接近推理服务规模与成本效率主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/lab-inference-serving-cost-efficiency.md": "该帖涉及 Gemini API 的大规模推理 token 用量，最接近推理服务规模与成本效率主题。",
+    "topics/agent-compute-and-governance.md": "Neon token 的累计数量反映算力消耗规模，可挂到智能体算力与治理主题下。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/logan-kilpatrick-gemini-api-neon-tokens-reach-100-trillion.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/lab-inference-serving-cost-efficiency.md",
+      "topics/agent-compute-and-governance.md"
+    ],
+    "selection_reasons": {
+      "topics/lab-inference-serving-cost-efficiency.md": "该帖涉及 Gemini API 的大规模推理 token 用量，最接近推理服务规模与成本效率主题。",
+      "topics/agent-compute-and-governance.md": "Neon token 的累计数量反映算力消耗规模，可挂到智能体算力与治理主题下。"
+    },
+    "notes": "Reused existing topics; no new topic created.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/logan-kilpatrick-gemini-api-neon-tokens-reach-100-trillion.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

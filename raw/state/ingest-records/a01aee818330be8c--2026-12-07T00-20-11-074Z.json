@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:20:11.074Z",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "slug": "a01aee818330be8c",
+  "content_hash": "9e06399855531c001806ad6af4b0512075c60033f4ea4b7b8cc872bf5bd4ae8a",
+  "source": {
+    "path": "sources/articles/measuring-model-capabilities-for-pacing-the-frontier.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/pacing-the-frontier-legislation.md",
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/embedded-third-party-evals.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/embedded-third-party-evals.md",
+      "action": "unchanged",
+      "reason": "文章提到驻场外部评估者可通过短微调获得更真实损失，作为缓解指标被 game 的方案。"
+    },
+    {
+      "path": "topics/pacing-the-frontier-legislation.md",
+      "action": "unchanged",
+      "reason": "文章核心是用损失等指标为前沿 AI 进展设定节奏与共同限制，直接对应该主题。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文章比较损失与 ECI/AECI，并讨论基准饱和、被刷分和 Goodhart 问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/pacing-the-frontier-legislation.md": "文章核心是用损失等指标为前沿 AI 进展设定节奏与共同限制，直接对应该主题。",
+    "topics/public-benchmark-quality-scrutiny.md": "文章比较损失与 ECI/AECI，并讨论基准饱和、被刷分和 Goodhart 问题。",
+    "topics/embedded-third-party-evals.md": "文章提到驻场外部评估者可通过短微调获得更真实损失，作为缓解指标被 game 的方案。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/measuring-model-capabilities-for-pacing-the-frontier.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/pacing-the-frontier-legislation.md",
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/embedded-third-party-evals.md"
+    ],
+    "selection_reasons": {
+      "topics/pacing-the-frontier-legislation.md": "文章核心是用损失等指标为前沿 AI 进展设定节奏与共同限制，直接对应该主题。",
+      "topics/public-benchmark-quality-scrutiny.md": "文章比较损失与 ECI/AECI，并讨论基准饱和、被刷分和 Goodhart 问题。",
+      "topics/embedded-third-party-evals.md": "文章提到驻场外部评估者可通过短微调获得更真实损失，作为缓解指标被 game 的方案。"
+    },
+    "notes": "Source.resource: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/measuring-model-capabilities-for-pacing-the-frontier.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/software-factory.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/company-agent-harness.md"
+  ],
+  "selection_reasons": {
+    "topics/software-factory.md": "文章核心争议即「软件工厂」是集中基建还是个人工坊，直接命中该主题。",
+    "topics/agent-scaled-engineering.md": "文中讨论 Agent 规模化使用、月万级 PR 与团队规模，涉及智能体规模化工程。",
+    "topics/agent-compute-and-governance.md": "Zohar 提及 token 账单、治理与编排，属于智能体算力与治理范畴。",
+    "topics/company-agent-harness.md": "Zohar 的 Port.io 主打公司级 Agent 平台与 Skills/MCP 编排，与公司级 Agent Harness 相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "文章核心争议即「软件工厂」是集中基建还是个人工坊，直接命中该主题。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文中讨论 Agent 规模化使用、月万级 PR 与团队规模，涉及智能体规模化工程。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "Zohar 提及 token 账单、治理与编排，属于智能体算力与治理范畴。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "Zohar 的 Port.io 主打公司级 Agent 平台与 Skills/MCP 编排，与公司级 Agent Harness 相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "All claims are drawn from the fetched X post summary; no external URLs or facts invented."
+}

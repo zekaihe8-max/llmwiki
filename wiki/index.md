@@ -25,6 +25,56 @@ The visitor entry is rendered by the site home component. The OKF knowledge dire
 
 ### Source 与 Topic / Sources and topics
 
+- [AGY CLI 的 1M 上下文与权限状态栏配置 / AGY CLI 1M Context and Permission/Status-Line Configuration](./sources/articles/agy-cli-1m-context-and-permission-status-line-configuration.md) — 帖文称 AGY CLI 比 Antigravity App 默认上下文更大，并可配置权限与状态栏。 / The post claims AGY CLI has a larger default context than Antigravity App and can be customized with permission and status-line settings.
+
+- [软件工厂建议：保持系统理解，先规划但不过度规划 / Software factory advice: maintain system understanding, plan but don't overplan](./sources/articles/software-factory-advice-maintain-system-understanding-plan-but-d.md) — 帖文称软件工厂中模型难以长期维护代码库，人应保持系统理解，并在构建前做适度规划而不过度规划。 / The post says that in software factories models may not maintain codebases over time, so humans should preserve system understanding and plan moderately before building.
+
+- [让 Claude 把 Skill 中的固定步骤改写成脚本 / Turn Fixed Skill Steps into Scripts](./sources/articles/turn-fixed-skill-steps-into-scripts.md) — 帖文建议审查 Claude 的 Skill 与指令文件，把固定步骤移入脚本，以减少 token 和耗时。 / The post advises reviewing Claude's skills and instruction files so fixed steps are moved into scripts to save tokens and time.
+
+- [无手脚规则：让 Claude Code 自动完成网页操作 / Pretend I Have No Limbs: Let Claude Code Handle the Browser](./sources/articles/pretend-i-have-no-limbs-let-claude-code-handle-the-browser.md) — 帖文称作者通过在 CLAUDE.md 中加入“假装我没有手脚”的规则，让 Claude Code 自行完成网页点击、表单和登录，只在必须本人完成的步骤求助。 / The post says the author added a CLAUDE.md rule telling Claude Code to pretend he has no limbs, so it handles browser clicks, forms, and logins and only asks for help when a step must be done by the person in person.
+
+- [Vox 的全自动 AI 编码工作流：Paseo 多智能体设置步骤与完整提示词 / My Fully Automated AI Coding Workflow: Setup Steps and the Full Prompt (Paseo Multi-Agent)](./sources/articles/my-fully-automated-ai-coding-workflow-setup-steps-and-the-full-p.md) — 帖文介绍如何用 Paseo 多智能体协调器自动拆任务、派发编码与评审，并在上线前保留人工确认。 / The post describes an automated Paseo multi-agent coding workflow that splits tasks, dispatches coding and review roles, and keeps human approval before production.
+
+- [FDE 是什么？拆解科技行业增长最快的岗位 / WTF is FDE? A Deep Dive into Tech's Fastest-Growing Role](./sources/articles/wtf-is-fde-a-deep-dive-into-tech-s-fastest-growing-role.md) — 帖文称 Lenny 与 Serval 的创始 FDE Jack Gaul 对谈，探讨前置部署工程师（FDE）的定义、需求激增的原因以及 PM 入行路径。 / Lenny's post says he speaks with Jack Gaul, Serval's founding forward deployed engineer, about what FDEs are, why demand is surging, and how PMs can break into the role.
+
+- [向阳乔木 (@vista8)：Mac App 习惯性加 CLI，便于 Agent 调用 / Xiangyang Qiaomu (@vista8): Adding CLI to Mac Apps for Agent Calls](./sources/articles/xiangyang-qiaomu-vista8-adding-cli-to-mac-apps-for-agent-calls.md) — 帖文称开发 Mac App 时习惯加入 CLI，方便 Agent 无需打开软件即可调用并打通工作流。 / The post says adding a CLI to Mac apps lets agents invoke them without opening the software and helps connect workflows.
+
+- [软件工厂之争：集中共享基建还是个人卓越 / Software Factory Debate: Centralized Shared Infrastructure vs Individual Excellence](./sources/articles/software-factory-debate-centralized-shared-infrastructure-vs-ind.md) — meng shao 转述 Zohar Einy 与 poteto 关于 coding Agent 应作为集中式软件工厂基建，还是交给优秀个体自建工坊的分歧 / meng shao recounts Zohar Einy and poteto's disagreement over whether coding Agents should be centralized shared software-factory infrastructure or entrusted to excellent individuals as self-built workshops
+
+- [最新模型直查 SQLite，CLI 不再必需 / Latest Models Query SQLite Directly, Making CLIs Unnecessary](./sources/articles/latest-models-query-sqlite-directly-making-clis-unnecessary.md) — 帖文称最新模型无需专用 CLI 即可直接查询 SQLite 本地数据库。 / The post claims that newer models can query local SQLite databases directly without needing dedicated CLIs.
+
+- [验证循环的复利投入 / Compounding Investment in the Verification Loop](./sources/articles/compounding-investment-in-the-verification-loop.md) — 帖文称 fx.sh 已通过 2 万项核心测试（每次发布共约 3 万项验证）；作者 Rauch 认为验证循环越强，Agent 合入 PR 越快、产品品质越高。 / Guillermo Rauch says fx.sh has passed 20,000 core tests out of roughly 30,000 verifications per release, arguing that a stronger verification loop lets agents land PRs faster and raises product quality.
+
+- [Guillermo Rauch：智能体无处不在，Vercel Board 跨环境协调 / Guillermo Rauch: Agents Everywhere, with Vercel Board Coordinating Across Environments](./sources/articles/guillermo-rauch-agents-everywhere-with-vercel-board-coordinating.md) — 帖文称 Vercel Board 让智能体跨本地、云端和混合环境协调工作，且不限 Harness 与模型并支持自带订阅，强调不会只有一种 Agent、模型或工厂。 / Guillermo Rauch says Vercel Board helps agents coordinate across local, cloud, and hybrid environments, is harness and model agnostic with BYO subscriptions, and that there will never be just one agent, model, or factory.
+
+- [决策即瓶颈：智能体把决策变成可实证的问题 / François Chollet (@fchollet) on X](./sources/articles/fran-ois-chollet-fchollet-on-x.md) — Chollet 在帖文中称，智能体最主要的提速方式是让人更快做出更好的决策，因为每个决策都变成了提示即可测试的经验问题。 / François Chollet says in a post that agents mainly accelerate productivity by helping people make better decisions faster, since every decision becomes an empirical problem that is a prompt away from testing.
+
+- [自有前沿模型与组织实验意愿 / Own Frontier Models and Willingness to Experiment](./sources/articles/own-frontier-models-and-willingness-to-experiment.md) — 帖文称 Google 与 Meta 显示，拥有自有前沿模型不仅带来能力，也促使组织更愿意用 AI 尝试激进变化。 / The post says Google and Meta show that owning frontier models provides capability and makes organizations more willing to experiment radically with AI.
+
+- [谷歌产品中的模型混用 / Google's Mix of Models Across Products](./sources/articles/google-s-mix-of-models-across-products.md) — 帖文称谷歌在产品中混用不同 Harness 与未标识模型，使用户难以看到前沿模型。 / The post says Google mixes different models and harnesses across products, mostly unidentified, making frontier models hard for users to encounter.
+
+- [量化数学末日：AI 攻克开放数学问题 / Quantifying the mathocalypse](./sources/articles/quantifying-the-mathocalypse.md) — 帖文用文献排名、算力成本和 Lean 形式化数据量化 AI 解决开放数学问题的速度与代价。 / The post quantifies the speed and cost of AI solving open mathematics problems using literature rankings, compute estimates, and Lean formalization data.
+
+- [数学进展加速：半年或抵二十五年 / Math Progress Accelerates: Six Months May Equal 25 Years](./sources/articles/math-progress-accelerates-six-months-may-equal-25-years.md) — 帖文称，数学发现速度已越过“Dario 线”，过去半年可能相当于二十五年的进展。 / The post says math discovery has passed the “Dario Line,” with the past six months potentially equal to 25 years of progress.
+
+- [不要外推今天的智能成本权衡 / Do Not Extrapolate Today's Intelligence-Cost Tradeoff](./sources/articles/do-not-extrapolate-today-s-intelligence-cost-tradeoff.md) — 帖文称，智能提升会放大有效产出且模型成本快速下降，把今天的便宜模型权衡固化成窄方案有风险。 / The post argues that smarter models amplify effective output while costs fall quickly, making it risky to lock in narrow solutions based on today's cheap-model trade-offs.
+
+- [GLM-5.4 登 Artificial Analysis 智能指数 42 分 / GLM-5.4 Scores 42 on the Artificial Analysis Intelligence Index](./sources/articles/glm-5-4-scores-42-on-the-artificial-analysis-intelligence-index.md) — Artificial Analysis 评测称 GLM-5.4 智能指数升至 42（较 GLM-5.3 涨 10 分），新增图像/视频输入且单任务成本几乎不变。 / Artificial Analysis reports GLM-5.4 rising to 42 on its Intelligence Index (up 10 from GLM-5.3), adding image/video input at nearly the same cost per task.
+
+- [评测：MiniMax M4 指数 47 追平 Kimi K3.1 Pro，每任务成本不足其半 / Review: MiniMax M4 Matches Kimi K3.1 Pro at 47 on the Index, at Less Than Half the Cost per Task](./sources/articles/review-minimax-m4-matches-kimi-k3-1-pro-at-47-on-the-index-at-le.md) — 帖文称，MiniMax M4 以不到 Kimi K3.1 Pro 一半的每任务成本取得并列最高的智能指数 47 分，但回答的问题比例明显降低。 / According to the post, MiniMax M4 matches the top Intelligence Index score of 47 at under half of Kimi K3.1 Pro's cost per task, yet answers a notably smaller share of questions.
+
+- [Gemini 4 Neon 面向 AI Pro 与 Ultra 订阅者在搜索中全球推出 / Gemini 4 Neon Rolls Out Globally in Search for AI Pro and Ultra Subscribers](./sources/articles/gemini-4-neon-rolls-out-globally-in-search-for-ai-pro-and-ultra.md) — 帖文称 Gemini 4 Neon 正在搜索中面向 Google AI Pro 与 Ultra 订阅者全球推出，可在 AI 模式的模型下拉菜单中选取，以应对更棘手、更细腻的多步问题。 / The post says Gemini 4 Neon is rolling out globally in Search for Google AI Pro and Ultra subscribers and can be selected from the model dropdown in AI Mode for tougher, more nuanced, multi-step questions.
+
+- [Gemini API 即时额度层级升级 / Gemini API Instant Quota Tier Upgrades](./sources/articles/gemini-api-instant-quota-tier-upgrades.md) — Logan Kilpatrick 宣布 Gemini API 推出即时额度层级升级，并带来缓存改进，使许多场景的缓存命中率提升超过 10%。 / Logan Kilpatrick announced instant quota tier upgrades for the Gemini API, along with caching improvements driving cache hit rates above 10% in many cases.
+
+- [Logan Kilpatrick：Gemini API Neon Token 累计达 100 万亿 / Logan Kilpatrick: Gemini API Neon Tokens Reach 100 Trillion](./sources/articles/logan-kilpatrick-gemini-api-neon-tokens-reach-100-trillion.md) — 帖文称 Gemini API 中 Neon tokens 数量已达到 100,000,000,000,000。 / The post says the Gemini API has reached 100,000,000,000,000 Neon tokens.
+
+- [Gemini 4 Neon 上线两周：帖文称 API Token、订阅与 DAU 齐升 / Gemini 4 Neon Two Weeks Later: Post Claims API Token, Subscription, and DAU Momentum](./sources/articles/gemini-4-neon-two-weeks-later-post-claims-api-token-subscription.md) — 帖文称 Gemini 4 Neon 上线两周带来 API token、订阅和使用量增长。 / The post claims that two weeks after Gemini 4 Neon launched, API token volume, subscriptions, and usage grew.
+
+- [测量模型能力以调节前沿节奏 / Measuring model capabilities for pacing the frontier](./sources/articles/measuring-model-capabilities-for-pacing-the-frontier.md) — 文章讨论预训练损失作为前沿节奏指标的用途与局限。 / The article discusses the usefulness and limitations of pretraining loss as a frontier-pacing metric.
+
+- [Anthropic 分享预训练损失趋势 / Anthropic Shares Pretraining Loss Trend](./sources/articles/anthropic-shares-pretraining-loss-trend.md) — 帖文称 Anthropic 首席科学官 Jared Kaplan 分享了 Anthropic 的预训练损失趋势，并讨论以损失衡量前沿推进节奏的优势与不足。 / The post says Anthropic Chief Science Officer Jared Kaplan shared Anthropic's pretraining loss trend and discussed the advantages and drawbacks of using loss to pace the frontier.
+
 - [整理：必知的 4 个 AI 额度重置账号 / Roundup: Four Accounts to Follow for AI Quota Resets](./sources/articles/roundup-four-accounts-to-follow-for-ai-quota-resets.md) — 帖文整理四个常用于发布 AI 编程工具额度重置与限额公告的账号。 / The post roundups four accounts that often announce AI coding-tool quota resets and limit changes.
 
 - [新技能 extract-taste：从视觉参考复刻设计语言 / New skill extract-taste: recreating design language from visual references](./sources/articles/new-skill-extract-taste-recreating-design-language-from-visual-r.md) — Ibelick 介绍名为 extract-taste 的新技能，可从视觉参考中复刻排版、组件、布局与动效等设计语言。 / Ibelick introduces a new skill called extract-taste that recreates design language such as typography, components, layouts, and motion from visual references.

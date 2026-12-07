@@ -1,0 +1,65 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:28:16.981Z",
+  "url": "https://x.com/lennysan/status/2129624145013133504",
+  "slug": "e8bb6e8bc50bcaec",
+  "content_hash": "36ac218a4cc0d89ad83210357deee75eb421fafba4b4d5cb642bd1b530817afd",
+  "source": {
+    "path": "sources/articles/wtf-is-fde-a-deep-dive-into-tech-s-fastest-growing-role.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/software-factory.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "帖文提到一家 AI 初创公司正在挑战传统企业软件厂商，与 AI 原生公司主题最接近。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "前向部署工程涉及技术团队如何交付软件并贴近客户，和软件生产与交付主题相关。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "FDE 角色连接产品、工程与客户体验，和 UX、DX、AX 的工程体验视角相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "帖文提到一家 AI 初创公司正在挑战传统企业软件厂商，与 AI 原生公司主题最接近。",
+    "topics/software-factory.md": "前向部署工程涉及技术团队如何交付软件并贴近客户，和软件生产与交付主题相关。",
+    "topics/ux-dx-and-ax.md": "FDE 角色连接产品、工程与客户体验，和 UX、DX、AX 的工程体验视角相关。"
+  },
+  "files_changed": [
+    "sources/articles/wtf-is-fde-a-deep-dive-into-tech-s-fastest-growing-role.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-native-companies.md",
+      "topics/software-factory.md",
+      "topics/ux-dx-and-ax.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-native-companies.md": "帖文提到一家 AI 初创公司正在挑战传统企业软件厂商，与 AI 原生公司主题最接近。",
+      "topics/software-factory.md": "前向部署工程涉及技术团队如何交付软件并贴近客户，和软件生产与交付主题相关。",
+      "topics/ux-dx-and-ax.md": "FDE 角色连接产品、工程与客户体验，和 UX、DX、AX 的工程体验视角相关。"
+    },
+    "notes": "仅基于帖文可见内容，不扩展节目内未展示的细节。",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/wtf-is-fde-a-deep-dive-into-tech-s-fastest-growing-role.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

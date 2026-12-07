@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "selection_reasons": {
+    "topics/lab-inference-serving-cost-efficiency.md": "该帖涉及 Gemini API 的大规模推理 token 用量，最接近推理服务规模与成本效率主题。",
+    "topics/agent-compute-and-governance.md": "Neon token 的累计数量反映算力消耗规模，可挂到智能体算力与治理主题下。"
+  },
+  "topics": [
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "该帖涉及 Gemini API 的大规模推理 token 用量，最接近推理服务规模与成本效率主题。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "Neon token 的累计数量反映算力消耗规模，可挂到智能体算力与治理主题下。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Reused existing topics; no new topic created."
+}

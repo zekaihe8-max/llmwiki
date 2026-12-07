@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:23:11.973Z",
+  "url": "https://defensesindepth.bio/quantifying-the-mathocalypse",
+  "slug": "4f6513e09c2f9896",
+  "content_hash": "a000ef97f7fb0c38ae46b94c6423b22e3892165f591c948a4820e3c790249229",
+  "source": {
+    "path": "sources/articles/quantifying-the-mathocalypse.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/llm-formal-verification.md",
+    "topics/ai-peer-review-science-adaptation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "文章讨论数学共同体对 AI 解题的反应、论文写作与科研实践的变化。"
+    },
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "文章大量涉及 Lean 形式化证明、AI 生成的 Lean 证明以及形式化成本。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/llm-formal-verification.md": "文章大量涉及 Lean 形式化证明、AI 生成的 Lean 证明以及形式化成本。",
+    "topics/ai-peer-review-science-adaptation.md": "文章讨论数学共同体对 AI 解题的反应、论文写作与科研实践的变化。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/quantifying-the-mathocalypse.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/llm-formal-verification.md",
+      "topics/ai-peer-review-science-adaptation.md"
+    ],
+    "selection_reasons": {
+      "topics/llm-formal-verification.md": "文章大量涉及 Lean 形式化证明、AI 生成的 Lean 证明以及形式化成本。",
+      "topics/ai-peer-review-science-adaptation.md": "文章讨论数学共同体对 AI 解题的反应、论文写作与科研实践的变化。"
+    },
+    "notes": "Source.resource: https://defensesindepth.bio/quantifying-the-mathocalypse",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/quantifying-the-mathocalypse.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

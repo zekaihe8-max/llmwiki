@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:24:57.508Z",
+  "url": "https://x.com/steipete/status/2129344796506657146",
+  "slug": "5f65541c69da0e4a",
+  "content_hash": "d58a5e3df01a79b2cb0f36fbc16dc1309fc5e743d7e1e0de928dd113102dd613",
+  "source": {
+    "path": "sources/articles/latest-models-query-sqlite-directly-making-clis-unnecessary.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/reuse-before-write.md",
+    "topics/ai-task-horizon-growth.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "最新模型能完成以往可能需要专门工具支持的数据库查询任务，体现可执行任务范围的扩展。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "帖文强调模型直接复用现有 SQLite 能力，而不是依赖作者新写的 CLI。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/reuse-before-write.md": "帖文强调模型直接复用现有 SQLite 能力，而不是依赖作者新写的 CLI。",
+    "topics/ai-task-horizon-growth.md": "最新模型能完成以往可能需要专门工具支持的数据库查询任务，体现可执行任务范围的扩展。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/latest-models-query-sqlite-directly-making-clis-unnecessary.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/reuse-before-write.md",
+      "topics/ai-task-horizon-growth.md"
+    ],
+    "selection_reasons": {
+      "topics/reuse-before-write.md": "帖文强调模型直接复用现有 SQLite 能力，而不是依赖作者新写的 CLI。",
+      "topics/ai-task-horizon-growth.md": "最新模型能完成以往可能需要专门工具支持的数据库查询任务，体现可执行任务范围的扩展。"
+    },
+    "notes": "原文引用存在截断。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/latest-models-query-sqlite-directly-making-clis-unnecessary.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

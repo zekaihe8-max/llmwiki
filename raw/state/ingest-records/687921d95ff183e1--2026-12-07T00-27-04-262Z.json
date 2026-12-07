@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:27:04.262Z",
+  "url": "https://x.com/dexhorthy/status/2129689840921006381",
+  "slug": "687921d95ff183e1",
+  "content_hash": "40b2294fde90341a72d44c870d01a6e5ecebe81c07dc922898a3cc9b281cd3fc",
+  "source": {
+    "path": "sources/articles/software-factory-advice-maintain-system-understanding-plan-but-d.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/software-factory.md",
+    "topics/code-over-spec.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "帖文讨论规格规划的价值与递减收益，并强调直接接触代码。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "帖文直接给出软件工厂的实践建议。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/software-factory.md": "帖文直接给出软件工厂的实践建议。",
+    "topics/code-over-spec.md": "帖文讨论规格规划的价值与递减收益，并强调直接接触代码。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/software-factory-advice-maintain-system-understanding-plan-but-d.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/software-factory.md",
+      "topics/code-over-spec.md"
+    ],
+    "selection_reasons": {
+      "topics/software-factory.md": "帖文直接给出软件工厂的实践建议。",
+      "topics/code-over-spec.md": "帖文讨论规格规划的价值与递减收益，并强调直接接触代码。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/software-factory-advice-maintain-system-understanding-plan-but-d.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

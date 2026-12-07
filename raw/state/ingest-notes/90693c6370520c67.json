@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/agents-md-token-efficiency.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文核心是审查并改写 Skill 与指令文件，最贴近 Agent Skill 编写。",
+    "topics/coding-agent-token-saving-tooling.md": "帖文目标是通过改写指令和脚本减少 token 与耗时，属于编程 Agent 省 Token 工具与开销。",
+    "topics/agents-md-token-efficiency.md": "帖文提到 SKILL.md 等指令文件的 token 效率，可归入项目指令与 Token 效率。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文核心是审查并改写 Skill 与指令文件，最贴近 Agent Skill 编写。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "帖文目标是通过改写指令和脚本减少 token 与耗时，属于编程 Agent 省 Token 工具与开销。"
+    },
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文提到 SKILL.md 等指令文件的 token 效率，可归入项目指令与 Token 效率。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "内容仅基于所给 X 帖文摘要。"
+}

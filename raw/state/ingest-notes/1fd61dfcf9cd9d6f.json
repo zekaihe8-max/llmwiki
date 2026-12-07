@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/context-engineering-for-agents.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "selection_reasons": {
+    "topics/context-engineering-for-agents.md": "帖文核心是 AGY CLI 的 1M 上下文、上下文查看与长仓库任务使用体验。",
+    "topics/coding-agent-ux-vs-quota.md": "内容涉及 App 与 CLI 的默认上下文、额度展示和使用取舍。",
+    "topics/ux-dx-and-ax.md": "涉及权限弹窗、状态栏、终端标题、快捷键等 CLI 交互体验设计。"
+  },
+  "topics": [
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 AGY CLI 的 1M 上下文、上下文查看与长仓库任务使用体验。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "内容涉及 App 与 CLI 的默认上下文、额度展示和使用取舍。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "涉及权限弹窗、状态栏、终端标题、快捷键等 CLI 交互体验设计。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅依据给定帖文内容整理；文中关于 AGY CLI 默认 1M 上下文等说法均以帖文称表述。"
+}

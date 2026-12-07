@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/software-factory.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "帖文提到一家 AI 初创公司正在挑战传统企业软件厂商，与 AI 原生公司主题最接近。",
+    "topics/software-factory.md": "前向部署工程涉及技术团队如何交付软件并贴近客户，和软件生产与交付主题相关。",
+    "topics/ux-dx-and-ax.md": "FDE 角色连接产品、工程与客户体验，和 UX、DX、AX 的工程体验视角相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "帖文提到一家 AI 初创公司正在挑战传统企业软件厂商，与 AI 原生公司主题最接近。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "前向部署工程涉及技术团队如何交付软件并贴近客户，和软件生产与交付主题相关。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "FDE 角色连接产品、工程与客户体验，和 UX、DX、AX 的工程体验视角相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅基于帖文可见内容，不扩展节目内未展示的细节。"
+}

@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/model-fingerprint-confidence-not-confirmation.md",
+    "topics/harness-plugin-style-fragmentation.md",
+    "topics/in-app-model-partnerships.md"
+  ],
+  "selection_reasons": {
+    "topics/pro-vs-flash-model-strategy.md": "帖文涉及 Gemini 3 Flash 与前沿模型可见度，贴近 Pro/Flash 策略话题。",
+    "topics/model-fingerprint-confidence-not-confirmation.md": "帖文称模型大多未标识，涉及识别底层模型的不确定性。",
+    "topics/harness-plugin-style-fragmentation.md": "帖文提到不同 Harness 造成产品内体验分散，与该碎片化话题相关。",
+    "topics/in-app-model-partnerships.md": "帖文讨论模型嵌入产品并被用户接触，与应用内模型话题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 Gemini 3 Flash 与前沿模型可见度，贴近 Pro/Flash 策略话题。"
+    },
+    {
+      "path": "topics/model-fingerprint-confidence-not-confirmation.md",
+      "action": "unchanged",
+      "reason": "帖文称模型大多未标识，涉及识别底层模型的不确定性。"
+    },
+    {
+      "path": "topics/harness-plugin-style-fragmentation.md",
+      "action": "unchanged",
+      "reason": "帖文提到不同 Harness 造成产品内体验分散，与该碎片化话题相关。"
+    },
+    {
+      "path": "topics/in-app-model-partnerships.md",
+      "action": "unchanged",
+      "reason": "帖文讨论模型嵌入产品并被用户接触，与应用内模型话题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source resource: https://x.com/emollick/status/2129415167314370846"
+}

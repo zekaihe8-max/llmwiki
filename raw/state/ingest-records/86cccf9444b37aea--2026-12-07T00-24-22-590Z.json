@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:24:22.590Z",
+  "url": "https://x.com/rauchg/status/2129681590657888542",
+  "slug": "86cccf9444b37aea",
+  "content_hash": "6fa556023258e4f3a27f2ff261151e4e319ba8e3c209e1c25d66826fc2c7a2db",
+  "source": {
+    "path": "sources/articles/guillermo-rauch-agents-everywhere-with-vercel-board-coordinating.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/multi-harness-router-vs-personal-dispatch.md",
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/company-agent-harness.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "Vercel Board 被描述为协调智能体的工具或 harness，与公司级 Agent Harness 原语主题相关。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "帖文强调 Harness/模型无关与多智能体协调，与该主题的多 Harness 路由和调度范围最接近。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "帖文把智能体协调工作作为核心，类似个人 Agent 当包工头调度编程 Agent，但更偏跨环境协同。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/multi-harness-router-vs-personal-dispatch.md": "帖文强调 Harness/模型无关与多智能体协调，与该主题的多 Harness 路由和调度范围最接近。",
+    "topics/personal-agent-foreman-over-coding-agents.md": "帖文把智能体协调工作作为核心，类似个人 Agent 当包工头调度编程 Agent，但更偏跨环境协同。",
+    "topics/company-agent-harness.md": "Vercel Board 被描述为协调智能体的工具或 harness，与公司级 Agent Harness 原语主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/guillermo-rauch-agents-everywhere-with-vercel-board-coordinating.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/multi-harness-router-vs-personal-dispatch.md",
+      "topics/personal-agent-foreman-over-coding-agents.md",
+      "topics/company-agent-harness.md"
+    ],
+    "selection_reasons": {
+      "topics/multi-harness-router-vs-personal-dispatch.md": "帖文强调 Harness/模型无关与多智能体协调，与该主题的多 Harness 路由和调度范围最接近。",
+      "topics/personal-agent-foreman-over-coding-agents.md": "帖文把智能体协调工作作为核心，类似个人 Agent 当包工头调度编程 Agent，但更偏跨环境协同。",
+      "topics/company-agent-harness.md": "Vercel Board 被描述为协调智能体的工具或 harness，与公司级 Agent Harness 原语主题相关。"
+    },
+    "notes": "仅复述帖文主张，未核实 Vercel Board 的具体功能或发布状态。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/guillermo-rauch-agents-everywhere-with-vercel-board-coordinating.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

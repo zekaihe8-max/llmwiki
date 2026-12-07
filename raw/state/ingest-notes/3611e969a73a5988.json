@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/tools-building-own-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/ai-native-companies.md"
+  ],
+  "selection_reasons": {
+    "topics/tools-building-own-models.md": "该主题涉及自建模型与话语权，和文中拥有自有前沿模型带来的战略优势最接近。",
+    "topics/open-weight-frontier-models.md": "该主题聚焦前沿模型，可承接模型能力维度；但文章未提开放权重，因此保持复用不改。",
+    "topics/ai-native-companies.md": "该主题涉及 AI 原生组织行为，和文中组织更愿意用 AI 推动激进变化的论述相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/tools-building-own-models.md",
+      "action": "unchanged",
+      "reason": "该主题涉及自建模型与话语权，和文中拥有自有前沿模型带来的战略优势最接近。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "该主题聚焦前沿模型，可承接模型能力维度；但文章未提开放权重，因此保持复用不改。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "该主题涉及 AI 原生组织行为，和文中组织更愿意用 AI 推动激进变化的论述相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章为短帖，主要事实均来自原文；对未展开的 Google、Meta、Muse、Gemini 关系不作额外推断。"
+}

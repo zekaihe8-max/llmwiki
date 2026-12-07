@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/llm-formal-verification.md",
+    "topics/ai-peer-review-science-adaptation.md"
+  ],
+  "selection_reasons": {
+    "topics/llm-formal-verification.md": "文章大量涉及 Lean 形式化证明、AI 生成的 Lean 证明以及形式化成本。",
+    "topics/ai-peer-review-science-adaptation.md": "文章讨论数学共同体对 AI 解题的反应、论文写作与科研实践的变化。"
+  },
+  "topics": [
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "文章大量涉及 Lean 形式化证明、AI 生成的 Lean 证明以及形式化成本。"
+    },
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "文章讨论数学共同体对 AI 解题的反应、论文写作与科研实践的变化。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source.resource: https://defensesindepth.bio/quantifying-the-mathocalypse"
+}

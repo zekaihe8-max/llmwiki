@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:27:17.559Z",
+  "url": "https://x.com/xiaomovps/status/2129550170119377026",
+  "slug": "1fd61dfcf9cd9d6f",
+  "content_hash": "a10b55b45132184b3ad51e502b81e509e6678b79c8b2cb170d589979292b00f5",
+  "source": {
+    "path": "sources/articles/agy-cli-1m-context-and-permission-status-line-configuration.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/context-engineering-for-agents.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/ux-dx-and-ax.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "内容涉及 App 与 CLI 的默认上下文、额度展示和使用取舍。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 AGY CLI 的 1M 上下文、上下文查看与长仓库任务使用体验。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "涉及权限弹窗、状态栏、终端标题、快捷键等 CLI 交互体验设计。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/context-engineering-for-agents.md": "帖文核心是 AGY CLI 的 1M 上下文、上下文查看与长仓库任务使用体验。",
+    "topics/coding-agent-ux-vs-quota.md": "内容涉及 App 与 CLI 的默认上下文、额度展示和使用取舍。",
+    "topics/ux-dx-and-ax.md": "涉及权限弹窗、状态栏、终端标题、快捷键等 CLI 交互体验设计。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/agy-cli-1m-context-and-permission-status-line-configuration.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/context-engineering-for-agents.md",
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/ux-dx-and-ax.md"
+    ],
+    "selection_reasons": {
+      "topics/context-engineering-for-agents.md": "帖文核心是 AGY CLI 的 1M 上下文、上下文查看与长仓库任务使用体验。",
+      "topics/coding-agent-ux-vs-quota.md": "内容涉及 App 与 CLI 的默认上下文、额度展示和使用取舍。",
+      "topics/ux-dx-and-ax.md": "涉及权限弹窗、状态栏、终端标题、快捷键等 CLI 交互体验设计。"
+    },
+    "notes": "仅依据给定帖文内容整理；文中关于 AGY CLI 默认 1M 上下文等说法均以帖文称表述。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/agy-cli-1m-context-and-permission-status-line-configuration.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

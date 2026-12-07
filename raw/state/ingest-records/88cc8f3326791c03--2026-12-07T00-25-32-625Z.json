@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:25:32.625Z",
+  "url": "https://x.com/vista8/status/2129719382154867012",
+  "slug": "88cc8f3326791c03",
+  "content_hash": "b34b68b6a75177435e5bb9a29b9ac45b8771c6339ea3bc4e330418fb46a5a53a",
+  "source": {
+    "path": "sources/articles/xiangyang-qiaomu-vista8-adding-cli-to-mac-apps-for-agent-calls.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ux-dx-and-ax.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "帖文重点涉及为 Agent 调用和开发者使用体验补上 CLI 接口。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "帖文强调 CLI 便于与各种 Workflow 打通，体现工作流优先的自动化思路。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ux-dx-and-ax.md": "帖文重点涉及为 Agent 调用和开发者使用体验补上 CLI 接口。",
+    "topics/workflows-before-agents.md": "帖文强调 CLI 便于与各种 Workflow 打通，体现工作流优先的自动化思路。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/xiangyang-qiaomu-vista8-adding-cli-to-mac-apps-for-agent-calls.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ux-dx-and-ax.md",
+      "topics/workflows-before-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/ux-dx-and-ax.md": "帖文重点涉及为 Agent 调用和开发者使用体验补上 CLI 接口。",
+      "topics/workflows-before-agents.md": "帖文强调 CLI 便于与各种 Workflow 打通，体现工作流优先的自动化思路。"
+    },
+    "notes": "内容仅基于帖文本身，未对 Rockshot cli 或 Antigravity 作额外事实核验。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/xiangyang-qiaomu-vista8-adding-cli-to-mac-apps-for-agent-calls.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

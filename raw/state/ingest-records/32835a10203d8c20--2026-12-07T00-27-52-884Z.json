@@ -1,0 +1,74 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T00:27:52.884Z",
+  "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+  "slug": "32835a10203d8c20",
+  "content_hash": "ede1cf7903e0fe1b9349d073d8b0230e88b5ed3e2ad5409842c753a438b5aef2",
+  "source": {
+    "path": "sources/articles/gemini-api-instant-quota-tier-upgrades.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/usage-limit-ab-tests.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/lab-inference-serving-cost-efficiency.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "API 配额升级涉及算力供给与治理边界，可复用该主题。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "即时配额升级影响使用摩擦，和额度相关的体验主题相近。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "缓存命中率提升与推理服务成本效率相关。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "帖子核心是配额层级升级，与用量上限主题直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/usage-limit-ab-tests.md": "帖子核心是配额层级升级，与用量上限主题直接相关。",
+    "topics/coding-agent-ux-vs-quota.md": "即时配额升级影响使用摩擦，和额度相关的体验主题相近。",
+    "topics/agent-compute-and-governance.md": "API 配额升级涉及算力供给与治理边界，可复用该主题。",
+    "topics/lab-inference-serving-cost-efficiency.md": "缓存命中率提升与推理服务成本效率相关。"
+  },
+  "files_changed": [
+    "sources/articles/gemini-api-instant-quota-tier-upgrades.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/usage-limit-ab-tests.md",
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/agent-compute-and-governance.md",
+      "topics/lab-inference-serving-cost-efficiency.md"
+    ],
+    "selection_reasons": {
+      "topics/usage-limit-ab-tests.md": "帖子核心是配额层级升级，与用量上限主题直接相关。",
+      "topics/coding-agent-ux-vs-quota.md": "即时配额升级影响使用摩擦，和额度相关的体验主题相近。",
+      "topics/agent-compute-and-governance.md": "API 配额升级涉及算力供给与治理边界，可复用该主题。",
+      "topics/lab-inference-serving-cost-efficiency.md": "缓存命中率提升与推理服务成本效率相关。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/gemini-api-instant-quota-tier-upgrades.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
