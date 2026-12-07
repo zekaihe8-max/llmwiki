@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/model-fingerprint-confidence-not-confirmation.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/usage-limit-ab-tests.md",
+    "topics/pro-vs-flash-model-strategy.md"
+  ],
+  "selection_reasons": {
+    "topics/model-fingerprint-confidence-not-confirmation.md": "帖文用询问 GLM-5.2 发布日期作为行为指纹来推断模型是否已切换，与该主题关于置信度不等于确认的讨论高度相关。",
+    "topics/community-evals-vs-score-hype.md": "帖文属于社区用户自发的模型实测与对比，体现社区实测对抗刷分碰瓷的语境。",
+    "topics/usage-limit-ab-tests.md": "“灰度”发布本质上是分流与 A/B 测试，与用量上限和分流机制相关。",
+    "topics/pro-vs-flash-model-strategy.md": "帖文对比了两家最高档位模型（6.3 Astra 与 4 Neon），涉及模型策略与档位取舍。"
+  },
+  "topics": [
+    {
+      "path": "topics/model-fingerprint-confidence-not-confirmation.md",
+      "action": "unchanged",
+      "reason": "帖文用询问 GLM-5.2 发布日期作为行为指纹来推断模型是否已切换，与该主题关于置信度不等于确认的讨论高度相关。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文属于社区用户自发的模型实测与对比，体现社区实测对抗刷分碰瓷的语境。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "“灰度”发布本质上是分流与 A/B 测试，与用量上限和分流机制相关。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "帖文对比了两家最高档位模型（6.3 Astra 与 4 Neon），涉及模型策略与档位取舍。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均来源于 X 帖文，未独立核实；GLM-5.2 及 2026-06-13 等信息仅为帖文中提及的未验证内容。"
+}

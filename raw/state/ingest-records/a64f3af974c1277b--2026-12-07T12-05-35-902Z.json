@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T12:05:35.902Z",
+  "url": "https://x.com/Gorden_Sun/status/2129859418980589924",
+  "slug": "a64f3af974c1277b",
+  "content_hash": "98114a4c72f8eec79da73f8fe22284c93ddcd2dbd7a9d8b32cb7d4facbf326e8",
+  "source": {
+    "path": "sources/articles/gorden-s-summary-prompt-engineering-decluttering-hard-constraint.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agents-md-token-efficiency.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/code-over-spec.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "文章核心是削减 AGENTS.md 等项目指令占用的 Token/上下文，与该主题直接相关。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "主张用可执行代码替代自然语言规格，与“硬约束替代软约束”一致。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "涉及对 Agent 上下文的精简与工程化处理，与提示词压缩主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agents-md-token-efficiency.md": "文章核心是削减 AGENTS.md 等项目指令占用的 Token/上下文，与该主题直接相关。",
+    "topics/context-engineering-for-agents.md": "涉及对 Agent 上下文的精简与工程化处理，与提示词压缩主题相近。",
+    "topics/code-over-spec.md": "主张用可执行代码替代自然语言规格，与“硬约束替代软约束”一致。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/gorden-s-summary-prompt-engineering-decluttering-hard-constraint.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agents-md-token-efficiency.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/code-over-spec.md"
+    ],
+    "selection_reasons": {
+      "topics/agents-md-token-efficiency.md": "文章核心是削减 AGENTS.md 等项目指令占用的 Token/上下文，与该主题直接相关。",
+      "topics/context-engineering-for-agents.md": "涉及对 Agent 上下文的精简与工程化处理，与提示词压缩主题相近。",
+      "topics/code-over-spec.md": "主张用可执行代码替代自然语言规格，与“硬约束替代软约束”一致。"
+    },
+    "notes": "Source is a single X post; claims are attributed to the post and not independently verified.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/gorden-s-summary-prompt-engineering-decluttering-hard-constraint.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

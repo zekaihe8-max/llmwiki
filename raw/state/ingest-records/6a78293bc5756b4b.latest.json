@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T12:02:22.533Z",
+  "url": "https://x.com/servasyy_ai/status/2129886436451356963",
+  "slug": "6a78293bc5756b4b",
+  "content_hash": "ec0e14536bcbe8965b212ee64b40e9220599e969e489f08d42f069bbcac89dc7",
+  "source": {
+    "path": "sources/articles/10-000-word-hands-on-guide-building-a-9-person-ai-team-with-orca.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/multi-harness-router-vs-personal-dispatch.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/grok-bot-x-api-substitute.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文章详细拆解 SOUL.md、MEMORY.md、AGENTS.md 等上下文工程文件，用于固化 Bot 岗位红线与长期记忆。"
+    },
+    {
+      "path": "topics/grok-bot-x-api-substitute.md",
+      "action": "unchanged",
+      "reason": "文中描述通过 grokbot:// 协议链接桥接无 CLI 的 Grok Bot 查 X，与该主题的内置额度桥接场景相近。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "文中强调个人助手式派活、多模型均匀分配与实施复核错开，区别于多 Harness 路由基建。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "文章核心是个人 Agent 当包工头，用总管 Bot 调度 8 个业务 Bot 与编程 Agent，与该主题高度契合。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/personal-agent-foreman-over-coding-agents.md": "文章核心是个人 Agent 当包工头，用总管 Bot 调度 8 个业务 Bot 与编程 Agent，与该主题高度契合。",
+    "topics/multi-harness-router-vs-personal-dispatch.md": "文中强调个人助手式派活、多模型均匀分配与实施复核错开，区别于多 Harness 路由基建。",
+    "topics/context-engineering-for-agents.md": "文章详细拆解 SOUL.md、MEMORY.md、AGENTS.md 等上下文工程文件，用于固化 Bot 岗位红线与长期记忆。",
+    "topics/grok-bot-x-api-substitute.md": "文中描述通过 grokbot:// 协议链接桥接无 CLI 的 Grok Bot 查 X，与该主题的内置额度桥接场景相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/10-000-word-hands-on-guide-building-a-9-person-ai-team-with-orca.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/personal-agent-foreman-over-coding-agents.md",
+      "topics/multi-harness-router-vs-personal-dispatch.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/grok-bot-x-api-substitute.md"
+    ],
+    "selection_reasons": {
+      "topics/personal-agent-foreman-over-coding-agents.md": "文章核心是个人 Agent 当包工头，用总管 Bot 调度 8 个业务 Bot 与编程 Agent，与该主题高度契合。",
+      "topics/multi-harness-router-vs-personal-dispatch.md": "文中强调个人助手式派活、多模型均匀分配与实施复核错开，区别于多 Harness 路由基建。",
+      "topics/context-engineering-for-agents.md": "文章详细拆解 SOUL.md、MEMORY.md、AGENTS.md 等上下文工程文件，用于固化 Bot 岗位红线与长期记忆。",
+      "topics/grok-bot-x-api-substitute.md": "文中描述通过 grokbot:// 协议链接桥接无 CLI 的 Grok Bot 查 X，与该主题的内置额度桥接场景相近。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/10-000-word-hands-on-guide-building-a-9-person-ai-team-with-orca.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

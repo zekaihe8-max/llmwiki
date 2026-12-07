@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T11:55:15.910Z",
+  "url": "https://x.com/xiaomovps/status/2129848610422685709",
+  "slug": "8ed038922d10ac23",
+  "content_hash": "e45cff4a50fcdc6de158136f6942114daae4f709f7cd654604f93cb3cbaa70eb",
+  "source": {
+    "path": "sources/articles/top-agent-teams-are-removing-tools-from-agents-microsoft-freehan.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/company-agent-harness.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "帖文多处引用 Token 消耗下降数据，与编程 Agent 省 Token 工具与开销主题高度相关。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "帖文讨论公司级 Agent 工具目录与 Harness 精简，适合公司级 Agent Harness 主题。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文强调把上下文腾干净、给足基础命令行能力，涉及 Agent 上下文工程。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "帖文对比 Freehand 与 Codex、Claude Code、Gemini CLI 等官方 Harness，属于超越 token 数的 Harness 对比范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "帖文多处引用 Token 消耗下降数据，与编程 Agent 省 Token 工具与开销主题高度相关。",
+    "topics/harness-comparison-beyond-tokens.md": "帖文对比 Freehand 与 Codex、Claude Code、Gemini CLI 等官方 Harness，属于超越 token 数的 Harness 对比范畴。",
+    "topics/context-engineering-for-agents.md": "帖文强调把上下文腾干净、给足基础命令行能力，涉及 Agent 上下文工程。",
+    "topics/company-agent-harness.md": "帖文讨论公司级 Agent 工具目录与 Harness 精简，适合公司级 Agent Harness 主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/top-agent-teams-are-removing-tools-from-agents-microsoft-freehan.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/harness-comparison-beyond-tokens.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/company-agent-harness.md"
+    ],
+    "selection_reasons": {
+      "topics/coding-agent-token-saving-tooling.md": "帖文多处引用 Token 消耗下降数据，与编程 Agent 省 Token 工具与开销主题高度相关。",
+      "topics/harness-comparison-beyond-tokens.md": "帖文对比 Freehand 与 Codex、Claude Code、Gemini CLI 等官方 Harness，属于超越 token 数的 Harness 对比范畴。",
+      "topics/context-engineering-for-agents.md": "帖文强调把上下文腾干净、给足基础命令行能力，涉及 Agent 上下文工程。",
+      "topics/company-agent-harness.md": "帖文讨论公司级 Agent 工具目录与 Harness 精简，适合公司级 Agent Harness 主题。"
+    },
+    "notes": "所有数据与主张均源自所提供帖文，未自行补充或验证 arXiv 论文及模型版本等外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/top-agent-teams-are-removing-tools-from-agents-microsoft-freehan.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

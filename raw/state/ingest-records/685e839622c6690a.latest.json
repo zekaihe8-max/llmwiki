@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T12:07:55.340Z",
+  "url": "https://x.com/AlchainHust/status/2129734635353763922",
+  "slug": "685e839622c6690a",
+  "content_hash": "282a6926edcf069b7a96f5edfc357414499aaccd35d6f4df0161bab7a04b1a9a",
+  "source": {
+    "path": "sources/articles/adaptation-after-100k-monthly-income-and-finding-what-you-truly.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/peer-economics-before-vibe-coding.md",
+    "topics/hunger-beats-tenure.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/hunger-beats-tenure.md",
+      "action": "unchanged",
+      "reason": "涉及长期愿意做什么的动机与驱动力，对应帖文中寻找即使无金钱也想做的事"
+    },
+    {
+      "path": "topics/peer-economics-before-vibe-coding.md",
+      "action": "unchanged",
+      "reason": "涉及金钱收入与赚钱同行的经济讨论，与帖文中月入10万美元及金钱价值主题最接近"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "涉及对金钱与价值的感知，与帖文中人们过度幻想金钱价值、随后适应的观点相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/peer-economics-before-vibe-coding.md": "涉及金钱收入与赚钱同行的经济讨论，与帖文中月入10万美元及金钱价值主题最接近",
+    "topics/hunger-beats-tenure.md": "涉及长期愿意做什么的动机与驱动力，对应帖文中寻找即使无金钱也想做的事",
+    "topics/premium-ai-subscription-value.md": "涉及对金钱与价值的感知，与帖文中人们过度幻想金钱价值、随后适应的观点相关"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/adaptation-after-100k-monthly-income-and-finding-what-you-truly.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/peer-economics-before-vibe-coding.md",
+      "topics/hunger-beats-tenure.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/peer-economics-before-vibe-coding.md": "涉及金钱收入与赚钱同行的经济讨论，与帖文中月入10万美元及金钱价值主题最接近",
+      "topics/hunger-beats-tenure.md": "涉及长期愿意做什么的动机与驱动力，对应帖文中寻找即使无金钱也想做的事",
+      "topics/premium-ai-subscription-value.md": "涉及对金钱与价值的感知，与帖文中人们过度幻想金钱价值、随后适应的观点相关"
+    },
+    "notes": "帖文引用了 @marclou 的另一条推文，未独立核实具体收入数字，已在摘要中使用「帖文称」标注未核实主张。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/adaptation-after-100k-monthly-income-and-finding-what-you-truly.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T12:08:53.185Z",
+  "url": "https://chromewebstore.google.com/detail/%E5%A2%A8%E5%8D%A1-%C2%B7-%E6%96%87%E5%AD%97%E6%B5%B7%E6%8A%A5%E7%94%9F%E6%88%90/deldmampomeodpfdhjkcdhofbepjnbmc",
+  "slug": "9473d72bc68d9790",
+  "content_hash": "c441c423674c3bbc9dcece15f052856081b228ed25fcc4d287deed41cf3ee1d5",
+  "source": {
+    "path": "sources/articles/moka-text-poster-generation.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/html-image-fun-knowledge-learning.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/minimal-core-community-extensions.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "该话题涉及 AI 辅助剪藏与媒体笔记，与从网页选中文字再生成内容的流程相关。"
+    },
+    {
+      "path": "topics/html-image-fun-knowledge-learning.md",
+      "action": "unchanged",
+      "reason": "该话题涉及 HTML 与生图的趣味知识学习产品，与文字海报生成的图片输出最为相近。"
+    },
+    {
+      "path": "topics/minimal-core-community-extensions.md",
+      "action": "unchanged",
+      "reason": "该话题讨论精简核心与社区扩展，与体积仅 180KiB 的轻量 Chrome 扩展相符。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/html-image-fun-knowledge-learning.md": "该话题涉及 HTML 与生图的趣味知识学习产品，与文字海报生成的图片输出最为相近。",
+    "topics/ai-assisted-clipping-and-notes.md": "该话题涉及 AI 辅助剪藏与媒体笔记，与从网页选中文字再生成内容的流程相关。",
+    "topics/minimal-core-community-extensions.md": "该话题讨论精简核心与社区扩展，与体积仅 180KiB 的轻量 Chrome 扩展相符。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/moka-text-poster-generation.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/html-image-fun-knowledge-learning.md",
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/minimal-core-community-extensions.md"
+    ],
+    "selection_reasons": {
+      "topics/html-image-fun-knowledge-learning.md": "该话题涉及 HTML 与生图的趣味知识学习产品，与文字海报生成的图片输出最为相近。",
+      "topics/ai-assisted-clipping-and-notes.md": "该话题涉及 AI 辅助剪藏与媒体笔记，与从网页选中文字再生成内容的流程相关。",
+      "topics/minimal-core-community-extensions.md": "该话题讨论精简核心与社区扩展，与体积仅 180KiB 的轻量 Chrome 扩展相符。"
+    },
+    "notes": "所有信息均来自提供的 Chrome 商店页面 Markdown，未编造 URL 或事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/moka-text-poster-generation.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

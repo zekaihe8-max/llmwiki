@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T11:55:54.080Z",
+  "url": "https://x.com/xiaomovps/status/2129872922424828206",
+  "slug": "11c3e86d0be4e5bc",
+  "content_hash": "50fe191b985ad4a7a79f715c3817ac4877fc8b5f955e35c6f5aac4c16124365c",
+  "source": {
+    "path": "sources/articles/still-not-switching-to-pi-after-reading-the-source-three-trade-o.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/minimal-core-community-extensions.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/long-conversation-default-compression.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "帖文讨论顶级模型与中低配模型在 Freehand/Pi 上的稳定性差异，属模型渠道取舍。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "帖文从源码角度对比两款 Agent Harness 的设计取舍，超出单纯 token 讨论。"
+    },
+    {
+      "path": "topics/long-conversation-default-compression.md",
+      "action": "unchanged",
+      "reason": "帖文提及 Pi Agent 默认自动压缩记忆，与长对话压缩主题相关。"
+    },
+    {
+      "path": "topics/minimal-core-community-extensions.md",
+      "action": "unchanged",
+      "reason": "帖文对比 Freehand 精简封闭核心与 Pi Agent 社区扩展，直接对应该主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/minimal-core-community-extensions.md": "帖文对比 Freehand 精简封闭核心与 Pi Agent 社区扩展，直接对应该主题。",
+    "topics/agent-model-channel-tradeoffs.md": "帖文讨论顶级模型与中低配模型在 Freehand/Pi 上的稳定性差异，属模型渠道取舍。",
+    "topics/harness-comparison-beyond-tokens.md": "帖文从源码角度对比两款 Agent Harness 的设计取舍，超出单纯 token 讨论。",
+    "topics/long-conversation-default-compression.md": "帖文提及 Pi Agent 默认自动压缩记忆，与长对话压缩主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/still-not-switching-to-pi-after-reading-the-source-three-trade-o.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/minimal-core-community-extensions.md",
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/harness-comparison-beyond-tokens.md",
+      "topics/long-conversation-default-compression.md"
+    ],
+    "selection_reasons": {
+      "topics/minimal-core-community-extensions.md": "帖文对比 Freehand 精简封闭核心与 Pi Agent 社区扩展，直接对应该主题。",
+      "topics/agent-model-channel-tradeoffs.md": "帖文讨论顶级模型与中低配模型在 Freehand/Pi 上的稳定性差异，属模型渠道取舍。",
+      "topics/harness-comparison-beyond-tokens.md": "帖文从源码角度对比两款 Agent Harness 的设计取舍，超出单纯 token 讨论。",
+      "topics/long-conversation-default-compression.md": "帖文提及 Pi Agent 默认自动压缩记忆，与长对话压缩主题相关。"
+    },
+    "notes": "来源为 X 平台 @xiaomovps 帖文，未核实主张已用「帖文称」标注；GitHub 链接仅保留帖文中出现的片段。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/still-not-switching-to-pi-after-reading-the-source-three-trade-o.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

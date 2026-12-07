@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/agent-model-channel-tradeoffs.md"
+  ],
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "文章主题是本地运行的开源助手模型，与本地开放助手与小模型话题最贴近。",
+    "topics/gpu-ai-compute-unlock.md": "文中详细讨论了消费级显存/内存对运行本地模型的限制与选型，与消费级 GPU AI 算力解锁相关。",
+    "topics/open-weight-frontier-models.md": "千问 4 是开放权重前沿模型，文中介绍其参数、MoE 架构与量化版本，属于此话题范畴。",
+    "topics/agent-model-channel-tradeoffs.md": "文章对比了云端模型与本地模型的渠道取舍，包括隐私、审查和成本差异。"
+  },
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章主题是本地运行的开源助手模型，与本地开放助手与小模型话题最贴近。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文中详细讨论了消费级显存/内存对运行本地模型的限制与选型，与消费级 GPU AI 算力解锁相关。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "千问 4 是开放权重前沿模型，文中介绍其参数、MoE 架构与量化版本，属于此话题范畴。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "文章对比了云端模型与本地模型的渠道取舍，包括隐私、审查和成本差异。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于提供的文章内容，未引入外部事实或编造 URL。"
+}

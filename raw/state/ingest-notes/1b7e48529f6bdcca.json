@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/deep-backends-and-jit-frontends.md",
+    "topics/programmable-edge-compute.md"
+  ],
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "文章涉及 CUDA GPU 加速器直接访问存储，与 GPU 算力相关。",
+    "topics/deep-backends-and-jit-frontends.md": "文章涉及内核模块、设备驱动、队列对和底层后端设计，与深后端主题相近。",
+    "topics/programmable-edge-compute.md": "文章涉及加速器内核直接编程硬件队列与 UDMA/RoCEv2 传输，与可编程边缘计算相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章涉及 CUDA GPU 加速器直接访问存储，与 GPU 算力相关。"
+    },
+    {
+      "path": "topics/deep-backends-and-jit-frontends.md",
+      "action": "unchanged",
+      "reason": "文章涉及内核模块、设备驱动、队列对和底层后端设计，与深后端主题相近。"
+    },
+    {
+      "path": "topics/programmable-edge-compute.md",
+      "action": "unchanged",
+      "reason": "文章涉及加速器内核直接编程硬件队列与 UDMA/RoCEv2 传输，与可编程边缘计算相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源仅为提供的 GitHub README 片段，未引用外部链接或未在文中出现的事实。"
+}

@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/desktop-outfit-character-companions.md",
+    "topics/html-image-fun-knowledge-learning.md"
+  ],
+  "selection_reasons": {
+    "topics/image-generation-pose-reference-libraries.md": "文章核心正是汉服姿势参考图库与 AI 生图工作台，直接对应生图姿势参考库主题。",
+    "topics/desktop-outfit-character-companions.md": "仓库提供服装、发型与姿势的换装式参考组合，与桌面换装角色伴侣主题相近。",
+    "topics/html-image-fun-knowledge-learning.md": "项目基于 React/Vite 构建本地图鉴与 HTML 图片浏览下载功能，涉及 HTML 与生图学习产品。"
+  },
+  "topics": [
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "文章核心正是汉服姿势参考图库与 AI 生图工作台，直接对应生图姿势参考库主题。"
+    },
+    {
+      "path": "topics/desktop-outfit-character-companions.md",
+      "action": "unchanged",
+      "reason": "仓库提供服装、发型与姿势的换装式参考组合，与桌面换装角色伴侣主题相近。"
+    },
+    {
+      "path": "topics/html-image-fun-knowledge-learning.md",
+      "action": "unchanged",
+      "reason": "项目基于 React/Vite 构建本地图鉴与 HTML 图片浏览下载功能，涉及 HTML 与生图学习产品。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

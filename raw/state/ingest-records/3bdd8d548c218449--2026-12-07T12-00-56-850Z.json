@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T12:00:56.850Z",
+  "url": "https://github.com/wquguru/gloss",
+  "slug": "3bdd8d548c218449",
+  "content_hash": "3aeb13dcf9507067cd2bec9a4db7a468ebd92af80f433e45aed90e75aa5bd3f1",
+  "source": {
+    "path": "sources/articles/gloss-x-post-grok-sidekick.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/grok-bot-x-api-substitute.md",
+    "topics/grok-bot-x-intel-defense-not-post.md",
+    "topics/dsh-grok-cross-dispatch.md",
+    "topics/desktop-outfit-character-companions.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/desktop-outfit-character-companions.md",
+      "action": "unchanged",
+      "reason": "Gloss 的核心交互是帖子旁的“小人”伴侣，与桌面角色伴侣主题相关。"
+    },
+    {
+      "path": "topics/dsh-grok-cross-dispatch.md",
+      "action": "unchanged",
+      "reason": "都属于 Grok 与 X 生态的社区工具/机器人延伸。"
+    },
+    {
+      "path": "topics/grok-bot-x-api-substitute.md",
+      "action": "unchanged",
+      "reason": "文章涉及在 X 页面调用 Grok，与用 Grok Bot 额度桥接 X 查询主题相近。"
+    },
+    {
+      "path": "topics/grok-bot-x-intel-defense-not-post.md",
+      "action": "unchanged",
+      "reason": "都围绕 Grok 与 X 的交互，且强调不代发帖/仅辅助阅读，与 Gloss 的“只管递纸条，回车由你按”设计一致。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/grok-bot-x-api-substitute.md": "文章涉及在 X 页面调用 Grok，与用 Grok Bot 额度桥接 X 查询主题相近。",
+    "topics/grok-bot-x-intel-defense-not-post.md": "都围绕 Grok 与 X 的交互，且强调不代发帖/仅辅助阅读，与 Gloss 的“只管递纸条，回车由你按”设计一致。",
+    "topics/dsh-grok-cross-dispatch.md": "都属于 Grok 与 X 生态的社区工具/机器人延伸。",
+    "topics/desktop-outfit-character-companions.md": "Gloss 的核心交互是帖子旁的“小人”伴侣，与桌面角色伴侣主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/gloss-x-post-grok-sidekick.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/grok-bot-x-api-substitute.md",
+      "topics/grok-bot-x-intel-defense-not-post.md",
+      "topics/dsh-grok-cross-dispatch.md",
+      "topics/desktop-outfit-character-companions.md"
+    ],
+    "selection_reasons": {
+      "topics/grok-bot-x-api-substitute.md": "文章涉及在 X 页面调用 Grok，与用 Grok Bot 额度桥接 X 查询主题相近。",
+      "topics/grok-bot-x-intel-defense-not-post.md": "都围绕 Grok 与 X 的交互，且强调不代发帖/仅辅助阅读，与 Gloss 的“只管递纸条，回车由你按”设计一致。",
+      "topics/dsh-grok-cross-dispatch.md": "都属于 Grok 与 X 生态的社区工具/机器人延伸。",
+      "topics/desktop-outfit-character-companions.md": "Gloss 的核心交互是帖子旁的“小人”伴侣，与桌面角色伴侣主题相关。"
+    },
+    "notes": "所有内容仅基于提供的 README.md 片段，未引用外部事实或 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/gloss-x-post-grok-sidekick.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

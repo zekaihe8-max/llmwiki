@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T11:50:27.520Z",
+  "url": "https://x.com/oran_ge/status/2129874795571589364",
+  "slug": "25c68d58f357e350",
+  "content_hash": "e23018307b619f9b4ba53fd3211ac3a0403c813ec0d52b1d849f29ebc1ffe987",
+  "source": {
+    "path": "sources/articles/minimax-open-sources-mflashkv-offloading-kv-cache-to-ssd-to-matc.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/deepseek-inference-vs-aggregators.md",
+    "topics/long-conversation-default-compression.md",
+    "topics/context-engineering-for-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "KV 缓存属于上下文工程范畴，SSD 缓存引擎影响上下文长度与成本权衡。"
+    },
+    {
+      "path": "topics/deepseek-inference-vs-aggregators.md",
+      "action": "unchanged",
+      "reason": "帖文明确将 MFlashKV 开源与 DeepSeek 之前的 KV cache 开源进行重要性比较。"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "MFlashKV 通过廉价 SSD 降低推理 KV 缓存成本，直接对应大厂推理成本效率议题。"
+    },
+    {
+      "path": "topics/long-conversation-default-compression.md",
+      "action": "unchanged",
+      "reason": "KV 缓存是长对话上下文管理的核心技术，MFlashKV 扩展了其存储介质选择。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/lab-inference-serving-cost-efficiency.md": "MFlashKV 通过廉价 SSD 降低推理 KV 缓存成本，直接对应大厂推理成本效率议题。",
+    "topics/deepseek-inference-vs-aggregators.md": "帖文明确将 MFlashKV 开源与 DeepSeek 之前的 KV cache 开源进行重要性比较。",
+    "topics/long-conversation-default-compression.md": "KV 缓存是长对话上下文管理的核心技术，MFlashKV 扩展了其存储介质选择。",
+    "topics/context-engineering-for-agents.md": "KV 缓存属于上下文工程范畴，SSD 缓存引擎影响上下文长度与成本权衡。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/minimax-open-sources-mflashkv-offloading-kv-cache-to-ssd-to-matc.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/lab-inference-serving-cost-efficiency.md",
+      "topics/deepseek-inference-vs-aggregators.md",
+      "topics/long-conversation-default-compression.md",
+      "topics/context-engineering-for-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/lab-inference-serving-cost-efficiency.md": "MFlashKV 通过廉价 SSD 降低推理 KV 缓存成本，直接对应大厂推理成本效率议题。",
+      "topics/deepseek-inference-vs-aggregators.md": "帖文明确将 MFlashKV 开源与 DeepSeek 之前的 KV cache 开源进行重要性比较。",
+      "topics/long-conversation-default-compression.md": "KV 缓存是长对话上下文管理的核心技术，MFlashKV 扩展了其存储介质选择。",
+      "topics/context-engineering-for-agents.md": "KV 缓存属于上下文工程范畴，SSD 缓存引擎影响上下文长度与成本权衡。"
+    },
+    "notes": "内容仅基于提供的推文摘录，未引用外部链接或媒体文件。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/minimax-open-sources-mflashkv-offloading-kv-cache-to-ssd-to-matc.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

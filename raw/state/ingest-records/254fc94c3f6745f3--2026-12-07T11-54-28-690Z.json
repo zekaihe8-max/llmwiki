@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T11:54:28.690Z",
+  "url": "https://x.com/0xLogicrw/status/2129894068507529618",
+  "slug": "254fc94c3f6745f3",
+  "content_hash": "4b0dfc51bff3007ccc07e101d83eb92bd64084ab5103017763d2495665fbe0a8",
+  "source": {
+    "path": "sources/articles/xiangyu-zhang-of-stepstar-explains-step-5-architecture-92-layer.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/ai-native-companies.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "文章讨论模型架构选型（SWA vs 线性注意力、深网 vs 宽度），与模型渠道与取舍主题相近"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "阶跃星辰作为 AI 原生公司，其首席科学家的技术对谈反映 AI 实验室研发决策"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "阶跃星辰 Step 5 属前沿大模型架构复盘，涉及前沿模型讨论"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-model-channel-tradeoffs.md": "文章讨论模型架构选型（SWA vs 线性注意力、深网 vs 宽度），与模型渠道与取舍主题相近",
+    "topics/open-weight-frontier-models.md": "阶跃星辰 Step 5 属前沿大模型架构复盘，涉及前沿模型讨论",
+    "topics/ai-native-companies.md": "阶跃星辰作为 AI 原生公司，其首席科学家的技术对谈反映 AI 实验室研发决策"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/xiangyu-zhang-of-stepstar-explains-step-5-architecture-92-layer.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/ai-native-companies.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-model-channel-tradeoffs.md": "文章讨论模型架构选型（SWA vs 线性注意力、深网 vs 宽度），与模型渠道与取舍主题相近",
+      "topics/open-weight-frontier-models.md": "阶跃星辰 Step 5 属前沿大模型架构复盘，涉及前沿模型讨论",
+      "topics/ai-native-companies.md": "阶跃星辰作为 AI 原生公司，其首席科学家的技术对谈反映 AI 实验室研发决策"
+    },
+    "notes": "所有主张均源自 X 帖文摘选，未独立核实；未引入文章外事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/xiangyu-zhang-of-stepstar-explains-step-5-architecture-92-layer.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

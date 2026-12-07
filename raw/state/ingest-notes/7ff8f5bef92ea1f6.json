@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/desktop-outfit-character-companions.md",
+    "topics/simulation-ready-open-3d-assets.md"
+  ],
+  "selection_reasons": {
+    "topics/image-generation-pose-reference-libraries.md": "帖文核心是供 AI 生图使用的姿势与服装参考库，与该主题直接相关。",
+    "topics/desktop-outfit-character-companions.md": "发帖人提出将模块化素材做成 3D 换装游戏，与桌面换装角色伴侣主题相近。",
+    "topics/simulation-ready-open-3d-assets.md": "文中提到往前走一步做成 3D 古风换装游戏，涉及开放三维资产构思。"
+  },
+  "topics": [
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "帖文核心是供 AI 生图使用的姿势与服装参考库，与该主题直接相关。"
+    },
+    {
+      "path": "topics/desktop-outfit-character-companions.md",
+      "action": "unchanged",
+      "reason": "发帖人提出将模块化素材做成 3D 换装游戏，与桌面换装角色伴侣主题相近。"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "文中提到往前走一步做成 3D 古风换装游戏，涉及开放三维资产构思。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

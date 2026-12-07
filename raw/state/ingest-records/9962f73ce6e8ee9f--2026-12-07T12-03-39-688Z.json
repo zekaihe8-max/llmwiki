@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T12:03:39.688Z",
+  "url": "https://github.com/ban-ge/hanfu-pose",
+  "slug": "9962f73ce6e8ee9f",
+  "content_hash": "c044c193f2e406a017185d7b6f440af8b006f5f46fd326e246faaac6ba077ed8",
+  "source": {
+    "path": "sources/articles/form-and-clothing-hanfu-character-pose-reference-gallery.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/desktop-outfit-character-companions.md",
+    "topics/html-image-fun-knowledge-learning.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/desktop-outfit-character-companions.md",
+      "action": "unchanged",
+      "reason": "仓库提供服装、发型与姿势的换装式参考组合，与桌面换装角色伴侣主题相近。"
+    },
+    {
+      "path": "topics/html-image-fun-knowledge-learning.md",
+      "action": "unchanged",
+      "reason": "项目基于 React/Vite 构建本地图鉴与 HTML 图片浏览下载功能，涉及 HTML 与生图学习产品。"
+    },
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "文章核心正是汉服姿势参考图库与 AI 生图工作台，直接对应生图姿势参考库主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/image-generation-pose-reference-libraries.md": "文章核心正是汉服姿势参考图库与 AI 生图工作台，直接对应生图姿势参考库主题。",
+    "topics/desktop-outfit-character-companions.md": "仓库提供服装、发型与姿势的换装式参考组合，与桌面换装角色伴侣主题相近。",
+    "topics/html-image-fun-knowledge-learning.md": "项目基于 React/Vite 构建本地图鉴与 HTML 图片浏览下载功能，涉及 HTML 与生图学习产品。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/form-and-clothing-hanfu-character-pose-reference-gallery.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/image-generation-pose-reference-libraries.md",
+      "topics/desktop-outfit-character-companions.md",
+      "topics/html-image-fun-knowledge-learning.md"
+    ],
+    "selection_reasons": {
+      "topics/image-generation-pose-reference-libraries.md": "文章核心正是汉服姿势参考图库与 AI 生图工作台，直接对应生图姿势参考库主题。",
+      "topics/desktop-outfit-character-companions.md": "仓库提供服装、发型与姿势的换装式参考组合，与桌面换装角色伴侣主题相近。",
+      "topics/html-image-fun-knowledge-learning.md": "项目基于 React/Vite 构建本地图鉴与 HTML 图片浏览下载功能，涉及 HTML 与生图学习产品。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/form-and-clothing-hanfu-character-pose-reference-gallery.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

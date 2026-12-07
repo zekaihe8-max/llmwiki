@@ -1,5 +1,79 @@
 ## 2026-12-07
 
+* **创建 / Creation**: 归档 [本地模型：从0到1小白入门科普](./sources/articles/local-models-a-beginner-s-guide-from-zero-to-one.md)。 / Filed [Local Models: A Beginner's Guide from Zero to One](./sources/articles/local-models-a-beginner-s-guide-from-zero-to-one.md).
+
+* **创建 / Creation**: 归档 [Orca 接入 Grok Build，低端模型即可检索 X 信息](./sources/articles/orca-integrates-grok-build-even-the-lowest-model-can-retrieve-x.md)。 / Filed [Orca integrates Grok Build; even the lowest model can retrieve X information](./sources/articles/orca-integrates-grok-build-even-the-lowest-model-can-retrieve-x.md).
+
+* **创建 / Creation**: 归档 [AI 控制 3D 打印机实现立体织造](./sources/articles/ai-controlled-3d-printing-for-3d-weaving.md)。 / Filed [AI-Controlled 3D Printing for 3D Weaving](./sources/articles/ai-controlled-3d-printing-for-3d-weaving.md).
+
+* **创建 / Creation**: 归档 [SOV-Omni-1-Mini 模型卡](./sources/articles/sov-omni-1-mini-model-card.md)。 / Filed [SOV-Omni-1-Mini Model Card](./sources/articles/sov-omni-1-mini-model-card.md).
+
+* **创建 / Creation**: 归档 [墨卡 · 文字海报生成](./sources/articles/moka-text-poster-generation.md)。 / Filed [MoKa · Text Poster Generation](./sources/articles/moka-text-poster-generation.md).
+
+* **创建 / Creation**: 归档 [晚上他又在想，与其自动去刷别人的信息流，不如自己做一条更爱看的](./sources/articles/at-night-he-wonders-again-instead-of-automatically-scrolling-oth.md)。 / Filed [At night he wonders again: instead of automatically scrolling others' feeds, why not make one he loves to watch](./sources/articles/at-night-he-wonders-again-instead-of-automatically-scrolling-oth.md).
+
+* **创建 / Creation**: 归档 [月入10万美元后的适应与寻找真正想做的事](./sources/articles/adaptation-after-100k-monthly-income-and-finding-what-you-truly.md)。 / Filed [Adaptation after $100k monthly income and finding what you truly want to do](./sources/articles/adaptation-after-100k-monthly-income-and-finding-what-you-truly.md).
+
+* **创建 / Creation**: 归档 [Grok Bot 官方最佳实践全拆解：精读 9 大团队 29 篇指南，提炼每篇核心亮点与 5 条 10 倍人效铁律](./sources/articles/grok-bot-official-best-practices-deep-dive-29-guides-across-9-te.md)。 / Filed [Grok Bot Official Best Practices Deep Dive: 29 Guides Across 9 Teams, Core Highlights and 10x Productivity Laws](./sources/articles/grok-bot-official-best-practices-deep-dive-29-guides-across-9-te.md).
+
+* **创建 / Creation**: 归档 [中文译文：审计并精简面向 Agent 的非结构化文本](./sources/articles/chinese-translation-audit-and-prune-unstructured-agent-facing-te.md)。 / Filed [Chinese translation: Audit and prune unstructured agent-facing text](./sources/articles/chinese-translation-audit-and-prune-unstructured-agent-facing-te.md).
+
+* **创建 / Creation**: 归档 [Gorden 归纳：提示词工程的断舍离、硬约束与消融实验](./sources/articles/gorden-s-summary-prompt-engineering-decluttering-hard-constraint.md)。 / Filed [Gorden's Summary: Prompt Engineering Decluttering, Hard Constraints, and Ablation Studies](./sources/articles/gorden-s-summary-prompt-engineering-decluttering-hard-constraint.md).
+
+* **创建 / Creation**: 归档 [Google DeepMind 正式论文与 PaperLib Lean 形式化库](./sources/articles/google-deepmind-formal-papers-paperlib-lean-formalization-reposi.md)。 / Filed [Google DeepMind Formal Papers & PaperLib Lean Formalization Repository](./sources/articles/google-deepmind-formal-papers-paperlib-lean-formalization-reposi.md).
+
+* **创建 / Creation**: 归档 [Google DeepMind 开源 Formal Papers，Agent 可将论文译为 Lean4 并自动核对](./sources/articles/google-deepmind-open-sources-formal-papers-letting-agents-transl.md)。 / Filed [Google DeepMind Open-Sources Formal Papers, Letting Agents Translate Papers to Lean4 and Auto-Verify](./sources/articles/google-deepmind-open-sources-formal-papers-letting-agents-transl.md).
+
+* **创建 / Creation**: 归档 [形与衣 · 汉服人物参考图库](./sources/articles/form-and-clothing-hanfu-character-pose-reference-gallery.md)。 / Filed [Form and Clothing · Hanfu Character Pose Reference Gallery](./sources/articles/form-and-clothing-hanfu-character-pose-reference-gallery.md).
+
+* **创建 / Creation**: 归档 [汉服图鉴：拆分服装、发型与姿势的 652 组汉服写真素材](./sources/articles/hanfu-illustrated-guide-652-modular-hanfu-photo-reference-sets-s.md)。 / Filed [Hanfu Illustrated Guide: 652 Modular Hanfu Photo Reference Sets Split by Clothing, Hairstyle, and Pose](./sources/articles/hanfu-illustrated-guide-652-modular-hanfu-photo-reference-sets-s.md).
+
+* **创建 / Creation**: 归档 [万字实战：手把手教你用 Orca 把 Claude、Codex 和 Antigravity 编成 9 人团队自动跑起来](./sources/articles/10-000-word-hands-on-guide-building-a-9-person-ai-team-with-orca.md)。 / Filed [10,000-word hands-on guide: building a 9-person AI team with Orca, Claude, Codex and Antigravity running 24/7](./sources/articles/10-000-word-hands-on-guide-building-a-9-person-ai-team-with-orca.md).
+
+* **创建 / Creation**: 归档 [GPT-6.3 Astra 灰度检测土办法与对 Neon 实测](./sources/articles/folk-detection-method-for-gpt-6-3-astra-gray-scale-release-and-r.md)。 / Filed [Folk detection method for GPT-6.3 Astra gray-scale release and real-world test vs Neon](./sources/articles/folk-detection-method-for-gpt-6-3-astra-gray-scale-release-and-r.md).
+
+* **创建 / Creation**: 归档 [注疏 · Gloss](./sources/articles/gloss-x-post-grok-sidekick.md)。 / Filed [Gloss: X Post Grok Sidekick](./sources/articles/gloss-x-post-grok-sidekick.md).
+
+* **创建 / Creation**: 归档 [开源 Chrome 插件「注疏」在 X 帖旁嵌入 Grok 分屏对话](./sources/articles/open-source-chrome-extension-zhushu-embeds-grok-split-screen-cha.md)。 / Filed [Open-source Chrome extension "Zhushu" embeds Grok split-screen chat beside X posts](./sources/articles/open-source-chrome-extension-zhushu-embeds-grok-split-screen-cha.md).
+
+* **创建 / Creation**: 归档 [世界首个45秒单次生成视频模型获内测资格](./sources/articles/world-s-first-45-second-single-shot-video-model-gains-internal-t.md)。 / Filed [World's First 45-Second Single-Shot Video Model Gains Internal Testing Access](./sources/articles/world-s-first-45-second-single-shot-video-model-gains-internal-t.md).
+
+* **创建 / Creation**: 归档 [秦红缨 AI 生成片段与提示词调整](./sources/articles/qin-hongying-ai-generated-clip-and-prompt-adjustment.md)。 / Filed [Qin Hongying AI-Generated Clip and Prompt Adjustment](./sources/articles/qin-hongying-ai-generated-clip-and-prompt-adjustment.md).
+
+* **创建 / Creation**: 归档 [省凳：深圳大排档上的广东记忆与发展符号](./sources/articles/provincial-stool-guangdong-memory-and-shenzhen-development-symbo.md)。 / Filed [Provincial Stool: Guangdong Memory and Shenzhen Development Symbol at Street Stalls](./sources/articles/provincial-stool-guangdong-memory-and-shenzhen-development-symbo.md).
+
+* **创建 / Creation**: 归档 [在 Macbook 上本地运行 Qwen4-35B 量化版的选型提问](./sources/articles/inquiry-on-selecting-a-quantized-qwen4-35b-build-for-local-macbo.md)。 / Filed [Inquiry on selecting a quantized Qwen4-35B build for local Macbook execution](./sources/articles/inquiry-on-selecting-a-quantized-qwen4-35b-build-for-local-macbo.md).
+
+* **创建 / Creation**: 归档 [实测 Qwen4-35B-A3B 本地部署组合：Splash + UD-Q4_K_M + DFlash2](./sources/articles/tested-qwen4-35b-a3b-local-deployment-combo-splash-ud-q4-k-m-dfl.md)。 / Filed [Tested Qwen4-35B-A3B Local Deployment Combo: Splash + UD-Q4_K_M + DFlash2](./sources/articles/tested-qwen4-35b-a3b-local-deployment-combo-splash-ud-q4-k-m-dfl.md).
+
+* **创建 / Creation**: 归档 [Antigravity Orchestrator 与 Swarm（蜂巢模式）使用对比](./sources/articles/antigravity-orchestrator-vs-swarm-hive-mode-usage-comparison.md)。 / Filed [Antigravity Orchestrator vs Swarm (Hive Mode) Usage Comparison](./sources/articles/antigravity-orchestrator-vs-swarm-hive-mode-usage-comparison.md).
+
+* **创建 / Creation**: 归档 [对着源码看完，他还是不换 Pi：微软 Freehand 与 Pi Agent 的三个取舍](./sources/articles/still-not-switching-to-pi-after-reading-the-source-three-trade-o.md)。 / Filed [Still Not Switching to Pi After Reading the Source: Three Trade-offs Between Microsoft Freehand and Pi Agent](./sources/articles/still-not-switching-to-pi-after-reading-the-source-three-trade-o.md).
+
+* **创建 / Creation**: 归档 [顶级 Agent 团队都在给智能体删工具：微软 Freehand 只留一个 Bash](./sources/articles/top-agent-teams-are-removing-tools-from-agents-microsoft-freehan.md)。 / Filed [Top Agent Teams Are Removing Tools from Agents: Microsoft Freehand Keeps Only One Bash](./sources/articles/top-agent-teams-are-removing-tools-from-agents-microsoft-freehan.md).
+
+* **创建 / Creation**: 归档 [阶跃星辰张祥雨解读 Step 5 架构：92 层深网、SWA 选型与 RL 局限](./sources/articles/xiangyu-zhang-of-stepstar-explains-step-5-architecture-92-layer.md)。 / Filed [Xiangyu Zhang of StepStar Explains Step 5 Architecture: 92-Layer Deep Network, SWA Selection, and RL Limits](./sources/articles/xiangyu-zhang-of-stepstar-explains-step-5-architecture-92-layer.md).
+
+* **创建 / Creation**: 归档 [纳德拉反驳 Dario「数据中心天才论」：微软实战多模型编排降本增效](./sources/articles/nadella-counters-dario-s-genius-in-a-datacenter-microsoft-s-mult.md)。 / Filed [Nadella Counters Dario's 'Genius in a Datacenter': Microsoft's Multi-Model Orchestration Cuts Costs](./sources/articles/nadella-counters-dario-s-genius-in-a-datacenter-microsoft-s-mult.md).
+
+* **创建 / Creation**: 归档 [黑石「八九十」人才观拿来问 Agent：你的智能体是几分？](./sources/articles/blackstone-s-8-9-10-talent-view-applied-to-agents-what-score-is.md)。 / Filed [Blackstone's "8-9-10" Talent View Applied to Agents: What Score Is Your Agent?](./sources/articles/blackstone-s-8-9-10-talent-view-applied-to-agents-what-score-is.md).
+
+* **创建 / Creation**: 归档 [MFlashKV：加速器直连 NVMe SSD 的 4 KiB 块 I/O 库](./sources/articles/mflashkv-accelerator-direct-nvme-ssd-4-kib-block-i-o-library.md)。 / Filed [MFlashKV: Accelerator Direct NVMe SSD 4 KiB Block I/O Library](./sources/articles/mflashkv-accelerator-direct-nvme-ssd-4-kib-block-i-o-library.md).
+
+* **创建 / Creation**: 归档 [MiniMax 开源 MFlashKV，将 KV 缓存下放至 SSD 以匹配 HBM 推理延迟](./sources/articles/minimax-open-sources-mflashkv-offloading-kv-cache-to-ssd-to-matc.md)。 / Filed [MiniMax open-sources MFlashKV, offloading KV cache to SSD to match HBM inference latency](./sources/articles/minimax-open-sources-mflashkv-offloading-kv-cache-to-ssd-to-matc.md).
+
+* **创建 / Creation**: 归档 [yetone 称一直在用 Pi + Neon，效果不错](./sources/articles/yetone-says-they-have-been-using-pi-neon-with-good-results.md)。 / Filed [yetone says they have been using Pi + Neon with good results](./sources/articles/yetone-says-they-have-been-using-pi-neon-with-good-results.md).
+
+* **创建 / Creation**: 归档 [先算单测拦回归数，再删贡献最低的单测](./sources/articles/count-regressions-caught-by-each-unit-test-then-delete-the-lowes.md)。 / Filed [Count regressions caught by each unit test, then delete the lowest-contribution tests](./sources/articles/count-regressions-caught-by-each-unit-test-then-delete-the-lowes.md).
+
+* **创建 / Creation**: 归档 [AI与密码学危机始末](./sources/articles/the-beginning-and-end-of-the-ai-and-cryptography-crisis.md)。 / Filed [The Beginning and End of the AI and Cryptography Crisis](./sources/articles/the-beginning-and-end-of-the-ai-and-cryptography-crisis.md).
+
+* **创建 / Creation**: 归档 [按 Rex 演示思路做 Codepilot 循环虚焦界面动画](./sources/articles/codepilot-looping-bokeh-ui-animation-based-on-rex-demo-approach.md)。 / Filed [Codepilot Looping Bokeh UI Animation Based on Rex Demo Approach](./sources/articles/codepilot-looping-bokeh-ui-animation-based-on-rex-demo-approach.md).
+
+* **创建 / Creation**: 归档 [点评 GPT-6.3 传闻时，他把 Neon 的位置也说清楚了](./sources/articles/when-commenting-on-gpt-6-3-rumors-he-also-clarified-neon-s-posit.md)。 / Filed [When commenting on GPT-6.3 rumors, he also clarified Neon's position](./sources/articles/when-commenting-on-gpt-6-3-rumors-he-also-clarified-neon-s-posit.md).
+
+* **创建 / Creation**: 归档 [两句软件工程名言在 AI 时代仍然适用](./sources/articles/two-software-engineering-maxims-still-apply-in-the-ai-era.md)。 / Filed [Two Software Engineering Maxims Still Apply in the AI Era](./sources/articles/two-software-engineering-maxims-still-apply-in-the-ai-era.md).
+
 * **创建 / Creation**: 归档 [AGY CLI 的 1M 上下文与权限状态栏配置](./sources/articles/agy-cli-1m-context-and-permission-status-line-configuration.md)。 / Filed [AGY CLI 1M Context and Permission/Status-Line Configuration](./sources/articles/agy-cli-1m-context-and-permission-status-line-configuration.md).
 
 * **创建 / Creation**: 归档 [软件工厂建议：保持系统理解，先规划但不过度规划](./sources/articles/software-factory-advice-maintain-system-understanding-plan-but-d.md)。 / Filed [Software factory advice: maintain system understanding, plan but don't overplan](./sources/articles/software-factory-advice-maintain-system-understanding-plan-but-d.md).

@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agents-md-token-efficiency.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/code-over-spec.md",
+    "topics/agent-skill-authoring.md"
+  ],
+  "selection_reasons": {
+    "topics/agents-md-token-efficiency.md": "帖文核心对象为 AGENTS.md 等项目指令文件，与该主题的 Token 效率与指令精简直接相关。",
+    "topics/context-engineering-for-agents.md": "帖文讨论哪些文本值得占用 Agent 上下文窗口，属于上下文工程范畴。",
+    "topics/code-over-spec.md": "帖文主张用可执行代码、类型和测试替代非结构化规格文本，与“代码重于规格”主题一致。",
+    "topics/agent-skill-authoring.md": "帖文明确提到审计“技能”文件，与 Agent Skill 编写主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文核心对象为 AGENTS.md 等项目指令文件，与该主题的 Token 效率与指令精简直接相关。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文讨论哪些文本值得占用 Agent 上下文窗口，属于上下文工程范畴。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "帖文主张用可执行代码、类型和测试替代非结构化规格文本，与“代码重于规格”主题一致。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文明确提到审计“技能”文件，与 Agent Skill 编写主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 上 @servasyy_ai 对 @poteto 发布的提示词的中文转译，未核实“年度最佳”等主张，已在摘要中用“帖文称”标注。"
+}

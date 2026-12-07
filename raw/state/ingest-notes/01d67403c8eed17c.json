@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/design-to-code-byo-subscriptions.md",
+    "topics/ux-dx-and-ax.md",
+    "topics/agentic-video-editing.md"
+  ],
+  "selection_reasons": {
+    "topics/design-to-code-byo-subscriptions.md": "涉及设计与代码/界面实现的结合，与产品界面演示动画制作相关",
+    "topics/ux-dx-and-ax.md": "界面动画属于用户体验与开发者体验范畴，与 UX/DX/AX 主题相近",
+    "topics/agentic-video-editing.md": "涉及视频/动画制作与智能体辅助编辑，与演示动画制作工具方法相关"
+  },
+  "topics": [
+    {
+      "path": "topics/design-to-code-byo-subscriptions.md",
+      "action": "unchanged",
+      "reason": "涉及设计与代码/界面实现的结合，与产品界面演示动画制作相关"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "界面动画属于用户体验与开发者体验范畴，与 UX/DX/AX 主题相近"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "涉及视频/动画制作与智能体辅助编辑，与演示动画制作工具方法相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "主条目聚焦 Codepilot 界面演示动画；fetched markdown 中还附带一条关于个人网站 guizang.ai 的 Dec 6 动态，未将其作为独立主题。"
+}

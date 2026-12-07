@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/ai-code-vs-messy-code-double-standard.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/reuse-before-write.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-code-vs-messy-code-double-standard.md": "帖文涉及 AI 生成单元测试的质量与保留决策，与 AI 代码质量议题相关。",
+    "topics/tasks-confidently-handed-to-ai.md": "帖文质疑是否继续让 AI 写单元测试，属于可交给 AI 的任务边界讨论。",
+    "topics/agent-scaled-engineering.md": "帖文建议由 Agent 统计单测拦回归数以辅助工程清理决策。",
+    "topics/reuse-before-write.md": "清理低贡献单测符合在新增前先评估现有资产的精简原则。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-code-vs-messy-code-double-standard.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 生成单元测试的质量与保留决策，与 AI 代码质量议题相关。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "帖文质疑是否继续让 AI 写单元测试，属于可交给 AI 的任务边界讨论。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖文建议由 Agent 统计单测拦回归数以辅助工程清理决策。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "清理低贡献单测符合在新增前先评估现有资产的精简原则。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

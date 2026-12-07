@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T12:09:29.444Z",
+  "url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
+  "slug": "d540dc983a9e36d2",
+  "content_hash": "b78906c9dcd162c888a86d338162110e24b530bb5bd094c18327d44a483c62d7",
+  "source": {
+    "path": "sources/articles/sov-omni-1-mini-model-card.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/pure-speech-full-duplex.md",
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "SOV-Omni-1-Mini 为 Hugging Face 上的开放模型，与本地开放助手模型主题相关"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "该模型属于开放权重发布，与开放权重前沿模型主题相关"
+    },
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "合集名为“语音对语音”，与纯语音全双工主题最贴近"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/pure-speech-full-duplex.md": "合集名为“语音对语音”，与纯语音全双工主题最贴近",
+    "topics/local-open-assistant-models.md": "SOV-Omni-1-Mini 为 Hugging Face 上的开放模型，与本地开放助手模型主题相关",
+    "topics/open-weight-frontier-models.md": "该模型属于开放权重发布，与开放权重前沿模型主题相关"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/sov-omni-1-mini-model-card.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/pure-speech-full-duplex.md",
+      "topics/local-open-assistant-models.md",
+      "topics/open-weight-frontier-models.md"
+    ],
+    "selection_reasons": {
+      "topics/pure-speech-full-duplex.md": "合集名为“语音对语音”，与纯语音全双工主题最贴近",
+      "topics/local-open-assistant-models.md": "SOV-Omni-1-Mini 为 Hugging Face 上的开放模型，与本地开放助手模型主题相关",
+      "topics/open-weight-frontier-models.md": "该模型属于开放权重发布，与开放权重前沿模型主题相关"
+    },
+    "notes": "原始抓取内容极简，仅包含合集标题与模型页标识，未披露模型参数、能力或许可证等细节，故摘要与要点仅限页面可见信息。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/sov-omni-1-mini-model-card.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
