@@ -1,3 +1,7 @@
+## 2026-12-08
+
+* **创建 / Creation**: 归档 [Anthropic 工程师如何把想法变成 AI Agent](./sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md)。 / Filed [How Anthropic's engineers turn ideas into AI agents](./sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md).
+
 ## 2026-12-07
 
 * **创建 / Creation**: 归档 [本地模型：从0到1小白入门科普](./sources/articles/local-models-a-beginner-s-guide-from-zero-to-one.md)。 / Filed [Local Models: A Beginner's Guide from Zero to One](./sources/articles/local-models-a-beginner-s-guide-from-zero-to-one.md).

@@ -25,6 +25,8 @@ The visitor entry is rendered by the site home component. The OKF knowledge dire
 
 ### Source 与 Topic / Sources and topics
 
+- [Anthropic 工程师如何把想法变成 AI Agent / How Anthropic's engineers turn ideas into AI agents](./sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md) — Anthropic 前置部署工程师（FDE）团队公开的企业 Agent 落地方法论：五阶段 13 步，从用例筛选、ARD 与验收标准，到 evals、hillclimb、production shadow mode、go/no-go 与上线后维护。 / Anthropic's forward deployed engineering (FDE) team shares its enterprise agent playbook: five phases and 13 steps, from use-case screening, the ARD, and acceptance criteria to evals, hillclimbing, production shadow mode, go/no-go, and post-launch maintenance.
+
 - [本地模型：从0到1小白入门科普 / Local Models: A Beginner's Guide from Zero to One](./sources/articles/local-models-a-beginner-s-guide-from-zero-to-one.md) — 一篇面向新手的本地大模型入门科普，讲解本地与云端模型的区别、量化、模型命名及选型建议。 / A beginner's guide to local large models, explaining the differences between local and cloud models, quantization, model naming, and selection advice.
 
 - [Orca 接入 Grok Build，低端模型即可检索 X 信息 / Orca integrates Grok Build; even the lowest model can retrieve X information](./sources/articles/orca-integrates-grok-build-even-the-lowest-model-can-retrieve-x.md) — 铁柱AGI 称 Orca 已接入 Grok Build，选最低模型也能检索 X 信息，手机端体验良好，稍后将发布保姆级教程。 / Tiezhu AGI says Orca has integrated Grok Build; even the lowest model can retrieve X information, with good mobile experience, and a step-by-step tutorial is coming.

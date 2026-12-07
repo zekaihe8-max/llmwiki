@@ -21,9 +21,12 @@ sources:
   - id: aliyun-ai-agent-handbook
     resource: https://github.com/aliyun/ai-agent-handbook
     title: AI Agent Handbook
+  - id: anthropic-engineers-turn-ideas-into-ai-agents
+    resource: https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents
+    title: "How Anthropic's engineers turn ideas into AI agents"
 generated:
-  by: codex/gpt-6
-  at: 2026-10-30T20:16:19+08:00
+  by: box-agent/ingest-lint-promotion
+  at: 2026-12-08T00:20:21+08:00
 ---
 
 # 公司级 Agent Harness 五原语
@@ -64,6 +67,10 @@ Scope: this is one company’s internal-practice summary and product-recipe clai
 
 Adjacent but different cuts, so not folded into existing Topics: [Agent identity and platform-held keys](./agent-identity-platform-keys.md) is the commercial “whoever runs the agent acquires identity firms / holds the keys” story, not runtime OBO vs fixed-credential design; [Personal-agent cloud env: backup, isolation, and schedule checks](./personal-agent-cloud-env-pitfalls.md) is personal-assistant schedule misses and shared-host risk, not ambient/cron as a company-harness primitive; [Multi-harness routing infra ≠ personal-assistant dispatch](./multi-harness-router-vs-personal-dispatch.md) separates many-bases-on-one-API from personal dispatch, not a single company’s multiplayer five primitives; [AI-native companies](./ai-native-companies.md) asks whether a firm is AI-native from founding, without spelling harness components. [Agent-scaled engineering](./agent-scaled-engineering.md) is how teams win when agents write most code—neighbor to a company engineering agent such as OpenSWE, but this page’s main thread is multiplayer harness infrastructure primitives. [Four infra gaps for large multiagent systems](./multiagent-infra-four-problems.md) is the open four-gap platform agenda at thousand-agent scale—adjacent to this recipe cut.
 
+[Anthropic 工程师如何把想法变成 AI Agent](../sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md) 从企业交付侧补上了「贯穿生产生命周期的验证与治理」这一层：平台部分按源系统拆 MCP 服务器、围绕任务设计工具，runtime 需处理隔离、凭据与网络访问，并配齐容器生命周期、会话状态与可观测性，首个 Agent 之后同一业务单元复用平台；治理部分则是书面验收标准（关键错误清单、人在回路检查点、读写权限）、基于生产快照的 golden dataset 与 held-out 集、hillclimb、production shadow mode、证据化的 go/no-go，以及上线后由指定负责人做抽样 QA、每次变更（含模型升级）跑回归 evals、对漂移与单例成本告警。这是 Anthropic FDE 团队的方法论建议，不是可靠性或成本的实测基准。[^anthropic-engineers-turn-ideas-into-ai-agents]
+
+[How Anthropic's engineers turn ideas into AI agents](../sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md) fills in the "validation and governance across the production lifecycle" layer from the enterprise-delivery side: on the platform, MCP servers grouped per source system with tools designed around tasks, a runtime that handles isolation, credentials, and network access, plus container lifecycle, session state, and observability, reused by later agents in the same business unit; on governance, written acceptance criteria (critical-error list, human-in-the-loop checkpoints, entitlements), a golden dataset from production snapshots plus a held-out set, hillclimbing, production shadow mode, an evidence-based go/no-go, and after launch a named owner running sampled QA, regression evals on every change including model upgrades, and alerts on drift and cost per case. This is the Anthropic FDE team's methodology advice, not a measured reliability or cost benchmark.[^anthropic-engineers-turn-ideas-into-ai-agents]
+
 ## 矛盾与变化 / Contradictions
 
 暂无。 / None yet.
@@ -73,6 +80,7 @@ Adjacent but different cuts, so not folded into existing Topics: [Agent identity
 - Source: [Harrison Chase 谈公司级 Harness 五原语](../sources/articles/hwchase17-company-harness.md)
 - Source: [宝玉转述 Lesse：上千 Agent 仍缺四道基建题](../sources/articles/dotey-lesse-multiagent-four-infra.md)
 - Source: [邵萌谈 LangChain Content Studio 四个月实践](../sources/articles/shao-meng-langchain-content-studio.md)
+- Source: [Anthropic 工程师如何把想法变成 AI Agent](../sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md)
 - Topic: [多智能体四道基建题](./multiagent-infra-four-problems.md)
 - Topic: [Agent 身份与平台握钥](./agent-identity-platform-keys.md)
 - Topic: [个人 Agent 云环境的备份、隔离与定时检查](./personal-agent-cloud-env-pitfalls.md)
@@ -89,3 +97,4 @@ Adjacent but different cuts, so not folded into existing Topics: [Agent identity
 [^shao-meng-aliyun-ai-agent-handbook]: Meng Shao on Alibaba Cloud’s AI Agent Handbook
 
 [^aliyun-ai-agent-handbook]: AI Agent Handbook
+[^anthropic-engineers-turn-ideas-into-ai-agents]: How Anthropic's engineers turn ideas into AI agents

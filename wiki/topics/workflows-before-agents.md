@@ -39,9 +39,12 @@ sources:
   - id: ayi-qingshang-waigua
     resource: https://github.com/ayi-ai/qingshang-waigua
     title: qingshang-waigua open-source repository
+  - id: anthropic-engineers-turn-ideas-into-ai-agents
+    resource: https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents
+    title: "How Anthropic's engineers turn ideas into AI agents"
 generated:
-  by: cursor-agent/composer-2.5
-  at: 2026-10-29T21:12:00+08:00
+  by: box-agent/ingest-lint-promotion
+  at: 2026-12-08T00:20:21+08:00
 ---
 
 # 工作流优先于智能体
@@ -61,6 +64,10 @@ For this wiki, filing a Source or a Topic is a workflow. Read the article, write
 本页依据的文章是 [Building effective agents](../sources/articles/anthropic-building-effective-agents.md) 与 [LLM Wiki](../sources/articles/karpathy-llm-wiki.md)。编译层如何组织见 [LLM-maintained wiki](./llm-maintained-wiki.md)。
 
 The articles this page draws on are [Building effective agents](../sources/articles/anthropic-building-effective-agents.md) and [LLM Wiki](../sources/articles/karpathy-llm-wiki.md). How the compiled layer is organized is [LLM-maintained wiki](./llm-maintained-wiki.md).
+
+[Anthropic 工程师如何把想法变成 AI Agent](../sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md) 把「先用更简单的方案」落成企业用例筛选的第一道检查点：在界定 Agent 之前，先问现成 Claude 产品、ML 模型（预测）、OR 求解器（优化）、确定性代码或单次 API 调用是否更合适，并逐步判断流程——规则写得清的步骤就写代码。文章指出一种常见失败：为一项写下规则后其实完全确定的工作去造 Agent。只有排除这些后，才用编排、判断、可引导、输出可核验、可定义等技术面与业务价值、量与频次、容错等商业面清单决定是否造 Agent。[^anthropic-engineers-turn-ideas-into-ai-agents]
+
+[How Anthropic's engineers turn ideas into AI agents](../sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md) turns "start with something simpler" into the first enterprise prioritization checkpoint: before scoping an agent, ask whether an existing Claude product, an ML model (prediction), an OR solver (optimization), deterministic code, or a single API call fits better, and judge the process step by step—write code where rules suffice. It names a common failure: building an agent for work that turns out to be fully deterministic once someone writes the rules down. Only then does a checklist of technical shape (orchestration, judgment, steerability, verifiable output, definability) and commercial shape (business value, volume and frequency, error tolerance, and more) decide whether to build an agent.[^anthropic-engineers-turn-ideas-into-ai-agents]
 
 ## 矛盾与变化 / Contradictions
 
@@ -133,6 +140,7 @@ Karpathy's gist is the other tension. He wants the LLM to own wiki maintenance, 
 - Source: [小墨暴论 Grok Bot 是 Hermes Agent 上位替代](../sources/articles/xiaomovps-grok-bot-over-hermes-hot-take.md)
 - Source: [0xlangeai on Ayi’s Opus 5.5 open-source “EQ plug-in” from an NVC Skill](../sources/articles/0xlangeai-qingshang-waigua-nvc-skill.md)
 - Source: [qingshang-waigua open-source repository](../sources/articles/ayi-qingshang-waigua.md)
+- Source: [Anthropic 工程师如何把想法变成 AI Agent](../sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md)
 - Topic: [LLM-maintained wiki](./llm-maintained-wiki.md)
 - Topic: [Agent-scaled engineering](./agent-scaled-engineering.md)
 - Topic: [Ontology-driven observability](./ontology-driven-observability.md)
@@ -149,3 +157,4 @@ Karpathy's gist is the other tension. He wants the LLM to own wiki maintenance, 
 [^xiaomovps-grok-bot-over-hermes-hot-take]: Xiaomo’s hot take that Grok Bot supersedes Hermes Agent
 [^0xlangeai-qingshang-waigua-nvc-skill]: 0xlangeai on Ayi’s Opus 5.5 open-source EQ plug-in from an NVC Skill
 [^ayi-qingshang-waigua]: qingshang-waigua open-source repository
+[^anthropic-engineers-turn-ideas-into-ai-agents]: How Anthropic's engineers turn ideas into AI agents

@@ -1,0 +1,66 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T16:20:21.849Z",
+  "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+  "slug": "ef0258c6c89b6058",
+  "content_hash": "f85f709d61bf03b0b7d8354db36f62e181126673a93ed8d1c786aa58965d6642",
+  "source": {
+    "path": "sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/workflows-before-agents.md",
+    "topics/company-agent-harness.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/ai-eval-work-record-gateway.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "update",
+      "reason": "第 1 步先排除确定性代码、ML、OR 求解器、单次 API 调用等更简单方案，是「工作流优先于智能体」的企业筛选清单；补一段证据。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "update",
+      "reason": "文中 MCP 服务器、沙箱 runtime、可观测性与 evals/shadow mode/回滚/负责人构成的生产生命周期治理，直接补充该主题的「验证与治理」层。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "相邻主题：企业业务流程 Agent 交付闭环与「Agent 写大部分代码时的工程团队打法」不同线，只做 Related 链接，不改正文。"
+    },
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "编译模型初选；该主题讲平台收购评测公司争夺干活记录入口，与本文 evals 方法论不对口，改写时移除链接，不改正文。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/workflows-before-agents.md": "第 1 步先排除确定性代码、ML、OR 求解器、单次 API 调用等更简单方案，是「工作流优先于智能体」的企业筛选清单；补一段证据。",
+    "topics/company-agent-harness.md": "文中 MCP 服务器、沙箱 runtime、可观测性与 evals/shadow mode/回滚/负责人构成的生产生命周期治理，直接补充该主题的「验证与治理」层。",
+    "topics/agent-scaled-engineering.md": "相邻主题：企业业务流程 Agent 交付闭环与「Agent 写大部分代码时的工程团队打法」不同线，只做 Related 链接，不改正文。",
+    "topics/ai-eval-work-record-gateway.md": "编译模型初选；该主题讲平台收购评测公司争夺干活记录入口，与本文 evals 方法论不对口，改写时移除链接，不改正文。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md",
+    "topics/workflows-before-agents.md",
+    "topics/company-agent-harness.md"
+  ],
+  "agent_notes": {
+    "topics_consulted": [
+      "topics/workflows-before-agents.md",
+      "topics/company-agent-harness.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/ai-eval-work-record-gateway.md"
+    ],
+    "notes": "OpenRouter free-model compile (Super VL after ERNIE SSL EOF) filed a thin Source; box agent rewrote Source in place from the frozen snapshot, updated two Topics, re-ran lintFiling (0 errors) and wrote this record."
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
