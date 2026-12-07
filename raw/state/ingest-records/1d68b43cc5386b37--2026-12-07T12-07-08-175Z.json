@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T12:07:08.175Z",
+  "url": "https://x.com/0xlangeai/status/2129881628835279150",
+  "slug": "1d68b43cc5386b37",
+  "content_hash": "cba65e8892d1952e0ef532df25644d33ca994511759f2c8fc479cbae3985b149",
+  "source": {
+    "path": "sources/articles/grok-bot-official-best-practices-deep-dive-29-guides-across-9-te.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/company-agent-harness.md",
+    "topics/agentic-video-editing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文章包含企业级安全治理手册、三级权限、强制审批与 OpenTelemetry 审计日志，与算力与治理主题相近。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章研发章节披露单人单月合入 2000+ PR、云端编码 Agent 从 15 个拉到 200+ 个，属智能体规模化工程实践。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章专章拆解 Grok Bot 视频剪辑指南，Whisper/SyncNet/FFmpeg/Remotion 代码剪辑与智能体视频剪辑主题相近。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "文章拆解团队 Bot 协作、总管调度、内部效能工具搭建，与公司级 Agent Harness 主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "文章研发章节披露单人单月合入 2000+ PR、云端编码 Agent 从 15 个拉到 200+ 个，属智能体规模化工程实践。",
+    "topics/agent-compute-and-governance.md": "文章包含企业级安全治理手册、三级权限、强制审批与 OpenTelemetry 审计日志，与算力与治理主题相近。",
+    "topics/company-agent-harness.md": "文章拆解团队 Bot 协作、总管调度、内部效能工具搭建，与公司级 Agent Harness 主题相近。",
+    "topics/agentic-video-editing.md": "文章专章拆解 Grok Bot 视频剪辑指南，Whisper/SyncNet/FFmpeg/Remotion 代码剪辑与智能体视频剪辑主题相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/grok-bot-official-best-practices-deep-dive-29-guides-across-9-te.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-scaled-engineering.md",
+      "topics/agent-compute-and-governance.md",
+      "topics/company-agent-harness.md",
+      "topics/agentic-video-editing.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-scaled-engineering.md": "文章研发章节披露单人单月合入 2000+ PR、云端编码 Agent 从 15 个拉到 200+ 个，属智能体规模化工程实践。",
+      "topics/agent-compute-and-governance.md": "文章包含企业级安全治理手册、三级权限、强制审批与 OpenTelemetry 审计日志，与算力与治理主题相近。",
+      "topics/company-agent-harness.md": "文章拆解团队 Bot 协作、总管调度、内部效能工具搭建，与公司级 Agent Harness 主题相近。",
+      "topics/agentic-video-editing.md": "文章专章拆解 Grok Bot 视频剪辑指南，Whisper/SyncNet/FFmpeg/Remotion 代码剪辑与智能体视频剪辑主题相近。"
+    },
+    "notes": "所有数据与主张均源自所提供文章，未引入外部事实或 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/grok-bot-official-best-practices-deep-dive-29-guides-across-9-te.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

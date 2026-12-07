@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T11:56:29.026Z",
+  "url": "https://x.com/xiaomovps/status/2129738913648677324",
+  "slug": "dc8833fd6ab498b5",
+  "content_hash": "6e37fd3c4fb2db7649746f70292b58232245fd2f9d7dd1ce8bf7dfe06beaae2f",
+  "source": {
+    "path": "sources/articles/antigravity-orchestrator-vs-swarm-hive-mode-usage-comparison.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-swarms-cyber-defense.md",
+    "topics/fold-subagents-into-main-loop.md",
+    "topics/multiagent-infra-four-problems.md",
+    "topics/coding-agent-token-saving-tooling.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-swarms-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "目录中直接包含 Agent Swarm 品类，与帖文 Swarm 部分主题最贴近。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "涉及编程 Agent 省 Token 工具与开销，对应 Orchestrator 节省额度的论点。"
+    },
+    {
+      "path": "topics/fold-subagents-into-main-loop.md",
+      "action": "unchanged",
+      "reason": "涉及子 Agent 并入主循环，与 Swarm 多 Worker 机制相关。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "多智能体基建问题，与 Orchestrator/Swarm 的编排与并行机制相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-swarms-cyber-defense.md": "目录中直接包含 Agent Swarm 品类，与帖文 Swarm 部分主题最贴近。",
+    "topics/fold-subagents-into-main-loop.md": "涉及子 Agent 并入主循环，与 Swarm 多 Worker 机制相关。",
+    "topics/multiagent-infra-four-problems.md": "多智能体基建问题，与 Orchestrator/Swarm 的编排与并行机制相关。",
+    "topics/coding-agent-token-saving-tooling.md": "涉及编程 Agent 省 Token 工具与开销，对应 Orchestrator 节省额度的论点。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/antigravity-orchestrator-vs-swarm-hive-mode-usage-comparison.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-swarms-cyber-defense.md",
+      "topics/fold-subagents-into-main-loop.md",
+      "topics/multiagent-infra-four-problems.md",
+      "topics/coding-agent-token-saving-tooling.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-swarms-cyber-defense.md": "目录中直接包含 Agent Swarm 品类，与帖文 Swarm 部分主题最贴近。",
+      "topics/fold-subagents-into-main-loop.md": "涉及子 Agent 并入主循环，与 Swarm 多 Worker 机制相关。",
+      "topics/multiagent-infra-four-problems.md": "多智能体基建问题，与 Orchestrator/Swarm 的编排与并行机制相关。",
+      "topics/coding-agent-token-saving-tooling.md": "涉及编程 Agent 省 Token 工具与开销，对应 Orchestrator 节省额度的论点。"
+    },
+    "notes": "所有主张均来源于 X 帖文，未引用外部事实；未创建新主题，全部标记 unchanged。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/antigravity-orchestrator-vs-swarm-hive-mode-usage-comparison.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

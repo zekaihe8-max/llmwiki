@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T11:57:00.047Z",
+  "url": "https://x.com/vista8/status/2129762449935192224",
+  "slug": "50858f2c9528f4a0",
+  "content_hash": "f000fe859fd7b5758e197936e5eefb886e80a57f8e5afff9ae8601efa01f3064",
+  "source": {
+    "path": "sources/articles/tested-qwen4-35b-a3b-local-deployment-combo-splash-ud-q4-k-m-dfl.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/community-evals-vs-score-hype.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "文中比较多种推理引擎并选择最匹配组合，涉及模型渠道与引擎取舍。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "作者强调“实测”多种引擎，而非仅依赖公开榜单，符合社区实测取证导向。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "部署方案需审计 GPU 显存上限并根据剩余内存设定不触发 Swap 的参数，关联消费级算力受限场景。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "帖文聚焦本地运行开放权重模型 Qwen4-35B-A3B，与本地开放助手模型主题直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "帖文聚焦本地运行开放权重模型 Qwen4-35B-A3B，与本地开放助手模型主题直接相关。",
+    "topics/agent-model-channel-tradeoffs.md": "文中比较多种推理引擎并选择最匹配组合，涉及模型渠道与引擎取舍。",
+    "topics/gpu-ai-compute-unlock.md": "部署方案需审计 GPU 显存上限并根据剩余内存设定不触发 Swap 的参数，关联消费级算力受限场景。",
+    "topics/community-evals-vs-score-hype.md": "作者强调“实测”多种引擎，而非仅依赖公开榜单，符合社区实测取证导向。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/tested-qwen4-35b-a3b-local-deployment-combo-splash-ud-q4-k-m-dfl.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/local-open-assistant-models.md",
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/community-evals-vs-score-hype.md"
+    ],
+    "selection_reasons": {
+      "topics/local-open-assistant-models.md": "帖文聚焦本地运行开放权重模型 Qwen4-35B-A3B，与本地开放助手模型主题直接相关。",
+      "topics/agent-model-channel-tradeoffs.md": "文中比较多种推理引擎并选择最匹配组合，涉及模型渠道与引擎取舍。",
+      "topics/gpu-ai-compute-unlock.md": "部署方案需审计 GPU 显存上限并根据剩余内存设定不触发 Swap 的参数，关联消费级算力受限场景。",
+      "topics/community-evals-vs-score-hype.md": "作者强调“实测”多种引擎，而非仅依赖公开榜单，符合社区实测取证导向。"
+    },
+    "notes": "来源为 X 用户 @vista8 于 2026-12-07 发布的帖文，未引用文章外事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/tested-qwen4-35b-a3b-local-deployment-combo-splash-ud-q4-k-m-dfl.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

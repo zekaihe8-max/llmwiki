@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T11:48:58.271Z",
+  "url": "https://x.com/Khazix0918/status/2129766608050815467",
+  "slug": "aef3131edfc927eb",
+  "content_hash": "d22b2404e5349865b2f4afc58258df4bc3be723eb19173e2a9735d8e4c1b865c",
+  "source": {
+    "path": "sources/articles/the-beginning-and-end-of-the-ai-and-cryptography-crisis.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/llm-formal-verification.md",
+    "topics/confidential-computing-cloud-ai.md",
+    "topics/cyber-research-models-without-jailbreak.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/confidential-computing-cloud-ai.md",
+      "action": "unchanged",
+      "reason": "文章讨论公钥加密、HTTPS、云基础设施安全与机密通信，与机密计算及云端AI安全相关。"
+    },
+    {
+      "path": "topics/cyber-research-models-without-jailbreak.md",
+      "action": "unchanged",
+      "reason": "帖文围绕AI实验室发现密码学弱点的安全研究事件，与网安研究模型选型相关。"
+    },
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "文中提到Anthropic的论文配套Lean形式化证明，与LLM形式化验证主题直接相关。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "文章探讨AI可能破解现有密码体系的技术滥用与长期安全关切，与技术滥用关切的连续性相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/llm-formal-verification.md": "文中提到Anthropic的论文配套Lean形式化证明，与LLM形式化验证主题直接相关。",
+    "topics/confidential-computing-cloud-ai.md": "文章讨论公钥加密、HTTPS、云基础设施安全与机密通信，与机密计算及云端AI安全相关。",
+    "topics/cyber-research-models-without-jailbreak.md": "帖文围绕AI实验室发现密码学弱点的安全研究事件，与网安研究模型选型相关。",
+    "topics/tech-misuse-concern-continuity.md": "文章探讨AI可能破解现有密码体系的技术滥用与长期安全关切，与技术滥用关切的连续性相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/the-beginning-and-end-of-the-ai-and-cryptography-crisis.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/llm-formal-verification.md",
+      "topics/confidential-computing-cloud-ai.md",
+      "topics/cyber-research-models-without-jailbreak.md",
+      "topics/tech-misuse-concern-continuity.md"
+    ],
+    "selection_reasons": {
+      "topics/llm-formal-verification.md": "文中提到Anthropic的论文配套Lean形式化证明，与LLM形式化验证主题直接相关。",
+      "topics/confidential-computing-cloud-ai.md": "文章讨论公钥加密、HTTPS、云基础设施安全与机密通信，与机密计算及云端AI安全相关。",
+      "topics/cyber-research-models-without-jailbreak.md": "帖文围绕AI实验室发现密码学弱点的安全研究事件，与网安研究模型选型相关。",
+      "topics/tech-misuse-concern-continuity.md": "文章探讨AI可能破解现有密码体系的技术滥用与长期安全关切，与技术滥用关切的连续性相关。"
+    },
+    "notes": "所有主张均基于所提供的X帖文/文章内容，未引入外部事实或URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/the-beginning-and-end-of-the-ai-and-cryptography-crisis.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

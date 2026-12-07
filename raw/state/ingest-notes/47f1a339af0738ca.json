@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/grok-bot-x-api-substitute.md",
+    "topics/grok-bot-x-intel-defense-not-post.md",
+    "topics/mobile-agent-dev-full-chain.md",
+    "topics/agent-native-web-search.md"
+  ],
+  "selection_reasons": {
+    "topics/grok-bot-x-api-substitute.md": "直接讨论以 Grok Bot 内置额度桥接 Agent 查 X，与帖文提出的替代方案最相关。",
+    "topics/grok-bot-x-intel-defense-not-post.md": "涉及 Grok Bot 对 X 的管控与使用边界，与帖文语境相近。",
+    "topics/mobile-agent-dev-full-chain.md": "帖文提及手机端体验，与移动端 Agent 开发全链路主题相关。",
+    "topics/agent-native-web-search.md": "帖文核心是通过模型检索 X 信息，与面向 Agent 的联网搜索相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/grok-bot-x-api-substitute.md",
+      "action": "unchanged",
+      "reason": "直接讨论以 Grok Bot 内置额度桥接 Agent 查 X，与帖文提出的替代方案最相关。"
+    },
+    {
+      "path": "topics/grok-bot-x-intel-defense-not-post.md",
+      "action": "unchanged",
+      "reason": "涉及 Grok Bot 对 X 的管控与使用边界，与帖文语境相近。"
+    },
+    {
+      "path": "topics/mobile-agent-dev-full-chain.md",
+      "action": "unchanged",
+      "reason": "帖文提及手机端体验，与移动端 Agent 开发全链路主题相关。"
+    },
+    {
+      "path": "topics/agent-native-web-search.md",
+      "action": "unchanged",
+      "reason": "帖文核心是通过模型检索 X 信息，与面向 Agent 的联网搜索相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于帖文，未独立核实；日期与浏览数为帖文显示内容。"
+}

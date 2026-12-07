@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/community-evals-vs-score-hype.md",
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/ai-eval-work-record-gateway.md"
+  ],
+  "selection_reasons": {
+    "topics/community-evals-vs-score-hype.md": "帖文属于社区实测与模型对比，涉及非官方评测与刷分碰瓷语境。",
+    "topics/pro-vs-flash-model-strategy.md": "内容涉及不同模型档位（Astra 与 Neon）的定位与对齐。",
+    "topics/ai-eval-work-record-gateway.md": "帖文给出了具体的模型切换判断方法与评测记录。"
+  },
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "帖文属于社区实测与模型对比，涉及非官方评测与刷分碰瓷语境。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "内容涉及不同模型档位（Astra 与 Neon）的定位与对齐。"
+    },
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "帖文给出了具体的模型切换判断方法与评测记录。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "原文在“其实 Neon”处截断，后续内容不可得。"
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T12:16:09.785Z",
+  "url": "https://github.com/google-deepmind/formal-papers",
+  "slug": "23a23dc42140f6b1",
+  "content_hash": "7a8a90b50608be2105a95c2301f63b90589087a6a5a181331ef2bf641f6b20ff",
+  "source": {
+    "path": "sources/articles/google-deepmind-formal-papers-paperlib-lean-formalization-reposi.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/llm-formal-verification.md",
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/reuse-before-write.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "项目涉及科研论文的 AI 自动形式化与科研实践适配，包括作者反馈与差异报告机制。"
+    },
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "文章核心是 Lean 4 机器检查形式化与 AI 生成证明，直接对应 LLM 形式化验证主题。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "PaperLib 定位为可复用定义、结构与定理的共享库，体现先复用再编写的库构建理念。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/llm-formal-verification.md": "文章核心是 Lean 4 机器检查形式化与 AI 生成证明，直接对应 LLM 形式化验证主题。",
+    "topics/ai-peer-review-science-adaptation.md": "项目涉及科研论文的 AI 自动形式化与科研实践适配，包括作者反馈与差异报告机制。",
+    "topics/reuse-before-write.md": "PaperLib 定位为可复用定义、结构与定理的共享库，体现先复用再编写的库构建理念。"
+  },
+  "files_changed": [
+    "sources/articles/google-deepmind-formal-papers-paperlib-lean-formalization-reposi.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/llm-formal-verification.md",
+      "topics/ai-peer-review-science-adaptation.md",
+      "topics/reuse-before-write.md"
+    ],
+    "selection_reasons": {
+      "topics/llm-formal-verification.md": "文章核心是 Lean 4 机器检查形式化与 AI 生成证明，直接对应 LLM 形式化验证主题。",
+      "topics/ai-peer-review-science-adaptation.md": "项目涉及科研论文的 AI 自动形式化与科研实践适配，包括作者反馈与差异报告机制。",
+      "topics/reuse-before-write.md": "PaperLib 定位为可复用定义、结构与定理的共享库，体现先复用再编写的库构建理念。"
+    },
+    "notes": "来源为 GitHub 仓库 README，未引用外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "sources/articles/google-deepmind-formal-papers-paperlib-lean-formalization-reposi.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

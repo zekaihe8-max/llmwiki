@@ -1,0 +1,74 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T12:16:09.649Z",
+  "url": "https://x.com/0xLogicrw/status/2129843949816991856",
+  "slug": "fab434aca2383a84",
+  "content_hash": "76ffc6a1ef6d51d449e3bb1787330df0443b5a16ad7b9e3bbb3c3d3d01667324",
+  "source": {
+    "path": "sources/articles/nadella-counters-dario-s-genius-in-a-datacenter-microsoft-s-mult.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/cloud-auto-model-routing.md",
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/lab-inference-serving-cost-efficiency.md",
+    "topics/pro-vs-flash-model-strategy.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "GitHub Copilot Fusion 与联合利华案例均展示面向 Agent 的模型渠道取舍与成本权衡"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "文章核心讲微软按需跨模型自动编排，直接对应云平台 Auto 跨模型路由主题"
+    },
+    {
+      "path": "topics/lab-inference-serving-cost-efficiency.md",
+      "action": "unchanged",
+      "reason": "文中详细给出单任务 token 与美元成本对比，体现大厂推理成本效率被低估的实证"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "轻量模型处理简单任务、旗舰模型仅用于难任务，正是 Pro 与 Flash 分层策略的生产级落地"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/cloud-auto-model-routing.md": "文章核心讲微软按需跨模型自动编排，直接对应云平台 Auto 跨模型路由主题",
+    "topics/agent-model-channel-tradeoffs.md": "GitHub Copilot Fusion 与联合利华案例均展示面向 Agent 的模型渠道取舍与成本权衡",
+    "topics/lab-inference-serving-cost-efficiency.md": "文中详细给出单任务 token 与美元成本对比，体现大厂推理成本效率被低估的实证",
+    "topics/pro-vs-flash-model-strategy.md": "轻量模型处理简单任务、旗舰模型仅用于难任务，正是 Pro 与 Flash 分层策略的生产级落地"
+  },
+  "files_changed": [
+    "sources/articles/nadella-counters-dario-s-genius-in-a-datacenter-microsoft-s-mult.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/cloud-auto-model-routing.md",
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/lab-inference-serving-cost-efficiency.md",
+      "topics/pro-vs-flash-model-strategy.md"
+    ],
+    "selection_reasons": {
+      "topics/cloud-auto-model-routing.md": "文章核心讲微软按需跨模型自动编排，直接对应云平台 Auto 跨模型路由主题",
+      "topics/agent-model-channel-tradeoffs.md": "GitHub Copilot Fusion 与联合利华案例均展示面向 Agent 的模型渠道取舍与成本权衡",
+      "topics/lab-inference-serving-cost-efficiency.md": "文中详细给出单任务 token 与美元成本对比，体现大厂推理成本效率被低估的实证",
+      "topics/pro-vs-flash-model-strategy.md": "轻量模型处理简单任务、旗舰模型仅用于难任务，正是 Pro 与 Flash 分层策略的生产级落地"
+    },
+    "notes": "Source is a Chinese X post summarizing Nadella's article; all metrics and quotes attributed to the post ('帖文称'). Original Nadella article URL included in post: https://x.com/satyanadella/status/2129601701812592963",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "sources/articles/nadella-counters-dario-s-genius-in-a-datacenter-microsoft-s-mult.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

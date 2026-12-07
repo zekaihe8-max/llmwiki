@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-07T11:59:17.342Z",
+  "url": "https://x.com/vista8/status/2129872930733748275",
+  "slug": "acc0cf621be35fc9",
+  "content_hash": "503c7f098954c41f55317eb1b82df4f94cd0716f2c68ee69a6b584e2548746f6",
+  "source": {
+    "path": "sources/articles/qin-hongying-ai-generated-clip-and-prompt-adjustment.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/agentic-video-editing.md",
+    "topics/image-generation-pose-reference-libraries.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "内容关于复刻视频与 AI 生成剪辑，与智能体视频剪辑主题相近"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 生成媒体片段与提示词调整，属于 AI 辅助剪辑与媒体笔记范畴"
+    },
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "用户提及练武耍帅与武器更换，涉及生图姿势参考与质量边界"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-assisted-clipping-and-notes.md": "帖文涉及 AI 生成媒体片段与提示词调整，属于 AI 辅助剪辑与媒体笔记范畴",
+    "topics/agentic-video-editing.md": "内容关于复刻视频与 AI 生成剪辑，与智能体视频剪辑主题相近",
+    "topics/image-generation-pose-reference-libraries.md": "用户提及练武耍帅与武器更换，涉及生图姿势参考与质量边界"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/qin-hongying-ai-generated-clip-and-prompt-adjustment.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/agentic-video-editing.md",
+      "topics/image-generation-pose-reference-libraries.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-assisted-clipping-and-notes.md": "帖文涉及 AI 生成媒体片段与提示词调整，属于 AI 辅助剪辑与媒体笔记范畴",
+      "topics/agentic-video-editing.md": "内容关于复刻视频与 AI 生成剪辑，与智能体视频剪辑主题相近",
+      "topics/image-generation-pose-reference-libraries.md": "用户提及练武耍帅与武器更换，涉及生图姿势参考与质量边界"
+    },
+    "notes": "所有主题均采用现有条目，action 为 unchanged；未引入文章以外的事实或 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/qin-hongying-ai-generated-clip-and-prompt-adjustment.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

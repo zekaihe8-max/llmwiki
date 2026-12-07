@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/interactive-world-models.md",
+    "topics/ai-assisted-clipping-and-notes.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "帖文核心是AI视频生成与多镜头硬切，与智能体视频剪辑主题直接相关。",
+    "topics/interactive-world-models.md": "长时单次视频生成模型属于世界模型前沿方向，与实时交互世界模型主题相关。",
+    "topics/ai-assisted-clipping-and-notes.md": "多素材拼装与媒体输出属于AI辅助剪辑与媒体笔记范畴。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文核心是AI视频生成与多镜头硬切，与智能体视频剪辑主题直接相关。"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "长时单次视频生成模型属于世界模型前沿方向，与实时交互世界模型主题相关。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "多素材拼装与媒体输出属于AI辅助剪辑与媒体笔记范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均来源于X帖文，未独立核实；未创建新话题。"
+}

@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/harness-comparison-beyond-tokens.md",
+    "topics/loose-web-agent-harness-plugins.md",
+    "topics/multi-harness-router-vs-personal-dispatch.md",
+    "topics/company-agent-harness.md"
+  ],
+  "selection_reasons": {
+    "topics/harness-comparison-beyond-tokens.md": "帖文涉及不同 Harness 中工具组合的使用体验，与 Harness 对比主题相关。",
+    "topics/loose-web-agent-harness-plugins.md": "提到 other harness，与宽松网页管控下的 Agent Harness 插件主题相近。",
+    "topics/multi-harness-router-vs-personal-dispatch.md": "涉及多 Harness 路由与个人助手派活的语境，与帖文中 Harness 使用场景相关。",
+    "topics/company-agent-harness.md": "属于 Agent Harness 类目，与帖文提及的 Harness 使用场景相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "帖文涉及不同 Harness 中工具组合的使用体验，与 Harness 对比主题相关。"
+    },
+    {
+      "path": "topics/loose-web-agent-harness-plugins.md",
+      "action": "unchanged",
+      "reason": "提到 other harness，与宽松网页管控下的 Agent Harness 插件主题相近。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "涉及多 Harness 路由与个人助手派活的语境，与帖文中 Harness 使用场景相关。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "属于 Agent Harness 类目，与帖文提及的 Harness 使用场景相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅基于 fetched markdown 提取，未引入点赞与收藏等未在正文中显示的数据。"
+}

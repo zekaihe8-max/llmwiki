@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/computer-use.md",
+    "topics/agent-home-platform-control.md",
+    "topics/simulation-ready-open-3d-assets.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "selection_reasons": {
+    "topics/computer-use.md": "AI 控制打印机喷头属于计算机/设备使用场景，最接近该主题。",
+    "topics/agent-home-platform-control.md": "智能体直接操控物理设备与帖文中 AI 驱动 3D 打印机的思路相关。",
+    "topics/simulation-ready-open-3d-assets.md": "涉及 3D 打印与三维造形，与开放三维资产主题有一定交集。",
+    "topics/local-open-assistant-models.md": "AI 控制硬件可联系到机器人小模型与本地助手场景。"
+  },
+  "topics": [
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "AI 控制打印机喷头属于计算机/设备使用场景，最接近该主题。"
+    },
+    {
+      "path": "topics/agent-home-platform-control.md",
+      "action": "unchanged",
+      "reason": "智能体直接操控物理设备与帖文中 AI 驱动 3D 打印机的思路相关。"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "涉及 3D 打印与三维造形，与开放三维资产主题有一定交集。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "AI 控制硬件可联系到机器人小模型与本地助手场景。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "没有现有主题直接覆盖 AI 驱动 3D 打印或纺织制造，因此选取最接近的智能体设备控制与 3D 资产主题，均保持 unchanged。"
+}

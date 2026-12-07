@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/code-over-spec.md",
+    "topics/software-factory.md",
+    "topics/ai-code-vs-messy-code-double-standard.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/code-over-spec.md": "都属于软件工程经验法则，与帖中两句编程格言主题相近。",
+    "topics/software-factory.md": "属于软件工程方法论范畴，与帖中讨论的工程格言相关。",
+    "topics/ai-code-vs-messy-code-double-standard.md": "涉及 AI 时代代码质量与工程实践，与“AI 时代也适用”相关。",
+    "topics/workflows-before-agents.md": "强调先让流程跑通再优化，与“先跑起来，再跑对，再跑快”理念相通。"
+  },
+  "topics": [
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "都属于软件工程经验法则，与帖中两句编程格言主题相近。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "属于软件工程方法论范畴，与帖中讨论的工程格言相关。"
+    },
+    {
+      "path": "topics/ai-code-vs-messy-code-double-standard.md",
+      "action": "unchanged",
+      "reason": "涉及 AI 时代代码质量与工程实践，与“AI 时代也适用”相关。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "强调先让流程跑通再优化，与“先跑起来，再跑对，再跑快”理念相通。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}
