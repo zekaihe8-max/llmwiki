@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:49:32.031Z",
+  "url": "https://x.com/oran_ge/status/2130087857398464706",
+  "slug": "3c3d86157b6669af",
+  "content_hash": "ae02e66507848aa2de12fa663852c3f428d2a473c535e9d52b763315f2db79f2",
+  "source": {
+    "path": "sources/articles/three-new-ai-unicorns-emerge-in-china-this-year-all-taking-the-n.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/agentic-ai-foundation.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/ai-eval-work-record-gateway.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "语用科技明确主打数字加物理世界 Agent，与智能体基础相关。"
+    },
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "UniPat AI 专门给大模型造合成数据、出 benchmark，涉及评测工作。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "文章聚焦三家新成立的 AI 独角兽，属于 AI 原生公司范畴。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "Naive AI 在 9 月底开源了 Naive-N0.5-Flash 模型。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "文章聚焦三家新成立的 AI 独角兽，属于 AI 原生公司范畴。",
+    "topics/agentic-ai-foundation.md": "语用科技明确主打数字加物理世界 Agent，与智能体基础相关。",
+    "topics/open-weight-frontier-models.md": "Naive AI 在 9 月底开源了 Naive-N0.5-Flash 模型。",
+    "topics/ai-eval-work-record-gateway.md": "UniPat AI 专门给大模型造合成数据、出 benchmark，涉及评测工作。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/three-new-ai-unicorns-emerge-in-china-this-year-all-taking-the-n.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-native-companies.md",
+      "topics/agentic-ai-foundation.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/ai-eval-work-record-gateway.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-native-companies.md": "文章聚焦三家新成立的 AI 独角兽，属于 AI 原生公司范畴。",
+      "topics/agentic-ai-foundation.md": "语用科技明确主打数字加物理世界 Agent，与智能体基础相关。",
+      "topics/open-weight-frontier-models.md": "Naive AI 在 9 月底开源了 Naive-N0.5-Flash 模型。",
+      "topics/ai-eval-work-record-gateway.md": "UniPat AI 专门给大模型造合成数据、出 benchmark，涉及评测工作。"
+    },
+    "notes": "点赞与收藏数以抓取的文章 markdown 为准（284 赞、180 收藏），标题提示中的 179 收藏未采用，以免引入未在正文出现的数字。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/three-new-ai-unicorns-emerge-in-china-this-year-all-taking-the-n.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

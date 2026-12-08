@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:54:45.822Z",
+  "url": "https://x.com/vista8/status/2130193714769506401",
+  "slug": "c95e2c087f7f020b",
+  "content_hash": "63be4a6fbcfacc029e1167697acb9adb292af25f59702e84fd6a097f72620417",
+  "source": {
+    "path": "sources/articles/first-free-ios-app-qmreader-launches-available-only-to-overseas.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-product-self-rec-amplify.md",
+    "topics/reading-app-iphone-duo-adaptation.md",
+    "topics/html-image-fun-knowledge-learning.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-product-self-rec-amplify.md",
+      "action": "unchanged",
+      "reason": "帖文是开发者对自家首款 AI 应用的公开自荐与宣发，与该主题高度相关。"
+    },
+    {
+      "path": "topics/html-image-fun-knowledge-learning.md",
+      "action": "unchanged",
+      "reason": "AI 资讯聚合可归入趣味知识学习类产品范畴，主题相近，但文章未涉及 HTML 与生图细节，故保持不变。"
+    },
+    {
+      "path": "topics/reading-app-iphone-duo-adaptation.md",
+      "action": "unchanged",
+      "reason": "QMreader 属资讯阅读类应用，与阅读应用主题相近，但文中未提及 iPhone Duo，故不做新增或修改。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-product-self-rec-amplify.md": "帖文是开发者对自家首款 AI 应用的公开自荐与宣发，与该主题高度相关。",
+    "topics/reading-app-iphone-duo-adaptation.md": "QMreader 属资讯阅读类应用，与阅读应用主题相近，但文中未提及 iPhone Duo，故不做新增或修改。",
+    "topics/html-image-fun-knowledge-learning.md": "AI 资讯聚合可归入趣味知识学习类产品范畴，主题相近，但文章未涉及 HTML 与生图细节，故保持不变。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/first-free-ios-app-qmreader-launches-available-only-to-overseas.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-product-self-rec-amplify.md",
+      "topics/reading-app-iphone-duo-adaptation.md",
+      "topics/html-image-fun-knowledge-learning.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-product-self-rec-amplify.md": "帖文是开发者对自家首款 AI 应用的公开自荐与宣发，与该主题高度相关。",
+      "topics/reading-app-iphone-duo-adaptation.md": "QMreader 属资讯阅读类应用，与阅读应用主题相近，但文中未提及 iPhone Duo，故不做新增或修改。",
+      "topics/html-image-fun-knowledge-learning.md": "AI 资讯聚合可归入趣味知识学习类产品范畴，主题相近，但文章未涉及 HTML 与生图细节，故保持不变。"
+    },
+    "notes": "所有事实仅来源于提供的 X 帖文 markdown，未引用外部链接或未在文中出现的数据。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/first-free-ios-app-qmreader-launches-available-only-to-overseas.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

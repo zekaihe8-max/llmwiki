@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:45:31.094Z",
+  "url": "https://x.com/dotey/status/2130185003959021891",
+  "slug": "d465813ff13d18b7",
+  "content_hash": "98f049c55d841ea7c08811568354420a956b742f3e2fca5d064485981d6d3ffe",
+  "source": {
+    "path": "sources/articles/local-knowledge-base-retrieval-recommends-google-embeddinggemma.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/gpu-ai-compute-unlock.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "涉及 AI 辅助的剪藏与笔记，与本地知识库构建场景相近"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "关注消费级设备上的 AI 算力，与普通 Mac 运行模型的讨论相关"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "讨论本地运行的开放模型，与在 Mac 上部署 EmbeddingGemma 2 最为相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "讨论本地运行的开放模型，与在 Mac 上部署 EmbeddingGemma 2 最为相关",
+    "topics/ai-assisted-clipping-and-notes.md": "涉及 AI 辅助的剪藏与笔记，与本地知识库构建场景相近",
+    "topics/gpu-ai-compute-unlock.md": "关注消费级设备上的 AI 算力，与普通 Mac 运行模型的讨论相关"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/local-knowledge-base-retrieval-recommends-google-embeddinggemma.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/local-open-assistant-models.md",
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/gpu-ai-compute-unlock.md"
+    ],
+    "selection_reasons": {
+      "topics/local-open-assistant-models.md": "讨论本地运行的开放模型，与在 Mac 上部署 EmbeddingGemma 2 最为相关",
+      "topics/ai-assisted-clipping-and-notes.md": "涉及 AI 辅助的剪藏与笔记，与本地知识库构建场景相近",
+      "topics/gpu-ai-compute-unlock.md": "关注消费级设备上的 AI 算力，与普通 Mac 运行模型的讨论相关"
+    },
+    "notes": "未创建新主题，全部复用现有目录。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/local-knowledge-base-retrieval-recommends-google-embeddinggemma.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

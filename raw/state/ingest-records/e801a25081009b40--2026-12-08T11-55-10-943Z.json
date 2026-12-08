@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:55:10.943Z",
+  "url": "https://apps.apple.com/us/app/qmreader/id6809315860?l=zh-Hans-CN",
+  "slug": "e801a25081009b40",
+  "content_hash": "fe49579dcf90961f5a2e95a4484ead8db18e7b9c3a6fdc3f72d1ce092aefb1da",
+  "source": {
+    "path": "sources/articles/qmreader-chinese-long-form-translation-and-deep-reading.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/reading-app-iphone-duo-adaptation.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/ai-app-iphone-duo-adaptation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-app-iphone-duo-adaptation.md",
+      "action": "unchanged",
+      "reason": "QMReader 是面向 iPhone 的 AI 翻译/改写阅读应用，与 AI 应用适配 iPhone 话题相关。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "QMReader 提供摘录库、收藏和划选段落功能，与 AI 辅助剪藏与笔记相关。"
+    },
+    {
+      "path": "topics/reading-app-iphone-duo-adaptation.md",
+      "action": "unchanged",
+      "reason": "文章是 iPhone 阅读应用，与阅读应用适配话题最贴近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/reading-app-iphone-duo-adaptation.md": "文章是 iPhone 阅读应用，与阅读应用适配话题最贴近。",
+    "topics/ai-assisted-clipping-and-notes.md": "QMReader 提供摘录库、收藏和划选段落功能，与 AI 辅助剪藏与笔记相关。",
+    "topics/ai-app-iphone-duo-adaptation.md": "QMReader 是面向 iPhone 的 AI 翻译/改写阅读应用，与 AI 应用适配 iPhone 话题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/qmreader-chinese-long-form-translation-and-deep-reading.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/reading-app-iphone-duo-adaptation.md",
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/ai-app-iphone-duo-adaptation.md"
+    ],
+    "selection_reasons": {
+      "topics/reading-app-iphone-duo-adaptation.md": "文章是 iPhone 阅读应用，与阅读应用适配话题最贴近。",
+      "topics/ai-assisted-clipping-and-notes.md": "QMReader 提供摘录库、收藏和划选段落功能，与 AI 辅助剪藏与笔记相关。",
+      "topics/ai-app-iphone-duo-adaptation.md": "QMReader 是面向 iPhone 的 AI 翻译/改写阅读应用，与 AI 应用适配 iPhone 话题相关。"
+    },
+    "notes": "所有信息均来源于提供的 App Store 抓取页面，未引入外部事实或 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/qmreader-chinese-long-form-translation-and-deep-reading.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

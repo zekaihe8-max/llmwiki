@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:46:11.882Z",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2",
+  "slug": "651d5d4131fcec8a",
+  "content_hash": "e6a0d1aeb043e019b43bad95fd0fb1f1dbe13834306320b48df2e15cbab3ff74",
+  "source": {
+    "path": "sources/articles/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/programmable-edge-compute.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章聚焦端侧可运行的开源嵌入模型，与本地开放助手与小模型主题高度相关"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "EmbeddingGemma 2 以 Apache 2.0 开放权重发布，属于开放权重模型范畴"
+    },
+    {
+      "path": "topics/programmable-edge-compute.md",
+      "action": "unchanged",
+      "reason": "文中多次强调端侧推理、低延迟与离线检索，契合可编程边缘计算主题"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "文章聚焦端侧可运行的开源嵌入模型，与本地开放助手与小模型主题高度相关",
+    "topics/open-weight-frontier-models.md": "EmbeddingGemma 2 以 Apache 2.0 开放权重发布，属于开放权重模型范畴",
+    "topics/programmable-edge-compute.md": "文中多次强调端侧推理、低延迟与离线检索，契合可编程边缘计算主题"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/local-open-assistant-models.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/programmable-edge-compute.md"
+    ],
+    "selection_reasons": {
+      "topics/local-open-assistant-models.md": "文章聚焦端侧可运行的开源嵌入模型，与本地开放助手与小模型主题高度相关",
+      "topics/open-weight-frontier-models.md": "EmbeddingGemma 2 以 Apache 2.0 开放权重发布，属于开放权重模型范畴",
+      "topics/programmable-edge-compute.md": "文中多次强调端侧推理、低延迟与离线检索，契合可编程边缘计算主题"
+    },
+    "notes": "所有事实均来自提供的 Google 博客原文，未编造额外事实或链接。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

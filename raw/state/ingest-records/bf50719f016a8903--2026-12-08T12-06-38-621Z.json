@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T12:06:38.621Z",
+  "url": "https://x.com/op7418/status/2129976238332875052",
+  "slug": "bf50719f016a8903",
+  "content_hash": "6d30179af5139e60e3bad4914654ba888a6e04f06a094e22ac09b0cd7b6a657b",
+  "source": {
+    "path": "sources/articles/ji-meng-launches-alibaba-s-happywan-video-model.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/in-app-model-partnerships.md",
+    "topics/agentic-video-editing.md",
+    "topics/tools-building-own-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "HappyWan 是视频生成模型，与视频 AI 领域相关。"
+    },
+    {
+      "path": "topics/in-app-model-partnerships.md",
+      "action": "unchanged",
+      "reason": "即梦平台接入阿里模型属于应用内模型合作场景。"
+    },
+    {
+      "path": "topics/tools-building-own-models.md",
+      "action": "unchanged",
+      "reason": "即梦作为工具产品使用外部模型，而非强调自建模型。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/in-app-model-partnerships.md": "即梦平台接入阿里模型属于应用内模型合作场景。",
+    "topics/agentic-video-editing.md": "HappyWan 是视频生成模型，与视频 AI 领域相关。",
+    "topics/tools-building-own-models.md": "即梦作为工具产品使用外部模型，而非强调自建模型。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/ji-meng-launches-alibaba-s-happywan-video-model.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/in-app-model-partnerships.md",
+      "topics/agentic-video-editing.md",
+      "topics/tools-building-own-models.md"
+    ],
+    "selection_reasons": {
+      "topics/in-app-model-partnerships.md": "即梦平台接入阿里模型属于应用内模型合作场景。",
+      "topics/agentic-video-editing.md": "HappyWan 是视频生成模型，与视频 AI 领域相关。",
+      "topics/tools-building-own-models.md": "即梦作为工具产品使用外部模型，而非强调自建模型。"
+    },
+    "notes": "所有主张均引用自该 X 帖文，未独立核实即梦与 HappyWan 的合作细节。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/ji-meng-launches-alibaba-s-happywan-video-model.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

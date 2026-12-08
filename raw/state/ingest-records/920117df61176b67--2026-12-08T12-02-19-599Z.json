@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T12:02:19.599Z",
+  "url": "https://x.com/shao__meng/status/2130095128723255562",
+  "slug": "920117df61176b67",
+  "content_hash": "9913538ace2071eb300684382a63d47b1a3e1b487cbdb1e8240e29a457a250b5",
+  "source": {
+    "path": "sources/articles/google-and-kaggle-5-day-ai-evaluation-course-open-for-registrati.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "帖文聚焦 AI 评测（eval）的落地与记录，与该主题高度相关。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "课程强调可重复评测而非单纯刷分，呼应社区实测对抗刷分碰瓷的议题。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "课程涉及 Kaggle 公开 benchmark 与可复用 benchmark 沉淀，与公开榜单质量审查相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-eval-work-record-gateway.md": "帖文聚焦 AI 评测（eval）的落地与记录，与该主题高度相关。",
+    "topics/community-evals-vs-score-hype.md": "课程强调可重复评测而非单纯刷分，呼应社区实测对抗刷分碰瓷的议题。",
+    "topics/public-benchmark-quality-scrutiny.md": "课程涉及 Kaggle 公开 benchmark 与可复用 benchmark 沉淀，与公开榜单质量审查相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-and-kaggle-5-day-ai-evaluation-course-open-for-registrati.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-eval-work-record-gateway.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/public-benchmark-quality-scrutiny.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-eval-work-record-gateway.md": "帖文聚焦 AI 评测（eval）的落地与记录，与该主题高度相关。",
+      "topics/community-evals-vs-score-hype.md": "课程强调可重复评测而非单纯刷分，呼应社区实测对抗刷分碰瓷的议题。",
+      "topics/public-benchmark-quality-scrutiny.md": "课程涉及 Kaggle 公开 benchmark 与可复用 benchmark 沉淀，与公开榜单质量审查相关。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-and-kaggle-5-day-ai-evaluation-course-open-for-registrati.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

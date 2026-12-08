@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:50:08.991Z",
+  "url": "https://x.com/oran_ge/status/2130212617935622522",
+  "slug": "01b100b7d248123e",
+  "content_hash": "d8fd54a2363c0ab83d533edeecb92b5e9087a3be36d86b9504a9e8029e46e7c2",
+  "source": {
+    "path": "sources/articles/orange-ai-shares-self-used-prompt-in-the-way-you-think-is-most-b.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/calibrating-ai-guidance.md",
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/design-taste-led-linux-desktop-trial.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "涉及对 AI 引导与提示词的讨论，与分享自用提示词相关。"
+    },
+    {
+      "path": "topics/design-taste-led-linux-desktop-trial.md",
+      "action": "unchanged",
+      "reason": "涉及设计品味与审美，与文中模型审美论断相关。"
+    },
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "涉及生图与模型质量边界，与提示词及模型审美相关。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "涉及前沿模型，与文中提到的 Fable、Neon 及一线模型相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/calibrating-ai-guidance.md": "涉及对 AI 引导与提示词的讨论，与分享自用提示词相关。",
+    "topics/image-generation-pose-reference-libraries.md": "涉及生图与模型质量边界，与提示词及模型审美相关。",
+    "topics/open-weight-frontier-models.md": "涉及前沿模型，与文中提到的 Fable、Neon 及一线模型相关。",
+    "topics/design-taste-led-linux-desktop-trial.md": "涉及设计品味与审美，与文中模型审美论断相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/orange-ai-shares-self-used-prompt-in-the-way-you-think-is-most-b.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/calibrating-ai-guidance.md",
+      "topics/image-generation-pose-reference-libraries.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/design-taste-led-linux-desktop-trial.md"
+    ],
+    "selection_reasons": {
+      "topics/calibrating-ai-guidance.md": "涉及对 AI 引导与提示词的讨论，与分享自用提示词相关。",
+      "topics/image-generation-pose-reference-libraries.md": "涉及生图与模型质量边界，与提示词及模型审美相关。",
+      "topics/open-weight-frontier-models.md": "涉及前沿模型，与文中提到的 Fable、Neon 及一线模型相关。",
+      "topics/design-taste-led-linux-desktop-trial.md": "涉及设计品味与审美，与文中模型审美论断相关。"
+    },
+    "notes": "互动数以抓取页面可见数字为准（32、8、89、105），未采用标题提示中的 87 赞/103 收藏，以免与页面不符。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/orange-ai-shares-self-used-prompt-in-the-way-you-think-is-most-b.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:51:13.747Z",
+  "url": "https://x.com/turingou/status/2130216217697042522",
+  "slug": "5184939974097206",
+  "content_hash": "fafb7015f0a6ae69b19d8a2b7963bb6aff0cd62a304987cc212ee5a440958d43",
+  "source": {
+    "path": "sources/articles/shipkey-1-0-launches-on-app-store-his-26th-app-this-year.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-compute-and-governance.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/agent-identity-platform-keys.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文描述每日审批云环境中 Agent 权限，涉及智能体治理与人在回路。"
+    },
+    {
+      "path": "topics/agent-identity-platform-keys.md",
+      "action": "unchanged",
+      "reason": "使用 passkey、Face ID 签名及 Cloudflare 网关保管真密钥，属于 Agent 身份与平台握钥。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "文章聚焦云环境密钥隔离与短期令牌，属于个人 Agent 云环境安全与检查范畴。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "作者称今年第 26 款 App，体现高频软件产出与软件工厂式开发。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-compute-and-governance.md": "帖文描述每日审批云环境中 Agent 权限，涉及智能体治理与人在回路。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "文章聚焦云环境密钥隔离与短期令牌，属于个人 Agent 云环境安全与检查范畴。",
+    "topics/agent-identity-platform-keys.md": "使用 passkey、Face ID 签名及 Cloudflare 网关保管真密钥，属于 Agent 身份与平台握钥。",
+    "topics/software-factory.md": "作者称今年第 26 款 App，体现高频软件产出与软件工厂式开发。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/shipkey-1-0-launches-on-app-store-his-26th-app-this-year.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-compute-and-governance.md",
+      "topics/personal-agent-cloud-env-pitfalls.md",
+      "topics/agent-identity-platform-keys.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-compute-and-governance.md": "帖文描述每日审批云环境中 Agent 权限，涉及智能体治理与人在回路。",
+      "topics/personal-agent-cloud-env-pitfalls.md": "文章聚焦云环境密钥隔离与短期令牌，属于个人 Agent 云环境安全与检查范畴。",
+      "topics/agent-identity-platform-keys.md": "使用 passkey、Face ID 签名及 Cloudflare 网关保管真密钥，属于 Agent 身份与平台握钥。",
+      "topics/software-factory.md": "作者称今年第 26 款 App，体现高频软件产出与软件工厂式开发。"
+    },
+    "notes": "原文附官网 shipkey.dev、App Store 和 GitHub github.com/chekusu/shipkey 链接；界面显示浏览量 14.5K，互动数字为 9、10、102、68。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/shipkey-1-0-launches-on-app-store-his-26th-app-this-year.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

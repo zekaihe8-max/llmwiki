@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:59:20.779Z",
+  "url": "https://x.com/0xLogicrw/status/2130102810771681331",
+  "slug": "a5c8569fe809a6ef",
+  "content_hash": "201fd18a86ca48854c0ed8b5285ad44ead2716a81d6f4b3a6e03dea9389068ad",
+  "source": {
+    "path": "sources/articles/specifications-and-pricing-of-alibaba-s-happywan-video-generatio.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/image-generation-pose-reference-libraries.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章涉及视频生成与精准编辑能力，与智能体视频剪辑主题相近。"
+    },
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "文章详述 70 项多模态参考素材的构成，与生图参考库主题相近。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "文章对比标准版与 prime 版及竞品单价，与 Pro/Flash 模型策略主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章涉及视频生成与精准编辑能力，与智能体视频剪辑主题相近。",
+    "topics/pro-vs-flash-model-strategy.md": "文章对比标准版与 prime 版及竞品单价，与 Pro/Flash 模型策略主题相近。",
+    "topics/image-generation-pose-reference-libraries.md": "文章详述 70 项多模态参考素材的构成，与生图参考库主题相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/specifications-and-pricing-of-alibaba-s-happywan-video-generatio.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agentic-video-editing.md",
+      "topics/pro-vs-flash-model-strategy.md",
+      "topics/image-generation-pose-reference-libraries.md"
+    ],
+    "selection_reasons": {
+      "topics/agentic-video-editing.md": "文章涉及视频生成与精准编辑能力，与智能体视频剪辑主题相近。",
+      "topics/pro-vs-flash-model-strategy.md": "文章对比标准版与 prime 版及竞品单价，与 Pro/Flash 模型策略主题相近。",
+      "topics/image-generation-pose-reference-libraries.md": "文章详述 70 项多模态参考素材的构成，与生图参考库主题相近。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/specifications-and-pricing-of-alibaba-s-happywan-video-generatio.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

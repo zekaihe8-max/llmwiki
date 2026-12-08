@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:55:41.962Z",
+  "url": "https://x.com/vista8/status/2130213242823999893",
+  "slug": "3ee300c4310c23e7",
+  "content_hash": "1d924c269891d707b71f09d3dcef52199db90653ff2001aac126273754203bad",
+  "source": {
+    "path": "sources/articles/gemini-4-neon-converts-swift-qmreader-to-android-in-over-10-minu.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-assisted-os-port-wave.md",
+    "topics/reuse-before-write.md",
+    "topics/skills-stack-native-app-recreation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-os-port-wave.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 协助将 iOS Swift 应用移植/改造为安卓版，与 AI 协助的系统移植风潮主题相近。"
+    },
+    {
+      "path": "topics/reuse-before-write.md",
+      "action": "unchanged",
+      "reason": "用户强调“改造已有软件”而非从零编写，符合先复用再编写的主题。"
+    },
+    {
+      "path": "topics/skills-stack-native-app-recreation.md",
+      "action": "unchanged",
+      "reason": "将已有应用改造为安卓并美化，属于用 AI 技能复刻原生感 App 的范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-assisted-os-port-wave.md": "帖文涉及 AI 协助将 iOS Swift 应用移植/改造为安卓版，与 AI 协助的系统移植风潮主题相近。",
+    "topics/reuse-before-write.md": "用户强调“改造已有软件”而非从零编写，符合先复用再编写的主题。",
+    "topics/skills-stack-native-app-recreation.md": "将已有应用改造为安卓并美化，属于用 AI 技能复刻原生感 App 的范畴。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/gemini-4-neon-converts-swift-qmreader-to-android-in-over-10-minu.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-assisted-os-port-wave.md",
+      "topics/reuse-before-write.md",
+      "topics/skills-stack-native-app-recreation.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-assisted-os-port-wave.md": "帖文涉及 AI 协助将 iOS Swift 应用移植/改造为安卓版，与 AI 协助的系统移植风潮主题相近。",
+      "topics/reuse-before-write.md": "用户强调“改造已有软件”而非从零编写，符合先复用再编写的主题。",
+      "topics/skills-stack-native-app-recreation.md": "将已有应用改造为安卓并美化，属于用 AI 技能复刻原生感 App 的范畴。"
+    },
+    "notes": "所有主张均基于抓取的 X 帖文，未独立核实；下载链接与声明使用「帖文称」或限定表述。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/gemini-4-neon-converts-swift-qmreader-to-android-in-over-10-minu.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
