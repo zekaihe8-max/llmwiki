@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:48:07.955Z",
+  "url": "https://x.com/dotey/status/2130131316016554356",
+  "slug": "8c2de27bf74dfa7b",
+  "content_hash": "6fae7f15b1edbc78ad1e9c6699fac85a0bf00faacba1a85ea58a5b1494bc545c",
+  "source": {
+    "path": "sources/articles/someone-asked-neon-to-clean-up-half-the-code-ai-becomes-the-boss.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-code-vs-messy-code-double-standard.md",
+    "topics/enterprise-ai-digital-employee-headcount.md",
+    "topics/vibe-coding-memory-paradox.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-code-vs-messy-code-double-standard.md",
+      "action": "unchanged",
+      "reason": "文章提到 GPT 写了大量屎山代码，Neon 评估可削减近半代码，与 AI 代码质量双标主题相关。"
+    },
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "帖文将 AI 比作老板最喜欢的员工，涉及 AI 在组织中的员工角色与编制隐喻。"
+    },
+    {
+      "path": "topics/vibe-coding-memory-paradox.md",
+      "action": "unchanged",
+      "reason": "项目基本 100% 由 GPT 编写，属于 AI 辅助编程场景，与该主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-code-vs-messy-code-double-standard.md": "文章提到 GPT 写了大量屎山代码，Neon 评估可削减近半代码，与 AI 代码质量双标主题相关。",
+    "topics/enterprise-ai-digital-employee-headcount.md": "帖文将 AI 比作老板最喜欢的员工，涉及 AI 在组织中的员工角色与编制隐喻。",
+    "topics/vibe-coding-memory-paradox.md": "项目基本 100% 由 GPT 编写，属于 AI 辅助编程场景，与该主题相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/someone-asked-neon-to-clean-up-half-the-code-ai-becomes-the-boss.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-code-vs-messy-code-double-standard.md",
+      "topics/enterprise-ai-digital-employee-headcount.md",
+      "topics/vibe-coding-memory-paradox.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-code-vs-messy-code-double-standard.md": "文章提到 GPT 写了大量屎山代码，Neon 评估可削减近半代码，与 AI 代码质量双标主题相关。",
+      "topics/enterprise-ai-digital-employee-headcount.md": "帖文将 AI 比作老板最喜欢的员工，涉及 AI 在组织中的员工角色与编制隐喻。",
+      "topics/vibe-coding-memory-paradox.md": "项目基本 100% 由 GPT 编写，属于 AI 辅助编程场景，与该主题相近。"
+    },
+    "notes": "来源为 X 上 @dotey 的帖文，其中引用了 @tualatrix 关于 Neon 与 GPT 编写 Swift 项目的内容。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/someone-asked-neon-to-clean-up-half-the-code-ai-becomes-the-boss.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

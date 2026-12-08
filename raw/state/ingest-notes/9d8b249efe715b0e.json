@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/llm-formal-verification.md",
+    "topics/ai-peer-review-science-adaptation.md"
+  ],
+  "selection_reasons": {
+    "topics/llm-formal-verification.md": "文章重点涉及 Lean 形式化证明、sorry 占位符与 Mathlib 核验，直接对应该主题。",
+    "topics/ai-peer-review-science-adaptation.md": "文章描述 AI 辅助数学研究且结论尚未经外部核验，涉及 AI 科研实践与评审适配。"
+  },
+  "topics": [
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "文章重点涉及 Lean 形式化证明、sorry 占位符与 Mathlib 核验，直接对应该主题。"
+    },
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "文章描述 AI 辅助数学研究且结论尚未经外部核验，涉及 AI 科研实践与评审适配。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于帖文，尚未独立核验。"
+}

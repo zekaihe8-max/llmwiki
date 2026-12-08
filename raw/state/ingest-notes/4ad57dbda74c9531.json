@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/agent-auto-mode.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章详细介绍了如何编写、安装和验证 Agent Skill，与该主题高度相关。",
+    "topics/agent-skills-open-standard.md": "女娲基于开放的 Agent Skills 协议构建，直接对应该开放标准主题。",
+    "topics/agent-auto-mode.md": "女娲输入名字后自动完成调研、提炼与验证，体现智能体自动化工作流。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章详细介绍了如何编写、安装和验证 Agent Skill，与该主题高度相关。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "女娲基于开放的 Agent Skills 协议构建，直接对应该开放标准主题。"
+    },
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "女娲输入名字后自动完成调研、提炼与验证，体现智能体自动化工作流。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源仅为提供的 GitHub README 内容，未引用外部事实。"
+}

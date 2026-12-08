@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/ontology-driven-observability.md",
+    "topics/agent-skills-open-standard.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-eval-work-record-gateway.md": "文章核心是 LLM 应用评测入门与工作记录，与该主题直接相关",
+    "topics/ontology-driven-observability.md": "文中第一条强调 Trace 结构、observation 名称与类型，属可观测性范畴",
+    "topics/agent-skills-open-standard.md": "文中第二条提到 Langfuse Agent Skill 及开放 Agent Skills 标准"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "文章核心是 LLM 应用评测入门与工作记录，与该主题直接相关"
+    },
+    {
+      "path": "topics/ontology-driven-observability.md",
+      "action": "unchanged",
+      "reason": "文中第一条强调 Trace 结构、observation 名称与类型，属可观测性范畴"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "文中第二条提到 Langfuse Agent Skill 及开放 Agent Skills 标准"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "All claims are grounded in the fetched X post markdown; no URLs or facts beyond the article were invented."
+}

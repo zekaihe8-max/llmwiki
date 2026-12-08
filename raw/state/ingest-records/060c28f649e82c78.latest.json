@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:57:24.616Z",
+  "url": "https://x.com/xiaomovps/status/2130238560121020913",
+  "slug": "060c28f649e82c78",
+  "content_hash": "f07f887e3947bf06effb9bacccc07419a801aa3c131a39199d8d76b5a141f317",
+  "source": {
+    "path": "sources/articles/minimal-harness-searches-raw-logs-for-4-73-accuracy-beats-96-mem.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/context-engineering-for-agents.md",
+    "topics/long-conversation-default-compression.md",
+    "topics/vibe-coding-memory-paradox.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文核心在于 Agent 上下文工程与记忆检索方式，直接对应该主题。"
+    },
+    {
+      "path": "topics/long-conversation-default-compression.md",
+      "action": "unchanged",
+      "reason": "文章反对过早压缩长对话，主张保留原始日志，与该主题高度相关。"
+    },
+    {
+      "path": "topics/vibe-coding-memory-paradox.md",
+      "action": "unchanged",
+      "reason": "涉及记忆系统的悖论与“模型越强越少替它提前动脑子”的观点，可供参考。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/context-engineering-for-agents.md": "帖文核心在于 Agent 上下文工程与记忆检索方式，直接对应该主题。",
+    "topics/long-conversation-default-compression.md": "文章反对过早压缩长对话，主张保留原始日志，与该主题高度相关。",
+    "topics/vibe-coding-memory-paradox.md": "涉及记忆系统的悖论与“模型越强越少替它提前动脑子”的观点，可供参考。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/minimal-harness-searches-raw-logs-for-4-73-accuracy-beats-96-mem.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/context-engineering-for-agents.md",
+      "topics/long-conversation-default-compression.md",
+      "topics/vibe-coding-memory-paradox.md"
+    ],
+    "selection_reasons": {
+      "topics/context-engineering-for-agents.md": "帖文核心在于 Agent 上下文工程与记忆检索方式，直接对应该主题。",
+      "topics/long-conversation-default-compression.md": "文章反对过早压缩长对话，主张保留原始日志，与该主题高度相关。",
+      "topics/vibe-coding-memory-paradox.md": "涉及记忆系统的悖论与“模型越强越少替它提前动脑子”的观点，可供参考。"
+    },
+    "notes": "来源为 @xiaomovps 在 X 上的帖文，引用 hatchery.build 原文。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/minimal-harness-searches-raw-logs-for-4-73-accuracy-beats-96-mem.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

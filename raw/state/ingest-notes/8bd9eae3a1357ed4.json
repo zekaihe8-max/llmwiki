@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-skills-open-standard.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/unified-agent-resource-library.md",
+    "topics/multiagent-infra-four-problems.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skills-open-standard.md": "文中多次提及 Agent Skills 作为现有地基，且 Notion 创始人点名关心 Skills 互通。",
+    "topics/context-engineering-for-agents.md": "工作组核心议题为「上下文互操作」，与 Agent 上下文工程直接相关。",
+    "topics/unified-agent-resource-library.md": "文章讨论跨平台共享知识库、技能和文档，与跨 Agent 统一资源库主题相近。",
+    "topics/multiagent-infra-four-problems.md": "涉及多家厂商联合制定 Agent 基建与互操作规则，属多智能体基建范畴。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "文中多次提及 Agent Skills 作为现有地基，且 Notion 创始人点名关心 Skills 互通。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "工作组核心议题为「上下文互操作」，与 Agent 上下文工程直接相关。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "文章讨论跨平台共享知识库、技能和文档，与跨 Agent 统一资源库主题相近。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "涉及多家厂商联合制定 Agent 基建与互操作规则，属多智能体基建范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于提供的帖文 markdown，未引用外部事实；未创建新话题。"
+}

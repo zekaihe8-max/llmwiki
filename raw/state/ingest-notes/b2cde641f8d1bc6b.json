@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/ai-product-self-rec-amplify.md",
+    "topics/agent-model-channel-tradeoffs.md"
+  ],
+  "selection_reasons": {
+    "topics/podcast-ai-fine-transcription-close-reads.md": "帖文主要宣传播客新一期，与播客内容主题最贴近。",
+    "topics/ai-product-self-rec-amplify.md": "帖文中主持人自荐节目并说明非商单但正在招商，涉及产品自荐与主持人加热。",
+    "topics/agent-model-channel-tradeoffs.md": "帖文提及抖音 CLI 平台权限变动与多个 AI 模型/硬件，涉及模型渠道和平台取舍。"
+  },
+  "topics": [
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "帖文主要宣传播客新一期，与播客内容主题最贴近。"
+    },
+    {
+      "path": "topics/ai-product-self-rec-amplify.md",
+      "action": "unchanged",
+      "reason": "帖文中主持人自荐节目并说明非商单但正在招商，涉及产品自荐与主持人加热。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "帖文提及抖音 CLI 平台权限变动与多个 AI 模型/硬件，涉及模型渠道和平台取舍。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于推文原文，未引用外部事实。"
+}

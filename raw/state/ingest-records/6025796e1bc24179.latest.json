@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:52:20.143Z",
+  "url": "https://x.com/AlchainHust/status/2130090979533414764",
+  "slug": "6025796e1bc24179",
+  "content_hash": "ae1c944aca6209e6eb3ce8a8c43ee4652e902911bfa84b566661cf574120965c",
+  "source": {
+    "path": "sources/articles/enterprise-ai-transformation-s-tragedy-why-free-claude-code-memb.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/workflows-before-agents.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/harness-comparison-beyond-tokens.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中涉及Meta token排行榜、Uber预算耗尽与每人每月1500美元上限等算力治理细节。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "作者列出个人省token习惯，并提及Uber通过提示缓存等降低单位token成本。"
+    },
+    {
+      "path": "topics/harness-comparison-beyond-tokens.md",
+      "action": "unchanged",
+      "reason": "文章批评按token考核，主张看上线产出、缩短周期和减少返工。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "文章反复强调AI要作用于真正瓶颈并改造工作流，而非单纯发账号。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/workflows-before-agents.md": "文章反复强调AI要作用于真正瓶颈并改造工作流，而非单纯发账号。",
+    "topics/agent-compute-and-governance.md": "文中涉及Meta token排行榜、Uber预算耗尽与每人每月1500美元上限等算力治理细节。",
+    "topics/coding-agent-token-saving-tooling.md": "作者列出个人省token习惯，并提及Uber通过提示缓存等降低单位token成本。",
+    "topics/harness-comparison-beyond-tokens.md": "文章批评按token考核，主张看上线产出、缩短周期和减少返工。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/enterprise-ai-transformation-s-tragedy-why-free-claude-code-memb.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/workflows-before-agents.md",
+      "topics/agent-compute-and-governance.md",
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/harness-comparison-beyond-tokens.md"
+    ],
+    "selection_reasons": {
+      "topics/workflows-before-agents.md": "文章反复强调AI要作用于真正瓶颈并改造工作流，而非单纯发账号。",
+      "topics/agent-compute-and-governance.md": "文中涉及Meta token排行榜、Uber预算耗尽与每人每月1500美元上限等算力治理细节。",
+      "topics/coding-agent-token-saving-tooling.md": "作者列出个人省token习惯，并提及Uber通过提示缓存等降低单位token成本。",
+      "topics/harness-comparison-beyond-tokens.md": "文章批评按token考核，主张看上线产出、缩短周期和减少返工。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/enterprise-ai-transformation-s-tragedy-why-free-claude-code-memb.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

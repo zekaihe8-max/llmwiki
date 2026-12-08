@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T12:07:07.330Z",
+  "url": "https://github.com/alchaincyf/nuwa-skill",
+  "slug": "4ad57dbda74c9531",
+  "content_hash": "63c322a092994d86bcf4fd67ef5faba1996ec7cb8c92e43ca9eea6ffad2525bd",
+  "source": {
+    "path": "sources/articles/nuwa-skill-agent-skills-based-cognitive-framework-distillation-t.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/agent-auto-mode.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "女娲输入名字后自动完成调研、提炼与验证，体现智能体自动化工作流。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文章详细介绍了如何编写、安装和验证 Agent Skill，与该主题高度相关。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "女娲基于开放的 Agent Skills 协议构建，直接对应该开放标准主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文章详细介绍了如何编写、安装和验证 Agent Skill，与该主题高度相关。",
+    "topics/agent-skills-open-standard.md": "女娲基于开放的 Agent Skills 协议构建，直接对应该开放标准主题。",
+    "topics/agent-auto-mode.md": "女娲输入名字后自动完成调研、提炼与验证，体现智能体自动化工作流。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/nuwa-skill-agent-skills-based-cognitive-framework-distillation-t.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/agent-skills-open-standard.md",
+      "topics/agent-auto-mode.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "文章详细介绍了如何编写、安装和验证 Agent Skill，与该主题高度相关。",
+      "topics/agent-skills-open-standard.md": "女娲基于开放的 Agent Skills 协议构建，直接对应该开放标准主题。",
+      "topics/agent-auto-mode.md": "女娲输入名字后自动完成调研、提炼与验证，体现智能体自动化工作流。"
+    },
+    "notes": "来源仅为提供的 GitHub README 内容，未引用外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/nuwa-skill-agent-skills-based-cognitive-framework-distillation-t.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

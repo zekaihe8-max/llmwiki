@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:56:27.569Z",
+  "url": "https://x.com/vista8/status/2130111522676547926",
+  "slug": "b2cde641f8d1bc6b",
+  "content_hash": "3430aed622c1d5c4c5cdb6cadff47a8fe7b7f9f01b425a65f955a94c27f25c15",
+  "source": {
+    "path": "sources/articles/podcast-next-token-episode-13-launches-host-jokes-about-being-sl.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/ai-product-self-rec-amplify.md",
+    "topics/agent-model-channel-tradeoffs.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "帖文提及抖音 CLI 平台权限变动与多个 AI 模型/硬件，涉及模型渠道和平台取舍。"
+    },
+    {
+      "path": "topics/ai-product-self-rec-amplify.md",
+      "action": "unchanged",
+      "reason": "帖文中主持人自荐节目并说明非商单但正在招商，涉及产品自荐与主持人加热。"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "帖文主要宣传播客新一期，与播客内容主题最贴近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/podcast-ai-fine-transcription-close-reads.md": "帖文主要宣传播客新一期，与播客内容主题最贴近。",
+    "topics/ai-product-self-rec-amplify.md": "帖文中主持人自荐节目并说明非商单但正在招商，涉及产品自荐与主持人加热。",
+    "topics/agent-model-channel-tradeoffs.md": "帖文提及抖音 CLI 平台权限变动与多个 AI 模型/硬件，涉及模型渠道和平台取舍。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/podcast-next-token-episode-13-launches-host-jokes-about-being-sl.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/podcast-ai-fine-transcription-close-reads.md",
+      "topics/ai-product-self-rec-amplify.md",
+      "topics/agent-model-channel-tradeoffs.md"
+    ],
+    "selection_reasons": {
+      "topics/podcast-ai-fine-transcription-close-reads.md": "帖文主要宣传播客新一期，与播客内容主题最贴近。",
+      "topics/ai-product-self-rec-amplify.md": "帖文中主持人自荐节目并说明非商单但正在招商，涉及产品自荐与主持人加热。",
+      "topics/agent-model-channel-tradeoffs.md": "帖文提及抖音 CLI 平台权限变动与多个 AI 模型/硬件，涉及模型渠道和平台取舍。"
+    },
+    "notes": "所有主张均基于推文原文，未引用外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/podcast-next-token-episode-13-launches-host-jokes-about-being-sl.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

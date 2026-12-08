@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:58:32.077Z",
+  "url": "https://x.com/xiaomovps/status/2130117659266302244",
+  "slug": "4936e481cfe5ae01",
+  "content_hash": "ed3ba98e34a6aafad167a8ed9e03f393aee338be8034ce5c6884f3aa74ec0d5d",
+  "source": {
+    "path": "sources/articles/five-key-projects-of-pi-s-parent-company-earendil-from-model-gat.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-model-channel-tradeoffs.md",
+    "topics/cloud-auto-model-routing.md",
+    "topics/personal-agent-cloud-env-pitfalls.md",
+    "topics/agent-in-inbox.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-in-inbox.md",
+      "action": "unchanged",
+      "reason": "Lefos 通过邮件和 Telegram 为普通人提供 AI 助手，可抄送他人参与对话，符合 Agent 进收件箱。"
+    },
+    {
+      "path": "topics/agent-model-channel-tradeoffs.md",
+      "action": "unchanged",
+      "reason": "帖文中 Radius 项目涉及多家大模型账号统一管理与按任务难度自动切换模型，与模型渠道取舍相关。"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "Radius 可根据任务难度自动切换性价比更高模型并设月度预算，属于云平台 Auto 跨模型编排范畴。"
+    },
+    {
+      "path": "topics/personal-agent-cloud-env-pitfalls.md",
+      "action": "unchanged",
+      "reason": "Pi Durable 强调断点续跑与 24 小时常驻，Gondolin 做本地隔离沙盒，涉及个人 Agent 云环境的备份、隔离与定时检查。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-model-channel-tradeoffs.md": "帖文中 Radius 项目涉及多家大模型账号统一管理与按任务难度自动切换模型，与模型渠道取舍相关。",
+    "topics/cloud-auto-model-routing.md": "Radius 可根据任务难度自动切换性价比更高模型并设月度预算，属于云平台 Auto 跨模型编排范畴。",
+    "topics/personal-agent-cloud-env-pitfalls.md": "Pi Durable 强调断点续跑与 24 小时常驻，Gondolin 做本地隔离沙盒，涉及个人 Agent 云环境的备份、隔离与定时检查。",
+    "topics/agent-in-inbox.md": "Lefos 通过邮件和 Telegram 为普通人提供 AI 助手，可抄送他人参与对话，符合 Agent 进收件箱。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/five-key-projects-of-pi-s-parent-company-earendil-from-model-gat.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-model-channel-tradeoffs.md",
+      "topics/cloud-auto-model-routing.md",
+      "topics/personal-agent-cloud-env-pitfalls.md",
+      "topics/agent-in-inbox.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-model-channel-tradeoffs.md": "帖文中 Radius 项目涉及多家大模型账号统一管理与按任务难度自动切换模型，与模型渠道取舍相关。",
+      "topics/cloud-auto-model-routing.md": "Radius 可根据任务难度自动切换性价比更高模型并设月度预算，属于云平台 Auto 跨模型编排范畴。",
+      "topics/personal-agent-cloud-env-pitfalls.md": "Pi Durable 强调断点续跑与 24 小时常驻，Gondolin 做本地隔离沙盒，涉及个人 Agent 云环境的备份、隔离与定时检查。",
+      "topics/agent-in-inbox.md": "Lefos 通过邮件和 Telegram 为普通人提供 AI 助手，可抄送他人参与对话，符合 Agent 进收件箱。"
+    },
+    "notes": "来源仅为单条 X 帖文，未独立核实 Earendil 项目细节。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/five-key-projects-of-pi-s-parent-company-earendil-from-model-gat.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

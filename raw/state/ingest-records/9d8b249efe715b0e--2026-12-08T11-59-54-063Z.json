@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T11:59:54.063Z",
+  "url": "https://x.com/0xLogicrw/status/2130110647694401986",
+  "slug": "9d8b249efe715b0e",
+  "content_hash": "f89833a4b9edc50f9de5926f81325334907a96ac138b56208cde7b9f059cb2ed",
+  "source": {
+    "path": "sources/articles/anthropic-mathematician-alp-ge-claims-to-solve-abc-conjecture-an.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/llm-formal-verification.md",
+    "topics/ai-peer-review-science-adaptation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "文章描述 AI 辅助数学研究且结论尚未经外部核验，涉及 AI 科研实践与评审适配。"
+    },
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "文章重点涉及 Lean 形式化证明、sorry 占位符与 Mathlib 核验，直接对应该主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/llm-formal-verification.md": "文章重点涉及 Lean 形式化证明、sorry 占位符与 Mathlib 核验，直接对应该主题。",
+    "topics/ai-peer-review-science-adaptation.md": "文章描述 AI 辅助数学研究且结论尚未经外部核验，涉及 AI 科研实践与评审适配。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/anthropic-mathematician-alp-ge-claims-to-solve-abc-conjecture-an.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/llm-formal-verification.md",
+      "topics/ai-peer-review-science-adaptation.md"
+    ],
+    "selection_reasons": {
+      "topics/llm-formal-verification.md": "文章重点涉及 Lean 形式化证明、sorry 占位符与 Mathlib 核验，直接对应该主题。",
+      "topics/ai-peer-review-science-adaptation.md": "文章描述 AI 辅助数学研究且结论尚未经外部核验，涉及 AI 科研实践与评审适配。"
+    },
+    "notes": "所有主张均基于帖文，尚未独立核验。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/anthropic-mathematician-alp-ge-claims-to-solve-abc-conjecture-an.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

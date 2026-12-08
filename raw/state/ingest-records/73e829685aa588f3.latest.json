@@ -1,0 +1,68 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T12:09:18.249Z",
+  "url": "https://x.com/cgnot996/status/2130206571967947127",
+  "slug": "73e829685aa588f3",
+  "content_hash": "64db3c204b69b9e6ac31c5bd354bd049a902be1396afb38cd8dea8a9e6cce6fd",
+  "source": {
+    "path": "sources/articles/discovering-pachat-a-multi-agent-group-chat-tool-with-21-likes-a.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/multiagent-infra-four-problems.md",
+    "topics/personal-agent-share-and-interbot-chat.md",
+    "topics/hireable-group-chat-digest-agent.md",
+    "topics/agent-in-chat-bug-feedback.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "帖文聚焦多智能体在同一群聊中协作与基建体验，与多智能体基建问题高度相关。"
+    },
+    {
+      "path": "topics/personal-agent-share-and-interbot-chat.md",
+      "action": "unchanged",
+      "reason": "Pachat 实现不同 Bot/Agent 互聊，直接对应个人 Agent 对外分享与 Bot 互聊主题。"
+    },
+    {
+      "path": "topics/hireable-group-chat-digest-agent.md",
+      "action": "unchanged",
+      "reason": "群聊中 Agent 分工协作、审查与共享知识库，与群聊日报 Agent 主题相近。"
+    },
+    {
+      "path": "topics/agent-in-chat-bug-feedback.md",
+      "action": "unchanged",
+      "reason": "文中提及在对话内接入 Agent 并反馈其轮询体验问题，涉及 Agent 对话内使用与反馈。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/multiagent-infra-four-problems.md": "帖文聚焦多智能体在同一群聊中协作与基建体验，与多智能体基建问题高度相关。",
+    "topics/personal-agent-share-and-interbot-chat.md": "Pachat 实现不同 Bot/Agent 互聊，直接对应个人 Agent 对外分享与 Bot 互聊主题。",
+    "topics/hireable-group-chat-digest-agent.md": "群聊中 Agent 分工协作、审查与共享知识库，与群聊日报 Agent 主题相近。",
+    "topics/agent-in-chat-bug-feedback.md": "文中提及在对话内接入 Agent 并反馈其轮询体验问题，涉及 Agent 对话内使用与反馈。"
+  },
+  "files_changed": [
+    "sources/articles/discovering-pachat-a-multi-agent-group-chat-tool-with-21-likes-a.md"
+  ],
+  "agent_notes": {
+    "topics_consulted": [
+      "topics/multiagent-infra-four-problems.md",
+      "topics/personal-agent-share-and-interbot-chat.md",
+      "topics/hireable-group-chat-digest-agent.md",
+      "topics/agent-in-chat-bug-feedback.md"
+    ],
+    "selection_reasons": {
+      "topics/multiagent-infra-four-problems.md": "帖文聚焦多智能体在同一群聊中协作与基建体验，与多智能体基建问题高度相关。",
+      "topics/personal-agent-share-and-interbot-chat.md": "Pachat 实现不同 Bot/Agent 互聊，直接对应个人 Agent 对外分享与 Bot 互聊主题。",
+      "topics/hireable-group-chat-digest-agent.md": "群聊中 Agent 分工协作、审查与共享知识库，与群聊日报 Agent 主题相近。",
+      "topics/agent-in-chat-bug-feedback.md": "文中提及在对话内接入 Agent 并反馈其轮询体验问题，涉及 Agent 对话内使用与反馈。"
+    },
+    "notes": "In-place bilingual fix: Han-led first summary bullet + 官方网站是; official lintFiling + writeIngestRecord; no re-compile."
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

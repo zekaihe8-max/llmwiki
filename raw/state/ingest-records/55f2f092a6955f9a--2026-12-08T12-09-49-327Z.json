@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T12:09:49.327Z",
+  "url": "https://airss.qiaomu.ai/",
+  "slug": "55f2f092a6955f9a",
+  "content_hash": "98a6dfd42fb0cde3ca80c9335f9f569da61d36ad12dc45d6ab78a802eb31652d",
+  "source": {
+    "path": "sources/articles/download-page.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/reading-app-iphone-duo-adaptation.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/ux-dx-and-ax.md",
+    "topics/llm-maintained-wiki.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "涉及原文与翻译改写的阅读辅助，主题相邻，现有条目已覆盖，保持不变。"
+    },
+    {
+      "path": "topics/llm-maintained-wiki.md",
+      "action": "unchanged",
+      "reason": "原文、翻译、改写的多版本内容组织与 wiki 维护思路相近，现有条目足够，无需变动。"
+    },
+    {
+      "path": "topics/reading-app-iphone-duo-adaptation.md",
+      "action": "unchanged",
+      "reason": "阅读应用与下载入口主题相近，但本文仅为极简落地页，无需新建或修改。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "页面强调阅读体验与注意力归属，与 UX/DX/AX 有交集，但无新增信息需要合入。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/reading-app-iphone-duo-adaptation.md": "阅读应用与下载入口主题相近，但本文仅为极简落地页，无需新建或修改。",
+    "topics/ai-assisted-clipping-and-notes.md": "涉及原文与翻译改写的阅读辅助，主题相邻，现有条目已覆盖，保持不变。",
+    "topics/ux-dx-and-ax.md": "页面强调阅读体验与注意力归属，与 UX/DX/AX 有交集，但无新增信息需要合入。",
+    "topics/llm-maintained-wiki.md": "原文、翻译、改写的多版本内容组织与 wiki 维护思路相近，现有条目足够，无需变动。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/download-page.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/reading-app-iphone-duo-adaptation.md",
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/ux-dx-and-ax.md",
+      "topics/llm-maintained-wiki.md"
+    ],
+    "selection_reasons": {
+      "topics/reading-app-iphone-duo-adaptation.md": "阅读应用与下载入口主题相近，但本文仅为极简落地页，无需新建或修改。",
+      "topics/ai-assisted-clipping-and-notes.md": "涉及原文与翻译改写的阅读辅助，主题相邻，现有条目已覆盖，保持不变。",
+      "topics/ux-dx-and-ax.md": "页面强调阅读体验与注意力归属，与 UX/DX/AX 有交集，但无新增信息需要合入。",
+      "topics/llm-maintained-wiki.md": "原文、翻译、改写的多版本内容组织与 wiki 维护思路相近，现有条目足够，无需变动。"
+    },
+    "notes": "来源页面内容极简，仅为下载/落地页，未披露具体下载文件或功能细节，故未引入新主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/download-page.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

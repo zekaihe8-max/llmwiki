@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T12:03:44.486Z",
+  "url": "https://x.com/leaf_sanren/status/2130234591671910774",
+  "slug": "afcbf732fd2edbf7",
+  "content_hash": "69d12cef421ca72fae01d4e94f59b6595f5707fa15137ab6aafba88e961ab858",
+  "source": {
+    "path": "sources/articles/cost-saving-combo-antigravity-happywan-colab-36-second-1080p-vid.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/agentic-video-editing.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/cloud-auto-model-routing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章描述 AI 视频生成与超分工作流，属智能体视频剪辑/制作相关。"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "Antigravity 担任总调度与抢卡脚本编排，涉及云端算力资源的自动调度。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 Colab 云显卡（T4/L4/A100）与算力单元使用，属消费级/云端 GPU AI 算力解锁范畴。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "讨论 Google Pro 每月 200 算力单元的权益价值，属高端 AI 订阅价值评估。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "帖文涉及 Colab 云显卡（T4/L4/A100）与算力单元使用，属消费级/云端 GPU AI 算力解锁范畴。",
+    "topics/agentic-video-editing.md": "文章描述 AI 视频生成与超分工作流，属智能体视频剪辑/制作相关。",
+    "topics/premium-ai-subscription-value.md": "讨论 Google Pro 每月 200 算力单元的权益价值，属高端 AI 订阅价值评估。",
+    "topics/cloud-auto-model-routing.md": "Antigravity 担任总调度与抢卡脚本编排，涉及云端算力资源的自动调度。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/cost-saving-combo-antigravity-happywan-colab-36-second-1080p-vid.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/agentic-video-editing.md",
+      "topics/premium-ai-subscription-value.md",
+      "topics/cloud-auto-model-routing.md"
+    ],
+    "selection_reasons": {
+      "topics/gpu-ai-compute-unlock.md": "帖文涉及 Colab 云显卡（T4/L4/A100）与算力单元使用，属消费级/云端 GPU AI 算力解锁范畴。",
+      "topics/agentic-video-editing.md": "文章描述 AI 视频生成与超分工作流，属智能体视频剪辑/制作相关。",
+      "topics/premium-ai-subscription-value.md": "讨论 Google Pro 每月 200 算力单元的权益价值，属高端 AI 订阅价值评估。",
+      "topics/cloud-auto-model-routing.md": "Antigravity 担任总调度与抢卡脚本编排，涉及云端算力资源的自动调度。"
+    },
+    "notes": "来源为 X 帖文，其中关于成本、显卡型号和算力消耗的主张均未独立核实，已用「帖文称」标注。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/cost-saving-combo-antigravity-happywan-colab-36-second-1080p-vid.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

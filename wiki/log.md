@@ -1,5 +1,75 @@
 ## 2026-12-08
 
+* **创建 / Creation**: 归档 [下载页](./sources/articles/download-page.md)。 / Filed [Download Page](./sources/articles/download-page.md).
+
+* **创建 / Creation**: 归档 [女娲.skill：基于 Agent Skills 协议的人物思维蒸馏工具](./sources/articles/nuwa-skill-agent-skills-based-cognitive-framework-distillation-t.md)。 / Filed [Nuwa Skill: Agent Skills-based cognitive framework distillation tool](./sources/articles/nuwa-skill-agent-skills-based-cognitive-framework-distillation-t.md).
+
+* **创建 / Creation**: 归档 [即梦上线阿里 HappyWan 视频模型](./sources/articles/ji-meng-launches-alibaba-s-happywan-video-model.md)。 / Filed [Ji Meng Launches Alibaba's HappyWan Video Model](./sources/articles/ji-meng-launches-alibaba-s-happywan-video-model.md).
+
+* **创建 / Creation**: 归档 [NVIDIA 开源 AnyFlow 2.0，视频生成步骤从 32 步压缩至 4 步](./sources/articles/nvidia-open-sources-anyflow-2-0-compressing-video-generation-fro.md)。 / Filed [NVIDIA Open-Sources AnyFlow 2.0, Compressing Video Generation from 32 Steps to 4](./sources/articles/nvidia-open-sources-anyflow-2-0-compressing-video-generation-fro.md).
+
+* **创建 / Creation**: 归档 [Mira 登顶 Product Hunt 日榜，主打 Bot 作为 Grok 平替](./sources/articles/mira-tops-product-hunt-daily-positions-bot-as-grok-alternative.md)。 / Filed [Mira Tops Product Hunt Daily, Positions Bot as Grok Alternative](./sources/articles/mira-tops-product-hunt-daily-positions-bot-as-grok-alternative.md).
+
+* **创建 / Creation**: 归档 [发现多 Agent 群聊工具 Pachat，21 个赞、18 个收藏](./sources/articles/discovering-pachat-a-multi-agent-group-chat-tool-with-21-likes-a.md)。 / Filed [Discovering Pachat, a multi-agent group chat tool with 21 likes and 18 bookmarks](./sources/articles/discovering-pachat-a-multi-agent-group-chat-tool-with-21-likes-a.md).
+
+* **创建 / Creation**: 归档 [把 Leaf 百万阅读长文拆成 8 分钟全自动剪辑教程](./sources/articles/turning-leaf-s-million-read-long-article-into-an-8-minute-fully.md)。 / Filed [Turning Leaf's million-read long article into an 8-minute fully automatic editing tutorial](./sources/articles/turning-leaf-s-million-read-long-article-into-an-8-minute-fully.md).
+
+* **创建 / Creation**: 归档 [省钱组合 Antigravity + HappyWan + Colab，36 秒 1080P 视频只花了 480P 的钱](./sources/articles/cost-saving-combo-antigravity-happywan-colab-36-second-1080p-vid.md)。 / Filed [Cost-saving combo Antigravity + HappyWan + Colab: 36-second 1080P video costs only 480P worth](./sources/articles/cost-saving-combo-antigravity-happywan-colab-36-second-1080p-vid.md).
+
+* **创建 / Creation**: 归档 [Langfuse 团队 Annabell 的五条 2026 Evals 入门建议](./sources/articles/five-2026-evals-getting-started-tips-from-langfuse-team-s-annabe.md)。 / Filed [Five 2026 Evals Getting-Started Tips from Langfuse Team's Annabell](./sources/articles/five-2026-evals-getting-started-tips-from-langfuse-team-s-annabe.md).
+
+* **创建 / Creation**: 归档 [Google 和 Kaggle「5 天 AI Evaluation 课程」开放报名](./sources/articles/google-and-kaggle-5-day-ai-evaluation-course-open-for-registrati.md)。 / Filed [Google and Kaggle "5-Day AI Evaluation Course" Open for Registration](./sources/articles/google-and-kaggle-5-day-ai-evaluation-course-open-for-registrati.md).
+
+* **创建 / Creation**: 归档 [Vidu 开源 Vidu S3，包括实时数字人和实时视频编辑模型](./sources/articles/vidu-open-sources-vidu-s3-including-real-time-digital-human-and.md)。 / Filed [Vidu Open-Sources Vidu S3, Including Real-Time Digital Human and Real-Time Video Editing Models](./sources/articles/vidu-open-sources-vidu-s3-including-real-time-digital-human-and.md).
+
+* **创建 / Creation**: 归档 [Cognition 创始人 Scott Wu 播客干货：AI 代码、公司命运与组织形态](./sources/articles/key-takeaways-from-cognition-founder-scott-wu-s-podcast-ai-code.md)。 / Filed [Key takeaways from Cognition founder Scott Wu's podcast: AI code, company fate, and organizational form](./sources/articles/key-takeaways-from-cognition-founder-scott-wu-s-podcast-ai-code.md).
+
+* **创建 / Creation**: 归档 [OpenAI、微软、英伟达与 Notion 成立「上下文互操作」工作组](./sources/articles/openai-microsoft-nvidia-and-notion-form-interoperable-context-wo.md)。 / Filed [OpenAI, Microsoft, NVIDIA and Notion Form Interoperable Context Working Group](./sources/articles/openai-microsoft-nvidia-and-notion-form-interoperable-context-wo.md).
+
+* **创建 / Creation**: 归档 [Anthropic 数学家 Alpöge 声称借助 Claude 拿下 abc 猜想等数十项数论难题](./sources/articles/anthropic-mathematician-alp-ge-claims-to-solve-abc-conjecture-an.md)。 / Filed [Anthropic mathematician Alpöge claims to solve abc conjecture and dozens of number theory problems with Claude](./sources/articles/anthropic-mathematician-alp-ge-claims-to-solve-abc-conjecture-an.md).
+
+* **创建 / Creation**: 归档 [阿里 HappyWan 视频生成模型的规格与价格](./sources/articles/specifications-and-pricing-of-alibaba-s-happywan-video-generatio.md)。 / Filed [Specifications and Pricing of Alibaba's HappyWan Video Generation Model](./sources/articles/specifications-and-pricing-of-alibaba-s-happywan-video-generatio.md).
+
+* **创建 / Creation**: 归档 [Pi 母公司 Earendil 的 5 个重磅项目：从模型网关到 AI 沙盒](./sources/articles/five-key-projects-of-pi-s-parent-company-earendil-from-model-gat.md)。 / Filed [Five Key Projects of Pi's Parent Company Earendil: From Model Gateway to AI Sandbox](./sources/articles/five-key-projects-of-pi-s-parent-company-earendil-from-model-gat.md).
+
+* **创建 / Creation**: 归档 [他用阿里 HappyWan 跑出 33 秒国风打戏《落笔》](./sources/articles/he-used-alibaba-happywan-to-generate-a-33-second-chinese-style-a.md)。 / Filed [He used Alibaba HappyWan to generate a 33-second Chinese-style action short "Luo Bi"](./sources/articles/he-used-alibaba-happywan-to-generate-a-33-second-chinese-style-a.md).
+
+* **创建 / Creation**: 归档 [极简 Harness 搜原始日志 4.73 美元，准确率反超 96 美元 Mem0](./sources/articles/minimal-harness-searches-raw-logs-for-4-73-accuracy-beats-96-mem.md)。 / Filed [Minimal Harness searches raw logs for $4.73, accuracy beats $96 Mem0](./sources/articles/minimal-harness-searches-raw-logs-for-4-73-accuracy-beats-96-mem.md).
+
+* **创建 / Creation**: 归档 [播客 Next Token 第 13 期上线，主持人自嘲被抖音 CLI 权限撤回打脸](./sources/articles/podcast-next-token-episode-13-launches-host-jokes-about-being-sl.md)。 / Filed [Podcast Next Token Episode 13 Launches, Host Jokes About Being Slapped in the Face by Douyin CLI Rollback](./sources/articles/podcast-next-token-episode-13-launches-host-jokes-about-being-sl.md).
+
+* **创建 / Creation**: 归档 [Gemini 4 Neon 十余分钟将 Swift 版 QMreader 改造为安卓版](./sources/articles/gemini-4-neon-converts-swift-qmreader-to-android-in-over-10-minu.md)。 / Filed [Gemini 4 Neon Converts Swift QMreader to Android in Over 10 Minutes](./sources/articles/gemini-4-neon-converts-swift-qmreader-to-android-in-over-10-minu.md).
+
+* **创建 / Creation**: 归档 [QMReader 中文长文翻译与深度阅读](./sources/articles/qmreader-chinese-long-form-translation-and-deep-reading.md)。 / Filed [QMReader Chinese Long-form Translation and Deep Reading](./sources/articles/qmreader-chinese-long-form-translation-and-deep-reading.md).
+
+* **创建 / Creation**: 归档 [首款免费 iOS 应用 QMreader 上架，仅面向海外 Apple ID 用户](./sources/articles/first-free-ios-app-qmreader-launches-available-only-to-overseas.md)。 / Filed [First free iOS app QMreader launches, available only to overseas Apple ID users](./sources/articles/first-free-ios-app-qmreader-launches-available-only-to-overseas.md).
+
+* **创建 / Creation**: 归档 [Google Antigravity从入门到上手](./sources/articles/google-antigravity-a-hands-on-guide.md)。 / Filed [Google Antigravity: A Hands-On Guide](./sources/articles/google-antigravity-a-hands-on-guide.md).
+
+* **创建 / Creation**: 归档 [他开源了150页的《Google Antigravity从入门到上手》橙皮书](./sources/articles/he-open-sourced-the-150-page-google-antigravity-from-getting-sta.md)。 / Filed [He open-sourced the 150-page "Google Antigravity: From Getting Started to Getting Started" Orange Book](./sources/articles/he-open-sourced-the-150-page-google-antigravity-from-getting-sta.md).
+
+* **创建 / Creation**: 归档 [独立开发者与 AI 编程 Agent：代码不再是唯一瓶颈](./sources/articles/independent-developers-and-ai-coding-agents-code-is-no-longer-th.md)。 / Filed [Independent Developers and AI Coding Agents: Code Is No Longer the Only Bottleneck](./sources/articles/independent-developers-and-ai-coding-agents-code-is-no-longer-th.md).
+
+* **创建 / Creation**: 归档 [企业AI转型之殇：为什么给员工白送Claude Code会员一点用没有？](./sources/articles/enterprise-ai-transformation-s-tragedy-why-free-claude-code-memb.md)。 / Filed [Enterprise AI Transformation's Tragedy: Why Free Claude Code Memberships for Employees Are Useless](./sources/articles/enterprise-ai-transformation-s-tragedy-why-free-claude-code-memb.md).
+
+* **创建 / Creation**: 归档 [Shipkey 1.0 上架 App Store，是他今年第 26 款 App](./sources/articles/shipkey-1-0-launches-on-app-store-his-26th-app-this-year.md)。 / Filed [Shipkey 1.0 Launches on App Store, His 26th App This Year](./sources/articles/shipkey-1-0-launches-on-app-store-his-26th-app-this-year.md).
+
+* **创建 / Creation**: 归档 [Orange AI 分享自用提示词「用你觉得最美的方式」](./sources/articles/orange-ai-shares-self-used-prompt-in-the-way-you-think-is-most-b.md)。 / Filed [Orange AI shares self-used prompt 'In the way you think is most beautiful'](./sources/articles/orange-ai-shares-self-used-prompt-in-the-way-you-think-is-most-b.md).
+
+* **创建 / Creation**: 归档 [今年国内冒出三个新晋 AI 独角兽，都走 neolab 路线](./sources/articles/three-new-ai-unicorns-emerge-in-china-this-year-all-taking-the-n.md)。 / Filed [Three New AI Unicorns Emerge in China This Year, All Taking the neolab Route](./sources/articles/three-new-ai-unicorns-emerge-in-china-this-year-all-taking-the-n.md).
+
+* **创建 / Creation**: 归档 [回应：Gemini 4 Neon 在百万行 PopAgent 项目中拒绝无条件删除代码](./sources/articles/response-gemini-4-neon-pushes-back-on-unconditional-deletion-in.md)。 / Filed [Response: Gemini 4 Neon pushes back on unconditional deletion in million-line PopAgent project](./sources/articles/response-gemini-4-neon-pushes-back-on-unconditional-deletion-in.md).
+
+* **创建 / Creation**: 归档 [有人让 Neon「清理一半代码」，AI 成老板最爱员工](./sources/articles/someone-asked-neon-to-clean-up-half-the-code-ai-becomes-the-boss.md)。 / Filed [Someone Asked Neon to "Clean Up Half the Code," AI Becomes the Boss's Favorite Employee](./sources/articles/someone-asked-neon-to-clean-up-half-the-code-ai-becomes-the-boss.md).
+
+* **创建 / Creation**: 归档 [宝玉回应软件工程争议，补充六点关于优化与 AI 重构的观点](./sources/articles/bao-yu-responds-to-software-engineering-debate-adds-six-points-o.md)。 / Filed [Bao Yu Responds to Software Engineering Debate, Adds Six Points on Optimization and AI Refactoring](./sources/articles/bao-yu-responds-to-software-engineering-debate-adds-six-points-o.md).
+
+* **创建 / Creation**: 归档 [EmbeddingGemma 2：面向端侧的开源轻量多模态嵌入模型](./sources/articles/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model.md)。 / Filed [EmbeddingGemma 2: an open, lightweight multimodal embedding model](./sources/articles/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model.md).
+
+* **创建 / Creation**: 归档 [本地知识库检索推荐 Google EmbeddingGemma 2](./sources/articles/local-knowledge-base-retrieval-recommends-google-embeddinggemma.md)。 / Filed [Local Knowledge Base Retrieval Recommends Google EmbeddingGemma 2](./sources/articles/local-knowledge-base-retrieval-recommends-google-embeddinggemma.md).
+
+* **创建 / Creation**: 归档 [「100倍」Prompt拆解：用妄想目标让AI跳出架构框架](./sources/articles/deconstructing-the-100x-prompt-using-outrageous-goals-to-make-ai.md)。 / Filed [Deconstructing the "100x" Prompt: Using Outrageous Goals to Make AI Break Out of Architecture Frameworks](./sources/articles/deconstructing-the-100x-prompt-using-outrageous-goals-to-make-ai.md).
+
 * **创建 / Creation**: 归档 [本地 ASR 在 Agent“100x 许愿”下实现十几倍转写加速](./sources/articles/local-asr-achieves-over-tenfold-transcription-acceleration-under.md)。 / Filed [Local ASR achieves over tenfold transcription acceleration under Agent '100x wish'](./sources/articles/local-asr-achieves-over-tenfold-transcription-acceleration-under.md).
 
 * **创建 / Creation**: 归档 [宝玉谈 Open Artifacts：让 Agent 与人协作的本地优先作品系统](./sources/articles/bao-yu-on-open-artifacts-a-local-first-artifacts-system-for-agen.md)。 / Filed [Bao Yu on Open Artifacts: A Local-First Artifacts System for Agent-Human Collaboration](./sources/articles/bao-yu-on-open-artifacts-a-local-first-artifacts-system-for-agen.md).

@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T12:06:00.522Z",
+  "url": "https://x.com/FinanceYF5/status/2130215015646925113",
+  "slug": "0ba05b0055b67542",
+  "content_hash": "d92421e1b39275477791b5c3478d0b736571d087fdac10b6ee00b18d8d0cb56e",
+  "source": {
+    "path": "sources/articles/nvidia-open-sources-anyflow-2-0-compressing-video-generation-fro.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/ai-media-training-corpus-loop.md",
+    "topics/interactive-world-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-media-training-corpus-loop.md",
+      "action": "unchanged",
+      "reason": "涉及 AI 视频媒体生成，但本文强调无需训练数据，与回灌训练语料主题不同，故保持不变。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "涉及 NVIDIA 与 AI 算力，但本文聚焦模型发布而非消费级 GPU 解锁，故保持不变。"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "视频生成模型与世界模型相关，但本文为具体模型开源发布，不属于实时交互世界模型条目范围，故保持不变。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "NVIDIA 开源前沿视频模型权重，与开放权重前沿模型主题相近，但现有条目无需变更。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "NVIDIA 开源前沿视频模型权重，与开放权重前沿模型主题相近，但现有条目无需变更。",
+    "topics/gpu-ai-compute-unlock.md": "涉及 NVIDIA 与 AI 算力，但本文聚焦模型发布而非消费级 GPU 解锁，故保持不变。",
+    "topics/ai-media-training-corpus-loop.md": "涉及 AI 视频媒体生成，但本文强调无需训练数据，与回灌训练语料主题不同，故保持不变。",
+    "topics/interactive-world-models.md": "视频生成模型与世界模型相关，但本文为具体模型开源发布，不属于实时交互世界模型条目范围，故保持不变。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/nvidia-open-sources-anyflow-2-0-compressing-video-generation-fro.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/open-weight-frontier-models.md",
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/ai-media-training-corpus-loop.md",
+      "topics/interactive-world-models.md"
+    ],
+    "selection_reasons": {
+      "topics/open-weight-frontier-models.md": "NVIDIA 开源前沿视频模型权重，与开放权重前沿模型主题相近，但现有条目无需变更。",
+      "topics/gpu-ai-compute-unlock.md": "涉及 NVIDIA 与 AI 算力，但本文聚焦模型发布而非消费级 GPU 解锁，故保持不变。",
+      "topics/ai-media-training-corpus-loop.md": "涉及 AI 视频媒体生成，但本文强调无需训练数据，与回灌训练语料主题不同，故保持不变。",
+      "topics/interactive-world-models.md": "视频生成模型与世界模型相关，但本文为具体模型开源发布，不属于实时交互世界模型条目范围，故保持不变。"
+    },
+    "notes": "所有事实仅来自所获 X 帖文 markdown，未引入外部信息；互动数（7/4/21/30）未在 bullets 中逐一解读，仅保留浏览量。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/nvidia-open-sources-anyflow-2-0-compressing-video-generation-fro.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

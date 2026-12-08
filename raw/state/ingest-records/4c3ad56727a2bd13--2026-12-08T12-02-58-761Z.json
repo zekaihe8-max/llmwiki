@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T12:02:58.761Z",
+  "url": "https://x.com/shao__meng/status/2130122509261644188",
+  "slug": "4c3ad56727a2bd13",
+  "content_hash": "f0283c7c841f267d1831a9f658f4d08f5d410a814a6e22749bddc612af85e516",
+  "source": {
+    "path": "sources/articles/five-2026-evals-getting-started-tips-from-langfuse-team-s-annabe.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/ontology-driven-observability.md",
+    "topics/agent-skills-open-standard.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "文中第二条提到 Langfuse Agent Skill 及开放 Agent Skills 标准"
+    },
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "文章核心是 LLM 应用评测入门与工作记录，与该主题直接相关"
+    },
+    {
+      "path": "topics/ontology-driven-observability.md",
+      "action": "unchanged",
+      "reason": "文中第一条强调 Trace 结构、observation 名称与类型，属可观测性范畴"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-eval-work-record-gateway.md": "文章核心是 LLM 应用评测入门与工作记录，与该主题直接相关",
+    "topics/ontology-driven-observability.md": "文中第一条强调 Trace 结构、observation 名称与类型，属可观测性范畴",
+    "topics/agent-skills-open-standard.md": "文中第二条提到 Langfuse Agent Skill 及开放 Agent Skills 标准"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/five-2026-evals-getting-started-tips-from-langfuse-team-s-annabe.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-eval-work-record-gateway.md",
+      "topics/ontology-driven-observability.md",
+      "topics/agent-skills-open-standard.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-eval-work-record-gateway.md": "文章核心是 LLM 应用评测入门与工作记录，与该主题直接相关",
+      "topics/ontology-driven-observability.md": "文中第一条强调 Trace 结构、observation 名称与类型，属可观测性范畴",
+      "topics/agent-skills-open-standard.md": "文中第二条提到 Langfuse Agent Skill 及开放 Agent Skills 标准"
+    },
+    "notes": "All claims are grounded in the fetched X post markdown; no URLs or facts beyond the article were invented.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/five-2026-evals-getting-started-tips-from-langfuse-team-s-annabe.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
