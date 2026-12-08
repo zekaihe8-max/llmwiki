@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:40:01.514Z",
+  "url": "https://x.com/Voxyz_ai/status/2130074886605533516",
+  "slug": "edba62d3234a2286",
+  "content_hash": "e6bd1656640f9f852bbd243bdb8a7d30bff215e4014766db348a0f5c3acd1aed",
+  "source": {
+    "path": "sources/articles/post-says-claude-code-and-codex-confidently-hallucinate-add-hone.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/claude-code-authorship-and-voice.md",
+    "topics/agents-md-token-efficiency.md",
+    "topics/calibrating-ai-guidance.md",
+    "topics/agent-in-chat-bug-feedback.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-in-chat-bug-feedback.md",
+      "action": "unchanged",
+      "reason": "帖文要求 AI 在对话中主动报告信息缺失，与对话内反馈机制有关联。"
+    },
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文明确提到 CLAUDE.md / AGENTS.md 项目指令，与该话题相关。"
+    },
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "帖文主张校准 AI 过度自信与“我不知道”的边界，与该话题相关。"
+    },
+    {
+      "path": "topics/claude-code-authorship-and-voice.md",
+      "action": "unchanged",
+      "reason": "帖文直接点名 Claude Code，与该话题最贴近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/claude-code-authorship-and-voice.md": "帖文直接点名 Claude Code，与该话题最贴近。",
+    "topics/agents-md-token-efficiency.md": "帖文明确提到 CLAUDE.md / AGENTS.md 项目指令，与该话题相关。",
+    "topics/calibrating-ai-guidance.md": "帖文主张校准 AI 过度自信与“我不知道”的边界，与该话题相关。",
+    "topics/agent-in-chat-bug-feedback.md": "帖文要求 AI 在对话中主动报告信息缺失，与对话内反馈机制有关联。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/post-says-claude-code-and-codex-confidently-hallucinate-add-hone.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/claude-code-authorship-and-voice.md",
+      "topics/agents-md-token-efficiency.md",
+      "topics/calibrating-ai-guidance.md",
+      "topics/agent-in-chat-bug-feedback.md"
+    ],
+    "selection_reasons": {
+      "topics/claude-code-authorship-and-voice.md": "帖文直接点名 Claude Code，与该话题最贴近。",
+      "topics/agents-md-token-efficiency.md": "帖文明确提到 CLAUDE.md / AGENTS.md 项目指令，与该话题相关。",
+      "topics/calibrating-ai-guidance.md": "帖文主张校准 AI 过度自信与“我不知道”的边界，与该话题相关。",
+      "topics/agent-in-chat-bug-feedback.md": "帖文要求 AI 在对话中主动报告信息缺失，与对话内反馈机制有关联。"
+    },
+    "notes": "所有主张均归属于该 X 帖文，未独立核实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/post-says-claude-code-and-codex-confidently-hallucinate-add-hone.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

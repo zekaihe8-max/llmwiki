@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:21:36.884Z",
+  "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+  "slug": "4576fbc864914a2b",
+  "content_hash": "a2c7033092bb2c25a9756c206eb11d24d7ff05caf4490c008e29d9daacf332a6",
+  "source": {
+    "path": "sources/articles/openai-codex-adds-capture-plugin-to-generate-video-walkthroughs.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/agent-skill-authoring.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "Capture 以 Codex 插件/技能形式提供，属于 Agent Skill 编写范畴。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文涉及智能体剪辑视频并生成演示，与该主题直接相关。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "Codex 是编程 Agent，帖文聚焦其在 PR 工作流中的体验增强。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "内容围绕 PR 变更演示与代码协作流程。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "帖文涉及智能体剪辑视频并生成演示，与该主题直接相关。",
+    "topics/agent-skill-authoring.md": "Capture 以 Codex 插件/技能形式提供，属于 Agent Skill 编写范畴。",
+    "topics/coding-agent-ux-vs-quota.md": "Codex 是编程 Agent，帖文聚焦其在 PR 工作流中的体验增强。",
+    "topics/software-factory.md": "内容围绕 PR 变更演示与代码协作流程。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/openai-codex-adds-capture-plugin-to-generate-video-walkthroughs.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agentic-video-editing.md",
+      "topics/agent-skill-authoring.md",
+      "topics/coding-agent-ux-vs-quota.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/agentic-video-editing.md": "帖文涉及智能体剪辑视频并生成演示，与该主题直接相关。",
+      "topics/agent-skill-authoring.md": "Capture 以 Codex 插件/技能形式提供，属于 Agent Skill 编写范畴。",
+      "topics/coding-agent-ux-vs-quota.md": "Codex 是编程 Agent，帖文聚焦其在 PR 工作流中的体验增强。",
+      "topics/software-factory.md": "内容围绕 PR 变更演示与代码协作流程。"
+    },
+    "notes": "所有咨询主题均保持 unchanged，未创建新主题。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/openai-codex-adds-capture-plugin-to-generate-video-walkthroughs.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

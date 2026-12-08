@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/pure-speech-full-duplex.md",
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/voice-input-oral-vs-document-for-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "文章核心是开放权重模型的发布，与该主题直接相关。",
+    "topics/pure-speech-full-duplex.md": "内容围绕语音识别与语音交互，属于纯语音领域。",
+    "topics/podcast-ai-fine-transcription-close-reads.md": "Transcribe 2.0 涉及语音转写，与 AI 转写主题相近。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "实时转录模式与语音输入整理相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "文章核心是开放权重模型的发布，与该主题直接相关。"
+    },
+    {
+      "path": "topics/pure-speech-full-duplex.md",
+      "action": "unchanged",
+      "reason": "内容围绕语音识别与语音交互，属于纯语音领域。"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "Transcribe 2.0 涉及语音转写，与 AI 转写主题相近。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "实时转录模式与语音输入整理相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 上 Simon Willison 的帖文，其中引用了 Cohere 官方关于 Transcribe 2.0 的公告。"
+}

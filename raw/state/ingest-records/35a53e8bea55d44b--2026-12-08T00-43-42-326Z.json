@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:43:42.326Z",
+  "url": "https://x.com/bylixing/status/2129846225344373155",
+  "slug": "35a53e8bea55d44b",
+  "content_hash": "aca74093480d3bcc26850407b07680fa3a9dc91a082f29f9e928391366d937d9",
+  "source": {
+    "path": "sources/articles/local-asr-achieves-over-tenfold-transcription-acceleration-under.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/raise-ambition-until-ai-frontier.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文中提到消费级 RTX 3060 和 Mac Studio 的算力表现，属于消费级 GPU AI 算力范畴。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文中使用的是此前开源的本地 ASR 服务，属于本地开放模型范畴。"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "文章涉及长音频 ASR 精细转写与时间戳，与播客 AI 转写主题相近。"
+    },
+    {
+      "path": "topics/raise-ambition-until-ai-frontier.md",
+      "action": "unchanged",
+      "reason": "帖文核心观点是把目标抬到更高野心，直接对应该话题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/raise-ambition-until-ai-frontier.md": "帖文核心观点是把目标抬到更高野心，直接对应该话题。",
+    "topics/gpu-ai-compute-unlock.md": "文中提到消费级 RTX 3060 和 Mac Studio 的算力表现，属于消费级 GPU AI 算力范畴。",
+    "topics/podcast-ai-fine-transcription-close-reads.md": "文章涉及长音频 ASR 精细转写与时间戳，与播客 AI 转写主题相近。",
+    "topics/local-open-assistant-models.md": "文中使用的是此前开源的本地 ASR 服务，属于本地开放模型范畴。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/local-asr-achieves-over-tenfold-transcription-acceleration-under.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/raise-ambition-until-ai-frontier.md",
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/podcast-ai-fine-transcription-close-reads.md",
+      "topics/local-open-assistant-models.md"
+    ],
+    "selection_reasons": {
+      "topics/raise-ambition-until-ai-frontier.md": "帖文核心观点是把目标抬到更高野心，直接对应该话题。",
+      "topics/gpu-ai-compute-unlock.md": "文中提到消费级 RTX 3060 和 Mac Studio 的算力表现，属于消费级 GPU AI 算力范畴。",
+      "topics/podcast-ai-fine-transcription-close-reads.md": "文章涉及长音频 ASR 精细转写与时间戳，与播客 AI 转写主题相近。",
+      "topics/local-open-assistant-models.md": "文中使用的是此前开源的本地 ASR 服务，属于本地开放模型范畴。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/local-asr-achieves-over-tenfold-transcription-acceleration-under.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

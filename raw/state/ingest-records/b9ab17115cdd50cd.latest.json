@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:41:30.371Z",
+  "url": "https://x.com/Voxyz_ai/status/2129984294495875506",
+  "slug": "b9ab17115cdd50cd",
+  "content_hash": "5738bf6d8212e4cbff27caf8d7efa0ba98e146c9c7b13390c6a6c0afbaa62729",
+  "source": {
+    "path": "sources/articles/voxyz-half-of-vibe-coded-code-does-nothing-enforce-minimalism-vi.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agents-md-token-efficiency.md",
+    "topics/vibe-coding-memory-paradox.md",
+    "topics/code-over-spec.md",
+    "topics/peer-economics-before-vibe-coding.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文核心建议将简洁原则写入 AGENTS.md/CLAUDE.md，与该主题的项目指令与 Token 效率直接相关。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "帖文主张代码极简、砍掉抽象与分支，强调代码重于规格与让过度设计一眼可见。"
+    },
+    {
+      "path": "topics/peer-economics-before-vibe-coding.md",
+      "action": "unchanged",
+      "reason": "两者都对 vibe 编码的代码质量与效率提出批判性审视。"
+    },
+    {
+      "path": "topics/vibe-coding-memory-paradox.md",
+      "action": "unchanged",
+      "reason": "帖文讨论 vibe 编码产生的冗余代码与上下文浪费，与 Vibe Coding 的记忆悖论相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agents-md-token-efficiency.md": "帖文核心建议将简洁原则写入 AGENTS.md/CLAUDE.md，与该主题的项目指令与 Token 效率直接相关。",
+    "topics/vibe-coding-memory-paradox.md": "帖文讨论 vibe 编码产生的冗余代码与上下文浪费，与 Vibe Coding 的记忆悖论相近。",
+    "topics/code-over-spec.md": "帖文主张代码极简、砍掉抽象与分支，强调代码重于规格与让过度设计一眼可见。",
+    "topics/peer-economics-before-vibe-coding.md": "两者都对 vibe 编码的代码质量与效率提出批判性审视。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/voxyz-half-of-vibe-coded-code-does-nothing-enforce-minimalism-vi.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agents-md-token-efficiency.md",
+      "topics/vibe-coding-memory-paradox.md",
+      "topics/code-over-spec.md",
+      "topics/peer-economics-before-vibe-coding.md"
+    ],
+    "selection_reasons": {
+      "topics/agents-md-token-efficiency.md": "帖文核心建议将简洁原则写入 AGENTS.md/CLAUDE.md，与该主题的项目指令与 Token 效率直接相关。",
+      "topics/vibe-coding-memory-paradox.md": "帖文讨论 vibe 编码产生的冗余代码与上下文浪费，与 Vibe Coding 的记忆悖论相近。",
+      "topics/code-over-spec.md": "帖文主张代码极简、砍掉抽象与分支，强调代码重于规格与让过度设计一眼可见。",
+      "topics/peer-economics-before-vibe-coding.md": "两者都对 vibe 编码的代码质量与效率提出批判性审视。"
+    },
+    "notes": "Source is a single X post; all unverified claims are attributed to the post with「帖文称」.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/voxyz-half-of-vibe-coded-code-does-nothing-enforce-minimalism-vi.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

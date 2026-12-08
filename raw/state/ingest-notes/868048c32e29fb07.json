@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/open-weight-frontier-models.md",
+    "topics/tech-misuse-concern-continuity.md",
+    "topics/frontier-training-containment.md"
+  ],
+  "selection_reasons": {
+    "topics/open-weight-frontier-models.md": "直接对应帖文中“开放权重模型”与前沿模型安全讨论。",
+    "topics/tech-misuse-concern-continuity.md": "对应帖文中关于已知风险及其缓解的技术滥用关切。",
+    "topics/frontier-training-containment.md": "与前沿模型安全与隔离相关，属安全治理邻近主题。"
+  },
+  "topics": [
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "直接对应帖文中“开放权重模型”与前沿模型安全讨论。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "对应帖文中关于已知风险及其缓解的技术滥用关切。"
+    },
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "与前沿模型安全与隔离相关，属安全治理邻近主题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "All claims are limited to the visible X post content; no external URLs or facts beyond the article were invented."
+}

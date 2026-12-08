@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/voice-input-oral-vs-document-for-agents.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "selection_reasons": {
+    "topics/voice-input-oral-vs-document-for-agents.md": "文章聚焦语音识别模型及语音输入法接入，与该话题的语音输入场景最贴近。",
+    "topics/open-weight-frontier-models.md": "Cohere Transcribe 2.0 为开源/开放权重模型，属开放权重前沿模型范畴。",
+    "topics/local-open-assistant-models.md": "开源语音识别模型可用于本地助手场景，与本地开放助手与小模型话题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "文章聚焦语音识别模型及语音输入法接入，与该话题的语音输入场景最贴近。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "Cohere Transcribe 2.0 为开源/开放权重模型，属开放权重前沿模型范畴。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "开源语音识别模型可用于本地助手场景，与本地开放助手与小模型话题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均来源于 X 帖文，未独立核实排名与接入情况。"
+}

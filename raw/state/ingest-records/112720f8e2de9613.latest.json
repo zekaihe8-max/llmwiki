@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:24:08.938Z",
+  "url": "https://x.com/Gorden_Sun/status/2129956614333702191",
+  "slug": "112720f8e2de9613",
+  "content_hash": "d70f34c9870c8516a8a793e33cffb22f05372b7fcf2d7f7c3a6d0f063abc2d86",
+  "source": {
+    "path": "sources/articles/cohere-open-sources-transcribe-2-0-speech-recognition-model.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/voice-input-oral-vs-document-for-agents.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "开源语音识别模型可用于本地助手场景，与本地开放助手与小模型话题相关。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "Cohere Transcribe 2.0 为开源/开放权重模型，属开放权重前沿模型范畴。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "文章聚焦语音识别模型及语音输入法接入，与该话题的语音输入场景最贴近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/voice-input-oral-vs-document-for-agents.md": "文章聚焦语音识别模型及语音输入法接入，与该话题的语音输入场景最贴近。",
+    "topics/open-weight-frontier-models.md": "Cohere Transcribe 2.0 为开源/开放权重模型，属开放权重前沿模型范畴。",
+    "topics/local-open-assistant-models.md": "开源语音识别模型可用于本地助手场景，与本地开放助手与小模型话题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/cohere-open-sources-transcribe-2-0-speech-recognition-model.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/voice-input-oral-vs-document-for-agents.md",
+      "topics/open-weight-frontier-models.md",
+      "topics/local-open-assistant-models.md"
+    ],
+    "selection_reasons": {
+      "topics/voice-input-oral-vs-document-for-agents.md": "文章聚焦语音识别模型及语音输入法接入，与该话题的语音输入场景最贴近。",
+      "topics/open-weight-frontier-models.md": "Cohere Transcribe 2.0 为开源/开放权重模型，属开放权重前沿模型范畴。",
+      "topics/local-open-assistant-models.md": "开源语音识别模型可用于本地助手场景，与本地开放助手与小模型话题相关。"
+    },
+    "notes": "所有主张均来源于 X 帖文，未独立核实排名与接入情况。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/cohere-open-sources-transcribe-2-0-speech-recognition-model.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

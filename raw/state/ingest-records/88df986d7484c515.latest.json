@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:29:00.332Z",
+  "url": "https://x.com/lxfater/status/2129891818791649348",
+  "slug": "88df986d7484c515",
+  "content_hash": "052d66b8b068208a6499db3aad92009f1c836f79ef144ec0db3969e169b4089f",
+  "source": {
+    "path": "sources/articles/cyber-foreman-multi-agent-scheduling-to-protect-attention.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/fold-subagents-into-main-loop.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/multiagent-infra-four-problems.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文中提到 22 个 Agent 同时开工，属于多 Agent 规模化调度场景。"
+    },
+    {
+      "path": "topics/fold-subagents-into-main-loop.md",
+      "action": "unchanged",
+      "reason": "涉及对 subagent 进度的监控与卡点处理，属于子 Agent 纳入主循环的相关实践。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "多个 Agent 并发工作时的人机协作与注意力分配问题，属于多智能体基建议题。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "帖文核心正是个人 Agent 充当包工头/监工调度子 Agent，与该主题直接对应。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/personal-agent-foreman-over-coding-agents.md": "帖文核心正是个人 Agent 充当包工头/监工调度子 Agent，与该主题直接对应。",
+    "topics/fold-subagents-into-main-loop.md": "涉及对 subagent 进度的监控与卡点处理，属于子 Agent 纳入主循环的相关实践。",
+    "topics/agent-scaled-engineering.md": "文中提到 22 个 Agent 同时开工，属于多 Agent 规模化调度场景。",
+    "topics/multiagent-infra-four-problems.md": "多个 Agent 并发工作时的人机协作与注意力分配问题，属于多智能体基建议题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/cyber-foreman-multi-agent-scheduling-to-protect-attention.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/personal-agent-foreman-over-coding-agents.md",
+      "topics/fold-subagents-into-main-loop.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/multiagent-infra-four-problems.md"
+    ],
+    "selection_reasons": {
+      "topics/personal-agent-foreman-over-coding-agents.md": "帖文核心正是个人 Agent 充当包工头/监工调度子 Agent，与该主题直接对应。",
+      "topics/fold-subagents-into-main-loop.md": "涉及对 subagent 进度的监控与卡点处理，属于子 Agent 纳入主循环的相关实践。",
+      "topics/agent-scaled-engineering.md": "文中提到 22 个 Agent 同时开工，属于多 Agent 规模化调度场景。",
+      "topics/multiagent-infra-four-problems.md": "多个 Agent 并发工作时的人机协作与注意力分配问题，属于多智能体基建议题。"
+    },
+    "notes": "所有主张均基于抓取的 X 帖文内容，未引入外部事实或 URL。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/cyber-foreman-multi-agent-scheduling-to-protect-attention.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

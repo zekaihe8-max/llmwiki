@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:27:11.878Z",
+  "url": "https://x.com/levie/status/2129770794431746428",
+  "slug": "fdd57d10afa5f5c2",
+  "content_hash": "bf25aadc5728518580bcb2d72eac1ab2c2229c9d78cfc6b40dd6e98221e072ba",
+  "source": {
+    "path": "sources/articles/aaron-levie-the-ai-implementation-layer-is-a-huge-opportunity-fo.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/workflows-before-agents.md",
+    "topics/agentic-ai-foundation.md",
+    "topics/ai-assisted-local-businesses.md",
+    "topics/enterprise-ai-digital-employee-headcount.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "文中多次提及 AI 代理及其实施层机遇，与智能体 AI 基础主题相关。"
+    },
+    {
+      "path": "topics/ai-assisted-local-businesses.md",
+      "action": "unchanged",
+      "reason": "回复部分提到为中小企业做 AI 实现的精简现金流业务，与 AI 助力本地小生意相关。"
+    },
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "文中讨论大型企业在 AI 实施与组织重构方面的挑战，与大厂 AI 数字员工主题相关。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "帖文强调重构工作流优于仅将 AI 当聊天工具，与“工作流优先于智能体”主题直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/workflows-before-agents.md": "帖文强调重构工作流优于仅将 AI 当聊天工具，与“工作流优先于智能体”主题直接相关。",
+    "topics/agentic-ai-foundation.md": "文中多次提及 AI 代理及其实施层机遇，与智能体 AI 基础主题相关。",
+    "topics/ai-assisted-local-businesses.md": "回复部分提到为中小企业做 AI 实现的精简现金流业务，与 AI 助力本地小生意相关。",
+    "topics/enterprise-ai-digital-employee-headcount.md": "文中讨论大型企业在 AI 实施与组织重构方面的挑战，与大厂 AI 数字员工主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/aaron-levie-the-ai-implementation-layer-is-a-huge-opportunity-fo.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/workflows-before-agents.md",
+      "topics/agentic-ai-foundation.md",
+      "topics/ai-assisted-local-businesses.md",
+      "topics/enterprise-ai-digital-employee-headcount.md"
+    ],
+    "selection_reasons": {
+      "topics/workflows-before-agents.md": "帖文强调重构工作流优于仅将 AI 当聊天工具，与“工作流优先于智能体”主题直接相关。",
+      "topics/agentic-ai-foundation.md": "文中多次提及 AI 代理及其实施层机遇，与智能体 AI 基础主题相关。",
+      "topics/ai-assisted-local-businesses.md": "回复部分提到为中小企业做 AI 实现的精简现金流业务，与 AI 助力本地小生意相关。",
+      "topics/enterprise-ai-digital-employee-headcount.md": "文中讨论大型企业在 AI 实施与组织重构方面的挑战，与大厂 AI 数字员工主题相关。"
+    },
+    "notes": "引用仅基于提供的推文文本，未访问外部链接。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/aaron-levie-the-ai-implementation-layer-is-a-huge-opportunity-fo.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
