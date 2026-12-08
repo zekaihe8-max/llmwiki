@@ -54,7 +54,7 @@
 
 * **创建 / Creation**: 归档 [OpenAI Codex 新增 Capture 插件，可为 PR 生成视频演示](./sources/articles/openai-codex-adds-capture-plugin-to-generate-video-walkthroughs.md)。 / Filed [OpenAI Codex Adds Capture Plugin to Generate Video Walkthroughs for PRs](./sources/articles/openai-codex-adds-capture-plugin-to-generate-video-walkthroughs.md).
 
-* **创建 / Creation**: 归档 [Dario Amodei 与 AI 开发暂停讨论](./sources/articles/dario-amodei-and-ai-development-pause-discussion.md)。 / Filed [Dario Amodei and AI Development Pause Discussion](./sources/articles/dario-amodei-and-ai-development-pause-discussion.md).
+* **更新 / Update**: 纠错改挂 [斯科特·亚历山大谈新模型等待期与 AI 开发暂停](./sources/articles/scott-alexander-on-waiting-period-and-ai-pause-reply.md)（原「Dario Amodei 与 AI 开发暂停讨论」误挂 Dario URL；官方抓取正文为 Scott Alexander 回复）。 / Correction: retargeted to [Scott Alexander on Waiting Periods and Pausing AI Development](./sources/articles/scott-alexander-on-waiting-period-and-ai-pause-reply.md) (formerly "Dario Amodei and AI Development Pause Discussion", misattributed to the Dario URL; official fetch body is Scott Alexander’s reply).
 
 * **创建 / Creation**: 归档 [多里奥·阿莫代伊为 Anthropic 的 AI 安全政策立场辩护](./sources/articles/dario-amodei-defends-anthropic-s-ai-safety-policy-positions.md)。 / Filed [Dario Amodei Defends Anthropic's AI Safety Policy Positions](./sources/articles/dario-amodei-defends-anthropic-s-ai-safety-policy-positions.md).
 
