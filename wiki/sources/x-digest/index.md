@@ -10,6 +10,7 @@ New day pages must set `title` to `YYYY-MM-DD · …` (for example `2026-10-23 �
 
 | 文件 / File | 标题 / Title |
 | --- | --- |
+| [2026-12-08-frontier-ai.md](./2026-12-08-frontier-ai.md) | 2026-12-08 · 前沿 AI |
 | [2026-12-07-cn-x.md](./2026-12-07-cn-x.md) | 2026-12-07 · 中文圈精选 |
 | [2026-12-07-frontier-ai.md](./2026-12-07-frontier-ai.md) | 2026-12-07 · 前沿 AI |
 | [2026-12-06-cn-x.md](./2026-12-06-cn-x.md) | 2026-12-06 · 中文圈精选 |

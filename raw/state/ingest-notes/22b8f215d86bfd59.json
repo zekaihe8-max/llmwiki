@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-compute-and-governance.md",
+    "topics/agent-swarms-cyber-defense.md",
+    "topics/multiagent-infra-four-problems.md",
+    "topics/unified-agent-resource-library.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-compute-and-governance.md": "帖文核心是给予智能体治理工具并观察其自治行为，与智能体算力与治理主题直接相关。",
+    "topics/agent-swarms-cyber-defense.md": "帖文讨论的是智能体群（swarm）的集体自我管理，与多智能体群体品类主题相近。",
+    "topics/multiagent-infra-four-problems.md": "审计、撤销证明和投票制裁属于多智能体协调与基建问题，与多智能体四道基建题相关。",
+    "topics/unified-agent-resource-library.md": "帖文提到智能体在“共享库”中工作，与跨 Agent 统一资源库的主题有重叠。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文核心是给予智能体治理工具并观察其自治行为，与智能体算力与治理主题直接相关。"
+    },
+    {
+      "path": "topics/agent-swarms-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "帖文讨论的是智能体群（swarm）的集体自我管理，与多智能体群体品类主题相近。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "审计、撤销证明和投票制裁属于多智能体协调与基建问题，与多智能体四道基建题相关。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "帖文提到智能体在“共享库”中工作，与跨 Agent 统一资源库的主题有重叠。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章中的日期为 2026 年 12 月 7 日，互动数字的具体含义未在原文中说明。"
+}

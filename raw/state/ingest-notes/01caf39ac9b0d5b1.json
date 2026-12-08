@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/ai-code-vs-messy-code-double-standard.md",
+    "topics/code-over-spec.md",
+    "topics/agents-md-token-efficiency.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "文章讨论 AI 智能体读写代码的工程实践，与智能体规模化工程主题相近。",
+    "topics/ai-code-vs-messy-code-double-standard.md": "文章涉及 AI 时代代码质量与重构标准，与 AI 代码与屎山双标主题相关。",
+    "topics/code-over-spec.md": "文中强调先 Make it work 跑起来再优化，与代码重于规格的主题一致。",
+    "topics/agents-md-token-efficiency.md": "文章提到 AI 读代码需层层跳转、增加 Token 与理解开销，与 Agent 上下文/Token 效率相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章讨论 AI 智能体读写代码的工程实践，与智能体规模化工程主题相近。"
+    },
+    {
+      "path": "topics/ai-code-vs-messy-code-double-standard.md",
+      "action": "unchanged",
+      "reason": "文章涉及 AI 时代代码质量与重构标准，与 AI 代码与屎山双标主题相关。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "文中强调先 Make it work 跑起来再优化，与代码重于规格的主题一致。"
+    },
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "文章提到 AI 读代码需层层跳转、增加 Token 与理解开销，与 Agent 上下文/Token 效率相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

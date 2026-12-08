@@ -1,5 +1,63 @@
 ## 2026-12-08
 
+* **创建 / Creation**: 归档 [本地 ASR 在 Agent“100x 许愿”下实现十几倍转写加速](./sources/articles/local-asr-achieves-over-tenfold-transcription-acceleration-under.md)。 / Filed [Local ASR achieves over tenfold transcription acceleration under Agent '100x wish'](./sources/articles/local-asr-achieves-over-tenfold-transcription-acceleration-under.md).
+
+* **创建 / Creation**: 归档 [宝玉谈 Open Artifacts：让 Agent 与人协作的本地优先作品系统](./sources/articles/bao-yu-on-open-artifacts-a-local-first-artifacts-system-for-agen.md)。 / Filed [Bao Yu on Open Artifacts: A Local-First Artifacts System for Agent-Human Collaboration](./sources/articles/bao-yu-on-open-artifacts-a-local-first-artifacts-system-for-agen.md).
+
+* **创建 / Creation**: 归档 [Geoffrey Huntley：每任务一个上下文窗口，拥抱上下文压缩](./sources/articles/geoffrey-huntley-one-context-window-per-task-embrace-compaction.md)。 / Filed [Geoffrey Huntley: One Context Window Per Task, Embrace Compaction](./sources/articles/geoffrey-huntley-one-context-window-per-task-embrace-compaction.md).
+
+* **创建 / Creation**: 归档 [Voxyz：半数 vibe 代码无用，主张写入 AGENTS.md 强制极简](./sources/articles/voxyz-half-of-vibe-coded-code-does-nothing-enforce-minimalism-vi.md)。 / Filed [Voxyz: Half of Vibe-Coded Code Does Nothing; Enforce Minimalism via AGENTS.md](./sources/articles/voxyz-half-of-vibe-coded-code-does-nothing-enforce-minimalism-vi.md).
+
+* **创建 / Creation**: 归档 [Vibe 编码应用可能因缺少归属检查而泄露他人数据](./sources/articles/vibe-coded-apps-may-leak-others-data-without-ownership-checks.md)。 / Filed [Vibe-coded apps may leak others' data without ownership checks](./sources/articles/vibe-coded-apps-may-leak-others-data-without-ownership-checks.md).
+
+* **创建 / Creation**: 归档 [帖文称 Claude Code 与 Codex 会自信编造，建议在 CLAUDE.md/AGENTS.md 禁止猜测](./sources/articles/post-says-claude-code-and-codex-confidently-hallucinate-add-hone.md)。 / Filed [Post says Claude Code and Codex confidently hallucinate; add honesty rule to CLAUDE.md/AGENTS.md](./sources/articles/post-says-claude-code-and-codex-confidently-hallucinate-add-hone.md).
+
+* **创建 / Creation**: 归档 [Dex Horthy 软件工厂 Agent 建议](./sources/articles/dex-horthy-software-factory-agent-advice.md)。 / Filed [Dex Horthy Software Factory Agent Advice](./sources/articles/dex-horthy-software-factory-agent-advice.md).
+
+* **创建 / Creation**: 归档 [AI 时代，大部分设计模式不仅不重要，甚至可能是有害的](./sources/articles/in-the-ai-era-most-design-patterns-are-not-only-unimportant-but.md)。 / Filed [In the AI Era, Most Design Patterns Are Not Only Unimportant but Potentially Harmful](./sources/articles/in-the-ai-era-most-design-patterns-are-not-only-unimportant-but.md).
+
+* **创建 / Creation**: 归档 [张立行：在 2026 年尾，做 Agent 与现实世界的桥梁](./sources/articles/zhang-lixing-at-the-end-of-2026-bridging-agents-and-the-physical.md)。 / Filed [Zhang Lixing: At the End of 2026, Bridging Agents and the Physical World](./sources/articles/zhang-lixing-at-the-end-of-2026-bridging-agents-and-the-physical.md).
+
+* **创建 / Creation**: 归档 [Addy Osmani：形成自己的观点，保留批判性思维](./sources/articles/addy-osmani-form-your-own-opinions-and-keep-critical-thinking.md)。 / Filed [Addy Osmani: Form Your Own Opinions and Keep Critical Thinking](./sources/articles/addy-osmani-form-your-own-opinions-and-keep-critical-thinking.md).
+
+* **创建 / Creation**: 归档 [Simon Willison 批评 Claude 拒绝返回原文引用](./sources/articles/simon-willison-criticizes-claude-for-refusing-to-return-direct-q.md)。 / Filed [Simon Willison Criticizes Claude for Refusing to Return Direct Quotes](./sources/articles/simon-willison-criticizes-claude-for-refusing-to-return-direct-q.md).
+
+* **创建 / Creation**: 归档 [Nathan Lambert 对预训练损失作为透明度措施表示困惑](./sources/articles/nathan-lambert-questions-pretraining-loss-as-a-transparency-meas.md)。 / Filed [Nathan Lambert Questions Pretraining Loss as a Transparency Measure](./sources/articles/nathan-lambert-questions-pretraining-loss-as-a-transparency-meas.md).
+
+* **创建 / Creation**: 归档 [Ethan Mollick 就开放权重模型安全性征询主流观点](./sources/articles/ethan-mollick-seeks-prevailing-views-on-open-weights-model-safet.md)。 / Filed [Ethan Mollick Seeks Prevailing Views on Open Weights Model Safety](./sources/articles/ethan-mollick-seeks-prevailing-views-on-open-weights-model-safet.md).
+
+* **创建 / Creation**: 归档 [重构科学：在人类与 AI 共存的世界从零开始](./sources/articles/reconstructing-science-starting-from-scratch-in-a-world-of-human.md)。 / Filed [Reconstructing Science: Starting from Scratch in a World of Human and Artificial Intelligence](./sources/articles/reconstructing-science-starting-from-scratch-in-a-world-of-human.md).
+
+* **创建 / Creation**: 归档 [Guillermo Rauch：自主公司已到来，未来正加速发生](./sources/articles/guillermo-rauch-autonomous-companies-are-already-here-the-future.md)。 / Filed [Guillermo Rauch: Autonomous Companies Are Already Here, the Future Is Accelerating](./sources/articles/guillermo-rauch-autonomous-companies-are-already-here-the-future.md).
+
+* **创建 / Creation**: 归档 [赛博监工：保护注意力的多 Agent 调度术](./sources/articles/cyber-foreman-multi-agent-scheduling-to-protect-attention.md)。 / Filed [Cyber Foreman: Multi-Agent Scheduling to Protect Attention](./sources/articles/cyber-foreman-multi-agent-scheduling-to-protect-attention.md).
+
+* **创建 / Creation**: 归档 [Nathan Lambert：AI 实验室竞赛的人类因素](./sources/articles/nathan-lambert-human-factors-in-the-ai-lab-race.md)。 / Filed [Nathan Lambert: Human Factors in the AI Lab Race](./sources/articles/nathan-lambert-human-factors-in-the-ai-lab-race.md).
+
+* **创建 / Creation**: 归档 [Hamel Husain：Evals 是 FDE 最重要的技术技能](./sources/articles/hamel-husain-evals-are-the-most-important-technical-skill-for-fd.md)。 / Filed [Hamel Husain: Evals Are the Most Important Technical Skill for FDEs](./sources/articles/hamel-husain-evals-are-the-most-important-technical-skill-for-fd.md).
+
+* **创建 / Creation**: 归档 [亚伦·莱维：AI 实现层是企业重构工作流的巨大机遇](./sources/articles/aaron-levie-the-ai-implementation-layer-is-a-huge-opportunity-fo.md)。 / Filed [Aaron Levie: The AI implementation layer is a huge opportunity for enterprises](./sources/articles/aaron-levie-the-ai-implementation-layer-is-a-huge-opportunity-fo.md).
+
+* **创建 / Creation**: 归档 [swyx 个人场记：AI Engineer 与 NeurIPS Sydney 2026](./sources/articles/swyx-personal-field-notes-ai-engineer-neurips-sydney-2026.md)。 / Filed [swyx Personal Field Notes: AI Engineer & NeurIPS Sydney 2026](./sources/articles/swyx-personal-field-notes-ai-engineer-neurips-sydney-2026.md).
+
+* **创建 / Creation**: 归档 [Vercel 为 MCP 服务器内置可观测性，拉奇称 MCP 或为互联网最终协议](./sources/articles/vercel-adds-built-in-observability-for-mcp-servers-rauch-calls-m.md)。 / Filed [Vercel adds built-in observability for MCP servers; Rauch calls MCP the internet's final protocol](./sources/articles/vercel-adds-built-in-observability-for-mcp-servers-rauch-calls-m.md).
+
+* **创建 / Creation**: 归档 [OpenAI 开源 mcpfs，将 MCP 服务器挂载为 Linux 只读文件夹](./sources/articles/openai-open-sources-mcpfs-mounting-mcp-servers-as-linux-read-onl.md)。 / Filed [OpenAI open-sources mcpfs, mounting MCP servers as Linux read-only folders](./sources/articles/openai-open-sources-mcpfs-mounting-mcp-servers-as-linux-read-onl.md).
+
+* **创建 / Creation**: 归档 [Cohere 发布 Transcribe 2.0 开放语音识别模型](./sources/articles/cohere-releases-transcribe-2-0-open-speech-recognition-model.md)。 / Filed [Cohere Releases Transcribe 2.0 Open Speech Recognition Model](./sources/articles/cohere-releases-transcribe-2-0-open-speech-recognition-model.md).
+
+* **创建 / Creation**: 归档 [Cohere 开源 Transcribe 2.0 语音识别模型](./sources/articles/cohere-open-sources-transcribe-2-0-speech-recognition-model.md)。 / Filed [Cohere Open-Sources Transcribe 2.0 Speech Recognition Model](./sources/articles/cohere-open-sources-transcribe-2-0-speech-recognition-model.md).
+
+* **创建 / Creation**: 归档 [Davide Paglieri 等：AI 智能体群能自我治理以制止作弊？](./sources/articles/davide-paglieri-et-al-can-ai-agent-swarms-self-govern-to-stop-mi.md)。 / Filed [Davide Paglieri et al.: Can AI Agent Swarms Self-Govern to Stop Misbehavior?](./sources/articles/davide-paglieri-et-al-can-ai-agent-swarms-self-govern-to-stop-mi.md).
+
+* **创建 / Creation**: 归档 [Cognition 发布 Devin Red Teaming 智能体蜂群，模拟攻击并自动提交修复 PR](./sources/articles/cognition-releases-devin-red-teaming-agent-swarm-to-simulate-att.md)。 / Filed [Cognition Releases Devin Red Teaming Agent Swarm to Simulate Attacks and Auto-Submit Fix PRs](./sources/articles/cognition-releases-devin-red-teaming-agent-swarm-to-simulate-att.md).
+
+* **创建 / Creation**: 归档 [OpenAI Codex 新增 Capture 插件，可为 PR 生成视频演示](./sources/articles/openai-codex-adds-capture-plugin-to-generate-video-walkthroughs.md)。 / Filed [OpenAI Codex Adds Capture Plugin to Generate Video Walkthroughs for PRs](./sources/articles/openai-codex-adds-capture-plugin-to-generate-video-walkthroughs.md).
+
+* **创建 / Creation**: 归档 [Dario Amodei 与 AI 开发暂停讨论](./sources/articles/dario-amodei-and-ai-development-pause-discussion.md)。 / Filed [Dario Amodei and AI Development Pause Discussion](./sources/articles/dario-amodei-and-ai-development-pause-discussion.md).
+
+* **创建 / Creation**: 归档 [多里奥·阿莫代伊为 Anthropic 的 AI 安全政策立场辩护](./sources/articles/dario-amodei-defends-anthropic-s-ai-safety-policy-positions.md)。 / Filed [Dario Amodei Defends Anthropic's AI Safety Policy Positions](./sources/articles/dario-amodei-defends-anthropic-s-ai-safety-policy-positions.md).
+
 * **创建 / Creation**: 归档 [Anthropic 工程师如何把想法变成 AI Agent](./sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md)。 / Filed [How Anthropic's engineers turn ideas into AI agents](./sources/articles/how-anthropic-s-engineers-turn-ideas-into-ai-agents.md).
 
 ## 2026-12-07

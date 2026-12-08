@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:33:42.323Z",
+  "url": "https://x.com/rauchg/status/2130009338416951585",
+  "slug": "2b536a66370b5d57",
+  "content_hash": "ab4aa0ca45617f0b8487aef2ba653a13615e874557f83519962d65db336b677e",
+  "source": {
+    "path": "sources/articles/guillermo-rauch-autonomous-companies-are-already-here-the-future.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-native-companies.md",
+    "topics/agent-auto-mode.md",
+    "topics/software-factory.md",
+    "topics/agentic-ai-foundation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "Cofounder 3 被描述为完全自主运行，契合智能体自动模式。"
+    },
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "自主公司属于 Agentic AI 范畴，需参考基础主题。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "文章核心是 AI 构建并运行自主公司，与 AI 原生公司主题直接相关。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "从零构建整个公司的说法与软件工厂式的自动化生产相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-native-companies.md": "文章核心是 AI 构建并运行自主公司，与 AI 原生公司主题直接相关。",
+    "topics/agent-auto-mode.md": "Cofounder 3 被描述为完全自主运行，契合智能体自动模式。",
+    "topics/software-factory.md": "从零构建整个公司的说法与软件工厂式的自动化生产相近。",
+    "topics/agentic-ai-foundation.md": "自主公司属于 Agentic AI 范畴，需参考基础主题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/guillermo-rauch-autonomous-companies-are-already-here-the-future.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-native-companies.md",
+      "topics/agent-auto-mode.md",
+      "topics/software-factory.md",
+      "topics/agentic-ai-foundation.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-native-companies.md": "文章核心是 AI 构建并运行自主公司，与 AI 原生公司主题直接相关。",
+      "topics/agent-auto-mode.md": "Cofounder 3 被描述为完全自主运行，契合智能体自动模式。",
+      "topics/software-factory.md": "从零构建整个公司的说法与软件工厂式的自动化生产相近。",
+      "topics/agentic-ai-foundation.md": "自主公司属于 Agentic AI 范畴，需参考基础主题。"
+    },
+    "notes": "所有主张均引用帖文及其转述内容，未独立核实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/guillermo-rauch-autonomous-companies-are-already-here-the-future.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

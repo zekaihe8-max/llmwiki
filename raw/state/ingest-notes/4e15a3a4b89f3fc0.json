@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/context-engineering-for-agents.md",
+    "topics/long-conversation-default-compression.md",
+    "topics/agents-md-token-efficiency.md",
+    "topics/one-question-at-a-time.md"
+  ],
+  "selection_reasons": {
+    "topics/context-engineering-for-agents.md": "帖文讨论上下文窗口与压缩，与 Agent 上下文工程主题直接相关。",
+    "topics/long-conversation-default-compression.md": "帖文提及长对话压缩与模型窗口，属于同一技术领域。",
+    "topics/agents-md-token-efficiency.md": "帖文涉及 Token 分配与效率，与项目指令及 Token 效率主题相近。",
+    "topics/one-question-at-a-time.md": "帖文主张每任务一个上下文窗口，与一次只问一个问题的理念相通。"
+  },
+  "topics": [
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文讨论上下文窗口与压缩，与 Agent 上下文工程主题直接相关。"
+    },
+    {
+      "path": "topics/long-conversation-default-compression.md",
+      "action": "unchanged",
+      "reason": "帖文提及长对话压缩与模型窗口，属于同一技术领域。"
+    },
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 Token 分配与效率，与项目指令及 Token 效率主题相近。"
+    },
+    {
+      "path": "topics/one-question-at-a-time.md",
+      "action": "unchanged",
+      "reason": "帖文主张每任务一个上下文窗口，与一次只问一个问题的理念相通。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主题均复用现有条目，未新建主题。"
+}

@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-eval-work-record-gateway.md": "与帖文核心主题“评测（Evals）”直接相关，作为既有话题保持不变。",
+    "topics/community-evals-vs-score-hype.md": "涉及评测与评分炒作，与帖文对 Evals 的强调相近，保持不变。",
+    "topics/public-benchmark-quality-scrutiny.md": "关注公开榜单质量审查，与评测可信度主题相邻，保持不变。",
+    "topics/workflows-before-agents.md": "强调工作流优先于智能体，与帖文中 FDE 验证与觉知的工作性质相关，保持不变。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "与帖文核心主题“评测（Evals）”直接相关，作为既有话题保持不变。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "涉及评测与评分炒作，与帖文对 Evals 的强调相近，保持不变。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "关注公开榜单质量审查，与评测可信度主题相邻，保持不变。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "强调工作流优先于智能体，与帖文中 FDE 验证与觉知的工作性质相关，保持不变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "OpenRouter free-model compile; Topic files left unchanged."
+}

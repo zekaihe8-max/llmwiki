@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:42:43.304Z",
+  "url": "https://x.com/dotey/status/2129962742786277793",
+  "slug": "6009154c9dc6e4b1",
+  "content_hash": "2f9d614ad05a627b60712c7b52a4bd5bf0e7e0f1e02068f5d5311e39ca4383c0",
+  "source": {
+    "path": "sources/articles/bao-yu-on-open-artifacts-a-local-first-artifacts-system-for-agen.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/company-agent-harness.md",
+    "topics/ux-dx-and-ax.md",
+    "topics/agent-skills-open-standard.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文将 Skill 与 MCP、Artifacts 并列讨论，与该话题的 Agent Skill 编写内容相关。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "帖文提到 MCP 解决工具调用统一标准，与 Agent Skills 开放标准相关。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "帖文明确提到“每个 Harness 都需要 Artifacts”，与公司级 Agent Harness 话题直接相关。"
+    },
+    {
+      "path": "topics/ux-dx-and-ax.md",
+      "action": "unchanged",
+      "reason": "帖文讨论所见即所得、人机协作界面及 Agent 友好作品格式，涉及用户体验与 Agent 体验。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文将 Skill 与 MCP、Artifacts 并列讨论，与该话题的 Agent Skill 编写内容相关。",
+    "topics/company-agent-harness.md": "帖文明确提到“每个 Harness 都需要 Artifacts”，与公司级 Agent Harness 话题直接相关。",
+    "topics/ux-dx-and-ax.md": "帖文讨论所见即所得、人机协作界面及 Agent 友好作品格式，涉及用户体验与 Agent 体验。",
+    "topics/agent-skills-open-standard.md": "帖文提到 MCP 解决工具调用统一标准，与 Agent Skills 开放标准相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/bao-yu-on-open-artifacts-a-local-first-artifacts-system-for-agen.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/company-agent-harness.md",
+      "topics/ux-dx-and-ax.md",
+      "topics/agent-skills-open-standard.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "帖文将 Skill 与 MCP、Artifacts 并列讨论，与该话题的 Agent Skill 编写内容相关。",
+      "topics/company-agent-harness.md": "帖文明确提到“每个 Harness 都需要 Artifacts”，与公司级 Agent Harness 话题直接相关。",
+      "topics/ux-dx-and-ax.md": "帖文讨论所见即所得、人机协作界面及 Agent 友好作品格式，涉及用户体验与 Agent 体验。",
+      "topics/agent-skills-open-standard.md": "帖文提到 MCP 解决工具调用统一标准，与 Agent Skills 开放标准相关。"
+    },
+    "notes": "来源为 X 平台 @dotey（宝玉）的一条帖文及其回复，未独立核实 GitHub 项目详情。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/bao-yu-on-open-artifacts-a-local-first-artifacts-system-for-agen.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

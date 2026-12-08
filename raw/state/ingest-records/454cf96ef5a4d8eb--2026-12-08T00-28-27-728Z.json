@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:28:27.728Z",
+  "url": "https://x.com/natolambert/status/2130062432311836708",
+  "slug": "454cf96ef5a4d8eb",
+  "content_hash": "2c0d96aa06aa88036531e3812197f47ace18b146da087aa80efded15f47530e5",
+  "source": {
+    "path": "sources/articles/nathan-lambert-human-factors-in-the-ai-lab-race.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/sustaining-lab-organizational-excellence.md",
+    "topics/ai-native-companies.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/ai-management-span-of-control.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "帖文提到研究人员需要释放智能体性能，与智能体工程相关。"
+    },
+    {
+      "path": "topics/ai-management-span-of-control.md",
+      "action": "unchanged",
+      "reason": "帖文强调领导层竞争与组织设计，涉及高管管控与管理层级。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "涉及 AI 实验室作为原生 AI 公司的组织竞争力。"
+    },
+    {
+      "path": "topics/sustaining-lab-organizational-excellence.md",
+      "action": "unchanged",
+      "reason": "帖文核心讨论 AI 实验室组织卓越与文化维持，与该主题直接相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/sustaining-lab-organizational-excellence.md": "帖文核心讨论 AI 实验室组织卓越与文化维持，与该主题直接相关。",
+    "topics/ai-native-companies.md": "涉及 AI 实验室作为原生 AI 公司的组织竞争力。",
+    "topics/agent-scaled-engineering.md": "帖文提到研究人员需要释放智能体性能，与智能体工程相关。",
+    "topics/ai-management-span-of-control.md": "帖文强调领导层竞争与组织设计，涉及高管管控与管理层级。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/nathan-lambert-human-factors-in-the-ai-lab-race.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/sustaining-lab-organizational-excellence.md",
+      "topics/ai-native-companies.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/ai-management-span-of-control.md"
+    ],
+    "selection_reasons": {
+      "topics/sustaining-lab-organizational-excellence.md": "帖文核心讨论 AI 实验室组织卓越与文化维持，与该主题直接相关。",
+      "topics/ai-native-companies.md": "涉及 AI 实验室作为原生 AI 公司的组织竞争力。",
+      "topics/agent-scaled-engineering.md": "帖文提到研究人员需要释放智能体性能，与智能体工程相关。",
+      "topics/ai-management-span-of-control.md": "帖文强调领导层竞争与组织设计，涉及高管管控与管理层级。"
+    },
+    "notes": "来源为 X 平台 Nathan Lambert 帖文，未引用外部链接内容。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/nathan-lambert-human-factors-in-the-ai-lab-race.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

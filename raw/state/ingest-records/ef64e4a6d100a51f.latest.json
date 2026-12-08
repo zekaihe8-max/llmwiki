@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:25:19.790Z",
+  "url": "https://x.com/xiaomovps/status/2129960876555784648",
+  "slug": "ef64e4a6d100a51f",
+  "content_hash": "c3541da4f655e717e4130f26ac032506cc26a87e4568adb29f2315bfb4df576f",
+  "source": {
+    "path": "sources/articles/openai-open-sources-mcpfs-mounting-mcp-servers-as-linux-read-onl.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/unified-agent-resource-library.md",
+    "topics/agent-skill-authoring.md",
+    "topics/agent-native-web-search.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中涉及沙盒隔离、凭据留在宿主机、仅信任 MCP 等安全治理限制，与该主题相关，维持原样。"
+    },
+    {
+      "path": "topics/agent-native-web-search.md",
+      "action": "unchanged",
+      "reason": "文中提到根目录本地 search，与面向 Agent 的联网搜索相关，维持原样。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文中提到 skills/ 目录与 Agent 技能，与该主题相关，维持原样。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "帖文把 MCP 工具、资源、技能统一挂为文件夹，与“跨 Agent 统一资源库”方向相近，但本条只做参考，不改动。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/unified-agent-resource-library.md": "帖文把 MCP 工具、资源、技能统一挂为文件夹，与“跨 Agent 统一资源库”方向相近，但本条只做参考，不改动。",
+    "topics/agent-skill-authoring.md": "文中提到 skills/ 目录与 Agent 技能，与该主题相关，维持原样。",
+    "topics/agent-native-web-search.md": "文中提到根目录本地 search，与面向 Agent 的联网搜索相关，维持原样。",
+    "topics/agent-compute-and-governance.md": "文中涉及沙盒隔离、凭据留在宿主机、仅信任 MCP 等安全治理限制，与该主题相关，维持原样。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/openai-open-sources-mcpfs-mounting-mcp-servers-as-linux-read-onl.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/unified-agent-resource-library.md",
+      "topics/agent-skill-authoring.md",
+      "topics/agent-native-web-search.md",
+      "topics/agent-compute-and-governance.md"
+    ],
+    "selection_reasons": {
+      "topics/unified-agent-resource-library.md": "帖文把 MCP 工具、资源、技能统一挂为文件夹，与“跨 Agent 统一资源库”方向相近，但本条只做参考，不改动。",
+      "topics/agent-skill-authoring.md": "文中提到 skills/ 目录与 Agent 技能，与该主题相关，维持原样。",
+      "topics/agent-native-web-search.md": "文中提到根目录本地 search，与面向 Agent 的联网搜索相关，维持原样。",
+      "topics/agent-compute-and-governance.md": "文中涉及沙盒隔离、凭据留在宿主机、仅信任 MCP 等安全治理限制，与该主题相关，维持原样。"
+    },
+    "notes": "来源为 @xiaomovps 在 X 上的帖文，文中附带 github.com/openai/mcpfs 链接及两张媒体图片，未独立核实代码细节。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/openai-open-sources-mcpfs-mounting-mcp-servers-as-linux-read-onl.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

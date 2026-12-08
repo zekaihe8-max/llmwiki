@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:27:40.068Z",
+  "url": "https://x.com/HamelHusain/status/2130010111536185541",
+  "slug": "f753e5a6300f763e",
+  "content_hash": "c3ad23c35ecf35f27631ad203de6d40e4086c90ed8a85ef3e090abd952cb678c",
+  "source": {
+    "path": "sources/articles/hamel-husain-evals-are-the-most-important-technical-skill-for-fd.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-eval-work-record-gateway.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "与帖文核心主题“评测（Evals）”直接相关，作为既有话题保持不变。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "涉及评测与评分炒作，与帖文对 Evals 的强调相近，保持不变。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "关注公开榜单质量审查，与评测可信度主题相邻，保持不变。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "强调工作流优先于智能体，与帖文中 FDE 验证与觉知的工作性质相关，保持不变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-eval-work-record-gateway.md": "与帖文核心主题“评测（Evals）”直接相关，作为既有话题保持不变。",
+    "topics/community-evals-vs-score-hype.md": "涉及评测与评分炒作，与帖文对 Evals 的强调相近，保持不变。",
+    "topics/public-benchmark-quality-scrutiny.md": "关注公开榜单质量审查，与评测可信度主题相邻，保持不变。",
+    "topics/workflows-before-agents.md": "强调工作流优先于智能体，与帖文中 FDE 验证与觉知的工作性质相关，保持不变。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/hamel-husain-evals-are-the-most-important-technical-skill-for-fd.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-eval-work-record-gateway.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/public-benchmark-quality-scrutiny.md",
+      "topics/workflows-before-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-eval-work-record-gateway.md": "与帖文核心主题“评测（Evals）”直接相关，作为既有话题保持不变。",
+      "topics/community-evals-vs-score-hype.md": "涉及评测与评分炒作，与帖文对 Evals 的强调相近，保持不变。",
+      "topics/public-benchmark-quality-scrutiny.md": "关注公开榜单质量审查，与评测可信度主题相邻，保持不变。",
+      "topics/workflows-before-agents.md": "强调工作流优先于智能体，与帖文中 FDE 验证与觉知的工作性质相关，保持不变。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/hamel-husain-evals-are-the-most-important-technical-skill-for-fd.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

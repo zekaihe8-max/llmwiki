@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:39:00.800Z",
+  "url": "https://x.com/dexhorthy/status/2130044688296214741",
+  "slug": "824bd2d423d609db",
+  "content_hash": "5f7d12c8b9e402a20e1e9a61e8412e786bd96ddebb55d7244fcc4f47af16c573",
+  "source": {
+    "path": "sources/articles/dex-horthy-software-factory-agent-advice.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/software-factory.md",
+    "topics/vibe-coding-memory-paradox.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/ai-code-vs-messy-code-double-standard.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "内容围绕为 Agent 提供测试能力与规模化工程建议。"
+    },
+    {
+      "path": "topics/ai-code-vs-messy-code-double-standard.md",
+      "action": "unchanged",
+      "reason": "帖文讨论斩斜与未经审查输出的双标问题。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "帖文明确标注为“更多软件工厂建议”，直接命中该主题。"
+    },
+    {
+      "path": "topics/vibe-coding-memory-paradox.md",
+      "action": "unchanged",
+      "reason": "帖文第 8 条提及 vibe coding 及其适用场景。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/software-factory.md": "帖文明确标注为“更多软件工厂建议”，直接命中该主题。",
+    "topics/vibe-coding-memory-paradox.md": "帖文第 8 条提及 vibe coding 及其适用场景。",
+    "topics/agent-scaled-engineering.md": "内容围绕为 Agent 提供测试能力与规模化工程建议。",
+    "topics/ai-code-vs-messy-code-double-standard.md": "帖文讨论斩斜与未经审查输出的双标问题。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/dex-horthy-software-factory-agent-advice.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/software-factory.md",
+      "topics/vibe-coding-memory-paradox.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/ai-code-vs-messy-code-double-standard.md"
+    ],
+    "selection_reasons": {
+      "topics/software-factory.md": "帖文明确标注为“更多软件工厂建议”，直接命中该主题。",
+      "topics/vibe-coding-memory-paradox.md": "帖文第 8 条提及 vibe coding 及其适用场景。",
+      "topics/agent-scaled-engineering.md": "内容围绕为 Agent 提供测试能力与规模化工程建议。",
+      "topics/ai-code-vs-messy-code-double-standard.md": "帖文讨论斩斜与未经审查输出的双标问题。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/dex-horthy-software-factory-agent-advice.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

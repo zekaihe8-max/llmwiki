@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:26:28.615Z",
+  "url": "https://x.com/swyx/status/2130021565748429019",
+  "slug": "8cc88bf90caa9f9e",
+  "content_hash": "1216033c66fa1e1c6c13c56e8adf39c7682931bb54db5cbd6013fa801eaa1377",
+  "source": {
+    "path": "sources/articles/swyx-personal-field-notes-ai-engineer-neurips-sydney-2026.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/interactive-world-models.md",
+    "topics/agent-native-web-search.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-native-web-search.md",
+      "action": "unchanged",
+      "reason": "帖文提到固定时间点的网络搜索正在从实验室走向产品化，与面向 Agent 的联网搜索重做相关。"
+    },
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 NeurIPS 投稿量、审稿员扩容、AI 生成论文标记及论文奖项体系，与科研评审实践适配密切相关。"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "帖文明确将世界模型列为 NeurIPS 2026 的趋势话题之一。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文指出基准/数据集已改名为评测且正从公开转向私有，与公开榜单质量审查相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-peer-review-science-adaptation.md": "帖文涉及 NeurIPS 投稿量、审稿员扩容、AI 生成论文标记及论文奖项体系，与科研评审实践适配密切相关。",
+    "topics/interactive-world-models.md": "帖文明确将世界模型列为 NeurIPS 2026 的趋势话题之一。",
+    "topics/agent-native-web-search.md": "帖文提到固定时间点的网络搜索正在从实验室走向产品化，与面向 Agent 的联网搜索重做相关。",
+    "topics/public-benchmark-quality-scrutiny.md": "帖文指出基准/数据集已改名为评测且正从公开转向私有，与公开榜单质量审查相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/swyx-personal-field-notes-ai-engineer-neurips-sydney-2026.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-peer-review-science-adaptation.md",
+      "topics/interactive-world-models.md",
+      "topics/agent-native-web-search.md",
+      "topics/public-benchmark-quality-scrutiny.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-peer-review-science-adaptation.md": "帖文涉及 NeurIPS 投稿量、审稿员扩容、AI 生成论文标记及论文奖项体系，与科研评审实践适配密切相关。",
+      "topics/interactive-world-models.md": "帖文明确将世界模型列为 NeurIPS 2026 的趋势话题之一。",
+      "topics/agent-native-web-search.md": "帖文提到固定时间点的网络搜索正在从实验室走向产品化，与面向 Agent 的联网搜索重做相关。",
+      "topics/public-benchmark-quality-scrutiny.md": "帖文指出基准/数据集已改名为评测且正从公开转向私有，与公开榜单质量审查相关。"
+    },
+    "notes": "All claims are grounded in the fetched X post; no external URLs or facts beyond the article were invented.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/swyx-personal-field-notes-ai-engineer-neurips-sydney-2026.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

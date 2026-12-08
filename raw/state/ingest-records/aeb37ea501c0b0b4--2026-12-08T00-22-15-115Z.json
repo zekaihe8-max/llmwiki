@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-08T00:22:15.115Z",
+  "url": "https://x.com/cognition/status/2129981625538576856",
+  "slug": "aeb37ea501c0b0b4",
+  "content_hash": "c21e9fbc0e6c8b4fe9eabaa83397ee140f0ace14612e7abe8a0c20d18616ae30",
+  "source": {
+    "path": "sources/articles/cognition-releases-devin-red-teaming-agent-swarm-to-simulate-att.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-swarms-cyber-defense.md",
+    "topics/cyber-eval-incident-alignment.md",
+    "topics/open-models-cyber-defense.md",
+    "topics/agent-scaled-engineering.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "智能体蜂群的规模化工程特征与该主题有部分重叠。"
+    },
+    {
+      "path": "topics/agent-swarms-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "帖文核心是智能体蜂群用于网络安全红队测试，与该主题的“网防 Agent Swarm 品类”最贴近。"
+    },
+    {
+      "path": "topics/cyber-eval-incident-alignment.md",
+      "action": "unchanged",
+      "reason": "涉及对运行中应用的攻击模拟与漏洞验证，属网络能力测评与对齐评估的相关语境。"
+    },
+    {
+      "path": "topics/open-models-cyber-defense.md",
+      "action": "unchanged",
+      "reason": "Devin Security 属面向防御者的网安产品，与开源模型与网络防御主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-swarms-cyber-defense.md": "帖文核心是智能体蜂群用于网络安全红队测试，与该主题的“网防 Agent Swarm 品类”最贴近。",
+    "topics/cyber-eval-incident-alignment.md": "涉及对运行中应用的攻击模拟与漏洞验证，属网络能力测评与对齐评估的相关语境。",
+    "topics/open-models-cyber-defense.md": "Devin Security 属面向防御者的网安产品，与开源模型与网络防御主题相关。",
+    "topics/agent-scaled-engineering.md": "智能体蜂群的规模化工程特征与该主题有部分重叠。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/cognition-releases-devin-red-teaming-agent-swarm-to-simulate-att.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-swarms-cyber-defense.md",
+      "topics/cyber-eval-incident-alignment.md",
+      "topics/open-models-cyber-defense.md",
+      "topics/agent-scaled-engineering.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-swarms-cyber-defense.md": "帖文核心是智能体蜂群用于网络安全红队测试，与该主题的“网防 Agent Swarm 品类”最贴近。",
+      "topics/cyber-eval-incident-alignment.md": "涉及对运行中应用的攻击模拟与漏洞验证，属网络能力测评与对齐评估的相关语境。",
+      "topics/open-models-cyber-defense.md": "Devin Security 属面向防御者的网安产品，与开源模型与网络防御主题相关。",
+      "topics/agent-scaled-engineering.md": "智能体蜂群的规模化工程特征与该主题有部分重叠。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/cognition-releases-devin-red-teaming-agent-swarm-to-simulate-att.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

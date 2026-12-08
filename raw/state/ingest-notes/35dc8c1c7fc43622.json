@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agentic-ai-foundation.md",
+    "topics/calibrating-ai-guidance.md",
+    "topics/workflows-before-agents.md",
+    "topics/divergent-tasks-human-design-gate.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-ai-foundation.md": "帖文讨论智能体与人类思维的关系，与智能体 AI 基础主题相近，但无需变更。",
+    "topics/calibrating-ai-guidance.md": "帖文涉及对 AI/智能体引导的过度依赖，与校准 AI 引导主题相近，但无需变更。",
+    "topics/workflows-before-agents.md": "帖文强调人类思考优先于盲从智能体，与工作流优先于智能体主题相近，但无需变更。",
+    "topics/divergent-tasks-human-design-gate.md": "帖文主张保留人类独立判断，与发散任务先人审设计主题相近，但无需变更。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "帖文讨论智能体与人类思维的关系，与智能体 AI 基础主题相近，但无需变更。"
+    },
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "帖文涉及对 AI/智能体引导的过度依赖，与校准 AI 引导主题相近，但无需变更。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "帖文强调人类思考优先于盲从智能体，与工作流优先于智能体主题相近，但无需变更。"
+    },
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "帖文主张保留人类独立判断，与发散任务先人审设计主题相近，但无需变更。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 帖文，未核实外部事实，仅基于抓取的 Markdown 内容。"
+}
