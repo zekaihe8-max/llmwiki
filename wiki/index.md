@@ -79,7 +79,7 @@ The visitor entry is rendered by the site home component. The OKF knowledge dire
 
 - [OpenAI Codex 新增 Capture 插件，可为 PR 生成视频演示 / OpenAI Codex Adds Capture Plugin to Generate Video Walkthroughs for PRs](./sources/articles/openai-codex-adds-capture-plugin-to-generate-video-walkthroughs.md) — OpenAI 开发者宣布 Codex 新增 Capture 插件，可录制应用运行画面、剪辑素材并生成可分享的 PR 演示视频。 / OpenAI Developers announces a new Capture plugin for Codex that records apps in action, edits footage, and creates shareable demo videos for pull requests.
 
-- [Dario Amodei 与 AI 开发暂停讨论 / Dario Amodei and AI Development Pause Discussion](./sources/articles/dario-amodei-and-ai-development-pause-discussion.md) — 斯科特·亚历山大在 X 上回复并评论关于新模型等待期与暂停 AI 开发立场的帖文。 / Scott Alexander comments on X about a waiting period for new models and a position against pausing AI development.
+- [斯科特·亚历山大谈新模型等待期与 AI 开发暂停 / Scott Alexander on Waiting Periods and Pausing AI Development](./sources/articles/scott-alexander-on-waiting-period-and-ai-pause-reply.md) — 斯科特·亚历山大在 X 上回复称，感谢对方采取可扩展的新模型使用等待期，并认为应更清晰地阐述「停止或暂停 AI 开发既不可行也不理想」这一立场。 / Scott Alexander replies on X thanking a counterpart for a potentially extensible waiting period on new models, and arguing the claim that stopping or pausing AI development is infeasible and undesirable should be stated more clearly.
 
 - [多里奥·阿莫代伊为 Anthropic 的 AI 安全政策立场辩护 / Dario Amodei Defends Anthropic's AI Safety Policy Positions](./sources/articles/dario-amodei-defends-anthropic-s-ai-safety-policy-positions.md) — Dario Amodei 在 X 上发文回应批评，详细阐述 Anthropic 在 SB 1047、SB 53、AAIF 及《为前沿踩下节奏》中的 AI 安全立法立场与历史。 / Dario Amodei posts on X responding to criticism, detailing Anthropic's AI safety legislative positions and history regarding SB 1047, SB 53, AAIF, and Pacing the Frontier.
 

@@ -11,7 +11,7 @@
   "content_hash": "2f05fe04482a9d2bb5c01c54af81ab26941737f995ed4e92b2cd4748968605b2",
   "article_path": "articles/e64da9204747d78f.md",
   "fetched_url": "https://x.com/DarioAmodei/status/2129780817027379486",
-  "source_path": "sources/articles/dario-amodei-and-ai-development-pause-discussion.md",
+  "source_path": "sources/articles/scott-alexander-on-waiting-period-and-ai-pause-reply.md",
   "error": null,
   "compile_error": null,
   "compile_agent": "cursor",
@@ -19,5 +19,15 @@
   "filed_at": "2026-12-08T00:21:04.068Z",
   "skipped_at": null,
   "last_fetch_error": null,
-  "last_fetch_failed_at": null
+  "last_fetch_failed_at": null,
+  "correction": {
+    "at": "2026-12-08T01:28:36.868Z",
+    "kind": "reattribute_to_reply_author",
+    "reason": "Official fetch --refresh of the Dario URL still returned the Scott Alexander (@slatestarcodex) reply body; Source retargeted to the reply permalink taken from the official snapshot metadata. No invented Dario text. Snapshot unchanged.",
+    "digest_url": "https://x.com/DarioAmodei/status/2129780817027379486",
+    "source_resource": "https://x.com/slatestarcodex/status/2127450547443937347",
+    "old_source_path": "sources/articles/dario-amodei-and-ai-development-pause-discussion.md",
+    "new_source_path": "sources/articles/scott-alexander-on-waiting-period-and-ai-pause-reply.md",
+    "refresh_snapshot": "official --refresh produced a new immutable snapshot differing only in view count (115K -> 117K); original snapshot kept as article_path"
+  }
 }
