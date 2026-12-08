@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/agentic-video-editing.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/cloud-auto-model-routing.md"
+  ],
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "帖文涉及 Colab 云显卡（T4/L4/A100）与算力单元使用，属消费级/云端 GPU AI 算力解锁范畴。",
+    "topics/agentic-video-editing.md": "文章描述 AI 视频生成与超分工作流，属智能体视频剪辑/制作相关。",
+    "topics/premium-ai-subscription-value.md": "讨论 Google Pro 每月 200 算力单元的权益价值，属高端 AI 订阅价值评估。",
+    "topics/cloud-auto-model-routing.md": "Antigravity 担任总调度与抢卡脚本编排，涉及云端算力资源的自动调度。"
+  },
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 Colab 云显卡（T4/L4/A100）与算力单元使用，属消费级/云端 GPU AI 算力解锁范畴。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章描述 AI 视频生成与超分工作流，属智能体视频剪辑/制作相关。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "讨论 Google Pro 每月 200 算力单元的权益价值，属高端 AI 订阅价值评估。"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "Antigravity 担任总调度与抢卡脚本编排，涉及云端算力资源的自动调度。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 帖文，其中关于成本、显卡型号和算力消耗的主张均未独立核实，已用「帖文称」标注。"
+}

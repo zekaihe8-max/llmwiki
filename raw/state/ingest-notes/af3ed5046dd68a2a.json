@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/interactive-world-models.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章核心包含实时视频编辑模型，与该主题直接相关。",
+    "topics/open-weight-frontier-models.md": "Vidu S3 为开源/开放权重模型发布，属于开放权重前沿模型范畴。",
+    "topics/gpu-ai-compute-unlock.md": "文中提到流畅运行需四块 5090，涉及消费级 GPU 算力门槛。",
+    "topics/interactive-world-models.md": "实时数字人与实时视频生成属于实时交互式媒体生成范畴。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章核心包含实时视频编辑模型，与该主题直接相关。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "Vidu S3 为开源/开放权重模型发布，属于开放权重前沿模型范畴。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文中提到流畅运行需四块 5090，涉及消费级 GPU 算力门槛。"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "实时数字人与实时视频生成属于实时交互式媒体生成范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "文章发布时间显示为 2026 年 12 月 8 日，均按原文摘录，未核实模型性能或显卡需求。"
+}

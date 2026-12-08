@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/local-open-assistant-models.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/programmable-edge-compute.md"
+  ],
+  "selection_reasons": {
+    "topics/local-open-assistant-models.md": "文章聚焦端侧可运行的开源嵌入模型，与本地开放助手与小模型主题高度相关",
+    "topics/open-weight-frontier-models.md": "EmbeddingGemma 2 以 Apache 2.0 开放权重发布，属于开放权重模型范畴",
+    "topics/programmable-edge-compute.md": "文中多次强调端侧推理、低延迟与离线检索，契合可编程边缘计算主题"
+  },
+  "topics": [
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "文章聚焦端侧可运行的开源嵌入模型，与本地开放助手与小模型主题高度相关"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "EmbeddingGemma 2 以 Apache 2.0 开放权重发布，属于开放权重模型范畴"
+    },
+    {
+      "path": "topics/programmable-edge-compute.md",
+      "action": "unchanged",
+      "reason": "文中多次强调端侧推理、低延迟与离线检索，契合可编程边缘计算主题"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有事实均来自提供的 Google 博客原文，未编造额外事实或链接。"
+}

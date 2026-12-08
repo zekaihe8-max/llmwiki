@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/open-source-in-ai-assistant-editing.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章涉及 AI 视频生成与分段剪辑技巧，与智能体视频剪辑主题相近。",
+    "topics/ai-assisted-clipping-and-notes.md": "帖文分享 AI 生成视频的实操笔记与低成本试镜方法，属于 AI 辅助剪藏与媒体笔记范畴。",
+    "topics/open-source-in-ai-assistant-editing.md": "内容围绕 AI 助手辅助自然语言分镜与视频编辑流程，与该主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章涉及 AI 视频生成与分段剪辑技巧，与智能体视频剪辑主题相近。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "帖文分享 AI 生成视频的实操笔记与低成本试镜方法，属于 AI 辅助剪藏与媒体笔记范畴。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "内容围绕 AI 助手辅助自然语言分镜与视频编辑流程，与该主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于 X 帖文内容，未独立核实；引用 ID 使用提供的 raw slug。"
+}

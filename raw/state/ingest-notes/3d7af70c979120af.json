@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/grok-bot-x-api-substitute.md",
+    "topics/personal-agent-foreman-over-coding-agents.md",
+    "topics/multi-harness-router-vs-personal-dispatch.md",
+    "topics/cloud-auto-model-routing.md"
+  ],
+  "selection_reasons": {
+    "topics/grok-bot-x-api-substitute.md": "帖文把 Mira Bot 定位为 Grok Bot 平替，与 Grok Bot 额度与代理查询主题直接相关。",
+    "topics/personal-agent-foreman-over-coding-agents.md": "文中提到自由调度 Claude Code、Codex 等原生 Agent，与个人 Agent 调度编程 Agent 高度相关。",
+    "topics/multi-harness-router-vs-personal-dispatch.md": "文中涉及多模型协作与任务编排，对应多 Harness 路由与个人助手派活的讨论。",
+    "topics/cloud-auto-model-routing.md": "文中提到复用订阅并跨模型协作，与云平台跨模型编排主题相近。"
+  },
+  "topics": [
+    {
+      "path": "topics/grok-bot-x-api-substitute.md",
+      "action": "unchanged",
+      "reason": "帖文把 Mira Bot 定位为 Grok Bot 平替，与 Grok Bot 额度与代理查询主题直接相关。"
+    },
+    {
+      "path": "topics/personal-agent-foreman-over-coding-agents.md",
+      "action": "unchanged",
+      "reason": "文中提到自由调度 Claude Code、Codex 等原生 Agent，与个人 Agent 调度编程 Agent 高度相关。"
+    },
+    {
+      "path": "topics/multi-harness-router-vs-personal-dispatch.md",
+      "action": "unchanged",
+      "reason": "文中涉及多模型协作与任务编排，对应多 Harness 路由与个人助手派活的讨论。"
+    },
+    {
+      "path": "topics/cloud-auto-model-routing.md",
+      "action": "unchanged",
+      "reason": "文中提到复用订阅并跨模型协作，与云平台跨模型编排主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于 fetched article markdown，未使用 hint 中未出示的点赞/收藏数。"
+}

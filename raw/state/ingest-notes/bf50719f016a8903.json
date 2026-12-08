@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/in-app-model-partnerships.md",
+    "topics/agentic-video-editing.md",
+    "topics/tools-building-own-models.md"
+  ],
+  "selection_reasons": {
+    "topics/in-app-model-partnerships.md": "即梦平台接入阿里模型属于应用内模型合作场景。",
+    "topics/agentic-video-editing.md": "HappyWan 是视频生成模型，与视频 AI 领域相关。",
+    "topics/tools-building-own-models.md": "即梦作为工具产品使用外部模型，而非强调自建模型。"
+  },
+  "topics": [
+    {
+      "path": "topics/in-app-model-partnerships.md",
+      "action": "unchanged",
+      "reason": "即梦平台接入阿里模型属于应用内模型合作场景。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "HappyWan 是视频生成模型，与视频 AI 领域相关。"
+    },
+    {
+      "path": "topics/tools-building-own-models.md",
+      "action": "unchanged",
+      "reason": "即梦作为工具产品使用外部模型，而非强调自建模型。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均引用自该 X 帖文，未独立核实即梦与 HappyWan 的合作细节。"
+}

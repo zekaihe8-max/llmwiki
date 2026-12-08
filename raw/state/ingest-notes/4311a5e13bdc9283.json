@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/open-source-in-ai-assistant-editing.md",
+    "topics/agent-skill-authoring.md",
+    "topics/workflows-before-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "帖文核心是 AI 智能体驱动的全自动视频剪辑工作流",
+    "topics/open-source-in-ai-assistant-editing.md": "文中大量引用 Editroom、HyperFrames 等开源工具接入 AI 助手做自然语言剪辑",
+    "topics/agent-skill-authoring.md": "文中给出三套现成提示词和 MCP 技能编排，属于 Agent Skill 编写",
+    "topics/workflows-before-agents.md": "作者强调先把模型分工和自动剪辑串成工作流，再拼参考和把关眼光"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文核心是 AI 智能体驱动的全自动视频剪辑工作流"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "文中大量引用 Editroom、HyperFrames 等开源工具接入 AI 助手做自然语言剪辑"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文中给出三套现成提示词和 MCP 技能编排，属于 Agent Skill 编写"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "作者强调先把模型分工和自动剪辑串成工作流，再拼参考和把关眼光"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "点赞与收藏数仅来自用户提供的 Digest 标题提示，未在抓取的帖文正文中出现，故未计入正文事实。"
+}
