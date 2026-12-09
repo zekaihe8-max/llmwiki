@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-09T00:34:00.103Z",
+  "url": "https://x.com/ID_AA_Carmack/status/2130364067005251907",
+  "slug": "ed0a1d6d63ef9544",
+  "content_hash": "bad1b04db858d4aeec9409b9bc64a506387dbc857f0d20c2c795512ea3b1e822",
+  "source": {
+    "path": "sources/articles/john-carmack-on-ai-and-creative-tools-opposition-rooted-in-histo.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/tech-misuse-concern-continuity.md",
+    "topics/calibrating-ai-guidance.md",
+    "topics/peer-economics-before-vibe-coding.md",
+    "topics/ai-code-vs-messy-code-double-standard.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-code-vs-messy-code-double-standard.md",
+      "action": "unchanged",
+      "reason": "帖文提到“slop”和低质量产出，与 AI 生成内容质量争议相近。"
+    },
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "卡马克主张避免对 AI 过度拒绝或盲目接受，需让工具实际竞争，符合校准引导的思路。"
+    },
+    {
+      "path": "topics/peer-economics-before-vibe-coding.md",
+      "action": "unchanged",
+      "reason": "文中多次提及创作经济、工具降低成本及对既有技能的经济影响，与该主题相关。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文讨论公众对 AI 的担忧与历史技术抵制的连续性，与该主题关切延续性相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/tech-misuse-concern-continuity.md": "帖文讨论公众对 AI 的担忧与历史技术抵制的连续性，与该主题关切延续性相近。",
+    "topics/calibrating-ai-guidance.md": "卡马克主张避免对 AI 过度拒绝或盲目接受，需让工具实际竞争，符合校准引导的思路。",
+    "topics/peer-economics-before-vibe-coding.md": "文中多次提及创作经济、工具降低成本及对既有技能的经济影响，与该主题相关。",
+    "topics/ai-code-vs-messy-code-double-standard.md": "帖文提到“slop”和低质量产出，与 AI 生成内容质量争议相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/john-carmack-on-ai-and-creative-tools-opposition-rooted-in-histo.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/tech-misuse-concern-continuity.md",
+      "topics/calibrating-ai-guidance.md",
+      "topics/peer-economics-before-vibe-coding.md",
+      "topics/ai-code-vs-messy-code-double-standard.md"
+    ],
+    "selection_reasons": {
+      "topics/tech-misuse-concern-continuity.md": "帖文讨论公众对 AI 的担忧与历史技术抵制的连续性，与该主题关切延续性相近。",
+      "topics/calibrating-ai-guidance.md": "卡马克主张避免对 AI 过度拒绝或盲目接受，需让工具实际竞争，符合校准引导的思路。",
+      "topics/peer-economics-before-vibe-coding.md": "文中多次提及创作经济、工具降低成本及对既有技能的经济影响，与该主题相关。",
+      "topics/ai-code-vs-messy-code-double-standard.md": "帖文提到“slop”和低质量产出，与 AI 生成内容质量争议相近。"
+    },
+    "notes": "Source is a single X post by John Carmack; no external facts beyond the article were added.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/john-carmack-on-ai-and-creative-tools-opposition-rooted-in-histo.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-09T00:31:22.376Z",
+  "url": "https://x.com/hwchase17/status/2130361119625879797",
+  "slug": "4c652044b3716eec",
+  "content_hash": "02d1c2c372e279cc059be5e48612c10cc5be51cd690ec5b95dec0d9c60b26ab3",
+  "source": {
+    "path": "sources/articles/harrison-chase-persistent-agents-are-becoming-every-agent.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-compute-and-governance.md",
+    "topics/agent-auto-mode.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/multiagent-infra-four-problems.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "持久智能体“始终在线”“目标导向”对应智能体自动模式的特征。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "帖文提到对持久智能体进行治理，与该主题的智能体算力与治理相关。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "白皮书涉及构建、评估与治理，属于智能体规模化工程范畴。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "“多人多端”涉及多智能体协作与基建，与多智能体四道基建题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-compute-and-governance.md": "帖文提到对持久智能体进行治理，与该主题的智能体算力与治理相关。",
+    "topics/agent-auto-mode.md": "持久智能体“始终在线”“目标导向”对应智能体自动模式的特征。",
+    "topics/agent-scaled-engineering.md": "白皮书涉及构建、评估与治理，属于智能体规模化工程范畴。",
+    "topics/multiagent-infra-four-problems.md": "“多人多端”涉及多智能体协作与基建，与多智能体四道基建题相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/harrison-chase-persistent-agents-are-becoming-every-agent.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-compute-and-governance.md",
+      "topics/agent-auto-mode.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/multiagent-infra-four-problems.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-compute-and-governance.md": "帖文提到对持久智能体进行治理，与该主题的智能体算力与治理相关。",
+      "topics/agent-auto-mode.md": "持久智能体“始终在线”“目标导向”对应智能体自动模式的特征。",
+      "topics/agent-scaled-engineering.md": "白皮书涉及构建、评估与治理，属于智能体规模化工程范畴。",
+      "topics/multiagent-infra-four-problems.md": "“多人多端”涉及多智能体协作与基建，与多智能体四道基建题相近。"
+    },
+    "notes": "Source is an X post by @hwchase17; no external facts beyond the article are used.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/harrison-chase-persistent-agents-are-becoming-every-agent.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

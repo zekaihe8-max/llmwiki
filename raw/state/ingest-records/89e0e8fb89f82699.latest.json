@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-09T00:24:31.785Z",
+  "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+  "slug": "89e0e8fb89f82699",
+  "content_hash": "8cdfb358801ffc39bf96fa7a48ba21bbcf69b0431c5ca1b5c2b3c981cbbf9bd7",
+  "source": {
+    "path": "sources/articles/google-deepmind-releases-nano-banana-3-image-model.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/open-source-in-ai-assistant-editing.md",
+    "topics/pro-vs-flash-model-strategy.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "涉及生图/图像生成领域，与 Nano Banana 3 图像模型最为相关。"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "涉及 AI 辅助编辑，与帖文中分步编辑、对象隔离等功能相近。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "涉及大模型产品策略，可作为 Google DeepMind 发布新图像模型的上下文参考。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/image-generation-pose-reference-libraries.md": "涉及生图/图像生成领域，与 Nano Banana 3 图像模型最为相关。",
+    "topics/open-source-in-ai-assistant-editing.md": "涉及 AI 辅助编辑，与帖文中分步编辑、对象隔离等功能相近。",
+    "topics/pro-vs-flash-model-strategy.md": "涉及大模型产品策略，可作为 Google DeepMind 发布新图像模型的上下文参考。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-deepmind-releases-nano-banana-3-image-model.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/image-generation-pose-reference-libraries.md",
+      "topics/open-source-in-ai-assistant-editing.md",
+      "topics/pro-vs-flash-model-strategy.md"
+    ],
+    "selection_reasons": {
+      "topics/image-generation-pose-reference-libraries.md": "涉及生图/图像生成领域，与 Nano Banana 3 图像模型最为相关。",
+      "topics/open-source-in-ai-assistant-editing.md": "涉及 AI 辅助编辑，与帖文中分步编辑、对象隔离等功能相近。",
+      "topics/pro-vs-flash-model-strategy.md": "涉及大模型产品策略，可作为 Google DeepMind 发布新图像模型的上下文参考。"
+    },
+    "notes": "所有主张均基于 X 帖文，未独立核实 Nano Banana 3 的实际性能。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-deepmind-releases-nano-banana-3-image-model.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

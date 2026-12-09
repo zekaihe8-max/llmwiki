@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/context-engineering-for-agents.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/unified-agent-resource-library.md"
+  ],
+  "selection_reasons": {
+    "topics/context-engineering-for-agents.md": "帖文核心论点是 Agent 依赖上下文工程，与该主题直接相关。",
+    "topics/agent-compute-and-governance.md": "文中提到企业需要组织、治理并连接信息，涉及智能体治理。",
+    "topics/agent-scaled-engineering.md": "文中强调机器速度与几乎无限规模，对应智能体规模化工程。",
+    "topics/unified-agent-resource-library.md": "文中论述企业信息在人与 Agent 之间的连接与统一，与跨 Agent 统一资源库相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文核心论点是 Agent 依赖上下文工程，与该主题直接相关。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中提到企业需要组织、治理并连接信息，涉及智能体治理。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文中强调机器速度与几乎无限规模，对应智能体规模化工程。"
+    },
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "文中论述企业信息在人与 Agent 之间的连接与统一，与跨 Agent 统一资源库相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅基于提供的 X 帖文摘录，未引用外部事实。"
+}

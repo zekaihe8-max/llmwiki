@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/ai-native-companies.md",
+    "topics/claude-code-authorship-and-voice.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-peer-review-science-adaptation.md": "帖文涉及 AI 协助科学发现，与该主题关于 AI 与科研实践的讨论最为相近",
+    "topics/ai-native-companies.md": "内容源自 AnthropicAI 账号，涉及 AI 原生公司发布模型在科学领域的应用",
+    "topics/claude-code-authorship-and-voice.md": "帖文核心提及 Claude 工具，属 Claude 产品相关内容"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 AI 协助科学发现，与该主题关于 AI 与科研实践的讨论最为相近"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "内容源自 AnthropicAI 账号，涉及 AI 原生公司发布模型在科学领域的应用"
+    },
+    {
+      "path": "topics/claude-code-authorship-and-voice.md",
+      "action": "unchanged",
+      "reason": "帖文核心提及 Claude 工具，属 Claude 产品相关内容"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未创建新主题，全部复用目录中最接近的三个现有主题。"
+}

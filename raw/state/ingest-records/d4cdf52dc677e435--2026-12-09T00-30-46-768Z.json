@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-09T00:30:46.768Z",
+  "url": "https://x.com/shao__meng/status/2130144705665237039",
+  "slug": "d4cdf52dc677e435",
+  "content_hash": "33fc3348364557e2f27476ae23b5f57e6821e029ddc4c0a19cef28ae7b0931d3",
+  "source": {
+    "path": "sources/articles/sglang-v1-0-ushers-ai-driven-development-95-of-merged-prs-produc.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-scaled-engineering.md",
+    "topics/agent-skill-authoring.md",
+    "topics/software-factory.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文章涉及 Agent 大规模产出 PR、重构代码和自动化 CI，与智能体规模化工程主题高度相关。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文中明确提到 36 个可复用的 coding Agent Skills，直接对应 Agent Skill 编写主题。"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "AI 驱动开发、生态系统自我改进及联盟构建，与软件工厂主题相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-scaled-engineering.md": "文章涉及 Agent 大规模产出 PR、重构代码和自动化 CI，与智能体规模化工程主题高度相关。",
+    "topics/agent-skill-authoring.md": "文中明确提到 36 个可复用的 coding Agent Skills，直接对应 Agent Skill 编写主题。",
+    "topics/software-factory.md": "AI 驱动开发、生态系统自我改进及联盟构建，与软件工厂主题相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/sglang-v1-0-ushers-ai-driven-development-95-of-merged-prs-produc.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-scaled-engineering.md",
+      "topics/agent-skill-authoring.md",
+      "topics/software-factory.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-scaled-engineering.md": "文章涉及 Agent 大规模产出 PR、重构代码和自动化 CI，与智能体规模化工程主题高度相关。",
+      "topics/agent-skill-authoring.md": "文中明确提到 36 个可复用的 coding Agent Skills，直接对应 Agent Skill 编写主题。",
+      "topics/software-factory.md": "AI 驱动开发、生态系统自我改进及联盟构建，与软件工厂主题相近。"
+    },
+    "notes": "所有主张均基于推文内容，未引入外部事实；未独立核实外部链接。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/sglang-v1-0-ushers-ai-driven-development-95-of-merged-prs-produc.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,3 +1,41 @@
+## 2026-12-09
+
+* **创建 / Creation**: 归档 [Elephant-Goldfish Model：大象带上下文写规格，金鱼无记忆做评审](./sources/articles/elephant-goldfish-model-elephant-writes-specs-with-context-goldf.md)。 / Filed [Elephant-Goldfish Model: Elephant Writes Specs with Context, Goldfish Reviews Without Memory](./sources/articles/elephant-goldfish-model-elephant-writes-specs-with-context-goldf.md).
+
+* **创建 / Creation**: 归档 [用 Gemini Decisions API 低成本完成海量视频选片](./sources/articles/low-cost-bulk-video-selection-with-gemini-decisions-api.md)。 / Filed [Low-cost bulk video selection with Gemini Decisions API](./sources/articles/low-cost-bulk-video-selection-with-gemini-decisions-api.md).
+
+* **创建 / Creation**: 归档 [Vox：用 Gemini Nano Banana 3 让 Claude Code 设计网页](./sources/articles/vox-using-gemini-nano-banana-3-with-claude-code-to-design-web-pa.md)。 / Filed [Vox: Using Gemini Nano Banana 3 with Claude Code to design web pages](./sources/articles/vox-using-gemini-nano-banana-3-with-claude-code-to-design-web-pa.md).
+
+* **创建 / Creation**: 归档 [约翰·卡马克谈 AI 与创作工具：反对情绪源于历史性技术抵制](./sources/articles/john-carmack-on-ai-and-creative-tools-opposition-rooted-in-histo.md)。 / Filed [John Carmack on AI and Creative Tools: Opposition Rooted in Historical Resistance to New Technology](./sources/articles/john-carmack-on-ai-and-creative-tools-opposition-rooted-in-histo.md).
+
+* **创建 / Creation**: 归档 [数学正迈向冯·诺依曼与文奇奇点](./sources/articles/math-is-approaching-von-neumann-and-vingean-singularities.md)。 / Filed [Math Is Approaching von Neumann and Vingean Singularities](./sources/articles/math-is-approaching-von-neumann-and-vingean-singularities.md).
+
+* **创建 / Creation**: 归档 [伊森·莫利克：AI 制游戏支架研究被模型超越，实验室发布工具与“预过时报告”](./sources/articles/ethan-mollick-ai-game-making-scaffolding-research-surpassed-by-m.md)。 / Filed [Ethan Mollick: AI game-making scaffolding research surpassed by models; lab releases tools and 'pre-obsoleted report'](./sources/articles/ethan-mollick-ai-game-making-scaffolding-research-surpassed-by-m.md).
+
+* **创建 / Creation**: 归档 [好写作，有无智能体皆可](./sources/articles/good-writing-with-or-without-an-agent.md)。 / Filed [Good writing, with or without an agent](./sources/articles/good-writing-with-or-without-an-agent.md).
+
+* **创建 / Creation**: 归档 [Harrison Chase：持久智能体正成为每个智能体的形态](./sources/articles/harrison-chase-persistent-agents-are-becoming-every-agent.md)。 / Filed [Harrison Chase: Persistent Agents Are Becoming Every Agent](./sources/articles/harrison-chase-persistent-agents-are-becoming-every-agent.md).
+
+* **创建 / Creation**: 归档 [SGLang v1.0 开启 AI 驱动开发，约 95% 合并 PR 由 Agent 产出](./sources/articles/sglang-v1-0-ushers-ai-driven-development-95-of-merged-prs-produc.md)。 / Filed [SGLang v1.0 ushers AI-driven development, ~95% of merged PRs produced by agents](./sources/articles/sglang-v1-0-ushers-ai-driven-development-95-of-merged-prs-produc.md).
+
+* **创建 / Creation**: 归档 [Anthropic FDE 企业 Agent 落地手册：五阶段十三步](./sources/articles/anthropic-fde-enterprise-agent-deployment-manual-five-stages-thi.md)。 / Filed [Anthropic FDE Enterprise Agent Deployment Manual: Five Stages, Thirteen Steps](./sources/articles/anthropic-fde-enterprise-agent-deployment-manual-five-stages-thi.md).
+
+* **创建 / Creation**: 归档 [Aaron Levie：上下文决定企业 AI Agent 的杠杆上限](./sources/articles/aaron-levie-context-determines-the-leverage-ceiling-of-enterpris.md)。 / Filed [Aaron Levie: Context Determines the Leverage Ceiling of Enterprise AI Agents](./sources/articles/aaron-levie-context-determines-the-leverage-ceiling-of-enterpris.md).
+
+* **创建 / Creation**: 归档 [使用 Claude 在公开数据中发现新矮行星候选体](./sources/articles/new-dwarf-planet-candidate-found-in-public-data-using-claude.md)。 / Filed [New Dwarf Planet Candidate Found in Public Data Using Claude](./sources/articles/new-dwarf-planet-candidate-found-in-public-data-using-claude.md).
+
+* **创建 / Creation**: 归档 [Dario Amodei：Anthropic 对州级 AI 安全法案表示关注并初步表态](./sources/articles/dario-amodei-anthropic-monitors-state-ai-safety-bills-and-shares.md)。 / Filed [Dario Amodei: Anthropic Monitors State AI Safety Bills and Shares Initial Views](./sources/articles/dario-amodei-anthropic-monitors-state-ai-safety-bills-and-shares.md).
+
+* **创建 / Creation**: 归档 [OpenAI 称 Codex 协助定位 .NET 漏洞并协调微软修复](./sources/articles/openai-says-codex-helped-locate-net-vulnerability-and-coordinate.md)。 / Filed [OpenAI Says Codex Helped Locate .NET Vulnerability and Coordinated Microsoft Fix](./sources/articles/openai-says-codex-helped-locate-net-vulnerability-and-coordinate.md).
+
+* **创建 / Creation**: 归档 [Nano Banana 3 用一句话做抠图、深度与法线，全面对标 Meta SAM 3](./sources/articles/nano-banana-3-uses-natural-language-prompts-for-segmentation-dep.md)。 / Filed [Nano Banana 3 uses natural-language prompts for segmentation, depth, and surface normals, challenging Meta SAM 3](./sources/articles/nano-banana-3-uses-natural-language-prompts-for-segmentation-dep.md).
+
+* **创建 / Creation**: 归档 [Google 发布 Nano Banana 3：支持单物体精准修图与图层拆分](./sources/articles/google-releases-nano-banana-3-supports-single-object-precise-edi.md)。 / Filed [Google releases Nano Banana 3: supports single-object precise editing and layer separation](./sources/articles/google-releases-nano-banana-3-supports-single-object-precise-edi.md).
+
+* **创建 / Creation**: 归档 [谷歌 DeepMind 发布 Nano Banana 3 图像编辑模型](./sources/articles/google-deepmind-releases-nano-banana-3-image-editing-model.md)。 / Filed [Google DeepMind Releases Nano Banana 3 Image Editing Model](./sources/articles/google-deepmind-releases-nano-banana-3-image-editing-model.md).
+
+* **创建 / Creation**: 归档 [Google DeepMind 发布 Nano Banana 3 图像模型](./sources/articles/google-deepmind-releases-nano-banana-3-image-model.md)。 / Filed [Google DeepMind Releases Nano Banana 3 Image Model](./sources/articles/google-deepmind-releases-nano-banana-3-image-model.md).
+
 ## 2026-12-08
 
 * **创建 / Creation**: 归档 [下载页](./sources/articles/download-page.md)。 / Filed [Download Page](./sources/articles/download-page.md).

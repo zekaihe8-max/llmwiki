@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/open-weight-frontier-models.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "selection_reasons": {
+    "topics/pro-vs-flash-model-strategy.md": "文中涉及谷歌 Nano Banana 3 与 Meta SAM 系列的模型定位与取舍，属模型策略对比范畴。",
+    "topics/open-weight-frontier-models.md": "SAM 3 可免费下载并本地运行，属开放权重模型；Nano Banana 3 为谷歌 API 模型，两者形成开放与闭源对比。",
+    "topics/public-benchmark-quality-scrutiny.md": "文中逐条复盘谷歌零样本测试成绩并指出深度估计等项未领先，体现对公开基准的质量审视。"
+  },
+  "topics": [
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "文中涉及谷歌 Nano Banana 3 与 Meta SAM 系列的模型定位与取舍，属模型策略对比范畴。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "SAM 3 可免费下载并本地运行，属开放权重模型；Nano Banana 3 为谷歌 API 模型，两者形成开放与闭源对比。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "文中逐条复盘谷歌零样本测试成绩并指出深度估计等项未领先，体现对公开基准的质量审视。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 上 @dotey（宝玉）的帖文，未独立核实测试数据，所有主张均已标注为帖文称或基于原文。"
+}

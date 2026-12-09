@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-09T00:35:11.828Z",
+  "url": "https://x.com/dotey/status/2130395451685851206",
+  "slug": "ab4a38499ddabc81",
+  "content_hash": "5784708130bd49d72a0e6adef8bb1ef5607f85415eaa35f102909cc78df42db0",
+  "source": {
+    "path": "sources/articles/low-cost-bulk-video-selection-with-gemini-decisions-api.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/near-real-time-decisions-api.md",
+    "topics/agentic-video-editing.md",
+    "topics/ai-assisted-clipping-and-notes.md",
+    "topics/tasks-confidently-handed-to-ai.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "帖文将 AI 判断用于海量视频选片与标签，属于智能体辅助视频处理。"
+    },
+    {
+      "path": "topics/ai-assisted-clipping-and-notes.md",
+      "action": "unchanged",
+      "reason": "从 5.8TB 素材中自动挑选片段并建立可查询数据库，符合 AI 辅助剪藏与媒体笔记。"
+    },
+    {
+      "path": "topics/near-real-time-decisions-api.md",
+      "action": "unchanged",
+      "reason": "文章核心正是 Gemini Decisions API 的快速决策与多模态判断用例。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文中列举的发票、通话、合同等重复性判断任务，属于可放心交给 AI 的工作流。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/near-real-time-decisions-api.md": "文章核心正是 Gemini Decisions API 的快速决策与多模态判断用例。",
+    "topics/agentic-video-editing.md": "帖文将 AI 判断用于海量视频选片与标签，属于智能体辅助视频处理。",
+    "topics/ai-assisted-clipping-and-notes.md": "从 5.8TB 素材中自动挑选片段并建立可查询数据库，符合 AI 辅助剪藏与媒体笔记。",
+    "topics/tasks-confidently-handed-to-ai.md": "文中列举的发票、通话、合同等重复性判断任务，属于可放心交给 AI 的工作流。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/low-cost-bulk-video-selection-with-gemini-decisions-api.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/near-real-time-decisions-api.md",
+      "topics/agentic-video-editing.md",
+      "topics/ai-assisted-clipping-and-notes.md",
+      "topics/tasks-confidently-handed-to-ai.md"
+    ],
+    "selection_reasons": {
+      "topics/near-real-time-decisions-api.md": "文章核心正是 Gemini Decisions API 的快速决策与多模态判断用例。",
+      "topics/agentic-video-editing.md": "帖文将 AI 判断用于海量视频选片与标签，属于智能体辅助视频处理。",
+      "topics/ai-assisted-clipping-and-notes.md": "从 5.8TB 素材中自动挑选片段并建立可查询数据库，符合 AI 辅助剪藏与媒体笔记。",
+      "topics/tasks-confidently-handed-to-ai.md": "文中列举的发票、通话、合同等重复性判断任务，属于可放心交给 AI 的工作流。"
+    },
+    "notes": "所有主张均基于抓取的 X 帖文，未独立核实成本与视频数量；未编造 URL 或超出文章的事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/low-cost-bulk-video-selection-with-gemini-decisions-api.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

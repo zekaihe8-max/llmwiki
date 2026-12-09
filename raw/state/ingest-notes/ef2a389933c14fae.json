@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/company-agent-harness.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/workflows-before-agents.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "selection_reasons": {
+    "topics/company-agent-harness.md": "文章聚焦企业级 Agent 端到端落地与治理，与公司级 Agent Harness 主题高度相关。",
+    "topics/agent-scaled-engineering.md": "文中涉及生产环境部署、评测套件、影子模式与持续维护，属智能体规模化工程范畴。",
+    "topics/workflows-before-agents.md": "手册强调先重新设想有 Agent 后的目标流程、人工复核与转交，符合工作流优先于智能体的思路。",
+    "topics/agent-compute-and-governance.md": "文中多次提及安全评审、风险合规签字、权限范围与验收标准，属于智能体治理议题。"
+  },
+  "topics": [
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "文章聚焦企业级 Agent 端到端落地与治理，与公司级 Agent Harness 主题高度相关。"
+    },
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "文中涉及生产环境部署、评测套件、影子模式与持续维护，属智能体规模化工程范畴。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "手册强调先重新设想有 Agent 后的目标流程、人工复核与转交，符合工作流优先于智能体的思路。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中多次提及安全评审、风险合规签字、权限范围与验收标准，属于智能体治理议题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "引用仅基于提供的帖文 Markdown，未访问外部链接。"
+}
