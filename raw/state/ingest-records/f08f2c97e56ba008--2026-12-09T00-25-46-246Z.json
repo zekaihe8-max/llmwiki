@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-09T00:25:46.246Z",
+  "url": "https://x.com/dotey/status/2130369392919900410",
+  "slug": "f08f2c97e56ba008",
+  "content_hash": "6a1cc063e2eab768cb43de4e591a618bbfc7be31417b8451e7b3092b3f09461b",
+  "source": {
+    "path": "sources/articles/google-releases-nano-banana-3-supports-single-object-precise-edi.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/html-image-fun-knowledge-learning.md",
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/html-image-fun-knowledge-learning.md",
+      "action": "unchanged",
+      "reason": "涉及“生图”产品与知识，与 Nano Banana 3 的图像生成功能相关"
+    },
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "文章核心是 AI 生图与修图能力，该主题最贴近图像生成领域"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "文章讨论免费用户、Pro、Ultra 订阅及 API 付费，与高端 AI 订阅价值相关"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "文中提及 Gemini App 免费用户与 Pro/Ultra 付费用户的额度与分辨率差异，涉及模型分级策略"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/image-generation-pose-reference-libraries.md": "文章核心是 AI 生图与修图能力，该主题最贴近图像生成领域",
+    "topics/html-image-fun-knowledge-learning.md": "涉及“生图”产品与知识，与 Nano Banana 3 的图像生成功能相关",
+    "topics/pro-vs-flash-model-strategy.md": "文中提及 Gemini App 免费用户与 Pro/Ultra 付费用户的额度与分辨率差异，涉及模型分级策略",
+    "topics/premium-ai-subscription-value.md": "文章讨论免费用户、Pro、Ultra 订阅及 API 付费，与高端 AI 订阅价值相关"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/google-releases-nano-banana-3-supports-single-object-precise-edi.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/image-generation-pose-reference-libraries.md",
+      "topics/html-image-fun-knowledge-learning.md",
+      "topics/pro-vs-flash-model-strategy.md",
+      "topics/premium-ai-subscription-value.md"
+    ],
+    "selection_reasons": {
+      "topics/image-generation-pose-reference-libraries.md": "文章核心是 AI 生图与修图能力，该主题最贴近图像生成领域",
+      "topics/html-image-fun-knowledge-learning.md": "涉及“生图”产品与知识，与 Nano Banana 3 的图像生成功能相关",
+      "topics/pro-vs-flash-model-strategy.md": "文中提及 Gemini App 免费用户与 Pro/Ultra 付费用户的额度与分辨率差异，涉及模型分级策略",
+      "topics/premium-ai-subscription-value.md": "文章讨论免费用户、Pro、Ultra 订阅及 API 付费，与高端 AI 订阅价值相关"
+    },
+    "notes": "所有主题均保持 unchanged，未创建新主题；引用内容仅基于提供的帖文 markdown。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/google-releases-nano-banana-3-supports-single-object-precise-edi.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

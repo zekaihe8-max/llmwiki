@@ -1,0 +1,70 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-09T00:37:42.558Z",
+  "url": "https://x.com/emollick/status/2130195896524836962",
+  "slug": "c8e1c5c041f1e042",
+  "content_hash": "fbe4bf1274c1c7fa39910032e7d692a8336144a4763413730ffa7968befaabb2",
+  "source": {
+    "path": "sources/articles/math-is-approaching-von-neumann-and-vingean-singularities.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/intelligence-as-anthropocentric-benchmark.md",
+    "topics/llm-formal-verification.md",
+    "topics/ai-task-horizon-growth.md",
+    "topics/millenarian-apocalypse-discourse.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/intelligence-as-anthropocentric-benchmark.md",
+      "action": "unchanged",
+      "reason": "讨论超越人类理解的智能与工作，与文奇奇点相关。"
+    },
+    {
+      "path": "topics/llm-formal-verification.md",
+      "action": "unchanged",
+      "reason": "涉及可验证但难以理解的证明，与形式化验证相近。"
+    },
+    {
+      "path": "topics/ai-task-horizon-growth.md",
+      "action": "unchanged",
+      "reason": "关联加速变革与任务时界扩展的讨论。"
+    },
+    {
+      "path": "topics/millenarian-apocalypse-discourse.md",
+      "action": "unchanged",
+      "reason": "奇点叙事属于末日/变革话语范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/intelligence-as-anthropocentric-benchmark.md": "讨论超越人类理解的智能与工作，与文奇奇点相关。",
+    "topics/llm-formal-verification.md": "涉及可验证但难以理解的证明，与形式化验证相近。",
+    "topics/ai-task-horizon-growth.md": "关联加速变革与任务时界扩展的讨论。",
+    "topics/millenarian-apocalypse-discourse.md": "奇点叙事属于末日/变革话语范畴。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/math-is-approaching-von-neumann-and-vingean-singularities.md"
+  ],
+  "agent_notes": {
+    "topics_consulted": [
+      "topics/intelligence-as-anthropocentric-benchmark.md",
+      "topics/llm-formal-verification.md",
+      "topics/ai-task-horizon-growth.md",
+      "topics/millenarian-apocalypse-discourse.md"
+    ],
+    "selection_reasons": {
+      "topics/intelligence-as-anthropocentric-benchmark.md": "讨论超越人类理解的智能与工作，与文奇奇点相关。",
+      "topics/llm-formal-verification.md": "涉及可验证但难以理解的证明，与形式化验证相近。",
+      "topics/ai-task-horizon-growth.md": "关联加速变革与任务时界扩展的讨论。",
+      "topics/millenarian-apocalypse-discourse.md": "奇点叙事属于末日/变革话语范畴。"
+    },
+    "notes": "Lint-sourced: first ZH summary bullet had <4 Han chars so bilingual pairing offset; rewritten in place (该帖作者为…), lintFiling 0 errors, promoted via writeIngestRecord."
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

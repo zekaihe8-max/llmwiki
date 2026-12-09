@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/divergent-tasks-human-design-gate.md",
+    "topics/code-over-spec.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "文中把 SDD 做成可安装的 Skills 与评审人格，直接对应 Agent Skill 编写。",
+    "topics/context-engineering-for-agents.md": "Elephant 带上下文、Goldfish 无对话记忆、artifact-first 落文件，属于 Agent 上下文工程。",
+    "topics/divergent-tasks-human-design-gate.md": "人类拍板架构取舍、批准规格，属于发散任务先人审设计。",
+    "topics/code-over-spec.md": "EGM 以规格优先、评审在先，与“代码重于规格”形成对照。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文中把 SDD 做成可安装的 Skills 与评审人格，直接对应 Agent Skill 编写。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "Elephant 带上下文、Goldfish 无对话记忆、artifact-first 落文件，属于 Agent 上下文工程。"
+    },
+    {
+      "path": "topics/divergent-tasks-human-design-gate.md",
+      "action": "unchanged",
+      "reason": "人类拍板架构取舍、批准规格，属于发散任务先人审设计。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "EGM 以规格优先、评审在先，与“代码重于规格”形成对照。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source is a X post by @shao__meng; all claims are grounded in the fetched article only."
+}

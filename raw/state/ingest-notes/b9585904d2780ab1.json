@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/pacing-the-frontier-legislation.md",
+    "topics/frontier-training-containment.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "selection_reasons": {
+    "topics/pacing-the-frontier-legislation.md": "帖文直接引用 Dario Amodei 文章《We Must Pace the Frontier, Part 2》的五项立法原则，与该主题的立法节奏讨论高度相关。",
+    "topics/frontier-training-containment.md": "帖文涉及前沿模型算力门槛与模型发布阻断，属于前沿训练与管控范畴。",
+    "topics/tech-misuse-concern-continuity.md": "帖文讨论 AI 安全法案、举报人保护与责任问题，属于技术滥用关切的延续讨论。"
+  },
+  "topics": [
+    {
+      "path": "topics/pacing-the-frontier-legislation.md",
+      "action": "unchanged",
+      "reason": "帖文直接引用 Dario Amodei 文章《We Must Pace the Frontier, Part 2》的五项立法原则，与该主题的立法节奏讨论高度相关。"
+    },
+    {
+      "path": "topics/frontier-training-containment.md",
+      "action": "unchanged",
+      "reason": "帖文涉及前沿模型算力门槛与模型发布阻断，属于前沿训练与管控范畴。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "帖文讨论 AI 安全法案、举报人保护与责任问题，属于技术滥用关切的延续讨论。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主题均保持不变，未创建新主题。"
+}

@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/agentic-ai-foundation.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/software-factory.md"
+  ],
+  "selection_reasons": {
+    "topics/vibe-gaming-model-inflection.md": "与帖文中 AI 制作游戏及模型能力拐点最相关",
+    "topics/agentic-ai-foundation.md": "涉及智能体/基础模型自主执行任务的基础性研究背景",
+    "topics/tasks-confidently-handed-to-ai.md": "对应“AI 已足够好，可放心交给 AI”的任务交付主题",
+    "topics/software-factory.md": "对应 AI 自动化生产软件/游戏的工厂化生产语境"
+  },
+  "topics": [
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "与帖文中 AI 制作游戏及模型能力拐点最相关"
+    },
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "涉及智能体/基础模型自主执行任务的基础性研究背景"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "对应“AI 已足够好，可放心交给 AI”的任务交付主题"
+    },
+    {
+      "path": "topics/software-factory.md",
+      "action": "unchanged",
+      "reason": "对应 AI 自动化生产软件/游戏的工厂化生产语境"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "仅基于单条 X 帖文撰写，未引入文章外事实；互动计数未按平台标签逐一归类。"
+}
