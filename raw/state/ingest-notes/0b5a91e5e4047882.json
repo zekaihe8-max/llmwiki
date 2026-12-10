@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/interactive-world-models.md",
+    "topics/simulation-ready-open-3d-assets.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "selection_reasons": {
+    "topics/interactive-world-models.md": "帖文涉及 three.js 实时渲染场景，与交互世界模型主题相关。",
+    "topics/simulation-ready-open-3d-assets.md": "SHARP 输出高斯泼溅 3D 文件，属于开放三维资产生成。",
+    "topics/gpu-ai-compute-unlock.md": "SHARP 可在本地运行，体积几个 GB，涉及消费级本地 AI 算力。",
+    "topics/open-weight-frontier-models.md": "SHARP 是苹果开源的模型，属于开放权重/开源模型范畴。"
+  },
+  "topics": [
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 three.js 实时渲染场景，与交互世界模型主题相关。"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "SHARP 输出高斯泼溅 3D 文件，属于开放三维资产生成。"
+    },
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "SHARP 可在本地运行，体积几个 GB，涉及消费级本地 AI 算力。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "SHARP 是苹果开源的模型，属于开放权重/开源模型范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均基于抓取的 X 帖文内容，未引入外部事实。"
+}

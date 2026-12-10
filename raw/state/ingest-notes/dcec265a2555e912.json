@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agent-identity-platform-keys.md",
+    "topics/agent-skills-open-standard.md",
+    "topics/claude-code-authorship-and-voice.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-identity-platform-keys.md": "WAG 核心是让代理以自身身份访问系统，与该主题的代理身份与平台密钥高度相关。",
+    "topics/agent-skills-open-standard.md": "WAG 被明确描述为 Anthropic 发起的开放标准，与该主题的开放标准讨论相关。",
+    "topics/claude-code-authorship-and-voice.md": "帖文直接提及 Claude Code 及其接入标准的计划，与该主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-identity-platform-keys.md",
+      "action": "unchanged",
+      "reason": "WAG 核心是让代理以自身身份访问系统，与该主题的代理身份与平台密钥高度相关。"
+    },
+    {
+      "path": "topics/agent-skills-open-standard.md",
+      "action": "unchanged",
+      "reason": "WAG 被明确描述为 Anthropic 发起的开放标准，与该主题的开放标准讨论相关。"
+    },
+    {
+      "path": "topics/claude-code-authorship-and-voice.md",
+      "action": "unchanged",
+      "reason": "帖文直接提及 Claude Code 及其接入标准的计划，与该主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 帖文及其引用的 ClaudeDevs 公告，未独立核实 claude.com 博客详情。"
+}

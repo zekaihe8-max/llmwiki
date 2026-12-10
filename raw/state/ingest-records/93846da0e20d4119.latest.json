@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:47:18.696Z",
+  "url": "https://x.com/vista8/status/2130500338797191564",
+  "slug": "93846da0e20d4119",
+  "content_hash": "420700c3e297704e7b33e499ffa1a7bebd9176e919cbb7c32787df07e6a3ec7e",
+  "source": {
+    "path": "sources/articles/subcast-first-ios-income-5-94.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/peer-economics-before-vibe-coding.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/ai-assisted-local-businesses.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-assisted-local-businesses.md",
+      "action": "unchanged",
+      "reason": "该主题关注小规模商业与个人创收，与独立开发者首笔收入相关"
+    },
+    {
+      "path": "topics/peer-economics-before-vibe-coding.md",
+      "action": "unchanged",
+      "reason": "该主题关注个人创收与同行赚钱情况，与首笔应用收入记录最为接近"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "该主题讨论订阅产品的收入价值，与应用首笔美元收入相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/peer-economics-before-vibe-coding.md": "该主题关注个人创收与同行赚钱情况，与首笔应用收入记录最为接近",
+    "topics/premium-ai-subscription-value.md": "该主题讨论订阅产品的收入价值，与应用首笔美元收入相关",
+    "topics/ai-assisted-local-businesses.md": "该主题关注小规模商业与个人创收，与独立开发者首笔收入相关"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/subcast-first-ios-income-5-94.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/peer-economics-before-vibe-coding.md",
+      "topics/premium-ai-subscription-value.md",
+      "topics/ai-assisted-local-businesses.md"
+    ],
+    "selection_reasons": {
+      "topics/peer-economics-before-vibe-coding.md": "该主题关注个人创收与同行赚钱情况，与首笔应用收入记录最为接近",
+      "topics/premium-ai-subscription-value.md": "该主题讨论订阅产品的收入价值，与应用首笔美元收入相关",
+      "topics/ai-assisted-local-businesses.md": "该主题关注小规模商业与个人创收，与独立开发者首笔收入相关"
+    },
+    "notes": "未创建新主题，所有引用主题均保持 unchanged；未使用文中未明确标出的互动数（如点赞数），仅引用文章可见的浏览数与发布时间。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/subcast-first-ios-income-5-94.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

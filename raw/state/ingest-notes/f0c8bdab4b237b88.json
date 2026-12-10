@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/agent-auto-mode.md",
+    "topics/agent-in-chat-bug-feedback.md",
+    "topics/coding-agent-ux-vs-quota.md",
+    "topics/context-engineering-for-agents.md"
+  ],
+  "selection_reasons": {
+    "topics/agent-auto-mode.md": "pi-action 在 @pi 提及后自动启动并持续运行，符合智能体自动模式的主题。",
+    "topics/agent-in-chat-bug-feedback.md": "pi 在问题和拉取请求评论中对话并回复，属于对话内问题反馈。",
+    "topics/coding-agent-ux-vs-quota.md": "pi-action 是面向编程任务的 GitHub Actions 代理，涉及编程 Agent 的体验与配置。",
+    "topics/context-engineering-for-agents.md": "文章涉及 AGENTS.md、系统提示词和上下文文件注入，与 Agent 上下文工程相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "pi-action 在 @pi 提及后自动启动并持续运行，符合智能体自动模式的主题。"
+    },
+    {
+      "path": "topics/agent-in-chat-bug-feedback.md",
+      "action": "unchanged",
+      "reason": "pi 在问题和拉取请求评论中对话并回复，属于对话内问题反馈。"
+    },
+    {
+      "path": "topics/coding-agent-ux-vs-quota.md",
+      "action": "unchanged",
+      "reason": "pi-action 是面向编程任务的 GitHub Actions 代理，涉及编程 Agent 的体验与配置。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文章涉及 AGENTS.md、系统提示词和上下文文件注入，与 Agent 上下文工程相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source: https://github.com/cv/pi-action"
+}

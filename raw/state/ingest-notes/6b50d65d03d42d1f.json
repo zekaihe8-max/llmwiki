@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/design-to-code-byo-subscriptions.md",
+    "topics/simulation-ready-open-3d-assets.md"
+  ],
+  "selection_reasons": {
+    "topics/image-generation-pose-reference-libraries.md": "文章核心是生图模型实测，与生图质量边界最贴近",
+    "topics/pro-vs-flash-model-strategy.md": "文中重点批评基模仍用Gemini 3.6 Flash而非升级到Gemini 4，直接对应Pro/Flash策略争议",
+    "topics/design-to-code-byo-subscriptions.md": "文中涉及SVG直出、图层拆解等设计生产力功能，与设计到代码工作流相关",
+    "topics/simulation-ready-open-3d-assets.md": "文中提到深度估计、表面法线、3D点云重建，与三维资产与仿真相关"
+  },
+  "topics": [
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "文章核心是生图模型实测，与生图质量边界最贴近"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "文中重点批评基模仍用Gemini 3.6 Flash而非升级到Gemini 4，直接对应Pro/Flash策略争议"
+    },
+    {
+      "path": "topics/design-to-code-byo-subscriptions.md",
+      "action": "unchanged",
+      "reason": "文中涉及SVG直出、图层拆解等设计生产力功能，与设计到代码工作流相关"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "文中提到深度估计、表面法线、3D点云重建，与三维资产与仿真相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有能力与数据均源于该帖文，未引入外部事实；未核实主张已用「帖文称」标注。"
+}

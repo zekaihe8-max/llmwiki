@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:54:06.237Z",
+  "url": "https://x.com/0xLogicrw/status/2130582677312897187",
+  "slug": "e616991e66d9ceb4",
+  "content_hash": "a7b1e542efe5963754fb0d53800929669e2d5580343501509c9cdf409dfaeb20",
+  "source": {
+    "path": "sources/articles/symbolic-world-model-ai-writes-scripts-while-working-replacing-s.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/code-over-spec.md",
+    "topics/agents-md-token-efficiency.md",
+    "topics/context-engineering-for-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文讨论 Skills 被自动生成的脚本取代，与 Skill 编写直接相关。"
+    },
+    {
+      "path": "topics/agents-md-token-efficiency.md",
+      "action": "unchanged",
+      "reason": "文中提到删掉 AGENTS.md 与文字 Skills，减少每次重读文档的 token 开销。"
+    },
+    {
+      "path": "topics/code-over-spec.md",
+      "action": "unchanged",
+      "reason": "SWM 与 Lauren Tan 主张以代码和测试取代文档叮嘱，核心观点一致。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "SWM 避免 AI 每次接活重读厚文档，属于上下文工程的替代方案。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文讨论 Skills 被自动生成的脚本取代，与 Skill 编写直接相关。",
+    "topics/code-over-spec.md": "SWM 与 Lauren Tan 主张以代码和测试取代文档叮嘱，核心观点一致。",
+    "topics/agents-md-token-efficiency.md": "文中提到删掉 AGENTS.md 与文字 Skills，减少每次重读文档的 token 开销。",
+    "topics/context-engineering-for-agents.md": "SWM 避免 AI 每次接活重读厚文档，属于上下文工程的替代方案。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/symbolic-world-model-ai-writes-scripts-while-working-replacing-s.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/code-over-spec.md",
+      "topics/agents-md-token-efficiency.md",
+      "topics/context-engineering-for-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "帖文讨论 Skills 被自动生成的脚本取代，与 Skill 编写直接相关。",
+      "topics/code-over-spec.md": "SWM 与 Lauren Tan 主张以代码和测试取代文档叮嘱，核心观点一致。",
+      "topics/agents-md-token-efficiency.md": "文中提到删掉 AGENTS.md 与文字 Skills，减少每次重读文档的 token 开销。",
+      "topics/context-engineering-for-agents.md": "SWM 避免 AI 每次接活重读厚文档，属于上下文工程的替代方案。"
+    },
+    "notes": "所有数据与主张均源自所提供的 X 帖文摘录，未引入外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/symbolic-world-model-ai-writes-scripts-while-working-replacing-s.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

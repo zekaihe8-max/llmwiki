@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/unified-agent-resource-library.md",
+    "topics/agent-skill-authoring.md",
+    "topics/agent-auto-mode.md",
+    "topics/agent-compute-and-governance.md"
+  ],
+  "selection_reasons": {
+    "topics/unified-agent-resource-library.md": "帖文本质是跨 Agent 工具与资源的统一清单，与该主题高度相关。",
+    "topics/agent-skill-authoring.md": "文中多次提及 Gemini Skills、Stitch Skills 等官方技能包，涉及 Agent Skill 编写与复用。",
+    "topics/agent-auto-mode.md": "文中推荐 Antigravity CLI 在终端跑多 Agent 后台任务、Colab CLI 一条命令跑云端脚本，符合智能体自动模式。",
+    "topics/agent-compute-and-governance.md": "文中涉及 Express Mode 免信用卡额度、Google Developer Program 每月 10 美元额度等算力与额度治理内容。"
+  },
+  "topics": [
+    {
+      "path": "topics/unified-agent-resource-library.md",
+      "action": "unchanged",
+      "reason": "帖文本质是跨 Agent 工具与资源的统一清单，与该主题高度相关。"
+    },
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "文中多次提及 Gemini Skills、Stitch Skills 等官方技能包，涉及 Agent Skill 编写与复用。"
+    },
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "文中推荐 Antigravity CLI 在终端跑多 Agent 后台任务、Colab CLI 一条命令跑云端脚本，符合智能体自动模式。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中涉及 Express Mode 免信用卡额度、Google Developer Program 每月 10 美元额度等算力与额度治理内容。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 X 帖文，文中外部链接多为 t.co 短链，未在此处展开或补充未出现在文章中的 URL。"
+}

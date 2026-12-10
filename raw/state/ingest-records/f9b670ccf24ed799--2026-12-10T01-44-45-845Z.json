@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:44:45.845Z",
+  "url": "https://x.com/xiaomovps/status/2130613426099495306",
+  "slug": "f9b670ccf24ed799",
+  "content_hash": "1222c923c0e712160851d922dd8c07f063f8e23f698bc66534c8f5cefd41b364",
+  "source": {
+    "path": "sources/articles/minimax-s-four-token-saving-tricks-on-pi-agent-base.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/agent-scaled-engineering.md",
+    "topics/fold-subagents-into-main-loop.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-scaled-engineering.md",
+      "action": "unchanged",
+      "reason": "MiniMax 的四项硬工程属于智能体规模化工程优化。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "文章核心是编程 Agent 的 Token 省钱工具与开销，直接对标 MiniMax 四招。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "前缀冻结、感知压缩等属于 Agent 上下文工程范畴。"
+    },
+    {
+      "path": "topics/fold-subagents-into-main-loop.md",
+      "action": "unchanged",
+      "reason": "Bunny 总控将任务拆给隔离线并复用流程，与把子 Agent 折进主循环相近。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "文章核心是编程 Agent 的 Token 省钱工具与开销，直接对标 MiniMax 四招。",
+    "topics/context-engineering-for-agents.md": "前缀冻结、感知压缩等属于 Agent 上下文工程范畴。",
+    "topics/agent-scaled-engineering.md": "MiniMax 的四项硬工程属于智能体规模化工程优化。",
+    "topics/fold-subagents-into-main-loop.md": "Bunny 总控将任务拆给隔离线并复用流程，与把子 Agent 折进主循环相近。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/minimax-s-four-token-saving-tricks-on-pi-agent-base.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/agent-scaled-engineering.md",
+      "topics/fold-subagents-into-main-loop.md"
+    ],
+    "selection_reasons": {
+      "topics/coding-agent-token-saving-tooling.md": "文章核心是编程 Agent 的 Token 省钱工具与开销，直接对标 MiniMax 四招。",
+      "topics/context-engineering-for-agents.md": "前缀冻结、感知压缩等属于 Agent 上下文工程范畴。",
+      "topics/agent-scaled-engineering.md": "MiniMax 的四项硬工程属于智能体规模化工程优化。",
+      "topics/fold-subagents-into-main-loop.md": "Bunny 总控将任务拆给隔离线并复用流程，与把子 Agent 折进主循环相近。"
+    },
+    "notes": "所有主张均标注为帖文称或源自该 X 帖文，未独立核实；GitHub 链接在原文中被截断，未补全。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/minimax-s-four-token-saving-tricks-on-pi-agent-base.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
