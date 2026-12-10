@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:52:30.730Z",
+  "url": "https://x.com/0xLogicrw/status/2130621064350928982",
+  "slug": "d70045d68a1be7fd",
+  "content_hash": "fc516c0283b19e447f9f07d153f16c10642c5a6eabd9ed80178dfc7d3b646c5e",
+  "source": {
+    "path": "sources/articles/concept-raises-18m-seed-launches-enterprise-agent-operator.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-auto-mode.md",
+    "topics/enterprise-ai-digital-employee-headcount.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/ai-native-companies.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "Operator 自行判断眼下最要紧的事、遇阻找同事，体现智能体自动模式与自主决策。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "Mecka 用 Operator 发现并关停闲置计费 GPU，涉及智能体对算力的治理与管控。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "Concept 是走出隐身的应用 AI 初创公司，以智能体为核心产品，符合 AI 原生公司特征。"
+    },
+    {
+      "path": "topics/enterprise-ai-digital-employee-headcount.md",
+      "action": "unchanged",
+      "reason": "文章把 Operator 比作新员工入职、一个 Operator 顶一个岗位，涉及 AI 数字员工职级与编制。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-auto-mode.md": "Operator 自行判断眼下最要紧的事、遇阻找同事，体现智能体自动模式与自主决策。",
+    "topics/enterprise-ai-digital-employee-headcount.md": "文章把 Operator 比作新员工入职、一个 Operator 顶一个岗位，涉及 AI 数字员工职级与编制。",
+    "topics/agent-compute-and-governance.md": "Mecka 用 Operator 发现并关停闲置计费 GPU，涉及智能体对算力的治理与管控。",
+    "topics/ai-native-companies.md": "Concept 是走出隐身的应用 AI 初创公司，以智能体为核心产品，符合 AI 原生公司特征。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/concept-raises-18m-seed-launches-enterprise-agent-operator.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-auto-mode.md",
+      "topics/enterprise-ai-digital-employee-headcount.md",
+      "topics/agent-compute-and-governance.md",
+      "topics/ai-native-companies.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-auto-mode.md": "Operator 自行判断眼下最要紧的事、遇阻找同事，体现智能体自动模式与自主决策。",
+      "topics/enterprise-ai-digital-employee-headcount.md": "文章把 Operator 比作新员工入职、一个 Operator 顶一个岗位，涉及 AI 数字员工职级与编制。",
+      "topics/agent-compute-and-governance.md": "Mecka 用 Operator 发现并关停闲置计费 GPU，涉及智能体对算力的治理与管控。",
+      "topics/ai-native-companies.md": "Concept 是走出隐身的应用 AI 初创公司，以智能体为核心产品，符合 AI 原生公司特征。"
+    },
+    "notes": "GPT-6.2 Astra、Inkling 2 Small、Gemini 4 Neon、Opus 5.5 等模型名称仅出自来源帖文，未在文中以外独立核实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/concept-raises-18m-seed-launches-enterprise-agent-operator.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

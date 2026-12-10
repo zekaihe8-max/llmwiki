@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:34:09.184Z",
+  "url": "https://x.com/op7418/status/2130349507137482899",
+  "slug": "ebb860054274f229",
+  "content_hash": "992c1c84014348a94e84456e5263f84890423126636af41617111abc9f6d3ba4",
+  "source": {
+    "path": "sources/articles/nano-banana-3-officially-released-with-improved-image-controllab.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/design-to-code-byo-subscriptions.md",
+    "topics/interactive-world-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/design-to-code-byo-subscriptions.md",
+      "action": "unchanged",
+      "reason": "可输出可编辑 SVG 图层涉及设计到代码的衔接。"
+    },
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "文章聚焦图像生成的可控性与物体隔离，与生图参考库及质量边界主题相近。"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "SVG 随背景纹理变化体现实时交互与世界模型特征。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/image-generation-pose-reference-libraries.md": "文章聚焦图像生成的可控性与物体隔离，与生图参考库及质量边界主题相近。",
+    "topics/design-to-code-byo-subscriptions.md": "可输出可编辑 SVG 图层涉及设计到代码的衔接。",
+    "topics/interactive-world-models.md": "SVG 随背景纹理变化体现实时交互与世界模型特征。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/nano-banana-3-officially-released-with-improved-image-controllab.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/image-generation-pose-reference-libraries.md",
+      "topics/design-to-code-byo-subscriptions.md",
+      "topics/interactive-world-models.md"
+    ],
+    "selection_reasons": {
+      "topics/image-generation-pose-reference-libraries.md": "文章聚焦图像生成的可控性与物体隔离，与生图参考库及质量边界主题相近。",
+      "topics/design-to-code-byo-subscriptions.md": "可输出可编辑 SVG 图层涉及设计到代码的衔接。",
+      "topics/interactive-world-models.md": "SVG 随背景纹理变化体现实时交互与世界模型特征。"
+    },
+    "notes": "所有主题均保持 unchanged，未创建新主题；内容仅基于提供的帖文摘要，未引入外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/nano-banana-3-officially-released-with-improved-image-controllab.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

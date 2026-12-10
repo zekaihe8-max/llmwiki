@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:38:16.350Z",
+  "url": "https://x.com/dotey/status/2130539386123026490",
+  "slug": "80a000b71591efd7",
+  "content_hash": "79ac9c6fbc581803dca517c7896496b9b33833d7355276f2338506b9f6ac5f5a",
+  "source": {
+    "path": "sources/articles/claude-code-aot-compiled-to-native-code-with-bun.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/claude-code-authorship-and-voice.md",
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/deep-backends-and-jit-frontends.md",
+    "topics/languages-for-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/claude-code-authorship-and-voice.md",
+      "action": "unchanged",
+      "reason": "直接涉及 Claude Code 项目，与帖文主题最相关。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "关注编程 Agent 的工具与开销，与原生预编译带来的性能提升相关。"
+    },
+    {
+      "path": "topics/deep-backends-and-jit-frontends.md",
+      "action": "unchanged",
+      "reason": "涉及后端与前端编译/运行时，与 Bun 原生预编译技术相近。"
+    },
+    {
+      "path": "topics/languages-for-agents.md",
+      "action": "unchanged",
+      "reason": "讨论面向 Agent 的编程语言，TypeScript 与原生代码编译属于此范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/claude-code-authorship-and-voice.md": "直接涉及 Claude Code 项目，与帖文主题最相关。",
+    "topics/coding-agent-token-saving-tooling.md": "关注编程 Agent 的工具与开销，与原生预编译带来的性能提升相关。",
+    "topics/deep-backends-and-jit-frontends.md": "涉及后端与前端编译/运行时，与 Bun 原生预编译技术相近。",
+    "topics/languages-for-agents.md": "讨论面向 Agent 的编程语言，TypeScript 与原生代码编译属于此范畴。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/claude-code-aot-compiled-to-native-code-with-bun.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/claude-code-authorship-and-voice.md",
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/deep-backends-and-jit-frontends.md",
+      "topics/languages-for-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/claude-code-authorship-and-voice.md": "直接涉及 Claude Code 项目，与帖文主题最相关。",
+      "topics/coding-agent-token-saving-tooling.md": "关注编程 Agent 的工具与开销，与原生预编译带来的性能提升相关。",
+      "topics/deep-backends-and-jit-frontends.md": "涉及后端与前端编译/运行时，与 Bun 原生预编译技术相近。",
+      "topics/languages-for-agents.md": "讨论面向 Agent 的编程语言，TypeScript 与原生代码编译属于此范畴。"
+    },
+    "notes": "所有性能主张均引用自帖文及 Jarred Sumner 的推文，未独立核实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/claude-code-aot-compiled-to-native-code-with-bun.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T02:01:07.926Z",
+  "url": "https://github.com/MiniMax-AI/minimax-code",
+  "slug": "006c7eeb54ff362f",
+  "content_hash": "a106e29f483fd9e9e751a7414ae7a732c0a253ace2a1e26bc5f489f3e566e9f4",
+  "source": {
+    "path": "sources/articles/minimax-code-open-source-agentic-coding-runtime.md",
+    "action": "update"
+  },
+  "topics_consulted": [
+    "topics/coding-agent-token-saving-tooling.md",
+    "topics/company-agent-harness.md",
+    "topics/context-engineering-for-agents.md",
+    "topics/multiagent-infra-four-problems.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "文章重点介绍 Token 效率、上下文压缩与省 Token 工具，与该主题高度相关。"
+    },
+    {
+      "path": "topics/company-agent-harness.md",
+      "action": "unchanged",
+      "reason": "MiniMax Code 定位为公司级/开源 Agent Harness，涉及 harness 工程与本地运行时。"
+    },
+    {
+      "path": "topics/context-engineering-for-agents.md",
+      "action": "unchanged",
+      "reason": "文中详细说明了缓存友好的自动压缩、上下文预算与历史重塑，属于 Agent 上下文工程范畴。"
+    },
+    {
+      "path": "topics/multiagent-infra-four-problems.md",
+      "action": "unchanged",
+      "reason": "Bunny 协调器、子 Agent 与并行边问题涉及多智能体基建与调度问题。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/coding-agent-token-saving-tooling.md": "文章重点介绍 Token 效率、上下文压缩与省 Token 工具，与该主题高度相关。",
+    "topics/company-agent-harness.md": "MiniMax Code 定位为公司级/开源 Agent Harness，涉及 harness 工程与本地运行时。",
+    "topics/context-engineering-for-agents.md": "文中详细说明了缓存友好的自动压缩、上下文预算与历史重塑，属于 Agent 上下文工程范畴。",
+    "topics/multiagent-infra-four-problems.md": "Bunny 协调器、子 Agent 与并行边问题涉及多智能体基建与调度问题。"
+  },
+  "files_changed": [
+    "sources/articles/minimax-code-open-source-agentic-coding-runtime.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/coding-agent-token-saving-tooling.md",
+      "topics/company-agent-harness.md",
+      "topics/context-engineering-for-agents.md",
+      "topics/multiagent-infra-four-problems.md"
+    ],
+    "selection_reasons": {
+      "topics/coding-agent-token-saving-tooling.md": "文章重点介绍 Token 效率、上下文压缩与省 Token 工具，与该主题高度相关。",
+      "topics/company-agent-harness.md": "MiniMax Code 定位为公司级/开源 Agent Harness，涉及 harness 工程与本地运行时。",
+      "topics/context-engineering-for-agents.md": "文中详细说明了缓存友好的自动压缩、上下文预算与历史重塑，属于 Agent 上下文工程范畴。",
+      "topics/multiagent-infra-four-problems.md": "Bunny 协调器、子 Agent 与并行边问题涉及多智能体基建与调度问题。"
+    },
+    "notes": "所有事实均来源于提供的 GitHub README 片段，未引入外部 URL 或未核实信息。",
+    "program_verifiable": {
+      "source_action": "update",
+      "files_changed": [
+        "sources/articles/minimax-code-open-source-agentic-coding-runtime.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

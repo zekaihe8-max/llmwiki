@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/peer-economics-before-vibe-coding.md",
+    "topics/premium-ai-subscription-value.md",
+    "topics/ai-assisted-local-businesses.md"
+  ],
+  "selection_reasons": {
+    "topics/peer-economics-before-vibe-coding.md": "该主题关注个人创收与同行赚钱情况，与首笔应用收入记录最为接近",
+    "topics/premium-ai-subscription-value.md": "该主题讨论订阅产品的收入价值，与应用首笔美元收入相关",
+    "topics/ai-assisted-local-businesses.md": "该主题关注小规模商业与个人创收，与独立开发者首笔收入相关"
+  },
+  "topics": [
+    {
+      "path": "topics/peer-economics-before-vibe-coding.md",
+      "action": "unchanged",
+      "reason": "该主题关注个人创收与同行赚钱情况，与首笔应用收入记录最为接近"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "该主题讨论订阅产品的收入价值，与应用首笔美元收入相关"
+    },
+    {
+      "path": "topics/ai-assisted-local-businesses.md",
+      "action": "unchanged",
+      "reason": "该主题关注小规模商业与个人创收，与独立开发者首笔收入相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未创建新主题，所有引用主题均保持 unchanged；未使用文中未明确标出的互动数（如点赞数），仅引用文章可见的浏览数与发布时间。"
+}

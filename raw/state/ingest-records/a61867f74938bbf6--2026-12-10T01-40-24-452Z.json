@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:40:24.452Z",
+  "url": "https://x.com/oran_ge/status/2130459010075943097",
+  "slug": "a61867f74938bbf6",
+  "content_hash": "f56e3d9788f0a27f70afbef0a288276f79d94688146c9102ea370fed1da1777a",
+  "source": {
+    "path": "sources/articles/disappointed-with-nano-banana-3-user-says-it-falls-short-of-gpt.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "用户基于自身体验表达失望，体现社区实测对模型宣传的质疑。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "帖文涉及谷歌模型 Nano Banana 3，与 Google Pro/Flash 模型策略话题相近。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文对模型能力排序提出异议，提示在信任公开榜单前审视实际质量。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/pro-vs-flash-model-strategy.md": "帖文涉及谷歌模型 Nano Banana 3，与 Google Pro/Flash 模型策略话题相近。",
+    "topics/community-evals-vs-score-hype.md": "用户基于自身体验表达失望，体现社区实测对模型宣传的质疑。",
+    "topics/public-benchmark-quality-scrutiny.md": "帖文对模型能力排序提出异议，提示在信任公开榜单前审视实际质量。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/disappointed-with-nano-banana-3-user-says-it-falls-short-of-gpt.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/pro-vs-flash-model-strategy.md",
+      "topics/community-evals-vs-score-hype.md",
+      "topics/public-benchmark-quality-scrutiny.md"
+    ],
+    "selection_reasons": {
+      "topics/pro-vs-flash-model-strategy.md": "帖文涉及谷歌模型 Nano Banana 3，与 Google Pro/Flash 模型策略话题相近。",
+      "topics/community-evals-vs-score-hype.md": "用户基于自身体验表达失望，体现社区实测对模型宣传的质疑。",
+      "topics/public-benchmark-quality-scrutiny.md": "帖文对模型能力排序提出异议，提示在信任公开榜单前审视实际质量。"
+    },
+    "notes": "标题提示中的 53 个赞与页面可见数字不一致，故未在正文中断言具体点赞数。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/disappointed-with-nano-banana-3-user-says-it-falls-short-of-gpt.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

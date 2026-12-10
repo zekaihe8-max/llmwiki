@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:55:08.219Z",
+  "url": "https://x.com/0xLogicrw/status/2130569877593465001",
+  "slug": "e2d5f25fd475e11c",
+  "content_hash": "8e4b8d1d181ab3db5eb666e45dc333734b976cb202374bdc9d0cc6eec3c7e5b3",
+  "source": {
+    "path": "sources/articles/tencent-hunyuan-3d-launches-hy3d-polygen-3-0-intelligent-topolog.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/simulation-ready-open-3d-assets.md",
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/vibe-gaming-model-inflection.md",
+    "topics/image-generation-pose-reference-libraries.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "工作流支持从单张概念图直接生成低模，涉及生图到三维资产的衔接。"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "文中同时发布旗舰版与 flash 快速版，涉及 Pro 与 Flash 模型策略的区分与定位。"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "文章聚焦可直接用于游戏引擎的三维资产生成，与仿真就绪开放三维资产主题最相关。"
+    },
+    {
+      "path": "topics/vibe-gaming-model-inflection.md",
+      "action": "unchanged",
+      "reason": "PolyGen 专攻游戏级拓扑重构，输出可供游戏引擎使用的低模，与游戏模型拐点主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/simulation-ready-open-3d-assets.md": "文章聚焦可直接用于游戏引擎的三维资产生成，与仿真就绪开放三维资产主题最相关。",
+    "topics/pro-vs-flash-model-strategy.md": "文中同时发布旗舰版与 flash 快速版，涉及 Pro 与 Flash 模型策略的区分与定位。",
+    "topics/vibe-gaming-model-inflection.md": "PolyGen 专攻游戏级拓扑重构，输出可供游戏引擎使用的低模，与游戏模型拐点主题相关。",
+    "topics/image-generation-pose-reference-libraries.md": "工作流支持从单张概念图直接生成低模，涉及生图到三维资产的衔接。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/tencent-hunyuan-3d-launches-hy3d-polygen-3-0-intelligent-topolog.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/simulation-ready-open-3d-assets.md",
+      "topics/pro-vs-flash-model-strategy.md",
+      "topics/vibe-gaming-model-inflection.md",
+      "topics/image-generation-pose-reference-libraries.md"
+    ],
+    "selection_reasons": {
+      "topics/simulation-ready-open-3d-assets.md": "文章聚焦可直接用于游戏引擎的三维资产生成，与仿真就绪开放三维资产主题最相关。",
+      "topics/pro-vs-flash-model-strategy.md": "文中同时发布旗舰版与 flash 快速版，涉及 Pro 与 Flash 模型策略的区分与定位。",
+      "topics/vibe-gaming-model-inflection.md": "PolyGen 专攻游戏级拓扑重构，输出可供游戏引擎使用的低模，与游戏模型拐点主题相关。",
+      "topics/image-generation-pose-reference-libraries.md": "工作流支持从单张概念图直接生成低模，涉及生图到三维资产的衔接。"
+    },
+    "notes": "所有主题均采用 unchanged，未创建新主题；所有事实均仅来源于提供的帖文内容。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/tencent-hunyuan-3d-launches-hy3d-polygen-3-0-intelligent-topolog.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

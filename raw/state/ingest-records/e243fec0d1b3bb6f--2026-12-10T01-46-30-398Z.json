@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:46:30.398Z",
+  "url": "https://x.com/vista8/status/2130325704911024452",
+  "slug": "e243fec0d1b3bb6f",
+  "content_hash": "5223586829a26f1da2149a3233c77d4602e06ba751814eed780097bb2dadb592",
+  "source": {
+    "path": "sources/articles/one-hour-of-audio-transcribed-in-9-seconds-on-mac-cohere-transcr.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/voice-input-oral-vs-document-for-agents.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章核心是消费级 Mac GPU 跑本地 AI 推理，与该主题直接相关。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "本地运行开放/轻量模型（Nano）与本地助手模型主题相关。"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "涉及音频转写与精读场景，与 Transcribe 2.0 Nano 的转写主题相近。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "语音转文字属于语音输入与文书整理范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "文章核心是消费级 Mac GPU 跑本地 AI 推理，与该主题直接相关。",
+    "topics/podcast-ai-fine-transcription-close-reads.md": "涉及音频转写与精读场景，与 Transcribe 2.0 Nano 的转写主题相近。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "语音转文字属于语音输入与文书整理范畴。",
+    "topics/local-open-assistant-models.md": "本地运行开放/轻量模型（Nano）与本地助手模型主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/one-hour-of-audio-transcribed-in-9-seconds-on-mac-cohere-transcr.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/podcast-ai-fine-transcription-close-reads.md",
+      "topics/voice-input-oral-vs-document-for-agents.md",
+      "topics/local-open-assistant-models.md"
+    ],
+    "selection_reasons": {
+      "topics/gpu-ai-compute-unlock.md": "文章核心是消费级 Mac GPU 跑本地 AI 推理，与该主题直接相关。",
+      "topics/podcast-ai-fine-transcription-close-reads.md": "涉及音频转写与精读场景，与 Transcribe 2.0 Nano 的转写主题相近。",
+      "topics/voice-input-oral-vs-document-for-agents.md": "语音转文字属于语音输入与文书整理范畴。",
+      "topics/local-open-assistant-models.md": "本地运行开放/轻量模型（Nano）与本地助手模型主题相关。"
+    },
+    "notes": "未创建新主题，全部复用现有目录。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/one-hour-of-audio-transcribed-in-9-seconds-on-mac-cohere-transcr.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

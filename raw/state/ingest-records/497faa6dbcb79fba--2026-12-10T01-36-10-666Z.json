@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:36:10.666Z",
+  "url": "https://x.com/dotey/status/2130503882073665827",
+  "slug": "497faa6dbcb79fba",
+  "content_hash": "832bce3123333c738f03a93423d7fcab4d1982e1484265fef4bcd8e821bd5b7d",
+  "source": {
+    "path": "sources/articles/dotey-relays-addy-on-how-to-write-good-articles-with-or-without.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agent-skill-authoring.md",
+    "topics/voice-input-oral-vs-document-for-agents.md",
+    "topics/open-source-in-ai-assistant-editing.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-skill-authoring.md",
+      "action": "unchanged",
+      "reason": "帖文建议把 Addy 文章做成 Agent 写作检查 Skill，与该主题的 Skill 编写内容直接相关"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "帖文讨论 AI 协助润色与写作检查，涉及 AI 助手做自然语言剪辑的边界与做法"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文推荐用语音口述初稿再让 Agent 整理，与语音输入转文书整理主题相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agent-skill-authoring.md": "帖文建议把 Addy 文章做成 Agent 写作检查 Skill，与该主题的 Skill 编写内容直接相关",
+    "topics/voice-input-oral-vs-document-for-agents.md": "帖文推荐用语音口述初稿再让 Agent 整理，与语音输入转文书整理主题相关",
+    "topics/open-source-in-ai-assistant-editing.md": "帖文讨论 AI 协助润色与写作检查，涉及 AI 助手做自然语言剪辑的边界与做法"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/dotey-relays-addy-on-how-to-write-good-articles-with-or-without.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agent-skill-authoring.md",
+      "topics/voice-input-oral-vs-document-for-agents.md",
+      "topics/open-source-in-ai-assistant-editing.md"
+    ],
+    "selection_reasons": {
+      "topics/agent-skill-authoring.md": "帖文建议把 Addy 文章做成 Agent 写作检查 Skill，与该主题的 Skill 编写内容直接相关",
+      "topics/voice-input-oral-vs-document-for-agents.md": "帖文推荐用语音口述初稿再让 Agent 整理，与语音输入转文书整理主题相关",
+      "topics/open-source-in-ai-assistant-editing.md": "帖文讨论 AI 协助润色与写作检查，涉及 AI 助手做自然语言剪辑的边界与做法"
+    },
+    "notes": "来源为 X 上 @dotey 的帖文，引用了 @addyosmani 的文章。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/dotey-relays-addy-on-how-to-write-good-articles-with-or-without.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

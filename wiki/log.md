@@ -1,4 +1,74 @@
+## 2026-12-10
+
+* **创建 / Creation**: 归档 [铁锤人：Nano Banana 3 与 GPT Image 2.6 14 题实测，SVG 导出失效但 8K 拆层够硬](./sources/articles/tiechuren-nano-banana-3-vs-gpt-image-2-6-14-question-real-test-s.md)。 / Filed [Tiechuren: Nano Banana 3 vs GPT Image 2.6 14-question real test, SVG export fails but 8K layer splitting is solid](./sources/articles/tiechuren-nano-banana-3-vs-gpt-image-2-6-14-question-real-test-s.md).
+
+* **创建 / Creation**: 归档 [Eian 介绍苹果开源 SHARP 与 three.js 实时高斯泼溅尝试](./sources/articles/eian-introduces-apple-open-source-sharp-and-three-js-real-time-g.md)。 / Filed [Eian Introduces Apple Open-Source SHARP and three.js Real-Time Gaussian Splatting Experiment](./sources/articles/eian-introduces-apple-open-source-sharp-and-three-js-real-time-g.md).
+
+* **创建 / Creation**: 归档 [宝玉推荐从参考图生成游戏精灵图的 AI 工具与提示词](./sources/articles/bao-yu-recommends-ai-tool-and-prompts-for-generating-game-sprite.md)。 / Filed [Bao Yu recommends AI tool and prompts for generating game sprites from reference images](./sources/articles/bao-yu-recommends-ai-tool-and-prompts-for-generating-game-sprite.md).
+
+* **创建 / Creation**: 归档 [不重抽、不加积分：把 45 秒 720P AI 原片拆成 2K 快打成片](./sources/articles/no-regeneration-no-extra-credits-cutting-a-45-second-720p-ai-sou.md)。 / Filed [No Regeneration, No Extra Credits: Cutting a 45-Second 720P AI Source into a 2K Fast-Fight Edit](./sources/articles/no-regeneration-no-extra-credits-cutting-a-45-second-720p-ai-sou.md).
+
+* **创建 / Creation**: 归档 [腾讯混元 3D 上线 Hy3D PolyGen 3.0 智能拓扑建模](./sources/articles/tencent-hunyuan-3d-launches-hy3d-polygen-3-0-intelligent-topolog.md)。 / Filed [Tencent Hunyuan 3D Launches Hy3D PolyGen 3.0 Intelligent Topology Modeling](./sources/articles/tencent-hunyuan-3d-launches-hy3d-polygen-3-0-intelligent-topolog.md).
+
+* **创建 / Creation**: 归档 [符号世界模型：AI 边干活边写脚本，替代 Skills 与笔记](./sources/articles/symbolic-world-model-ai-writes-scripts-while-working-replacing-s.md)。 / Filed [Symbolic World Model: AI writes scripts while working, replacing Skills and notes](./sources/articles/symbolic-world-model-ai-writes-scripts-while-working-replacing-s.md).
+
+* **创建 / Creation**: 归档 [Anthropic 招聘暴露自研机器人硬件](./sources/articles/anthropic-hiring-reveals-self-developed-robot-hardware.md)。 / Filed [Anthropic Hiring Reveals Self-Developed Robot Hardware](./sources/articles/anthropic-hiring-reveals-self-developed-robot-hardware.md).
+
+* **创建 / Creation**: 归档 [Concept 完成 1800 万美元种子轮，推出企业智能体 Operator](./sources/articles/concept-raises-18m-seed-launches-enterprise-agent-operator.md)。 / Filed [Concept Raises $18M Seed, Launches Enterprise Agent Operator](./sources/articles/concept-raises-18m-seed-launches-enterprise-agent-operator.md).
+
+* **创建 / Creation**: 归档 [谷歌官方与社区 Agent 工具链 15 链接整理](./sources/articles/curated-15-google-official-and-community-agent-tool-links.md)。 / Filed [Curated 15 Google Official and Community Agent Tool Links](./sources/articles/curated-15-google-official-and-community-agent-tool-links.md).
+
+* **创建 / Creation**: 归档 [在线体验：DragonBones 骨骼动画演示](./sources/articles/online-experience-dragonbones-skeletal-animation-demo.md)。 / Filed [Online Experience: DragonBones Skeletal Animation Demo](./sources/articles/online-experience-dragonbones-skeletal-animation-demo.md).
+
+* **创建 / Creation**: 归档 [Neon 与 Nano Banana 3 一句话做好 2D 游戏人物动画](./sources/articles/neon-nano-banana-3-one-sentence-2d-game-character-animation.md)。 / Filed [Neon + Nano Banana 3: One-Sentence 2D Game Character Animation](./sources/articles/neon-nano-banana-3-one-sentence-2d-game-character-animation.md).
+
+* **创建 / Creation**: 归档 [Rockshot 新功能，晃一晃中转寄存文件](./sources/articles/rockshot-new-feature-shake-to-transfer-and-host-files.md)。 / Filed [Rockshot New Feature: Shake to Transfer and Host Files](./sources/articles/rockshot-new-feature-shake-to-transfer-and-host-files.md).
+
+* **创建 / Creation**: 归档 [Instinct CEO 辛恩访谈的几个观点](./sources/articles/key-takeaways-from-instinct-ceo-xin-s-interview.md)。 / Filed [Key Takeaways from Instinct CEO Xin's Interview](./sources/articles/key-takeaways-from-instinct-ceo-xin-s-interview.md).
+
+* **创建 / Creation**: 归档 [Subcast 首笔 iOS 收入 5.94 美元](./sources/articles/subcast-first-ios-income-5-94.md)。 / Filed [Subcast First iOS Income $5.94](./sources/articles/subcast-first-ios-income-5-94.md).
+
+* **创建 / Creation**: 归档 [Mac 上 1 小时音频 9 秒转完：Cohere Transcribe 2.0 Nano 在 M5 Pro 跑 397 倍实时](./sources/articles/one-hour-of-audio-transcribed-in-9-seconds-on-mac-cohere-transcr.md)。 / Filed [One Hour of Audio Transcribed in 9 Seconds on Mac: Cohere Transcribe 2.0 Nano Runs at 397x Real-Time on M5 Pro](./sources/articles/one-hour-of-audio-transcribed-in-9-seconds-on-mac-cohere-transcr.md).
+
+* **创建 / Creation**: 归档 [MiniMax Code 开源编程 Agent 运行时](./sources/articles/minimax-code-open-source-agentic-coding-runtime.md)。 / Filed [MiniMax Code Open-Source Agentic Coding Runtime](./sources/articles/minimax-code-open-source-agentic-coding-runtime.md).
+
+* **创建 / Creation**: 归档 [MiniMax 在 Pi Agent 底座上省 Token 的四招](./sources/articles/minimax-s-four-token-saving-tricks-on-pi-agent-base.md)。 / Filed [MiniMax's Four Token-Saving Tricks on Pi Agent Base](./sources/articles/minimax-s-four-token-saving-tricks-on-pi-agent-base.md).
+
+* **创建 / Creation**: 归档 [cv/pi-action：在 GitHub 问题与拉取请求中运行持久化 pi 编程 Agent](./sources/articles/cv-pi-action-run-a-durable-pi-coding-agent-on-github-issues-and.md)。 / Filed [cv/pi-action: Run a durable pi coding agent on GitHub issues and pull requests](./sources/articles/cv-pi-action-run-a-durable-pi-coding-agent-on-github-issues-and.md).
+
+* **创建 / Creation**: 归档 [Pi Agent 塞进 GitHub，不用买服务器就能修 PR](./sources/articles/pi-agent-embedded-in-github-fix-prs-without-buying-servers.md)。 / Filed [Pi Agent Embedded in GitHub, Fix PRs Without Buying Servers](./sources/articles/pi-agent-embedded-in-github-fix-prs-without-buying-servers.md).
+
+* **创建 / Creation**: 归档 [用 Blender 白模锁死 AI 视频镜头，告别提示词抽盲盒](./sources/articles/lock-ai-video-camera-with-blender-white-models-goodbye-to-prompt.md)。 / Filed [Lock AI Video Camera with Blender White Models, Goodbye to Prompt Blind Boxes](./sources/articles/lock-ai-video-camera-with-blender-white-models-goodbye-to-prompt.md).
+
+* **创建 / Creation**: 归档 [对 Nano Banana 3 很失望：用户称其不如 GPT 2.6](./sources/articles/disappointed-with-nano-banana-3-user-says-it-falls-short-of-gpt.md)。 / Filed [Disappointed with Nano Banana 3: User says it falls short of GPT 2.6](./sources/articles/disappointed-with-nano-banana-3-user-says-it-falls-short-of-gpt.md).
+
+* **创建 / Creation**: 归档 [读完苏世民的书记住的四句话](./sources/articles/four-sentences-remembered-after-reading-stephen-schwarzman-s-boo.md)。 / Filed [Four sentences remembered after reading Stephen Schwarzman's book](./sources/articles/four-sentences-remembered-after-reading-stephen-schwarzman-s-boo.md).
+
+* **创建 / Creation**: 归档 [Anthropic 禁止用 Claude 研究破解常用密码](./sources/articles/anthropic-prohibits-using-claude-to-research-cracking-common-pas.md)。 / Filed [Anthropic Prohibits Using Claude to Research Cracking Common Passwords](./sources/articles/anthropic-prohibits-using-claude-to-research-cracking-common-pas.md).
+
+* **创建 / Creation**: 归档 [Claude Code 用 Bun 预编译成原生代码](./sources/articles/claude-code-aot-compiled-to-native-code-with-bun.md)。 / Filed [Claude Code AOT-Compiled to Native Code with Bun](./sources/articles/claude-code-aot-compiled-to-native-code-with-bun.md).
+
+* **创建 / Creation**: 归档 [Agent 时间线剪视频是歪路，代码与命令行才是正道](./sources/articles/agent-timeline-video-editing-is-the-wrong-path-code-and-command.md)。 / Filed [Agent timeline video editing is the wrong path; code and command line are the right way](./sources/articles/agent-timeline-video-editing-is-the-wrong-path-code-and-command.md).
+
+* **创建 / Creation**: 归档 [Addy 原文：好写作，有无智能体皆可](./sources/articles/good-writing-with-or-without-an-agent-2.md)。 / Filed [Good Writing, With or Without an Agent](./sources/articles/good-writing-with-or-without-an-agent-2.md).
+
+* **创建 / Creation**: 归档 [宝玉转述 Addy：如何写好文章（有或没有 AI Agent）](./sources/articles/dotey-relays-addy-on-how-to-write-good-articles-with-or-without.md)。 / Filed [Dotey relays Addy on how to write good articles, with or without an AI agent](./sources/articles/dotey-relays-addy-on-how-to-write-good-articles-with-or-without.md).
+
+* **创建 / Creation**: 归档 [Nano Banana 3 已向部分 Gemini App 用户推出](./sources/articles/nano-banana-3-rolled-out-to-some-gemini-app-users.md)。 / Filed [Nano Banana 3 rolled out to some Gemini App users](./sources/articles/nano-banana-3-rolled-out-to-some-gemini-app-users.md).
+
+* **创建 / Creation**: 归档 [Nano Banana 3 正式发布，提升图像可控性并支持透明 PNG 与可编辑 SVG 输出](./sources/articles/nano-banana-3-officially-released-with-improved-image-controllab.md)。 / Filed [Nano Banana 3 officially released with improved image controllability and transparent PNG and editable SVG output](./sources/articles/nano-banana-3-officially-released-with-improved-image-controllab.md).
+
+* **创建 / Creation**: 归档 [长文《实测Nano Banana 3，又一个极致的偏科战神》](./sources/articles/long-form-post-hands-on-test-of-nano-banana-3-another-extreme-su.md)。 / Filed [Long-form post: Hands-on test of Nano Banana 3, another extreme subject-bias war god](./sources/articles/long-form-post-hands-on-test-of-nano-banana-3-another-extreme-su.md).
+
+* **创建 / Creation**: 归档 [使用 Claude 在公开望远镜数据中发现矮行星候选体](./sources/articles/dwarf-planet-candidate-found-in-public-telescope-data-using-clau.md)。 / Filed [Dwarf planet candidate found in public telescope data using Claude](./sources/articles/dwarf-planet-candidate-found-in-public-telescope-data-using-clau.md).
+
+* **创建 / Creation**: 归档 [美国联邦法被形式化成 Lean，帖文设想 AI 自动化法律与政治](./sources/articles/us-federal-law-formalized-in-lean-post-envisions-ai-automation-o.md)。 / Filed [US Federal Law Formalized in Lean; Post Envisions AI Automation of Law and Politics](./sources/articles/us-federal-law-formalized-in-lean-post-envisions-ai-automation-o.md).
+
 ## 2026-12-09
+
+* **创建 / Creation**: 归档 [Claude 的 WAG 与 Shipkey 思路一致，开发者可即时接入该开放标准](./sources/articles/claude-s-wag-mirrors-shipkey-s-approach-developer-can-immediatel.md)。 / Filed [Claude's WAG Mirrors Shipkey's Approach, Developer Can Immediately Integrate the Open Standard](./sources/articles/claude-s-wag-mirrors-shipkey-s-approach-developer-can-immediatel.md).
+
+* **创建 / Creation**: 归档 [谷歌 DeepMind 发布 Nano Banana 3 图像编辑模型](./sources/articles/google-deepmind-releases-nano-banana-3-image-editing-model-2.md)。 / Filed [Google DeepMind Releases Nano Banana 3 Image Editing Model](./sources/articles/google-deepmind-releases-nano-banana-3-image-editing-model-2.md).
 
 * **创建 / Creation**: 归档 [Elephant-Goldfish Model：大象带上下文写规格，金鱼无记忆做评审](./sources/articles/elephant-goldfish-model-elephant-writes-specs-with-context-goldf.md)。 / Filed [Elephant-Goldfish Model: Elephant Writes Specs with Context, Goldfish Reviews Without Memory](./sources/articles/elephant-goldfish-model-elephant-writes-specs-with-context-goldf.md).
 

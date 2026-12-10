@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/simulation-ready-open-3d-assets.md",
+    "topics/agent-auto-mode.md"
+  ],
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "文章核心是用 AI 工作流控制视频生成镜头，与智能体视频剪辑主题高度相关",
+    "topics/simulation-ready-open-3d-assets.md": "文中大量使用 Blender 灰方块白模作为 3D 预演资产，与仿真就绪三维资产主题相关",
+    "topics/agent-auto-mode.md": "作者让本地 AI Agent 编写代码并调起 Blender 自动导出，体现智能体自动模式"
+  },
+  "topics": [
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "文章核心是用 AI 工作流控制视频生成镜头，与智能体视频剪辑主题高度相关"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "文中大量使用 Blender 灰方块白模作为 3D 预演资产，与仿真就绪三维资产主题相关"
+    },
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "作者让本地 AI Agent 编写代码并调起 Blender 自动导出，体现智能体自动模式"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "Source: X post by @xiaomovps, URL provided in prompt."
+}

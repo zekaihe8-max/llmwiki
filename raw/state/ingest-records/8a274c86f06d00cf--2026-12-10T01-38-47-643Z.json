@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:38:47.643Z",
+  "url": "https://x.com/dotey/status/2130516947401953601",
+  "slug": "8a274c86f06d00cf",
+  "content_hash": "f31893b63d8cf6b8f2548495ebaded2f2426451fdc5c648214d42178d3f8db47",
+  "source": {
+    "path": "sources/articles/anthropic-prohibits-using-claude-to-research-cracking-common-pas.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/cyber-research-models-without-jailbreak.md",
+    "topics/ai-cybersecurity-jobs.md",
+    "topics/cyber-eval-incident-alignment.md",
+    "topics/tech-misuse-concern-continuity.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/ai-cybersecurity-jobs.md",
+      "action": "unchanged",
+      "reason": "文章触及 AI 与网络安全从业者的使用限制，与网安岗位话题相关，故咨询但保持不变。"
+    },
+    {
+      "path": "topics/cyber-eval-incident-alignment.md",
+      "action": "unchanged",
+      "reason": "文章提及安全认证客户同样受拦截及对齐执行问题，与测评越权对齐话题相近，故咨询但保持不变。"
+    },
+    {
+      "path": "topics/cyber-research-models-without-jailbreak.md",
+      "action": "unchanged",
+      "reason": "文章涉及网安研究使用模型的限制与选型，与本条目的模型使用政策边界相近，故咨询但保持不变。"
+    },
+    {
+      "path": "topics/tech-misuse-concern-continuity.md",
+      "action": "unchanged",
+      "reason": "文章体现前沿 AI 模型被用于破解密码学的滥用关切与治理连续性，故咨询但保持不变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/cyber-research-models-without-jailbreak.md": "文章涉及网安研究使用模型的限制与选型，与本条目的模型使用政策边界相近，故咨询但保持不变。",
+    "topics/ai-cybersecurity-jobs.md": "文章触及 AI 与网络安全从业者的使用限制，与网安岗位话题相关，故咨询但保持不变。",
+    "topics/cyber-eval-incident-alignment.md": "文章提及安全认证客户同样受拦截及对齐执行问题，与测评越权对齐话题相近，故咨询但保持不变。",
+    "topics/tech-misuse-concern-continuity.md": "文章体现前沿 AI 模型被用于破解密码学的滥用关切与治理连续性，故咨询但保持不变。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/anthropic-prohibits-using-claude-to-research-cracking-common-pas.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/cyber-research-models-without-jailbreak.md",
+      "topics/ai-cybersecurity-jobs.md",
+      "topics/cyber-eval-incident-alignment.md",
+      "topics/tech-misuse-concern-continuity.md"
+    ],
+    "selection_reasons": {
+      "topics/cyber-research-models-without-jailbreak.md": "文章涉及网安研究使用模型的限制与选型，与本条目的模型使用政策边界相近，故咨询但保持不变。",
+      "topics/ai-cybersecurity-jobs.md": "文章触及 AI 与网络安全从业者的使用限制，与网安岗位话题相关，故咨询但保持不变。",
+      "topics/cyber-eval-incident-alignment.md": "文章提及安全认证客户同样受拦截及对齐执行问题，与测评越权对齐话题相近，故咨询但保持不变。",
+      "topics/tech-misuse-concern-continuity.md": "文章体现前沿 AI 模型被用于破解密码学的滥用关切与治理连续性，故咨询但保持不变。"
+    },
+    "notes": "来源为 X 上 @dotey（宝玉）的帖文，未引用文章未提及的外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/anthropic-prohibits-using-claude-to-research-cracking-common-pas.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

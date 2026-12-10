@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:36:55.486Z",
+  "url": "https://twitter.com/addyosmani/status/2130198795678015606",
+  "slug": "2828d70454af30d2",
+  "content_hash": "17da4be4651367723a9f5c7aaf3308c869139bb0d9b58ab5216c656192a48cc5",
+  "source": {
+    "path": "sources/articles/good-writing-with-or-without-an-agent-2.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/workflows-before-agents.md",
+    "topics/tasks-confidently-handed-to-ai.md",
+    "topics/calibrating-ai-guidance.md",
+    "topics/voice-input-oral-vs-document-for-agents.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/calibrating-ai-guidance.md",
+      "action": "unchanged",
+      "reason": "Addy 强调不要过度依赖智能体全文生成，需保持人类主导，符合校准 AI 引导过度与不足的主题。"
+    },
+    {
+      "path": "topics/tasks-confidently-handed-to-ai.md",
+      "action": "unchanged",
+      "reason": "文中区分了智能体可胜任的机械写作任务与不可替代的人类独特内容，对应“哪些活已放心交给 AI”。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "帖文提到使用语音口述保留个人风格，再由智能体协助清理，与语音输入与文书整理主题相关。"
+    },
+    {
+      "path": "topics/workflows-before-agents.md",
+      "action": "unchanged",
+      "reason": "文章讨论在写作中是否先建立工作流再引入智能体，与“工作流优先于智能体”主题高度相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/workflows-before-agents.md": "文章讨论在写作中是否先建立工作流再引入智能体，与“工作流优先于智能体”主题高度相关。",
+    "topics/tasks-confidently-handed-to-ai.md": "文中区分了智能体可胜任的机械写作任务与不可替代的人类独特内容，对应“哪些活已放心交给 AI”。",
+    "topics/calibrating-ai-guidance.md": "Addy 强调不要过度依赖智能体全文生成，需保持人类主导，符合校准 AI 引导过度与不足的主题。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "帖文提到使用语音口述保留个人风格，再由智能体协助清理，与语音输入与文书整理主题相关。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/good-writing-with-or-without-an-agent-2.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/workflows-before-agents.md",
+      "topics/tasks-confidently-handed-to-ai.md",
+      "topics/calibrating-ai-guidance.md",
+      "topics/voice-input-oral-vs-document-for-agents.md"
+    ],
+    "selection_reasons": {
+      "topics/workflows-before-agents.md": "文章讨论在写作中是否先建立工作流再引入智能体，与“工作流优先于智能体”主题高度相关。",
+      "topics/tasks-confidently-handed-to-ai.md": "文中区分了智能体可胜任的机械写作任务与不可替代的人类独特内容，对应“哪些活已放心交给 AI”。",
+      "topics/calibrating-ai-guidance.md": "Addy 强调不要过度依赖智能体全文生成，需保持人类主导，符合校准 AI 引导过度与不足的主题。",
+      "topics/voice-input-oral-vs-document-for-agents.md": "帖文提到使用语音口述保留个人风格，再由智能体协助清理，与语音输入与文书整理主题相关。"
+    },
+    "notes": "OpenRouter free-model compile; Topic files left unchanged.",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/good-writing-with-or-without-an-agent-2.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

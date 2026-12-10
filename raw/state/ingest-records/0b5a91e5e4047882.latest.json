@@ -1,0 +1,78 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:57:20.458Z",
+  "url": "https://x.com/EianLu/status/2130611161024340208",
+  "slug": "0b5a91e5e4047882",
+  "content_hash": "d6d2caa2c4810e770555ddf4689d22effe53b718b5d0fa2690fa340639ced215",
+  "source": {
+    "path": "sources/articles/eian-introduces-apple-open-source-sharp-and-three-js-real-time-g.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/interactive-world-models.md",
+    "topics/simulation-ready-open-3d-assets.md",
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/open-weight-frontier-models.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "SHARP 可在本地运行，体积几个 GB，涉及消费级本地 AI 算力。"
+    },
+    {
+      "path": "topics/interactive-world-models.md",
+      "action": "unchanged",
+      "reason": "帖文涉及 three.js 实时渲染场景，与交互世界模型主题相关。"
+    },
+    {
+      "path": "topics/open-weight-frontier-models.md",
+      "action": "unchanged",
+      "reason": "SHARP 是苹果开源的模型，属于开放权重/开源模型范畴。"
+    },
+    {
+      "path": "topics/simulation-ready-open-3d-assets.md",
+      "action": "unchanged",
+      "reason": "SHARP 输出高斯泼溅 3D 文件，属于开放三维资产生成。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/interactive-world-models.md": "帖文涉及 three.js 实时渲染场景，与交互世界模型主题相关。",
+    "topics/simulation-ready-open-3d-assets.md": "SHARP 输出高斯泼溅 3D 文件，属于开放三维资产生成。",
+    "topics/gpu-ai-compute-unlock.md": "SHARP 可在本地运行，体积几个 GB，涉及消费级本地 AI 算力。",
+    "topics/open-weight-frontier-models.md": "SHARP 是苹果开源的模型，属于开放权重/开源模型范畴。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/eian-introduces-apple-open-source-sharp-and-three-js-real-time-g.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/interactive-world-models.md",
+      "topics/simulation-ready-open-3d-assets.md",
+      "topics/gpu-ai-compute-unlock.md",
+      "topics/open-weight-frontier-models.md"
+    ],
+    "selection_reasons": {
+      "topics/interactive-world-models.md": "帖文涉及 three.js 实时渲染场景，与交互世界模型主题相关。",
+      "topics/simulation-ready-open-3d-assets.md": "SHARP 输出高斯泼溅 3D 文件，属于开放三维资产生成。",
+      "topics/gpu-ai-compute-unlock.md": "SHARP 可在本地运行，体积几个 GB，涉及消费级本地 AI 算力。",
+      "topics/open-weight-frontier-models.md": "SHARP 是苹果开源的模型，属于开放权重/开源模型范畴。"
+    },
+    "notes": "所有主张均基于抓取的 X 帖文内容，未引入外部事实。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/eian-introduces-apple-open-source-sharp-and-three-js-real-time-g.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

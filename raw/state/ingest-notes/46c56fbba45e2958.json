@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/ai-cybersecurity-jobs.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/ai-native-companies.md",
+    "topics/computer-use.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-cybersecurity-jobs.md": "招聘涉及机器人安全研究员与模型权重保护，属 AI 领域网络安全岗位。",
+    "topics/agent-compute-and-governance.md": "文中提到机载算力硬件、芯片与硬件工程师，涉及智能体/机器人算力与治理。",
+    "topics/ai-native-companies.md": "Anthropic 作为模型大厂向机器人硬件延伸，体现 AI 原生公司跨界布局。",
+    "topics/computer-use.md": "Claude 直接控制机器人属于 AI 对计算机/物理设备的使用与控制。"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-cybersecurity-jobs.md",
+      "action": "unchanged",
+      "reason": "招聘涉及机器人安全研究员与模型权重保护，属 AI 领域网络安全岗位。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文中提到机载算力硬件、芯片与硬件工程师，涉及智能体/机器人算力与治理。"
+    },
+    {
+      "path": "topics/ai-native-companies.md",
+      "action": "unchanged",
+      "reason": "Anthropic 作为模型大厂向机器人硬件延伸，体现 AI 原生公司跨界布局。"
+    },
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "Claude 直接控制机器人属于 AI 对计算机/物理设备的使用与控制。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主题均保持 unchanged，未创建新话题。"
+}

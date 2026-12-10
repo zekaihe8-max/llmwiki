@@ -1,0 +1,38 @@
+{
+  "topics_consulted": [
+    "topics/gpu-ai-compute-unlock.md",
+    "topics/podcast-ai-fine-transcription-close-reads.md",
+    "topics/voice-input-oral-vs-document-for-agents.md",
+    "topics/local-open-assistant-models.md"
+  ],
+  "selection_reasons": {
+    "topics/gpu-ai-compute-unlock.md": "文章核心是消费级 Mac GPU 跑本地 AI 推理，与该主题直接相关。",
+    "topics/podcast-ai-fine-transcription-close-reads.md": "涉及音频转写与精读场景，与 Transcribe 2.0 Nano 的转写主题相近。",
+    "topics/voice-input-oral-vs-document-for-agents.md": "语音转文字属于语音输入与文书整理范畴。",
+    "topics/local-open-assistant-models.md": "本地运行开放/轻量模型（Nano）与本地助手模型主题相关。"
+  },
+  "topics": [
+    {
+      "path": "topics/gpu-ai-compute-unlock.md",
+      "action": "unchanged",
+      "reason": "文章核心是消费级 Mac GPU 跑本地 AI 推理，与该主题直接相关。"
+    },
+    {
+      "path": "topics/podcast-ai-fine-transcription-close-reads.md",
+      "action": "unchanged",
+      "reason": "涉及音频转写与精读场景，与 Transcribe 2.0 Nano 的转写主题相近。"
+    },
+    {
+      "path": "topics/voice-input-oral-vs-document-for-agents.md",
+      "action": "unchanged",
+      "reason": "语音转文字属于语音输入与文书整理范畴。"
+    },
+    {
+      "path": "topics/local-open-assistant-models.md",
+      "action": "unchanged",
+      "reason": "本地运行开放/轻量模型（Nano）与本地助手模型主题相关。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "未创建新主题，全部复用现有目录。"
+}

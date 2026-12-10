@@ -1,0 +1,24 @@
+{
+  "topics_consulted": [
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/agentic-ai-foundation.md"
+  ],
+  "selection_reasons": {
+    "topics/ai-peer-review-science-adaptation.md": "文章涉及 AI（Claude）用于科学研究与发现，与科研实践适配最为贴近",
+    "topics/agentic-ai-foundation.md": "Claude 被用作智能体完成从公开数据中发现天体候选体的任务，与智能体基础相关"
+  },
+  "topics": [
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "文章涉及 AI（Claude）用于科学研究与发现，与科研实践适配最为贴近"
+    },
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "Claude 被用作智能体完成从公开数据中发现天体候选体的任务，与智能体基础相关"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有事实仅基于提供的推文文本，未引用或编造超出文章的外部信息。"
+}

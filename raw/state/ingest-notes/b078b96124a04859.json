@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/ai-eval-work-record-gateway.md"
+  ],
+  "selection_reasons": {
+    "topics/image-generation-pose-reference-libraries.md": "文章涉及生图模型对比与输出质量，与图像生成质量边界主题相近",
+    "topics/community-evals-vs-score-hype.md": "文中为社区 14 题实测对比，属于社区实测而非刷分榜单",
+    "topics/ai-eval-work-record-gateway.md": "帖文记录了 AI 模型评测过程与干活记录，符合 AI 评测入口与干活记录主题"
+  },
+  "topics": [
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "文章涉及生图模型对比与输出质量，与图像生成质量边界主题相近"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "文中为社区 14 题实测对比，属于社区实测而非刷分榜单"
+    },
+    {
+      "path": "topics/ai-eval-work-record-gateway.md",
+      "action": "unchanged",
+      "reason": "帖文记录了 AI 模型评测过程与干活记录，符合 AI 评测入口与干活记录主题"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "引用内容来自 X 帖文，未独立核实模型性能主张。"
+}

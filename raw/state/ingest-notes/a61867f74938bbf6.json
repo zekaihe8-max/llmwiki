@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/community-evals-vs-score-hype.md",
+    "topics/public-benchmark-quality-scrutiny.md"
+  ],
+  "selection_reasons": {
+    "topics/pro-vs-flash-model-strategy.md": "帖文涉及谷歌模型 Nano Banana 3，与 Google Pro/Flash 模型策略话题相近。",
+    "topics/community-evals-vs-score-hype.md": "用户基于自身体验表达失望，体现社区实测对模型宣传的质疑。",
+    "topics/public-benchmark-quality-scrutiny.md": "帖文对模型能力排序提出异议，提示在信任公开榜单前审视实际质量。"
+  },
+  "topics": [
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "帖文涉及谷歌模型 Nano Banana 3，与 Google Pro/Flash 模型策略话题相近。"
+    },
+    {
+      "path": "topics/community-evals-vs-score-hype.md",
+      "action": "unchanged",
+      "reason": "用户基于自身体验表达失望，体现社区实测对模型宣传的质疑。"
+    },
+    {
+      "path": "topics/public-benchmark-quality-scrutiny.md",
+      "action": "unchanged",
+      "reason": "帖文对模型能力排序提出异议，提示在信任公开榜单前审视实际质量。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "标题提示中的 53 个赞与页面可见数字不一致，故未在正文中断言具体点赞数。"
+}

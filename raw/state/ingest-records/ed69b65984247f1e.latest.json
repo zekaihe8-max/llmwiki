@@ -1,0 +1,60 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:31:41.802Z",
+  "url": "https://x.com/turingou/status/2130386566107537857",
+  "slug": "ed69b65984247f1e",
+  "content_hash": "891ea8982f80c31ffc43080297cb6e65f3b26deec694d928e51e4dd7b3b82832",
+  "source": {
+    "path": "sources/articles/dwarf-planet-candidate-found-in-public-telescope-data-using-clau.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/ai-peer-review-science-adaptation.md",
+    "topics/agentic-ai-foundation.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agentic-ai-foundation.md",
+      "action": "unchanged",
+      "reason": "Claude 被用作智能体完成从公开数据中发现天体候选体的任务，与智能体基础相关"
+    },
+    {
+      "path": "topics/ai-peer-review-science-adaptation.md",
+      "action": "unchanged",
+      "reason": "文章涉及 AI（Claude）用于科学研究与发现，与科研实践适配最为贴近"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/ai-peer-review-science-adaptation.md": "文章涉及 AI（Claude）用于科学研究与发现，与科研实践适配最为贴近",
+    "topics/agentic-ai-foundation.md": "Claude 被用作智能体完成从公开数据中发现天体候选体的任务，与智能体基础相关"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/dwarf-planet-candidate-found-in-public-telescope-data-using-clau.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/ai-peer-review-science-adaptation.md",
+      "topics/agentic-ai-foundation.md"
+    ],
+    "selection_reasons": {
+      "topics/ai-peer-review-science-adaptation.md": "文章涉及 AI（Claude）用于科学研究与发现，与科研实践适配最为贴近",
+      "topics/agentic-ai-foundation.md": "Claude 被用作智能体完成从公开数据中发现天体候选体的任务，与智能体基础相关"
+    },
+    "notes": "所有事实仅基于提供的推文文本，未引用或编造超出文章的外部信息。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/dwarf-planet-candidate-found-in-public-telescope-data-using-clau.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}

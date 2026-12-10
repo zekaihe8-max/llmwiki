@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/image-generation-pose-reference-libraries.md",
+    "topics/open-source-in-ai-assistant-editing.md",
+    "topics/pro-vs-flash-model-strategy.md"
+  ],
+  "selection_reasons": {
+    "topics/image-generation-pose-reference-libraries.md": "与图像生成/编辑主题相近，Nano Banana 3 属于该范畴，无需新建",
+    "topics/open-source-in-ai-assistant-editing.md": "涉及 AI 辅助编辑，与分步图像编辑功能相关，无需新建",
+    "topics/pro-vs-flash-model-strategy.md": "新模型发布属于模型策略范畴，与现有主题重合，无需新建"
+  },
+  "topics": [
+    {
+      "path": "topics/image-generation-pose-reference-libraries.md",
+      "action": "unchanged",
+      "reason": "与图像生成/编辑主题相近，Nano Banana 3 属于该范畴，无需新建"
+    },
+    {
+      "path": "topics/open-source-in-ai-assistant-editing.md",
+      "action": "unchanged",
+      "reason": "涉及 AI 辅助编辑，与分步图像编辑功能相关，无需新建"
+    },
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "新模型发布属于模型策略范畴，与现有主题重合，无需新建"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源仅为 X 平台帖文，未独立核实 Nano Banana 3 的实际能力。"
+}

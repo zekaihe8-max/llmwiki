@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/pro-vs-flash-model-strategy.md",
+    "topics/usage-limit-ab-tests.md",
+    "topics/premium-ai-subscription-value.md"
+  ],
+  "selection_reasons": {
+    "topics/pro-vs-flash-model-strategy.md": "Google 系列模型发布策略最为相近，但本条仅为社交预告，保持原条不变。",
+    "topics/usage-limit-ab-tests.md": "“向部分用户推出”与分流测试相关，但文章未披露 A/B 测试细节，保持原条不变。",
+    "topics/premium-ai-subscription-value.md": "涉及 Gemini App 用户群体，但未讨论订阅价值，保持原条不变。"
+  },
+  "topics": [
+    {
+      "path": "topics/pro-vs-flash-model-strategy.md",
+      "action": "unchanged",
+      "reason": "Google 系列模型发布策略最为相近，但本条仅为社交预告，保持原条不变。"
+    },
+    {
+      "path": "topics/usage-limit-ab-tests.md",
+      "action": "unchanged",
+      "reason": "“向部分用户推出”与分流测试相关，但文章未披露 A/B 测试细节，保持原条不变。"
+    },
+    {
+      "path": "topics/premium-ai-subscription-value.md",
+      "action": "unchanged",
+      "reason": "涉及 Gemini App 用户群体，但未讨论订阅价值，保持原条不变。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "所有主张均来自 X 帖文及其引用内容，未独立核实。"
+}

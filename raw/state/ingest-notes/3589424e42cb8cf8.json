@@ -1,0 +1,31 @@
+{
+  "topics_consulted": [
+    "topics/minimal-core-community-extensions.md",
+    "topics/agent-compute-and-governance.md",
+    "topics/coding-agent-token-saving-tooling.md"
+  ],
+  "selection_reasons": {
+    "topics/minimal-core-community-extensions.md": "文中逐一介绍 5 个 Pi Agent 社区扩展并建议按需选用，与“精简核心与社区扩展”主题高度相关。",
+    "topics/agent-compute-and-governance.md": "文章强调无需购买服务器、借助 GitHub Actions 运行，并涉及触发权限与 API Key 密钥管理，属智能体算力与治理范畴。",
+    "topics/coding-agent-token-saving-tooling.md": "内容围绕编程 Agent 修 PR、代码审查与 CI 自动化，属于编程 Agent 工具与开销讨论。"
+  },
+  "topics": [
+    {
+      "path": "topics/minimal-core-community-extensions.md",
+      "action": "unchanged",
+      "reason": "文中逐一介绍 5 个 Pi Agent 社区扩展并建议按需选用，与“精简核心与社区扩展”主题高度相关。"
+    },
+    {
+      "path": "topics/agent-compute-and-governance.md",
+      "action": "unchanged",
+      "reason": "文章强调无需购买服务器、借助 GitHub Actions 运行，并涉及触发权限与 API Key 密钥管理，属智能体算力与治理范畴。"
+    },
+    {
+      "path": "topics/coding-agent-token-saving-tooling.md",
+      "action": "unchanged",
+      "reason": "内容围绕编程 Agent 修 PR、代码审查与 CI 自动化，属于编程 Agent 工具与开销讨论。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "notes": "来源为 @xiaomovps 在 X 上的帖文，未引用外部事实，所有细节均基于所获取的帖文正文。"
+}

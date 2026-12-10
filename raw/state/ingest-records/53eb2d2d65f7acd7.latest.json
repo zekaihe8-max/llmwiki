@@ -1,0 +1,69 @@
+{
+  "schema": "wiki-hezekai-ingest-record/v1",
+  "at": "2026-12-10T01:37:37.230Z",
+  "url": "https://x.com/dotey/status/2130458764897828934",
+  "slug": "53eb2d2d65f7acd7",
+  "content_hash": "3c09baf12573be7a339d467684b3e53d6006e53fe164a486873b635455d6c1ee",
+  "source": {
+    "path": "sources/articles/agent-timeline-video-editing-is-the-wrong-path-code-and-command.md",
+    "action": "create"
+  },
+  "topics_consulted": [
+    "topics/agentic-video-editing.md",
+    "topics/computer-use.md",
+    "topics/agent-auto-mode.md"
+  ],
+  "topics": [
+    {
+      "path": "topics/agent-auto-mode.md",
+      "action": "unchanged",
+      "reason": "帖文主张人类无需用时间线编辑器审查，体现 Agent 自动化与人工审核边界的讨论。"
+    },
+    {
+      "path": "topics/agentic-video-editing.md",
+      "action": "unchanged",
+      "reason": "直接命中智能体视频剪辑主题，帖文讨论 Agent 如何剪辑视频。"
+    },
+    {
+      "path": "topics/computer-use.md",
+      "action": "unchanged",
+      "reason": "帖文主张 Agent 绕过图形化时间线，改用代码和命令行直接操作，属于计算机使用/直接控制范畴。"
+    }
+  ],
+  "new_topic_reasons": {},
+  "selection_reasons": {
+    "topics/agentic-video-editing.md": "直接命中智能体视频剪辑主题，帖文讨论 Agent 如何剪辑视频。",
+    "topics/computer-use.md": "帖文主张 Agent 绕过图形化时间线，改用代码和命令行直接操作，属于计算机使用/直接控制范畴。",
+    "topics/agent-auto-mode.md": "帖文主张人类无需用时间线编辑器审查，体现 Agent 自动化与人工审核边界的讨论。"
+  },
+  "files_changed": [
+    "index.md",
+    "log.md",
+    "sources/articles/agent-timeline-video-editing-is-the-wrong-path-code-and-command.md"
+  ],
+  "agent_notes": {
+    "claimed_consulted": [
+      "topics/agentic-video-editing.md",
+      "topics/computer-use.md",
+      "topics/agent-auto-mode.md"
+    ],
+    "selection_reasons": {
+      "topics/agentic-video-editing.md": "直接命中智能体视频剪辑主题，帖文讨论 Agent 如何剪辑视频。",
+      "topics/computer-use.md": "帖文主张 Agent 绕过图形化时间线，改用代码和命令行直接操作，属于计算机使用/直接控制范畴。",
+      "topics/agent-auto-mode.md": "帖文主张人类无需用时间线编辑器审查，体现 Agent 自动化与人工审核边界的讨论。"
+    },
+    "notes": "来源为 X 上 @dotey 的帖文，引用了 @binghe 关于 WeftCut 的内容；未独立核实 WeftCut 具体功能，均按「帖文称」或引用表述处理。",
+    "program_verifiable": {
+      "source_action": "create",
+      "files_changed": [
+        "index.md",
+        "log.md",
+        "sources/articles/agent-timeline-video-editing-is-the-wrong-path-code-and-command.md"
+      ]
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
